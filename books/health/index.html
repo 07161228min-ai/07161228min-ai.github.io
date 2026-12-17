@@ -1,0 +1,126 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>건강마컨 건강 책장</title><meta name="theme-color" content="#0f766e"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="건강마컨 책장"><style>
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif; background: #f3f1f6; color: #232323; word-break: keep-all; }
+.wrap { max-width: 560px; margin: 0 auto; background: #fff; min-height: 100vh; padding-bottom: 40px; }
+header { background: var(--purple); color: #fff; padding: 26px 22px 22px; text-align: center; }
+header img { width: 76px; height: 76px; border-radius: 20px; box-shadow: 0 3px 10px rgba(0,0,0,.25); }
+header h1 { font-size: 24px; margin: 12px 0 4px; }
+header p { margin: 0; font-size: 15px; line-height: 1.6; opacity: .92; }
+.save { display: block; margin: 16px 18px 0; background: #fff; color: var(--purple-d); border: 2px solid var(--purple); border-radius: 14px; padding: 14px; text-align: center; font-size: 17px; font-weight: 800; text-decoration: none; }
+.save small { display: block; font-size: 13px; font-weight: 400; color: #777; margin-top: 2px; }
+#last { margin: 14px 18px 0; background: var(--purple-l); border-radius: 12px; padding: 11px 14px; font-size: 15px; }
+#last a { color: var(--purple-d); font-weight: 800; }
+h2 { font-size: 18px; margin: 26px 18px 10px; display: flex; justify-content: space-between; align-items: baseline; }
+h2 span { font-size: 13px; color: #888; font-weight: 400; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 0 18px; }
+.book { text-decoration: none; color: inherit; border: 1px solid #e6e2ec; border-radius: 14px; overflow: hidden; background: #fff; position: relative; }
+.book img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; }
+.book .bc { display: inline-block; font-size: 12px; color: var(--purple-d); background: var(--purple-l); border-radius: 8px; padding: 1px 8px; margin: 9px 10px 0; }
+.book .bt { display: block; font-size: 14.5px; font-weight: 700; line-height: 1.4; padding: 5px 10px 12px; }
+.book .nw { position: absolute; top: 8px; left: 8px; background: #e2736c; color: #fff; font-size: 11px; font-weight: 800; border-radius: 6px; padding: 1px 6px; }
+.soon { margin: 12px 18px 0; color: #888; font-size: 14px; text-align: center; border: 1.5px dashed #ddd; border-radius: 12px; padding: 14px; }
+.shop { margin: 26px 18px 0; border-top: 1px solid #eee; padding-top: 18px; }
+.shop p { font-size: 15px; line-height: 1.6; text-align: center; margin: 0 0 10px; }
+.shop a { display: flex; justify-content: space-between; align-items: center; text-decoration: none; color: #222; border: 1.5px solid #e2dde9; border-radius: 12px; padding: 11px 14px; margin-bottom: 8px; font-weight: 800; }
+.shop a small { display: block; font-weight: 400; font-size: 13px; color: #777; }
+.shop a i { font-style: normal; color: var(--purple); font-size: 20px; }
+footer { text-align: center; font-size: 13px; color: #888; margin-top: 22px; line-height: 1.9; }
+footer a { color: #666; }
+
+
+
+:root { --purple: #0f766e; --purple-d: #0b5752; --purple-l: #e7f4f2; }
+.inapp { background: #fff7d6; color: #5a4600; font-size: 14px; padding: 10px 14px; line-height: 1.5; border-bottom: 1px solid #ecd98f; }
+.inapp a { color: var(--purple-d); font-weight: 800; margin-left: 6px; }
+#guide { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: none; align-items: flex-end; justify-content: center; z-index: 99; }
+#guide.on { display: flex; }
+.gbox { background: #fff; width: 100%; max-width: 520px; border-radius: 20px 20px 0 0; padding: 22px 22px 28px; font-size: 16px; line-height: 1.65; color: #222; }
+.gt { display: block; font-size: 20px; margin-bottom: 10px; color: var(--purple-d); }
+.gl { padding-left: 22px; margin: 8px 0; } .gl li { margin: 8px 0; }
+.gw { background: var(--purple-l); border-radius: 10px; padding: 10px 12px; font-size: 15px; }
+.gs { color: #777; font-size: 13.5px; }
+.gn { font-size: 14.5px; color: #555; border-top: 1px dashed #ddd; padding-top: 10px; margin-top: 12px; }
+.gbtn, .gclose, .gcopy { display: block; width: 100%; text-align: center; border-radius: 12px; padding: 13px; font-size: 16px; font-weight: 800; margin-top: 10px; border: 0; text-decoration: none; font-family: inherit; }
+.gbtn { background: var(--purple); color: #fff; }
+.gcopy { background: #fff; color: var(--purple-d); border: 1.5px solid var(--purple); }
+.gclose { background: #eee; color: #444; }
+.standalone [data-save] { display: none !important; }
+</style></head><body data-page="shelf"><div class="wrap"><header><img src="icon-192.png" alt=""><h1>건강마컨 건강 책장</h1><p>엄마 몸, 부모님 건강 고민을<br>무료 전자책으로 하나씩 풀어요</p></header><a class="save" href="#" data-save>📌 홈 화면에 책장 저장하기<small>앱처럼 아이콘이 생겨요 · 새 책은 저절로 추가</small></a><div id="last" hidden></div><h2 id="books">무료 전자책 <span>1권 · 계속 늘어나요</span></h2><div class="grid"><a class="book" data-k="floorknee" href="floorknee.html"><span class=nw>NEW</span><img src="floorknee.jpg" alt="" loading="lazy"><span class="bc">엄마 몸</span><span class="bt">바닥 생활 엄마 무릎 30 · 기저귀·목욕·놀이매트에서 무릎 지키는 자세</span></a></div><div class="soon">📚 시험판이에요 · 나머지 책들도 곧 이 책장에 들어와요</div><div class="shop"><p>📚 전자책은 앞으로도 무료로 계속 올려요<br>만드는 저희가 쿠팡에서 작은 가게도 해요 👇</p><a href="https://link.coupang.com/re/SHOPPAGESHAREVID?pageKey=A01263294&amp;lptag=A01263294&amp;sourceType2=brandstore_share&amp;title=%EC%9D%98%EC%82%AC%EC%B1%85&amp;destUrl=https%3A%2F%2Fshop.coupang.com%2Fvid%2FA01263294%3Fsource%3Dbrandstore_share" data-hit="coupang-uisa" target="_blank" rel="noopener"><span>💚 의사책<small>허리보조기 · 생활 보호대</small></span><i>›</i></a><a href="https://link.coupang.com/re/SHOPPAGESHAREVID?pageKey=A00413960&amp;lptag=A00413960&amp;sourceType2=brandstore_share&amp;title=%EB%B0%94%EB%A5%B8%EC%A0%95!&amp;destUrl=https%3A%2F%2Fshop.coupang.com%2Fvid%2FA00413960%3Fsource%3Dbrandstore_share" data-hit="coupang-barun" target="_blank" rel="noopener"><span>🎁 바른정<small>손주 선물 · 쿠폰 중 ~1/11</small></span><i>›</i></a></div><footer>건강마컨 · 닥터코어런(옥시젠인터렉티브) 운영<br><a href="https://www.instagram.com/gcmind_7/" target="_blank" rel="noopener">인스타 @gcmind_7</a> · <a href="https://link.inpock.co.kr/koko7" target="_blank" rel="noopener">링크 모음</a></footer></div><div id="guide"><div class="gbox"></div></div><script>window.SHELF={"ch": "health", "short": "건강마컨 책장"};</script><script>
+(function(){
+  var C = window.SHELF, NS = /localhost|127\.0\.0\.1|^$/.test(location.hostname) ? 'oxy-books-test' : 'oxy-books';
+  function hit(k){ try { fetch('https://abacus.jasoncameron.dev/hit/' + NS + '/' + C.ch + '-' + k, {mode:'cors', keepalive:true}).catch(function(){}); } catch(e){} }
+  window.shelfHit = hit;
+  var ua = navigator.userAgent;
+  var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  var android = /Android/i.test(ua), ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var kakao = /KAKAOTALK/i.test(ua);
+  var inapp = kakao || /Instagram|FBAN|FBAV|FB_IAB|NAVER\(|NAVER|Line\/|DaumApps|Threads|BAND\//i.test(ua);
+  var samsung = /SamsungBrowser/i.test(ua);
+  if (standalone) document.documentElement.classList.add('standalone');
+  var page = document.body.dataset.page;
+  var first = !sessionStorage.getItem('sh_seen'); sessionStorage.setItem('sh_seen', '1');
+  if (page === 'shelf') { hit('open'); if (first && (standalone || /from=home/.test(location.search))) hit('home'); }
+  else { hit('book-' + document.body.dataset.key); if (first && standalone) hit('home'); }
+
+  var deferred = null;
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred = e; });
+  window.addEventListener('appinstalled', function(){ hit('installed'); });
+
+  var here = location.href.split('#')[0];
+  function chromeIntent(){ return 'intent://' + location.host + location.pathname + location.search + '#Intent;scheme=https;package=com.android.chrome;end'; }
+  function guideHTML(){
+    var s = '<b class="gt">📌 홈 화면에 책장 저장하기</b>';
+    if (inapp) {
+      s += '<p class="gw">지금은 인스타·카톡·네이버 같은 <b>앱 안 화면</b>이라 바로 저장이 안 돼요. 먼저 Chrome이나 Safari로 열어 주세요.</p>';
+      if (kakao) s += '<a class="gbtn" href="kakaotalk://web/openExternal?url=' + encodeURIComponent(here) + '">기본 브라우저로 열기</a>';
+      else if (android) s += '<a class="gbtn" href="' + chromeIntent() + '">Chrome으로 열기</a><p class="gs">안 열리면: 오른쪽 위 <b>⋮</b> → <b>다른 브라우저로 열기</b>(또는 Chrome에서 열기)</p>';
+      else s += '<ol class="gl"><li>오른쪽 위(또는 아래) <b>···</b> 누르기</li><li><b>Safari로 열기</b>(외부 브라우저로 열기) 누르기</li><li>Safari에서 이 버튼을 한 번 더 누르면 저장 방법이 나와요</li></ol>';
+      s += '<button class="gcopy" type="button">주소 복사하기</button><p class="gs">주소를 복사해 Chrome·Safari 주소창에 붙여 넣어도 돼요.</p>';
+    } else if (ios) {
+      s += '<ol class="gl"><li>화면 아래 가운데 <b>공유 버튼(□↑)</b> 누르기<br><span class="gs">버튼이 안 보이면 화면을 살짝 위로 올려 보세요</span></li><li>목록을 올려서 <b>「홈 화면에 추가」</b> 누르기</li><li>오른쪽 위 <b>「추가」</b> 누르면 끝!</li></ol>';
+    } else if (samsung) {
+      s += '<ol class="gl"><li>화면 아래 <b>≡ (메뉴)</b> 누르기</li><li><b>「현재 페이지 추가」</b> → <b>「홈 화면」</b></li><li><b>「추가」</b> 누르면 끝!</li></ol>';
+    } else {
+      s += '<ol class="gl"><li>오른쪽 위 <b>⋮</b> 누르기</li><li><b>「홈 화면에 추가」</b> 또는 <b>「앱 설치」</b> 누르기</li><li><b>「추가」</b>(설치) 누르면 끝!</li></ol>';
+    }
+    s += '<p class="gn">저장하면 홈 화면에 <b>' + C.short + '</b> 아이콘이 생겨요. 새 책이 나오면 책장에 저절로 늘어나요.</p><button class="gclose" type="button">닫기</button>';
+    return s;
+  }
+  function openGuide(){
+    hit('savebtn');
+    if (deferred && !inapp) { var d = deferred; deferred = null; d.prompt(); d.userChoice.then(function(r){ if (r.outcome === 'accepted') hit('installed'); }); return; }
+    var m = document.getElementById('guide');
+    m.querySelector('.gbox').innerHTML = guideHTML(); m.classList.add('on');
+    var cp = m.querySelector('.gcopy');
+    if (cp) cp.onclick = function(){ (navigator.clipboard ? navigator.clipboard.writeText(here) : Promise.reject()).then(function(){ cp.textContent = '복사됐어요 ✓'; }, function(){ prompt('이 주소를 복사하세요', here); }); };
+    m.querySelector('.gclose').onclick = function(){ m.classList.remove('on'); };
+  }
+  document.getElementById('guide').addEventListener('click', function(e){ if (e.target.id === 'guide') this.classList.remove('on'); });
+  document.querySelectorAll('[data-save]').forEach(function(b){ b.addEventListener('click', function(e){ e.preventDefault(); openGuide(); }); });
+  document.querySelectorAll('a[data-hit]').forEach(function(a){ a.addEventListener('click', function(){ hit(a.dataset.hit); }); });
+  if (inapp && !standalone) {
+    var b = document.createElement('div'); b.className = 'inapp';
+    b.innerHTML = '📌 홈 화면에 저장하려면 <b>' + (ios ? 'Safari로' : 'Chrome으로') + ' 열기</b>가 필요해요 <a href="#" data-save>방법</a>';
+    document.body.insertBefore(b, document.body.firstChild);
+    b.querySelector('a').addEventListener('click', function(e){ e.preventDefault(); openGuide(); });
+  }
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function(){});
+
+  // 체크 칸 저장 · 모두 펼치기 (책 쪽)
+  var key = 'ebook_' + (document.body.dataset.key || 'shelf'), saved = {};
+  try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch(e) {}
+  document.querySelectorAll('label.ck input').forEach(function(box, i){
+    box.checked = !!saved[i];
+    box.addEventListener('change', function(){ saved[i] = box.checked; localStorage.setItem(key, JSON.stringify(saved)); });
+  });
+  var all = document.getElementById('openall');
+  if (all) all.addEventListener('click', function(e){ e.preventDefault();
+    var items = document.querySelectorAll('details.item'); var open = !items[0].open;
+    items.forEach(function(d){ d.open = open; }); all.textContent = open ? '모두 접기' : '모두 펼치기'; });
+  // 마지막으로 본 책 기억
+  if (page === 'book') localStorage.setItem('sh_last', JSON.stringify({k: document.body.dataset.key, t: document.title}));
+  var last = document.getElementById('last');
+  if (last) { try { var l = JSON.parse(localStorage.getItem('sh_last')); var a = document.querySelector('.book[data-k="' + l.k + '"]');
+    if (a) { last.innerHTML = '📖 이어 읽기 · <a href="' + a.getAttribute('href') + '">' + a.querySelector('.bt').textContent + '</a>'; last.hidden = false; } } catch(e) {} }
+})();
+</script></body></html>
