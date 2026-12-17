@@ -1,0 +1,634 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>신생아 수면 가이드 12개월까지 단계별 수면시간지침 _ 맘들의 정보터</title><meta name="theme-color" content="#6a4a9c"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="정보터 책장"><style>
+  @page { size: A4; margin: 20mm 17mm 18mm; }
+  :root {
+    --purple: #6a4a9c; --purple-d: #4e3578; --purple-l: #f1ecf8;
+    --green: #3d8a68; --green-l: #eef7f2; --coral: #e2736c; --red: #d64545;
+    --text: #232323; --gray: #6b6b6b; --line: #e3e0e8;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body { font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; color: var(--text); font-size: 10.6pt; line-height: 1.75; word-break: keep-all; }
+  p { margin: 0 0 9pt; }
+  b, strong { font-weight: 700; }
+  .pb { break-before: page; }
+  .nobreak { break-inside: avoid; }
+
+  /* cover */
+  .cover { height: 257mm; display: flex; flex-direction: column; padding-top: 18mm; }
+  .series { color: var(--green); font-weight: 700; font-size: 11pt; margin-bottom: 14mm; }
+  .keyword { color: var(--purple); font-size: 56pt; font-weight: 900; line-height: 1.1; margin-bottom: 4mm; letter-spacing: -1px; }
+  .title { font-size: 25pt; font-weight: 800; line-height: 1.38; margin-bottom: 7mm; }
+  .hook { color: var(--gray); font-size: 12.5pt; line-height: 1.7; margin-bottom: 6mm; }
+  .tags span { display: inline-block; border: 1px solid #d9d6de; border-radius: 20px; padding: 1px 11px; font-size: 8.8pt; color: #555; margin: 0 5px 5px 0; }
+  .cover-foot { margin-top: auto; font-size: 10pt; line-height: 1.9; border-bottom: 1px solid var(--line); padding-bottom: 5mm; }
+  .cover-foot b { color: var(--purple); }
+  .cover-foot .muted { color: var(--gray); font-size: 9pt; }
+
+  /* toc */
+  h1.sec { font-size: 15pt; font-weight: 800; margin: 0 0 6mm; padding-bottom: 3mm; border-bottom: 2px solid var(--text); }
+  table.toc { width: 100%; border-collapse: collapse; margin-bottom: 7mm; }
+  table.toc td { padding: 7px 4px; border-bottom: 1px solid var(--line); font-size: 10.4pt; vertical-align: top; }
+  table.toc td.k { width: 14mm; color: var(--purple); font-weight: 800; }
+  .notice { background: #f7f6f9; border: 1px solid var(--line); border-radius: 6px; padding: 10px 14px; font-size: 9.4pt; color: #555; line-height: 1.7; }
+  .notice.red { background: #fdf2f1; border-color: #f0c8c4; color: #8a2f2a; }
+
+  /* section titles */
+  h2.pt { font-size: 15pt; font-weight: 800; margin: 0 0 5mm; }
+  h3 { font-size: 12.4pt; color: var(--purple); font-weight: 800; margin: 7mm 0 3mm; }
+  h4 { font-size: 11pt; font-weight: 800; margin: 5mm 0 2mm; }
+  h3, h4 { break-after: avoid; page-break-after: avoid; }
+
+  .mentor { background: var(--purple-l); border-left: 4px solid var(--purple); border-radius: 0 6px 6px 0; padding: 10px 15px; margin: 5mm 0; break-inside: avoid; }
+  .mentor .lb { font-size: 8.8pt; color: var(--purple); font-weight: 800; margin-bottom: 2px; }
+  .mentor p { margin: 0; }
+
+  ol.use, ul.dot { padding-left: 18px; margin: 0 0 9pt; }
+  ol.use li, ul.dot li { margin-bottom: 4px; }
+
+  /* banners */
+  .banners { border: 1.5px solid #e8a9a2; background: #fdf7f5; border-radius: 4px; padding: 14px 26px; margin: 0 0 9mm; break-inside: avoid; }
+  .banners a { display: block; text-align: center; color: #fff; text-decoration: none; font-weight: 700; font-size: 10.4pt; padding: 10px 6px; margin: 9px 0; border-radius: 3px; box-shadow: 3px 3px 0 rgba(0,0,0,.18); }
+  .b1 { background: #e7756f; } .b2 { background: #4fa486; } .b3 { background: #9b7bc6; }
+
+  /* chapter head */
+  .ch-head { border-top: 3px solid var(--purple); padding-top: 4mm; margin-bottom: 6mm; break-inside: avoid; }
+  .ch-head .lab { color: var(--green); font-size: 9.4pt; font-weight: 700; }
+  .ch-head .big { color: var(--purple); font-size: 27pt; font-weight: 900; line-height: 1.25; margin: 1mm 0 1mm; }
+  .ch-head .sub { font-size: 14pt; font-weight: 800; line-height: 1.4; margin-bottom: 2mm; }
+  .ch-head .desc { color: var(--gray); font-size: 10pt; }
+  .ch-head.compact .big { font-size: 21pt; }
+  .ch-head.compact { margin-bottom: 3mm; }
+
+  /* tables */
+  table.t { width: 100%; border-collapse: collapse; margin: 2mm 0 6mm; font-size: 9.4pt; line-height: 1.55; break-inside: avoid; }
+  table.t th { background: var(--purple-l); color: var(--purple-d); text-align: left; padding: 5px 8px; font-weight: 800; border-bottom: 1.5px solid #cfc2e4; }
+  table.t td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.t td:first-child { font-weight: 700; }
+  .tl td.g { background: #e6f5ea; font-weight: 800; color: #1d6b37; }
+  .tl td.y { background: #fff6d9; font-weight: 800; color: #8a6200; }
+  .tl td.r { background: #fde7e5; font-weight: 800; color: #a12a22; }
+
+  /* summary */
+  .sum { background: var(--green-l); border: 1.5px solid #b9dcc9; border-radius: 6px; padding: 11px 16px; margin: 6mm 0 8mm; break-inside: avoid; }
+  .sum .lb { color: var(--green); font-weight: 800; font-size: 9.4pt; margin-bottom: 3px; }
+  .sum p { margin: 0; font-size: 10.6pt; }
+
+  /* steps */
+  .step { border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; margin: 0 0 3mm; break-inside: avoid; }
+  .step .n { display: inline-block; background: var(--purple); color: #fff; font-weight: 800; font-size: 9pt; padding: 1px 9px; border-radius: 10px; margin-right: 6px; }
+  .step .h { font-weight: 800; font-size: 11pt; }
+  .step p { margin: 4px 0 0; font-size: 10pt; }
+  .step .say { color: var(--purple-d); font-weight: 700; }
+
+  /* items */
+  .grp { display: block; width: fit-content; background: var(--purple); color: #fff; font-weight: 800; font-size: 10pt; padding: 3px 12px; border-radius: 4px; margin: 3mm 0 3mm; break-after: avoid; page-break-after: avoid; }
+  .item { border: 1px solid var(--line); border-radius: 8px; padding: 5px 12px 4px; margin: 0 0 2mm; break-inside: avoid; }
+  .item .hd { font-weight: 800; font-size: 10.4pt; margin-bottom: 2px; }
+  .item .hd .no { color: #9a9a9a; margin-right: 6px; }
+  .item .x { color: #444; font-size: 9.2pt; margin-bottom: 2px; }
+  .item .x::before { content: "✕"; color: var(--red); font-weight: 900; margin-right: 6px; }
+  .item .o { background: var(--purple-l); border-left: 4px solid var(--purple); padding: 3px 9px; font-weight: 700; font-size: 9.4pt; line-height: 1.5; margin-bottom: 3px; }
+  .item .o::before { content: "✓"; display: inline-block; background: var(--green); color: #fff; width: 15px; height: 15px; line-height: 15px; text-align: center; border-radius: 3px; font-size: 9pt; margin-right: 6px; }
+  .item .tip { color: var(--gray); font-size: 8.6pt; line-height: 1.45; }
+  .item .tip::before { content: "💡 "; }
+  .item .sos { color: var(--red); font-size: 8.6pt; font-weight: 700; line-height: 1.45; margin-top: 2px; }
+  .item .sos::before { content: "🚨 "; }
+
+  /* card */
+  .card { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; break-inside: avoid; }
+  .card .ct { text-align: center; font-size: 14pt; font-weight: 900; color: var(--purple-d); }
+  .card .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 9px; }
+  .cols { display: flex; gap: 14px; }
+  .cols > div { flex: 1; }
+  .cg { margin-bottom: 8px; }
+  .cg .gh { display: inline-block; background: var(--green); color: #fff; font-size: 8.6pt; font-weight: 800; padding: 1px 9px; border-radius: 3px; margin-bottom: 3px; }
+  .cg ol { margin: 0; padding-left: 0; list-style: none; font-size: 8.9pt; line-height: 1.6; }
+  .cg ol li { display: flex; gap: 6px; }
+  .cg ol li .i { color: var(--purple); font-weight: 800; min-width: 15px; }
+  .call { background: #fdf2f1; border: 1.5px dashed #e39a93; border-radius: 8px; padding: 8px 12px; font-size: 9pt; line-height: 1.65; margin-top: 4px; }
+  .call b { color: var(--red); }
+
+  /* flow chart */
+  .flow { display: flex; flex-direction: column; gap: 0; }
+  .flow .fs { display: flex; align-items: center; gap: 10px; border: 1.5px solid #cfc2e4; border-radius: 8px; padding: 6px 12px; background: #fff; }
+  .flow .fs .tm { flex: 0 0 22mm; color: var(--purple); font-weight: 900; font-size: 9.6pt; }
+  .flow .fs .qq { flex: 1; font-weight: 700; font-size: 9.8pt; }
+  .flow .fs .aa { flex: 0 0 52mm; font-size: 9pt; color: var(--green); font-weight: 700; }
+  .flow .ar { text-align: center; color: #b3a3d1; font-size: 9pt; line-height: 1.2; }
+  .flow .fs.red { border-color: #e9a29c; background: #fdf2f1; }
+  .flow .fs.red .tm, .flow .fs.red .aa { color: var(--red); }
+
+  /* checklist */
+  .chk { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; }
+  .chk .ct { text-align: center; font-size: 13pt; font-weight: 900; color: var(--purple-d); }
+  .chk .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 8px; }
+  .chk ul { list-style: none; padding: 0; margin: 2px 0 8px; font-size: 9.4pt; line-height: 1.55; }
+  .chk ul li { padding: 3px 0; border-bottom: 1px dotted #ddd; }
+  .chk ul li::before { content: "☐"; margin-right: 7px; color: var(--purple); }
+  .fill { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; table-layout: fixed; }
+  .fill td { border: 1px solid #ddd; padding: 6px 8px; }
+  .fill td:nth-child(odd) { background: var(--purple-l); font-weight: 700; width: 20%; }
+  .fill td:nth-child(even) { width: 30%; }
+  .small { font-size: 8.6pt; color: var(--gray); line-height: 1.6; }
+
+  table.q { width: 100%; border-collapse: collapse; font-size: 9.6pt; margin: 2mm 0 4mm; }
+  table.q td { border-bottom: 1px solid var(--line); padding: 3.5px 6px; vertical-align: middle; }
+  table.q td.n { width: 8mm; color: var(--purple); font-weight: 800; }
+  table.q td.b { width: 16mm; text-align: center; color: var(--purple); font-weight: 700; white-space: nowrap; }
+  table.q tr.hot td.n::after { content: "★"; color: #e85d4a; margin-left: 1px; }
+
+  table.log { width: 100%; border-collapse: collapse; font-size: 9pt; margin: 2mm 0 4mm; }
+  table.log th { background: var(--purple-l); color: var(--purple-d); padding: 5px 4px; border: 1px solid #d8cdea; font-weight: 800; }
+  table.log td { border: 1px solid #e0d8ec; padding: 9px 5px; text-align: center; }
+  table.log td:first-child { font-weight: 700; background: #faf8fd; }
+
+  table.memo { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; }
+  table.memo td { border: 1px solid #ddd3ea; padding: 7px 8px; vertical-align: top; }
+  table.memo td.lbl { background: var(--purple-l); font-weight: 700; width: 24%; }
+  .lines { height: 9mm; border-bottom: 1px dotted #aaa; }
+
+  .faq .q { font-weight: 800; margin-top: 4mm; }
+  .faq .a { margin: 1mm 0 0; }
+
+  ol.guide { padding-left: 18px; font-size: 9.2pt; line-height: 1.6; }
+  ol.guide li { margin-bottom: 3px; }
+  .disc { border: 2px solid #333; border-radius: 4px; padding: 10px 14px; margin: 4mm 0; font-size: 9.3pt; line-height: 1.65; break-inside: avoid; }
+  .disc .dh { font-weight: 900; font-size: 11pt; margin-bottom: 4px; }
+  .disc p { margin: 0 0 6px; }
+  .colophon { margin-top: 5mm; padding-top: 4mm; border-top: 1px solid var(--line); text-align: center; font-size: 9.6pt; line-height: 1.7; color: #444; }
+  .colophon .bt { font-size: 12pt; font-weight: 900; color: var(--text); }
+
+
+
+@page { size: auto; }
+html { background: #efedf3; }
+body { max-width: 640px; margin: 0 auto; background: #fff; font-size: 17px; line-height: 1.75; padding: 0 0 90px; }
+section { padding: 26px 20px 10px; scroll-margin-top: 56px; }
+.pb { break-before: auto; border-top: 10px solid #efedf3; }
+p { margin: 0 0 12px; }
+.cover { height: auto; min-height: 78vh; padding-top: 40px; }
+.series { font-size: 15px; margin-bottom: 28px; }
+.keyword { font-size: 40px; }
+.title { font-size: 24px; }
+.hook { font-size: 16px; }
+.tags span { font-size: 13px; }
+.cover-foot { font-size: 15px; margin-top: 30px; }
+.cover-foot .muted { font-size: 13px; }
+h1.sec, h2.pt { font-size: 22px; }
+h3 { font-size: 19px; margin: 26px 0 10px; }
+h4 { font-size: 17px; }
+table.toc td { font-size: 16px; padding: 13px 4px; }
+table.toc td.k { width: 52px; }
+table.toc a { color: inherit; text-decoration: none; display: block; }
+table.toc a::after { content: " ›"; color: var(--purple); font-weight: 800; }
+table.t { display: block; overflow-x: auto; }
+table.t th, table.t td { font-size: 15px; padding: 7px 8px; line-height: 1.55; }
+.notice { font-size: 15px; }
+.small, .muted { font-size: 14px; }
+.ch-head .big { font-size: 34px !important; }
+.ch-head .lab, .ch-head .sub, .ch-head .desc { font-size: 15px !important; }
+.mentor p, .sum p { font-size: 16px; }
+.grp { font-size: 16px; margin: 18px 0 8px !important; }
+.cols { display: block !important; }
+.chk .ct, .card .ct { font-size: 19px; }
+.chk .cs, .card .cs { font-size: 14px; }
+.chk td, .card li, .card td { font-size: 15px; }
+.faq .q { font-size: 17px; } .faq .a { font-size: 16px; }
+.guide li, .disc p { font-size: 14px; }
+.colophon { font-size: 14px; }
+/* 누르면 펼치는 항목 */
+details.item { border: 1px solid var(--line); border-radius: 12px; margin: 0 0 10px !important; padding: 0 !important; background: #fff; }
+details.item summary { list-style: none; cursor: pointer; padding: 12px 14px; display: flex; gap: 10px; align-items: flex-start; }
+details.item summary::-webkit-details-marker { display: none; }
+details.item .no { min-width: 30px; height: 26px; border-radius: 13px; background: var(--purple); color: #fff !important;
+  font-size: 13px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin: 1px 0 0 !important; }
+details.item .st { flex: 1; }
+details.item .st b.h { display: block; font-size: 17px; font-weight: 800; line-height: 1.45; }
+details.item .st .x { font-size: 14.5px !important; color: #555; margin: 3px 0 0 !important; font-weight: 400; }
+details.item .ar { color: var(--purple); font-size: 18px; transition: transform .2s; margin-top: 1px; }
+details.item[open] .ar { transform: rotate(90deg); }
+details.item[open] summary { background: var(--purple-l); border-radius: 12px 12px 0 0; }
+details.item .bd { padding: 10px 14px 12px 14px; }
+.blank { display: inline-block; width: 64px; border-bottom: 1.5px solid #999; margin: 0 3px; }
+table.memo, table.memo tbody { display: block; width: 100%; } table.memo tr { display: flex; } table.memo td { font-size: 15px; } table.memo td.lbl { flex: 0 0 74px; }
+* { overflow-wrap: anywhere; }
+details.item .o { font-size: 16px !important; line-height: 1.6 !important; }
+details.item .tip, details.item .sos { font-size: 14.5px !important; margin-top: 6px; }
+.hint { font-size: 14px; color: var(--gray); text-align: center; margin: 0 0 12px; }
+/* 체크 칸 */
+label.ck { display: inline-flex; align-items: center; gap: 3px; cursor: pointer; margin: 2px 10px 2px 0; }
+label.ck input { width: 19px; height: 19px; accent-color: var(--purple); margin: 0 2px 0 0; }
+/* 위쪽 막대·버튼 */
+.bar { position: sticky; top: 0; z-index: 9; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line);
+  display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; font-size: 14px; font-weight: 800; color: var(--purple-d); }
+.bar a { background: var(--purple); color: #fff; text-decoration: none; border-radius: 18px; padding: 6px 14px; font-size: 14px; }
+.cta { margin: 22px 0; }
+.cta .ch { text-align: center; font-weight: 800; font-size: 17px; margin-bottom: 10px; }
+.cta a { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); border: 2px solid var(--purple);
+  border-radius: 14px; padding: 12px 14px; margin-bottom: 10px; background: #fff; }
+.cta a .ic { font-size: 26px; }
+.cta a b { display: block; font-size: 17px; color: var(--purple-d); }
+.cta a small { display: block; font-size: 13.5px; color: var(--gray); }
+.cta a .ar { margin-left: auto; color: var(--purple); font-weight: 900; font-size: 22px; }
+.navtop { display: none; }
+
+
+.bar { gap: 8px; }
+.bar > span:nth-child(2) { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar > span:last-child { display: flex; gap: 6px; flex: 0 0 auto; }
+.bar a { white-space: nowrap; flex: 0 0 auto; }
+.bar .back { background: #fff !important; color: var(--purple) !important; border: 1.5px solid var(--purple); }
+.cta .ch { font-size: 17px; }
+.more { text-align: center; font-size: 13.5px; color: #888; margin: 4px 0 18px; line-height: 1.9; }
+.more a { color: #666; }
+
+
+:root { --purple: #6a4a9c; --purple-d: #4e3578; --purple-l: #f1ecf8; }
+.inapp { background: #fff7d6; color: #5a4600; font-size: 14px; padding: 10px 14px; line-height: 1.5; border-bottom: 1px solid #ecd98f; }
+.inapp a { color: var(--purple-d); font-weight: 800; margin-left: 6px; }
+#guide { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: none; align-items: flex-end; justify-content: center; z-index: 99; }
+#guide.on { display: flex; }
+.gbox { background: #fff; width: 100%; max-width: 520px; border-radius: 20px 20px 0 0; padding: 22px 22px 28px; font-size: 16px; line-height: 1.65; color: #222; }
+.gt { display: block; font-size: 20px; margin-bottom: 10px; color: var(--purple-d); }
+.gl { padding-left: 22px; margin: 8px 0; } .gl li { margin: 8px 0; }
+.gw { background: var(--purple-l); border-radius: 10px; padding: 10px 12px; font-size: 15px; }
+.gs { color: #777; font-size: 13.5px; }
+.gn { font-size: 14.5px; color: #555; border-top: 1px dashed #ddd; padding-top: 10px; margin-top: 12px; }
+.gbtn, .gclose, .gcopy { display: block; width: 100%; text-align: center; border-radius: 12px; padding: 13px; font-size: 16px; font-weight: 800; margin-top: 10px; border: 0; text-decoration: none; font-family: inherit; }
+.gbtn { background: var(--purple); color: #fff; }
+.gcopy { background: #fff; color: var(--purple-d); border: 1.5px solid var(--purple); }
+.gclose { background: #eee; color: #444; }
+.standalone [data-save] { display: none !important; }
+</style></head><body data-page="book" data-key="sleep"><div class="bar"><a class="back" href="./">‹ 책장</a><span>신생아 수면 가이드 12개월까지 단계</span><span><a href="#toc">목차</a> <a href="#" id="openall" style="background:#fff;color:var(--purple);border:1.5px solid var(--purple)">펼치기</a></span></div>
+
+<section class="cover">
+  <div class="series">맘들의 정보터 우리 아기 성장 가이드</div>
+  <div class="keyword">통잠은 언제?</div>
+  <div class="title">초보 육아부모 신생아 수면 가이드<br>12개월까지 단계별<br>수면 시간 지침 30가지</div>
+  <div class="hook">"다른 집 아기는 잘만 잔다는데, 우리 아기만 왜…?"<br>월령별 수면 시간표 · 깨어 있는 시간 · 하루 스케줄 예시<br>안전한 잠자리 원칙과 부모의 밤을 되찾는 순서</div>
+  <div class="tags"><span>육아</span><span>0-12개월</span><span>신생아 수면</span><span>통잠</span><span>수면 의식</span><span>안전 수면</span></div>
+  <div class="cover-foot">
+    지은이 <b>건강마컨</b><br>
+    펴낸곳 <b>맘들의 정보터</b><br>
+    <span class="muted">2026년 10월 기준</span>
+  </div>
+</section>
+
+<section id="toc" class="pb">
+  <h1 class="sec">목차</h1>
+  <table class="toc">
+    <tr><td class="k"><a href="#start">시작</a></td><td><a href="#start">프롤로그 · 새벽 3시, 아기를 안고 눈물 흘렸던 당신에게</a></td></tr>
+    <tr><td class="k">1장</td><td>아기 잠 이해하기 · 월령별 수면 시간표와 깨어 있는 시간</td></tr>
+    <tr><td class="k"><a href="#ch2">2장</a></td><td><a href="#ch2">수면 원칙 · 3대 착각 vs 낮밤 대비와 4단계 수면 의식</a></td></tr>
+    <tr><td class="k"><a href="#ch3">3장</a></td><td><a href="#ch3">단계 1 0~3개월 · 4~6개월 (지침 1~15)</a></td></tr>
+    <tr><td class="k"><a href="#ch4">4장</a></td><td><a href="#ch4">단계 2 7~12개월 · 안전한 잠자리 · 부모의 밤 (지침 16~30)</a></td></tr>
+    <tr><td class="k"><a href="#appx">5장</a></td><td><a href="#appx">부록 · 하루 스케줄 예시 · 7일 수면 일지 · 30일 수면 의식 달력</a></td></tr>
+    <tr><td class="k">끝</td><td>에필로그 · 자주 묻는 질문 · 이용 안내 · 면책조항 · 판권</td></tr>
+  </table>
+  <div class="notice red">
+    <b>이런 때는 수면 문제가 아니라 진료가 먼저예요.</b> 자는 동안 숨이 멈추거나 불규칙할 때, 입술·얼굴이 파랗게 변할 때, 생후 3개월 미만 아기가 38.0°C 이상일 때, 축 처지고 잘 먹지 않을 때, 평소와 전혀 다른 고음의 울음이 이어질 때는 바로 응급실로 가거나 119에 연락하세요.
+  </div>
+  <p></p>
+  <div class="notice">
+    이 책의 수면 시간과 스케줄은 미국소아과학회(AAP)·영국 NHS 등의 공개 권고와 일반적인 범위를 참고한 <b>평균값</b>이에요. 아기마다 차이가 커요. 잘 먹고 잘 놀고 체중이 잘 늘면 표와 조금 달라도 괜찮아요. 이른둥이나 지병이 있는 아기는 담당 의료진의 안내를 먼저 따르세요.
+  </div>
+</section>
+
+<section id="start" class="pb">
+  <h2 class="pt">프롤로그 · 새벽 3시, 아기를 안고 눈물 흘렸던 당신에게</h2>
+  <p>지금 이 글을 한 손으로 아기를 안은 채 읽고 계신가요? 온 세상이 잠든 시간에 혼자 깨어 우는 아기를 안고, 나도 모르게 눈물이 흘렀던 밤이 있었을 거예요. "내가 뭘 잘못하고 있나", "다른 집 아기는 잘만 잔다는데" 하며 자책도 하셨겠지요.</p>
+  <p>먼저 이 말부터 드릴게요. <b>아기가 밤에 자주 깨는 건 부모의 잘못이 아니라, 아직 아기의 수면 시스템이 완성되지 않았기 때문이에요.</b> 갓 태어난 아기의 뇌는 낮과 밤을 구분하지 못하고, 어른처럼 긴 잠을 잘 능력도 아직 없어요. 고쳐야 할 문제가 아니라 도와주며 함께 자라는 과정이에요.</p>
+  <p>이 책은 월령별로 "지금 우리 아기는 이 정도면 괜찮구나"를 판단할 수 있는 <b>기준표</b>와, 오늘 밤 바로 해 볼 수 있는 <b>순서</b>를 담았어요. 그리고 무엇보다 아기가 <b>안전하게</b> 자는 것을 가장 먼저 둡니다. 통잠보다 소중한 건 안전한 잠이니까요.</p>
+  <div class="mentor">
+    <div class="lb">멘토의 따뜻한 조언</div>
+    <p>표와 숫자는 <b>불안해지라고 있는 게 아니라 안심하라고 있는 거예요.</b> 우리 아기가 표보다 조금 덜 자도, 잘 먹고 잘 놀고 잘 크면 괜찮아요. 오늘 밤은 이 책에서 딱 한 가지만 해 보세요.</p>
+  </div>
+  <h4>이 책 사용법</h4>
+  <ol class="use">
+    <li>1장의 <b>월령별 수면 시간표</b>와 <b>깨어 있는 시간</b>부터 확인해요.</li>
+    <li>3~4장은 우리 아기 월령 단계만 골라 읽어도 돼요. ✕ 흔한 실수, ✓ 이렇게, 💡 팁, 🚨 진료 신호예요.</li>
+    <li>부록의 <b>7일 수면 일지</b>를 며칠만 써 보면 우리 아기만의 리듬이 보여요.</li>
+    <li>잠투정과 등센서(눕히면 깨는 문제)는 자매편 《신생아 잠투정 해결법》에서 더 자세히 다뤄요.</li>
+  </ol>
+</section>
+
+<section class="pb">
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://mkt.shopping.naver.com/link/6ad0364f04217b35835a4265?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_sleep_shelf" data-hit="shop-sleep" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마를 위한 준비물, 산후복대도 미리</b><small>대한민국 제조 · 닥터코어런 산후복대</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1nkYqmPg3bJRfCH0dUG4cWfdypFkbgEsB/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="ch-head">
+    <div class="lab">제1장 · 아기 잠 이해하기</div>
+    <div class="big">원래 그래요</div>
+    <div class="sub">월령별 수면 시간표와 깨어 있는 시간</div>
+    <div class="desc">신생아가 자주 깨는 건 "고장"이 아니라 "설계"예요.</div>
+  </div>
+  <h3>신생아가 통잠을 못 자는 3가지 이유</h3>
+  <table class="t">
+    <tr><th style="width:24%">이유</th><th>아기 몸에서 일어나는 일</th></tr>
+    <tr><td>① 생체 시계가 아직 없어요</td><td>밤낮을 알려 주는 리듬은 생후 몇 주가 지나며 조금씩 생기고, 3~4개월 무렵 밤잠이 길어지는 변화가 나타나는 경우가 많아요</td></tr>
+    <tr><td>② 수면 주기가 짧아요</td><td>어른은 한 주기가 약 90분, 신생아는 약 40~60분이에요. 얕은 잠이 많아 작은 자극에도 깨기 쉬워요</td></tr>
+    <tr><td>③ 배가 자주 고파요</td><td>위가 작아 2~3시간마다 먹어야 해요. 신생아기 밤중 수유는 없애야 할 습관이 아니라 꼭 필요한 성장 과정이에요</td></tr>
+  </table>
+  <h3>월령별 수면 시간표 (하루 총합, 참고 범위)</h3>
+  <table class="t">
+    <tr><th style="width:18%">월령</th><th style="width:22%">하루 총 수면</th><th style="width:20%">낮잠</th><th>밤잠의 모습</th></tr>
+    <tr><td>0~3개월</td><td>약 14~17시간</td><td>여러 번, 불규칙</td><td>2~4시간마다 깨는 게 정상</td></tr>
+    <tr><td>4~6개월</td><td>약 12~16시간</td><td>3~4회</td><td>밤잠이 조금씩 길어져요</td></tr>
+    <tr><td>7~9개월</td><td>약 12~15시간</td><td>2회</td><td>한 번에 길게 자는 날이 늘어요</td></tr>
+    <tr><td>10~12개월</td><td>약 12~15시간</td><td>2회 (돌 이후 1회로 넘어가기도)</td><td>밤잠 10~12시간대로 안정되는 아기가 많아요</td></tr>
+  </table>
+  <h3>깨어 있는 시간 · 이 시간을 넘기면 오히려 못 자요</h3>
+  <table class="t">
+    <tr><th style="width:18%">월령</th><th style="width:34%">한 번에 깨어 있기 좋은 시간</th><th>기억할 점</th></tr>
+    <tr><td>0~1개월</td><td>약 35~60분</td><td>수유하고 기저귀 갈면 금방 다시 졸려요</td></tr>
+    <tr><td>1~3개월</td><td>약 60~90분</td><td>졸림 신호가 시간표보다 우선</td></tr>
+    <tr><td>3~6개월</td><td>약 1시간 30분~2시간 30분</td><td>낮잠 사이 간격이 점점 늘어요</td></tr>
+    <tr><td>6~12개월</td><td>약 2~3시간 30분</td><td>저녁 마지막 깨어 있는 시간이 가장 길어요</td></tr>
+  </table>
+  <p class="small">※ 위 표는 절대 기준이 아니라 참고 눈금이에요. 하품, 눈 비비기, 시선 피하기가 보이면 시간이 덜 됐어도 재워요.</p>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>3개월 이전 아기가 자주 깨는 건 정상이에요. 오늘 우리 아기 월령의 <b>깨어 있는 시간</b>을 확인하고, 그 시간이 끝나기 전에 다음 잠을 준비해 보세요.</p>
+  </div>
+</section>
+
+<section id="ch2" class="pb">
+  <div class="ch-head">
+    <div class="lab">제2장 · 수면 원칙</div>
+    <div class="big">착각 → 리듬</div>
+    <div class="sub">3대 착각 vs 낮밤 대비와 4단계 수면 의식</div>
+    <div class="desc">시간의 정확함보다 순서의 일관성이 아기 몸에 리듬을 새겨요.</div>
+  </div>
+  <h3>아기 잠에 대한 3대 착각</h3>
+  <table class="t">
+    <tr><th style="width:31%">✕ 흔한 오해</th><th style="width:37%">실제로는</th><th>✓ 이렇게 바꿔요</th></tr>
+    <tr><td>"많이 놀려서 지치면 잘 잔다"</td><td>깨어 있는 시간을 넘기면 과각성으로 더 못 자요</td><td>"졸리기 전에 재울 준비"</td></tr>
+    <tr><td>"안아 재우면 평생 안아 재워야 한다"</td><td>신생아기 스킨십은 안정감의 바탕이에요. 4개월 무렵부터 천천히 연습하면 돼요</td><td>"지금은 안아 주고, 크면 조금씩"</td></tr>
+    <tr><td>"통잠 = 밤새 8시간"</td><td>흔히 말하는 통잠은 한 번에 5~6시간 연속 수면을 뜻하는 경우가 많아요</td><td>"5~6시간이면 이미 잘하는 중"</td></tr>
+  </table>
+  <h3>낮과 밤을 정반대로 연출하기</h3>
+  <table class="t">
+    <tr><th style="width:50%">☀️ 낮 (활동 모드)</th><th>🌙 밤 (수면 모드)</th></tr>
+    <tr><td style="font-weight:400">커튼 열고 환하게, 생활 소음 그대로</td><td>불 끄고 캄캄하게, 조용하게</td></tr>
+    <tr><td style="font-weight:400">수유 뒤 말 걸고 잠깐 놀기</td><td>수유·기저귀는 무드등만, 말없이 짧게</td></tr>
+    <tr><td style="font-weight:400">낮잠이 너무 길면(3시간 넘게) 살짝 깨워 수유</td><td>깨어서 놀려 해도 자극 주지 않기</td></tr>
+  </table>
+  <h3>매일 밤 같은 순서 · 4단계 수면 의식 (20~30분)</h3>
+  <div class="step"><span class="n">1단계</span><span class="h">목욕 또는 따뜻한 물수건으로 닦기</span>
+    <p>목욕이 오히려 아기를 깨우는 타입이면 낮으로 옮기고 다른 차분한 활동으로 바꿔요.</p></div>
+  <div class="step"><span class="n">2단계</span><span class="h">보습 + 잠옷 갈아입기 + 가벼운 마사지</span></div>
+  <div class="step"><span class="n">3단계</span><span class="h">조명 낮추고 조용히 수유</span>
+    <p>먹다 완전히 잠들면 살짝 깨워 눕히는 연습을 조금씩.</p></div>
+  <div class="step"><span class="n">4단계</span><span class="h">늘 같은 자장가와 고정 인사 → 소등</span>
+    <p class="say">"잘 자, 사랑해." (매일 같은 말이 "이제 잘 시간" 신호가 돼요)</p></div>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>오늘 밤부터 4단계 수면 의식을 정하고, 매일 <b>비슷한 시간에 아침 기상</b>을 시작해 보세요. 새벽에 못 잤어도 아침엔 커튼을 열어 하루를 시작하는 게 리듬의 출발점이에요.</p>
+  </div>
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://mkt.shopping.naver.com/link/6ad0364f04217b35835a4265?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_sleep_shelf" data-hit="shop-sleep" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마를 위한 준비물, 산후복대도 미리</b><small>대한민국 제조 · 닥터코어런 산후복대</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1nkYqmPg3bJRfCH0dUG4cWfdypFkbgEsB/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+</section>
+
+<section id="ch3" class="pb">
+  <div class="ch-head compact">
+    <div class="lab">제3장 · 단계 1</div>
+    <div class="big">지침 01 → 15</div>
+    <div class="sub">0~3개월 · 4~6개월</div>
+    <div class="desc">우리 아기 월령 단계부터 읽어 보세요.</div>
+  </div>
+
+  <p class="hint">✕ 흔한 모습을 누르면 ✓ 바꾸는 방법이 펼쳐져요</p><div class="grp">[0~3개월 · 맞춰 주는 시기] 지침 1~8</div>
+  <details class="item"><summary><span class="no">01</span><span class="st"><b class="h">밤에 2~4시간마다 깰 때</b><div class="x">"왜 통잠을 안 자지?" 하고 자책하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">이 시기엔 <b>정상</b>이에요. 통잠보다 안전하게 재우고, 아기 리듬을 이해하는 게 먼저예요.</div><div class="tip">밤중 수유는 꼭 필요한 시기예요. 체중이 잘 느는지가 가장 중요한 기준이에요.</div></div></details>
+  <details class="item"><summary><span class="no">02</span><span class="st"><b class="h">낮엔 자고 밤엔 말똥말똥할 때 (낮밤 바뀜)</b><div class="x">밤에 깨면 불 켜고 놀아 주기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">아침 기상 시간을 고정하고, 낮은 밝게 밤은 캄캄하게. 밤중엔 조용히 수유·기저귀만 처리해요. 보통 며칠~1~2주면 서서히 제자리를 찾아요.</div></div></details>
+  <details class="item"><summary><span class="no">03</span><span class="st"><b class="h">조금만 놀아도 칭얼댈 때</b><div class="x">"아직 잘 시간 아니야" 하고 계속 놀아 주기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">0~1개월 아기는 한 번에 <b>35~60분</b>만 깨어 있어도 졸려요. 수유하고 기저귀 갈고 잠깐 눈 맞추면 다시 잘 시간이에요.</div></div></details>
+  <details class="item"><summary><span class="no">04</span><span class="st"><b class="h">하품하고 눈을 비빌 때</b><div class="x">조금 더 놀다 재우기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">하품, 눈 비비기, 시선 피하기는 "이제 졸려요" 신호예요. <b>보이면 5분 안에</b> 재우기를 시작해요. 놓치면 과각성으로 더 자지러져요.</div></div></details>
+  <details class="item"><summary><span class="no">05</span><span class="st"><b class="h">자다가 팔이 움찔하며 깰 때</b><div class="x">"어디 아픈가?" 하고 바로 안아 올리기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">놀람 반사(모로 반사)예요. 속싸개로 포근하게 감싸면 덜 깨요. 가슴은 손가락 두세 개 들어갈 만큼 느슨하게, 다리는 자유롭게.</div><div class="sos">뒤집기를 시도하는 신호가 보이면 팔을 감싸는 속싸개는 바로 중단해요.</div></div></details>
+  <details class="item"><summary><span class="no">06</span><span class="st"><b class="h">밤중 수유 때마다 완전히 깨 버릴 때</b><div class="x">큰 불 켜고 말 걸며 수유하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">무드등 하나, 말은 최소로, 눈맞춤과 놀이는 아껴요. 기저귀가 많이 젖지 않았다면 갈지 않고 넘어가도 되는 경우도 있어요.</div></div></details>
+  <details class="item"><summary><span class="no">07</span><span class="st"><b class="h">자면서 끙끙대고 뒤척일 때</b><div class="x">소리 나자마자 안아 올리기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">얕은 잠에서 나는 자연스러운 소리인 경우가 많아요. <b>1~2분만 지켜보세요.</b> 스스로 다시 잠들기도 해요. 진짜 울음이 되면 그때 반응해도 늦지 않아요.</div></div></details>
+  <details class="item"><summary><span class="no">08</span><span class="st"><b class="h">저녁마다 이유 없이 자지러질 때</b><div class="x">"내가 뭘 잘못했나" 자책하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">건강한 아기가 늦은 오후~저녁에 오래 우는 영아산통 패턴일 수 있어요. 대개 생후 3~4개월 무렵 줄어들어요. 감싸기, 쉬 소리, 작은 흔들림, 빨기로 함께 지나가요.</div><div class="sos">38°C 이상 열, 반복 구토, 축 처짐, 혈변이 함께 있으면 산통이 아닐 수 있어요. 바로 진료.</div></div></details>
+
+  <div class="grp">[4~6개월 · 리듬이 생기는 시기] 지침 9~15</div>
+  <details class="item"><summary><span class="no">09</span><span class="st"><b class="h">잘 자던 아기가 갑자기 자주 깰 때</b><div class="x">"이제 다 망했다" 하고 모든 방법을 바꾸기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">4개월 전후엔 잠의 구조가 어른처럼 바뀌면서 일시적으로 자주 깨는 아기가 많아요. 하던 수면 의식은 <b>그대로 유지</b>하고 몇 주 지켜보세요.</div></div></details>
+  <details class="item"><summary><span class="no">10</span><span class="st"><b class="h">낮잠이 들쑥날쑥할 때</b><div class="x">낮잠 시간을 분 단위로 맞추려 애쓰기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">이 시기엔 낮잠 3~4회가 흔해요. 시계보다 <b>깨어 있는 시간</b>(약 1시간 30분~2시간 30분)을 기준으로 다음 잠을 준비해요.</div></div></details>
+  <details class="item"><summary><span class="no">11</span><span class="st"><b class="h">품에서만 잠들 때</b><div class="x">한 번에 "이제 혼자 자!"로 바꾸기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o"><b>졸리지만 아직 깨어 있을 때</b> 눕혀 보는 연습을 하루 한 번부터 시작해요. 실패하면 안아서 달래도 괜찮아요. 시도 자체가 씨앗이에요.</div></div></details>
+  <details class="item"><summary><span class="no">12</span><span class="st"><b class="h">뒤집기를 시작했을 때</b><div class="x">"아직 어리니까" 속싸개 계속 쓰기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">팔을 감싸는 속싸개는 <b>바로 중단</b>하고, 팔이 자유로운 수면 조끼 등으로 바꿔요. 재울 때는 여전히 등을 대고 눕혀요.</div><div class="tip">스스로 뒤집었다 돌아올 수 있는 아기라면 자다가 뒤집어도 다시 돌려 놓을 필요는 없다는 것이 일반적인 안내예요. 잠자리가 비어 있는지가 더 중요해요.</div></div></details>
+  <details class="item"><summary><span class="no">13</span><span class="st"><b class="h">수면 교육을 언제 시작할지 고민될 때</b><div class="x">영상 몇 개 보고 바로 울려 재우기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">본격적인 수면 교육은 대개 <b>생후 4~6개월 이후</b>가 적당하다는 의견이 많아요. 그 전에는 일관된 수면 의식과 안전한 환경에 집중해요.</div><div class="sos">이른둥이나 건강 문제가 있는 아기는 시작 전 소아청소년과와 상의하세요.</div></div></details>
+  <details class="item"><summary><span class="no">14</span><span class="st"><b class="h">밤중 수유를 줄이고 싶을 때</b><div class="x">혼자 판단해 갑자기 끊기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">정해진 나이는 없어요. 체중이 잘 늘고 있다면 서두를 필요 없고, 끊는 시점과 방법은 <b>담당 소아청소년과와 상의</b>하는 게 안전해요.</div></div></details>
+  <details class="item"><summary><span class="no">15</span><span class="st"><b class="h">잠자리 의식이 자꾸 길어질 때</b><div class="x">책 다섯 권, 노래 열 곡… 점점 늘리기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">수면 의식은 <b>20~30분, 매일 같은 순서</b>가 핵심이에요. 길어질수록 오히려 각성돼요. 마지막은 늘 같은 인사로 끝내요.</div></div></details>
+
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>0~3개월은 <b>맞춰 주는 시기</b>, 4~6개월은 <b>리듬을 만드는 시기</b>예요. 오늘 졸림 신호를 한 번 관찰해 메모하고, 그 신호가 보이면 바로 재워 보세요.</p>
+  </div>
+</section>
+
+<section id="ch4" class="pb">
+  <div class="ch-head compact">
+    <div class="lab">제4장 · 단계 2</div>
+    <div class="big">지침 16 → 30</div>
+    <div class="sub">7~12개월 · 안전한 잠자리 · 부모의 밤</div>
+    <div class="desc">잘 자던 아기도 새 기술을 배우는 시기엔 다시 깨요. 지나가는 과정이에요.</div>
+  </div>
+
+  <div class="grp">[7~12개월 · 길게 자기 시작하는 시기] 지침 16~22</div>
+  <details class="item"><summary><span class="no">16</span><span class="st"><b class="h">낮잠이 2회로 줄어들 때</b><div class="x">억지로 세 번 재우려고 하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">이 시기엔 낮잠 2회가 흔해요. 오전 1회, 오후 1회로 정리하고 마지막 낮잠은 <b>초저녁까지만</b>. 늦은 낮잠은 밤잠을 밀어내요.</div></div></details>
+  <details class="item"><summary><span class="no">17</span><span class="st"><b class="h">이유식을 시작하니 밤에 더 깨는 것 같을 때</b><div class="x">"배고파서 그런가" 하고 자기 직전에 이유식 많이 먹이기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">새 음식에 적응하는 시기라 일시적일 수 있어요. 이유식은 낮 시간에, 잠자리 의식은 그대로 유지해요.</div><div class="sos">배가 딱딱하고 토하거나, 발진·설사가 새 음식 뒤에 생기면 진료를 받으세요.</div></div></details>
+  <details class="item"><summary><span class="no">18</span><span class="st"><b class="h">밤에 깨서 엄마를 찾으며 울 때 (8~10개월 무렵)</b><div class="x">"버릇 들까 봐" 한참 내버려 두기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">분리불안이 생기는 시기예요. 불은 켜지 않고 작은 목소리로 "엄마 여기 있어", 등을 토닥여 다시 재워요. 짧고 조용하게가 원칙이에요.</div></div></details>
+  <details class="item"><summary><span class="no">19</span><span class="st"><b class="h">이가 나면서 밤잠이 흔들릴 때</b><div class="x">진통제나 연고를 임의로 사용하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">차갑게 한 치아발육기, 깨끗한 손가락으로 잇몸 마사지가 도움이 될 수 있어요. 약은 의사·약사와 상의 후 써요.</div><div class="sos">38°C 넘는 열이나 설사가 함께 있으면 이앓이만의 증상이 아닐 수 있어요.</div></div></details>
+  <details class="item"><summary><span class="no">20</span><span class="st"><b class="h">자다가 일어나 앉거나 잡고 설 때</b><div class="x">매번 눕혀 주며 밤새 실랑이하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">새 기술을 배우는 시기엔 자다가도 연습해요. 낮에 충분히 연습하게 해 주고, 밤엔 조용히 한두 번 눕혀 주고 기다려요.</div><div class="sos">잡고 서기 시작하면 아기 침대 매트 높이를 낮추고 주변에 딛고 올라갈 물건이 없게 해요.</div></div></details>
+  <details class="item"><summary><span class="no">21</span><span class="st"><b class="h">돌 무렵 낮잠을 거부할 때</b><div class="x">하루 만에 낮잠 1회로 바꾸기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">돌 이후 낮잠 1회로 넘어가는 아기가 많지만 시기는 다 달라요. 2회와 1회를 오가는 과도기엔 밤잠을 조금 일찍 시작해 피곤함을 덜어 줘요.</div></div></details>
+  <details class="item"><summary><span class="no">22</span><span class="st"><b class="h">주말마다 리듬이 무너질 때</b><div class="x">"주말이니까" 기상·낮잠 시간을 크게 바꾸기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">아침 기상 시간만큼은 주말에도 비슷하게. 기상 시간이 하루 리듬 전체의 기준점이에요.</div></div></details>
+
+  <div class="grp" style="background:#c0392b">[🛡 안전한 잠자리 · 모든 월령] 지침 23~27</div>
+  <details class="item"><summary><span class="no">23</span><span class="st"><b class="h">어떤 방법보다 먼저 · 안전 수면 ABC</b><div class="x">편하다는 이유로 엎드려 재우기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o"><b>A</b> 혼자만의 잠자리에서, <b>B</b> 등을 대고 바로 눕혀, <b>C</b> 단단하고 평평한 빈 잠자리(베개·이불·인형·범퍼 없이). 영아돌연사증후군 예방의 기본이에요.</div></div></details>
+  <details class="item"><summary><span class="no">24</span><span class="st"><b class="h">방 온도를 어떻게 할지 헷갈릴 때</b><div class="x">손발이 차다고 두껍게 싸매고 난방 올리기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">덥지 않게, 살짝 서늘하게. NHS 등은 16~20°C를 권하고, 국내 가정에선 22°C를 넘지 않게 관리하는 경우가 많아요. 확인은 손발이 아니라 <b>뒷목·가슴</b>으로.</div><div class="sos">과열은 영아돌연사증후군의 위험 요인이에요. 실내에선 모자를 씌우지 마세요.</div></div></details>
+  <details class="item"><summary><span class="no">25</span><span class="st"><b class="h">잠자리를 따뜻하게 해 주고 싶을 때</b><div class="x">전기장판·온열매트로 아기 잠자리 데우기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">화상과 과열 위험이 있어 권하지 않아요. 대신 눕히기 전 <b>부모 손을 비벼 따뜻하게</b> 한 뒤 아기 등에 대 주세요.</div></div></details>
+  <details class="item"><summary><span class="no">26</span><span class="st"><b class="h">같이 자고 싶을 때</b><div class="x">어른 침대에서 아기를 안고 함께 잠들기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o"><b>같은 방, 다른 잠자리</b>가 권장돼요. 부모 침대 옆에 아기 침대를 두면 밤중 수유도 편해요.</div><div class="sos">소파나 안락의자에서 아기를 안은 채 잠드는 건 특히 위험해요. 졸리면 아기를 먼저 잠자리에 눕혀요.</div></div></details>
+  <details class="item"><summary><span class="no">27</span><span class="st"><b class="h">백색소음을 쓰고 싶을 때</b><div class="x">아기 귀 옆에서 크게 밤새 틀기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">볼륨은 <b>대화 소리보다 작게</b>, 기기는 아기 머리에서 멀리. 갑작스러운 생활 소음을 덮는 정도로만 써요.</div></div></details>
+
+  <div class="grp">[부모의 밤] 지침 28~30</div>
+  <details class="item"><summary><span class="no">28</span><span class="st"><b class="h">부모가 너무 지쳤을 때</b><div class="x">한 사람이 매일 밤을 다 감당하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">밤 담당을 교대해서 <b>최소 한 사람은 4~5시간 연속 수면</b>을 확보해요. 교대는 포기가 아니라 전략이에요.</div></div></details>
+  <details class="item"><summary><span class="no">29</span><span class="st"><b class="h">울리는 수면 교육이 걱정될 때</b><div class="x">죄책감에 시달리며 억지로 하거나, 남의 방식을 비난하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">일정 월령 이후의 수면 교육이 애착에 해를 준다는 뚜렷한 근거는 없다는 연구가 많지만, 부모가 불편하면 할 필요 없어요. 곁에서 서서히 도움을 줄이는 부드러운 방법도 있어요. <b>우리 가족이 지킬 수 있는 방법</b>이 정답이에요.</div></div></details>
+  <details class="item"><summary><span class="no">30</span><span class="st"><b class="h">"언제쯤 끝나나요?" 막막할 때</b><div class="x">다른 집 아기와 비교하며 조급해하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">많은 아기가 3~6개월을 지나며 밤잠이 길어지지만 개인차가 커요. 돌 무렵까지 밤에 깨는 아기도 드물지 않아요. <b>이 시기는 반드시 지나가요.</b></div></div></details>
+
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>월령마다 깨는 이유는 달라도 원칙은 같아요. <b>안전한 잠자리, 같은 순서의 의식, 낮밤 대비.</b> 오늘 잠자리를 둘러보고 베개·인형·이불이 있다면 지금 치워 주세요.</p>
+  </div>
+</section>
+
+<section id="appx" class="pb">
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://mkt.shopping.naver.com/link/6ad0364f04217b35835a4265?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_sleep_shelf" data-hit="shop-sleep" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마를 위한 준비물, 산후복대도 미리</b><small>대한민국 제조 · 닥터코어런 산후복대</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1nkYqmPg3bJRfCH0dUG4cWfdypFkbgEsB/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="chk nobreak">
+    <div class="ct">하루 스케줄 예시 (4~6개월)</div>
+    <div class="cs">스케줄은 "시계"가 아니라 "흐름"이에요 · 우리 아기 리듬에 맞게 조정하세요</div>
+    <table class="t">
+      <tr><th style="width:22%">시간</th><th>하는 일</th></tr>
+      <tr><td>오전 7:00</td><td>기상 · 커튼 열기 · 수유</td></tr>
+      <tr><td>오전 8:30</td><td>첫 낮잠</td></tr>
+      <tr><td>오전 10:00</td><td>수유 · 놀이 · 바깥 빛 쐬기</td></tr>
+      <tr><td>오후 12:30</td><td>둘째 낮잠</td></tr>
+      <tr><td>오후 3:00</td><td>수유 · 놀이</td></tr>
+      <tr><td>오후 4:30</td><td>짧은 셋째 낮잠 (초저녁 전에 끝내기)</td></tr>
+      <tr><td>오후 6:30</td><td>목욕 · 4단계 수면 의식</td></tr>
+      <tr><td>오후 7:30</td><td>밤잠 시작</td></tr>
+    </table>
+    <p class="small">※ 0~3개월은 이런 스케줄보다 수유와 졸림 신호를 따라가는 시기예요. 7~12개월은 낮잠이 2회로 줄면서 간격이 길어져요.</p>
+  </div>
+  <div class="chk nobreak" style="margin-top:6mm">
+    <div class="ct">7일 수면 일지</div>
+    <div class="cs">기억보다 기록이 힘이 돼요 · 며칠만 써도 우리 아기 패턴이 보여요</div>
+    <table class="log">
+      <tr><th style="width:12%">요일</th><th>밤잠 시작</th><th>아침 기상</th><th>밤에 깬 횟수</th><th>낮잠 합계</th><th>수면 의식</th></tr>
+      <tr><td>월</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td><label class="ck"><input type="checkbox"></label></td></tr>
+      <tr><td>화</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td><label class="ck"><input type="checkbox"></label></td></tr>
+      <tr><td>수</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td><label class="ck"><input type="checkbox"></label></td></tr>
+      <tr><td>목</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td><label class="ck"><input type="checkbox"></label></td></tr>
+      <tr><td>금</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td><label class="ck"><input type="checkbox"></label></td></tr>
+      <tr><td>토</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td><label class="ck"><input type="checkbox"></label></td></tr>
+      <tr><td>일</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td><label class="ck"><input type="checkbox"></label></td></tr>
+    </table>
+  </div>
+</section>
+
+<section class="pb">
+  <div class="chk nobreak">
+    <div class="ct">30일 수면 의식 달력</div>
+    <div class="cs">수면 의식을 한 날은 ♥ · 못 한 날이 있어도 괜찮아요 · 다음 날 다시</div>
+    <table class="log">
+      <tr><th style="width:12%">주</th><th>월</th><th>화</th><th>수</th><th>목</th><th>금</th><th>토</th><th>일</th></tr>
+      <tr><td>1주</td><td>♡</td><td>♡</td><td>♡</td><td>♡</td><td>♡</td><td>♡</td><td>♡</td></tr>
+      <tr><td>2주</td><td>♡</td><td>♡</td><td>♡</td><td>♡</td><td>♡</td><td>♡</td><td>♡</td></tr>
+      <tr><td>3주</td><td>♡</td><td>♡</td><td>♡</td><td>♡</td><td>♡</td><td>♡</td><td>♡</td></tr>
+      <tr><td>4주</td><td>♡</td><td>♡</td><td>♡</td><td>♡</td><td>♡</td><td>♡</td><td>♡</td></tr>
+    </table>
+    <h4 style="margin-top:2mm">매일 밤 핵심 체크 5</h4>
+    <ul>
+      <li>아침 기상 시간을 비슷하게 지켰다</li>
+      <li>낮은 밝게, 밤은 어둡게 연출했다</li>
+      <li>졸림 신호를 보고 제때 재웠다</li>
+      <li>수면 의식을 같은 순서로 했다</li>
+      <li>안전 수면 ABC(혼자·등 대고·빈 잠자리)를 지켰다</li>
+    </ul>
+  </div>
+
+  <h2 class="pt" style="margin-top:8mm">에필로그 · 부모가 잘 자야 아기도 잘 자요</h2>
+  <p>육아는 100미터 달리기가 아니라 긴 마라톤이에요. 오늘 잘 안 됐다고 실패한 게 아니에요. 이 책의 방법을 완벽히 지키려다 부모가 지쳐 버리면 그게 더 안타까운 일이에요.</p>
+  <div class="mentor">
+    <div class="lb">멘토의 마지막 한마디</div>
+    <p>오늘 밤은 안전 수칙 하나, 또는 수면 의식 한 단계부터. 그 작은 하나가 쌓여 어느 날 아기가 스스로 잠든 밤, 부부가 마주 앉아 따뜻한 차 한 잔을 나누는 <b>"육퇴"의 저녁</b>이 찾아와요. 당신은 이미 충분히 좋은 부모예요.</p>
+  </div>
+</section>
+
+<section class="pb">
+  <h2 class="pt">자주 묻는 질문</h2>
+  <div class="faq">
+    <div class="q">Q. 안아서 재우는 버릇, 평생 가나요?</div>
+    <p class="a">A. 아니에요. 신생아기에 안아서 달래는 건 안정감을 주는 좋은 일이에요. 4개월 무렵부터 "졸리지만 깨어 있을 때 눕히기"를 조금씩 연습하면 돼요.</p>
+    <div class="q">Q. 자는 아기를 깨워서라도 먹여야 하나요?</div>
+    <p class="a">A. 신생아 초기나 체중 증가가 더딘 경우엔 의사가 수유 간격을 정해 주기도 해요. 체중이 순조롭게 늘고 소아과에서 별말이 없다면, 밤에 길게 자는 아기를 굳이 깨울 필요는 대개 없어요. 담당 소아과의 안내를 따르세요.</p>
+    <div class="q">Q. 공갈젖꼭지, 재울 때 물려도 되나요?</div>
+    <p class="a">A. 잠들 때 공갈젖꼭지를 물리는 것을 영아돌연사증후군 위험을 낮추는 방법의 하나로 안내하는 기관이 있어요. 모유수유 아기는 수유가 자리 잡은 뒤(대략 생후 3~4주 이후) 시작하는 경우가 많고, 잠든 뒤 빠지면 다시 물리지 않아도 돼요.</p>
+  </div>
+</section>
+<section class="pb">
+  <h2 class="pt">이용 안내</h2>
+  <ol class="guide">
+    <li>이 책은 2026년 10월 기준으로 공개된 영아 수면·안전 수면 관련 일반 정보를 바탕으로, 0~12개월 아기를 키우는 부모가 참고할 수 있도록 정리한 <b>교육 참고 자료</b>입니다.</li>
+    <li>수면 시간·깨어 있는 시간·스케줄은 평균적인 참고 범위이며, 모든 아기에게 그대로 적용되지 않습니다. 수면 교육의 시작 시점과 방법은 아기의 월령과 건강 상태에 따라 신중히 정하십시오.</li>
+  </ol>
+  <div class="disc">
+    <div class="dh">[면책조항 및 안내 고지]</div>
+    <p>본 전자책은 일반 교육용 참고 자료이며 소아청소년과 전문의의 진단·진료·처방을 <b>대신하지 않고</b>, 특정 결과(통잠 등)를 <b>보장하지 않습니다.</b> 안전 수면 수칙은 어떤 수면 요령보다 우선하며, 응급 상황에서는 즉시 119에 연락하십시오.</p>
+  </div>
+  <h2 class="pt" style="margin-top:3mm">책임 및 저작권 안내</h2>
+  <ol class="guide">
+    <li>저자와 펴낸곳은 정보의 정확성을 위해 노력하였으나, 이 책의 내용을 근거로 한 개인의 판단과 돌봄, 그로 인해 발생한 결과에 대해 법적 책임을 지지 않습니다.</li>
+    <li>책 속의 배너와 링크는 저자가 운영하는 채널 및 판매처로 연결되며, 링크 이동 후의 상품 정보·가격·구매 조건은 각 판매 페이지의 안내가 우선합니다. 이 책의 본문은 특정 상품의 효능이나 효과를 보증하지 않습니다.</li>
+    <li>이 책의 저작권은 건강마컨에게 있으며, 개인적 이용(가정 내 인쇄 및 일지·달력 인쇄 포함)을 제외한 무단 복제·배포·재판매·공중송신·2차 가공을 금합니다.</li>
+  </ol>
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://mkt.shopping.naver.com/link/6ad0364f04217b35835a4265?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_sleep_shelf" data-hit="shop-sleep" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마를 위한 준비물, 산후복대도 미리</b><small>대한민국 제조 · 닥터코어런 산후복대</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1nkYqmPg3bJRfCH0dUG4cWfdypFkbgEsB/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="colophon" style="margin-top:3mm;padding-top:3mm">
+    <div class="bt">《초보 육아부모 신생아 수면 가이드 · 12개월까지 단계별 수면 시간 지침》</div>
+    지은이 건강마컨 · 펴낸곳 맘들의 정보터<br>
+    2026년 10월 기준 개정판<br>
+    ⓒ 건강마컨. All rights reserved.
+  </div>
+</section>
+
+<div id="guide"><div class="gbox"></div></div><script>window.SHELF={"ch": "jungbo", "short": "정보터 책장"};</script><script>
+(function(){
+  var C = window.SHELF, NS = /localhost|127\.0\.0\.1|^$/.test(location.hostname) ? 'oxy-books-test' : 'oxy-books';
+  function hit(k){ try { fetch('https://abacus.jasoncameron.dev/hit/' + NS + '/' + C.ch + '-' + k, {mode:'cors', keepalive:true}).catch(function(){}); } catch(e){} }
+  window.shelfHit = hit;
+  var ua = navigator.userAgent;
+  var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  var android = /Android/i.test(ua), ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var kakao = /KAKAOTALK/i.test(ua);
+  var inapp = kakao || /Instagram|FBAN|FBAV|FB_IAB|NAVER\(|NAVER|Line\/|DaumApps|Threads|BAND\//i.test(ua);
+  var samsung = /SamsungBrowser/i.test(ua);
+  if (standalone) document.documentElement.classList.add('standalone');
+  var page = document.body.dataset.page;
+  var first = !sessionStorage.getItem('sh_seen'); sessionStorage.setItem('sh_seen', '1');
+  if (page === 'shelf') { hit('open'); if (first && (standalone || /from=home/.test(location.search))) hit('home'); }
+  else { hit('book-' + document.body.dataset.key); if (first && standalone) hit('home'); }
+
+  var deferred = null;
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred = e; });
+  window.addEventListener('appinstalled', function(){ hit('installed'); });
+
+  var here = location.href.split('#')[0];
+  function chromeIntent(){ return 'intent://' + location.host + location.pathname + location.search + '#Intent;scheme=https;package=com.android.chrome;end'; }
+  function guideHTML(){
+    var s = '<b class="gt">📌 홈 화면에 책장 저장하기</b>';
+    if (inapp) {
+      s += '<p class="gw">지금은 인스타·카톡·네이버 같은 <b>앱 안 화면</b>이라 바로 저장이 안 돼요. 먼저 Chrome이나 Safari로 열어 주세요.</p>';
+      if (kakao) s += '<a class="gbtn" href="kakaotalk://web/openExternal?url=' + encodeURIComponent(here) + '">기본 브라우저로 열기</a>';
+      else if (android) s += '<a class="gbtn" href="' + chromeIntent() + '">Chrome으로 열기</a><p class="gs">안 열리면: 오른쪽 위 <b>⋮</b> → <b>다른 브라우저로 열기</b>(또는 Chrome에서 열기)</p>';
+      else s += '<ol class="gl"><li>오른쪽 위(또는 아래) <b>···</b> 누르기</li><li><b>Safari로 열기</b>(외부 브라우저로 열기) 누르기</li><li>Safari에서 이 버튼을 한 번 더 누르면 저장 방법이 나와요</li></ol>';
+      s += '<button class="gcopy" type="button">주소 복사하기</button><p class="gs">주소를 복사해 Chrome·Safari 주소창에 붙여 넣어도 돼요.</p>';
+    } else if (ios) {
+      s += '<ol class="gl"><li>화면 아래 가운데 <b>공유 버튼(□↑)</b> 누르기<br><span class="gs">버튼이 안 보이면 화면을 살짝 위로 올려 보세요</span></li><li>목록을 올려서 <b>「홈 화면에 추가」</b> 누르기</li><li>오른쪽 위 <b>「추가」</b> 누르면 끝!</li></ol>';
+    } else if (samsung) {
+      s += '<ol class="gl"><li>화면 아래 <b>≡ (메뉴)</b> 누르기</li><li><b>「현재 페이지 추가」</b> → <b>「홈 화면」</b></li><li><b>「추가」</b> 누르면 끝!</li></ol>';
+    } else {
+      s += '<ol class="gl"><li>오른쪽 위 <b>⋮</b> 누르기</li><li><b>「홈 화면에 추가」</b> 또는 <b>「앱 설치」</b> 누르기</li><li><b>「추가」</b>(설치) 누르면 끝!</li></ol>';
+    }
+    s += '<p class="gn">저장하면 홈 화면에 <b>' + C.short + '</b> 아이콘이 생겨요. 새 책이 나오면 책장에 저절로 늘어나요.</p><button class="gclose" type="button">닫기</button>';
+    return s;
+  }
+  function openGuide(){
+    hit('savebtn');
+    if (deferred && !inapp) { var d = deferred; deferred = null; d.prompt(); d.userChoice.then(function(r){ if (r.outcome === 'accepted') hit('installed'); }); return; }
+    var m = document.getElementById('guide');
+    m.querySelector('.gbox').innerHTML = guideHTML(); m.classList.add('on');
+    var cp = m.querySelector('.gcopy');
+    if (cp) cp.onclick = function(){ (navigator.clipboard ? navigator.clipboard.writeText(here) : Promise.reject()).then(function(){ cp.textContent = '복사됐어요 ✓'; }, function(){ prompt('이 주소를 복사하세요', here); }); };
+    m.querySelector('.gclose').onclick = function(){ m.classList.remove('on'); };
+  }
+  document.getElementById('guide').addEventListener('click', function(e){ if (e.target.id === 'guide') this.classList.remove('on'); });
+  document.querySelectorAll('[data-save]').forEach(function(b){ b.addEventListener('click', function(e){ e.preventDefault(); openGuide(); }); });
+  document.querySelectorAll('a[data-hit]').forEach(function(a){ a.addEventListener('click', function(){ hit(a.dataset.hit); }); });
+  if (inapp && !standalone) {
+    var b = document.createElement('div'); b.className = 'inapp';
+    b.innerHTML = '📌 홈 화면에 저장하려면 <b>' + (ios ? 'Safari로' : 'Chrome으로') + ' 열기</b>가 필요해요 <a href="#" data-save>방법</a>';
+    document.body.insertBefore(b, document.body.firstChild);
+    b.querySelector('a').addEventListener('click', function(e){ e.preventDefault(); openGuide(); });
+  }
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function(){});
+
+  // 체크 칸 저장 · 모두 펼치기 (책 쪽)
+  var key = 'ebook_' + (document.body.dataset.key || 'shelf'), saved = {};
+  try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch(e) {}
+  document.querySelectorAll('label.ck input').forEach(function(box, i){
+    box.checked = !!saved[i];
+    box.addEventListener('change', function(){ saved[i] = box.checked; localStorage.setItem(key, JSON.stringify(saved)); });
+  });
+  var all = document.getElementById('openall');
+  if (all) all.addEventListener('click', function(e){ e.preventDefault();
+    var items = document.querySelectorAll('details.item'); var open = !items[0].open;
+    items.forEach(function(d){ d.open = open; }); all.textContent = open ? '모두 접기' : '모두 펼치기'; });
+  // 마지막으로 본 책 기억
+  if (page === 'book') localStorage.setItem('sh_last', JSON.stringify({k: document.body.dataset.key, t: document.title}));
+  var last = document.getElementById('last');
+  if (last) { try { var l = JSON.parse(localStorage.getItem('sh_last')); var a = document.querySelector('.book[data-k="' + l.k + '"]');
+    if (a) { last.innerHTML = '📖 이어 읽기 · <a href="' + a.getAttribute('href') + '">' + a.querySelector('.bt').textContent + '</a>'; last.hidden = false; } } catch(e) {} }
+})();
+</script></body></html>

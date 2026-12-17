@@ -1,0 +1,622 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>ADHD처럼 보이는 아이들 _ 맘들의 정보터</title><meta name="theme-color" content="#6a4a9c"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="정보터 책장"><style>
+  @page { size: A4; margin: 20mm 17mm 18mm; }
+  :root {
+    --purple: #6a4a9c; --purple-d: #4e3578; --purple-l: #f1ecf8;
+    --green: #3d8a68; --green-l: #eef7f2; --coral: #e2736c; --red: #d64545;
+    --text: #232323; --gray: #6b6b6b; --line: #e3e0e8;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body { font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; color: var(--text); font-size: 10.6pt; line-height: 1.75; word-break: keep-all; }
+  p { margin: 0 0 9pt; }
+  b, strong { font-weight: 700; }
+  .pb { break-before: page; }
+  .nobreak { break-inside: avoid; }
+
+  /* cover */
+  .cover { height: 257mm; display: flex; flex-direction: column; padding-top: 18mm; }
+  .series { color: var(--green); font-weight: 700; font-size: 11pt; margin-bottom: 14mm; }
+  .keyword { color: var(--purple); font-size: 56pt; font-weight: 900; line-height: 1.1; margin-bottom: 4mm; letter-spacing: -1px; }
+  .title { font-size: 25pt; font-weight: 800; line-height: 1.38; margin-bottom: 7mm; }
+  .hook { color: var(--gray); font-size: 12.5pt; line-height: 1.7; margin-bottom: 6mm; }
+  .tags span { display: inline-block; border: 1px solid #d9d6de; border-radius: 20px; padding: 1px 11px; font-size: 8.8pt; color: #555; margin: 0 5px 5px 0; }
+  .cover-foot { margin-top: auto; font-size: 10pt; line-height: 1.9; border-bottom: 1px solid var(--line); padding-bottom: 5mm; }
+  .cover-foot b { color: var(--purple); }
+  .cover-foot .muted { color: var(--gray); font-size: 9pt; }
+
+  /* toc */
+  h1.sec { font-size: 15pt; font-weight: 800; margin: 0 0 6mm; padding-bottom: 3mm; border-bottom: 2px solid var(--text); }
+  table.toc { width: 100%; border-collapse: collapse; margin-bottom: 7mm; }
+  table.toc td { padding: 7px 4px; border-bottom: 1px solid var(--line); font-size: 10.4pt; vertical-align: top; }
+  table.toc td.k { width: 14mm; color: var(--purple); font-weight: 800; }
+  .notice { background: #f7f6f9; border: 1px solid var(--line); border-radius: 6px; padding: 10px 14px; font-size: 9.4pt; color: #555; line-height: 1.7; }
+  .notice.red { background: #fdf2f1; border-color: #f0c8c4; color: #8a2f2a; }
+
+  /* section titles */
+  h2.pt { font-size: 15pt; font-weight: 800; margin: 0 0 5mm; }
+  h3 { font-size: 12.4pt; color: var(--purple); font-weight: 800; margin: 7mm 0 3mm; }
+  h4 { font-size: 11pt; font-weight: 800; margin: 5mm 0 2mm; }
+  h3, h4 { break-after: avoid; page-break-after: avoid; }
+
+  .mentor { background: var(--purple-l); border-left: 4px solid var(--purple); border-radius: 0 6px 6px 0; padding: 10px 15px; margin: 5mm 0; break-inside: avoid; }
+  .mentor .lb { font-size: 8.8pt; color: var(--purple); font-weight: 800; margin-bottom: 2px; }
+  .mentor p { margin: 0; }
+
+  ol.use, ul.dot { padding-left: 18px; margin: 0 0 9pt; }
+  ol.use li, ul.dot li { margin-bottom: 4px; }
+
+  /* banners */
+  .banners { border: 1.5px solid #e8a9a2; background: #fdf7f5; border-radius: 4px; padding: 14px 26px; margin: 0 0 9mm; break-inside: avoid; }
+  .banners a { display: block; text-align: center; color: #fff; text-decoration: none; font-weight: 700; font-size: 10.4pt; padding: 10px 6px; margin: 9px 0; border-radius: 3px; box-shadow: 3px 3px 0 rgba(0,0,0,.18); }
+  .b1 { background: #e7756f; } .b2 { background: #4fa486; } .b3 { background: #9b7bc6; }
+
+  /* chapter head */
+  .ch-head { border-top: 3px solid var(--purple); padding-top: 4mm; margin-bottom: 6mm; break-inside: avoid; }
+  .ch-head .lab { color: var(--green); font-size: 9.4pt; font-weight: 700; }
+  .ch-head .big { color: var(--purple); font-size: 27pt; font-weight: 900; line-height: 1.25; margin: 1mm 0 1mm; }
+  .ch-head .sub { font-size: 14pt; font-weight: 800; line-height: 1.4; margin-bottom: 2mm; }
+  .ch-head .desc { color: var(--gray); font-size: 10pt; }
+  .ch-head.compact .big { font-size: 21pt; }
+  .ch-head.compact { margin-bottom: 3mm; }
+
+  /* tables */
+  table.t { width: 100%; border-collapse: collapse; margin: 2mm 0 6mm; font-size: 9.4pt; line-height: 1.55; break-inside: avoid; }
+  table.t th { background: var(--purple-l); color: var(--purple-d); text-align: left; padding: 5px 8px; font-weight: 800; border-bottom: 1.5px solid #cfc2e4; }
+  table.t td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.t td:first-child { font-weight: 700; }
+  .tl td.g { background: #e6f5ea; font-weight: 800; color: #1d6b37; }
+  .tl td.y { background: #fff6d9; font-weight: 800; color: #8a6200; }
+  .tl td.r { background: #fde7e5; font-weight: 800; color: #a12a22; }
+
+  /* summary */
+  .sum { background: var(--green-l); border: 1.5px solid #b9dcc9; border-radius: 6px; padding: 11px 16px; margin: 6mm 0 8mm; break-inside: avoid; }
+  .sum .lb { color: var(--green); font-weight: 800; font-size: 9.4pt; margin-bottom: 3px; }
+  .sum p { margin: 0; font-size: 10.6pt; }
+
+  /* steps */
+  .step { border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; margin: 0 0 3mm; break-inside: avoid; }
+  .step .n { display: inline-block; background: var(--purple); color: #fff; font-weight: 800; font-size: 9pt; padding: 1px 9px; border-radius: 10px; margin-right: 6px; }
+  .step .h { font-weight: 800; font-size: 11pt; }
+  .step p { margin: 4px 0 0; font-size: 10pt; }
+  .step .say { color: var(--purple-d); font-weight: 700; }
+
+  /* items */
+  .grp { display: block; width: fit-content; background: var(--purple); color: #fff; font-weight: 800; font-size: 10pt; padding: 3px 12px; border-radius: 4px; margin: 3mm 0 3mm; break-after: avoid; page-break-after: avoid; }
+  .item { border: 1px solid var(--line); border-radius: 8px; padding: 5px 12px 4px; margin: 0 0 2mm; break-inside: avoid; }
+  .item .hd { font-weight: 800; font-size: 10.4pt; margin-bottom: 2px; }
+  .item .hd .no { color: #9a9a9a; margin-right: 6px; }
+  .item .x { color: #444; font-size: 9.2pt; margin-bottom: 2px; }
+  .item .x::before { content: "✕"; color: var(--red); font-weight: 900; margin-right: 6px; }
+  .item .o { background: var(--purple-l); border-left: 4px solid var(--purple); padding: 3px 9px; font-weight: 700; font-size: 9.4pt; line-height: 1.5; margin-bottom: 3px; }
+  .item .o::before { content: "✓"; display: inline-block; background: var(--green); color: #fff; width: 15px; height: 15px; line-height: 15px; text-align: center; border-radius: 3px; font-size: 9pt; margin-right: 6px; }
+  .item .tip { color: var(--gray); font-size: 8.6pt; line-height: 1.45; }
+  .item .tip::before { content: "💡 "; }
+  .item .sos { color: var(--red); font-size: 8.6pt; font-weight: 700; line-height: 1.45; margin-top: 2px; }
+  .item .sos::before { content: "🚨 "; }
+
+  /* card */
+  .card { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; break-inside: avoid; }
+  .card .ct { text-align: center; font-size: 14pt; font-weight: 900; color: var(--purple-d); }
+  .card .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 9px; }
+  .cols { display: flex; gap: 14px; }
+  .cols > div { flex: 1; }
+  .cg { margin-bottom: 8px; }
+  .cg .gh { display: inline-block; background: var(--green); color: #fff; font-size: 8.6pt; font-weight: 800; padding: 1px 9px; border-radius: 3px; margin-bottom: 3px; }
+  .cg ol { margin: 0; padding-left: 0; list-style: none; font-size: 8.9pt; line-height: 1.6; }
+  .cg ol li { display: flex; gap: 6px; }
+  .cg ol li .i { color: var(--purple); font-weight: 800; min-width: 15px; }
+  .call { background: #fdf2f1; border: 1.5px dashed #e39a93; border-radius: 8px; padding: 8px 12px; font-size: 9pt; line-height: 1.65; margin-top: 4px; }
+  .call b { color: var(--red); }
+
+  /* flow chart */
+  .flow { display: flex; flex-direction: column; gap: 0; }
+  .flow .fs { display: flex; align-items: center; gap: 10px; border: 1.5px solid #cfc2e4; border-radius: 8px; padding: 6px 12px; background: #fff; }
+  .flow .fs .tm { flex: 0 0 22mm; color: var(--purple); font-weight: 900; font-size: 9.6pt; }
+  .flow .fs .qq { flex: 1; font-weight: 700; font-size: 9.8pt; }
+  .flow .fs .aa { flex: 0 0 52mm; font-size: 9pt; color: var(--green); font-weight: 700; }
+  .flow .ar { text-align: center; color: #b3a3d1; font-size: 9pt; line-height: 1.2; }
+  .flow .fs.red { border-color: #e9a29c; background: #fdf2f1; }
+  .flow .fs.red .tm, .flow .fs.red .aa { color: var(--red); }
+
+  /* checklist */
+  .chk { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; }
+  .chk .ct { text-align: center; font-size: 13pt; font-weight: 900; color: var(--purple-d); }
+  .chk .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 8px; }
+  .chk ul { list-style: none; padding: 0; margin: 2px 0 8px; font-size: 9.4pt; line-height: 1.55; }
+  .chk ul li { padding: 3px 0; border-bottom: 1px dotted #ddd; }
+  .chk ul li::before { content: "☐"; margin-right: 7px; color: var(--purple); }
+  .fill { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; table-layout: fixed; }
+  .fill td { border: 1px solid #ddd; padding: 6px 8px; }
+  .fill td:nth-child(odd) { background: var(--purple-l); font-weight: 700; width: 20%; }
+  .fill td:nth-child(even) { width: 30%; }
+  .small { font-size: 8.6pt; color: var(--gray); line-height: 1.6; }
+
+  table.q { width: 100%; border-collapse: collapse; font-size: 9.6pt; margin: 2mm 0 4mm; }
+  table.q td { border-bottom: 1px solid var(--line); padding: 3.5px 6px; vertical-align: middle; }
+  table.q td.n { width: 8mm; color: var(--purple); font-weight: 800; }
+  table.q td.b { width: 16mm; text-align: center; color: var(--purple); font-weight: 700; white-space: nowrap; }
+  table.q tr.hot td.n::after { content: "★"; color: #e85d4a; margin-left: 1px; }
+
+  table.log { width: 100%; border-collapse: collapse; font-size: 9pt; margin: 2mm 0 4mm; }
+  table.log th { background: var(--purple-l); color: var(--purple-d); padding: 5px 4px; border: 1px solid #d8cdea; font-weight: 800; }
+  table.log td { border: 1px solid #e0d8ec; padding: 9px 5px; text-align: center; }
+  table.log td:first-child { font-weight: 700; background: #faf8fd; }
+
+  table.memo { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; }
+  table.memo td { border: 1px solid #ddd3ea; padding: 7px 8px; vertical-align: top; }
+  table.memo td.lbl { background: var(--purple-l); font-weight: 700; width: 24%; }
+  .lines { height: 9mm; border-bottom: 1px dotted #aaa; }
+
+  .faq .q { font-weight: 800; margin-top: 4mm; }
+  .faq .a { margin: 1mm 0 0; }
+
+  ol.guide { padding-left: 18px; font-size: 9.2pt; line-height: 1.6; }
+  ol.guide li { margin-bottom: 3px; }
+  .disc { border: 2px solid #333; border-radius: 4px; padding: 10px 14px; margin: 4mm 0; font-size: 9.3pt; line-height: 1.65; break-inside: avoid; }
+  .disc .dh { font-weight: 900; font-size: 11pt; margin-bottom: 4px; }
+  .disc p { margin: 0 0 6px; }
+  .colophon { margin-top: 5mm; padding-top: 4mm; border-top: 1px solid var(--line); text-align: center; font-size: 9.6pt; line-height: 1.7; color: #444; }
+  .colophon .bt { font-size: 12pt; font-weight: 900; color: var(--text); }
+
+.item{margin-bottom:1.5mm;padding:4px 11px 3px}.item .o{line-height:1.42;font-size:9.1pt}.ch-head.compact{margin-bottom:2mm}.item .x{font-size:8.9pt;margin-bottom:1px}.item .hd{font-size:10.2pt;margin-bottom:1px}.item .tip,.item .sos{font-size:8.4pt}.grp{margin:2mm 0 2mm}
+
+@page { size: auto; }
+html { background: #efedf3; }
+body { max-width: 640px; margin: 0 auto; background: #fff; font-size: 17px; line-height: 1.75; padding: 0 0 90px; }
+section { padding: 26px 20px 10px; scroll-margin-top: 56px; }
+.pb { break-before: auto; border-top: 10px solid #efedf3; }
+p { margin: 0 0 12px; }
+.cover { height: auto; min-height: 78vh; padding-top: 40px; }
+.series { font-size: 15px; margin-bottom: 28px; }
+.keyword { font-size: 40px; }
+.title { font-size: 24px; }
+.hook { font-size: 16px; }
+.tags span { font-size: 13px; }
+.cover-foot { font-size: 15px; margin-top: 30px; }
+.cover-foot .muted { font-size: 13px; }
+h1.sec, h2.pt { font-size: 22px; }
+h3 { font-size: 19px; margin: 26px 0 10px; }
+h4 { font-size: 17px; }
+table.toc td { font-size: 16px; padding: 13px 4px; }
+table.toc td.k { width: 52px; }
+table.toc a { color: inherit; text-decoration: none; display: block; }
+table.toc a::after { content: " ›"; color: var(--purple); font-weight: 800; }
+table.t { display: block; overflow-x: auto; }
+table.t th, table.t td { font-size: 15px; padding: 7px 8px; line-height: 1.55; }
+.notice { font-size: 15px; }
+.small, .muted { font-size: 14px; }
+.ch-head .big { font-size: 34px !important; }
+.ch-head .lab, .ch-head .sub, .ch-head .desc { font-size: 15px !important; }
+.mentor p, .sum p { font-size: 16px; }
+.grp { font-size: 16px; margin: 18px 0 8px !important; }
+.cols { display: block !important; }
+.chk .ct, .card .ct { font-size: 19px; }
+.chk .cs, .card .cs { font-size: 14px; }
+.chk td, .card li, .card td { font-size: 15px; }
+.faq .q { font-size: 17px; } .faq .a { font-size: 16px; }
+.guide li, .disc p { font-size: 14px; }
+.colophon { font-size: 14px; }
+/* 누르면 펼치는 항목 */
+details.item { border: 1px solid var(--line); border-radius: 12px; margin: 0 0 10px !important; padding: 0 !important; background: #fff; }
+details.item summary { list-style: none; cursor: pointer; padding: 12px 14px; display: flex; gap: 10px; align-items: flex-start; }
+details.item summary::-webkit-details-marker { display: none; }
+details.item .no { min-width: 30px; height: 26px; border-radius: 13px; background: var(--purple); color: #fff !important;
+  font-size: 13px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin: 1px 0 0 !important; }
+details.item .st { flex: 1; }
+details.item .st b.h { display: block; font-size: 17px; font-weight: 800; line-height: 1.45; }
+details.item .st .x { font-size: 14.5px !important; color: #555; margin: 3px 0 0 !important; font-weight: 400; }
+details.item .ar { color: var(--purple); font-size: 18px; transition: transform .2s; margin-top: 1px; }
+details.item[open] .ar { transform: rotate(90deg); }
+details.item[open] summary { background: var(--purple-l); border-radius: 12px 12px 0 0; }
+details.item .bd { padding: 10px 14px 12px 14px; }
+.blank { display: inline-block; width: 64px; border-bottom: 1.5px solid #999; margin: 0 3px; }
+table.memo, table.memo tbody { display: block; width: 100%; } table.memo tr { display: flex; } table.memo td { font-size: 15px; } table.memo td.lbl { flex: 0 0 74px; }
+* { overflow-wrap: anywhere; }
+details.item .o { font-size: 16px !important; line-height: 1.6 !important; }
+details.item .tip, details.item .sos { font-size: 14.5px !important; margin-top: 6px; }
+.hint { font-size: 14px; color: var(--gray); text-align: center; margin: 0 0 12px; }
+/* 체크 칸 */
+label.ck { display: inline-flex; align-items: center; gap: 3px; cursor: pointer; margin: 2px 10px 2px 0; }
+label.ck input { width: 19px; height: 19px; accent-color: var(--purple); margin: 0 2px 0 0; }
+/* 위쪽 막대·버튼 */
+.bar { position: sticky; top: 0; z-index: 9; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line);
+  display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; font-size: 14px; font-weight: 800; color: var(--purple-d); }
+.bar a { background: var(--purple); color: #fff; text-decoration: none; border-radius: 18px; padding: 6px 14px; font-size: 14px; }
+.cta { margin: 22px 0; }
+.cta .ch { text-align: center; font-weight: 800; font-size: 17px; margin-bottom: 10px; }
+.cta a { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); border: 2px solid var(--purple);
+  border-radius: 14px; padding: 12px 14px; margin-bottom: 10px; background: #fff; }
+.cta a .ic { font-size: 26px; }
+.cta a b { display: block; font-size: 17px; color: var(--purple-d); }
+.cta a small { display: block; font-size: 13.5px; color: var(--gray); }
+.cta a .ar { margin-left: auto; color: var(--purple); font-weight: 900; font-size: 22px; }
+.navtop { display: none; }
+
+
+.bar { gap: 8px; }
+.bar > span:nth-child(2) { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar > span:last-child { display: flex; gap: 6px; flex: 0 0 auto; }
+.bar a { white-space: nowrap; flex: 0 0 auto; }
+.bar .back { background: #fff !important; color: var(--purple) !important; border: 1.5px solid var(--purple); }
+.cta .ch { font-size: 17px; }
+.more { text-align: center; font-size: 13.5px; color: #888; margin: 4px 0 18px; line-height: 1.9; }
+.more a { color: #666; }
+
+
+:root { --purple: #6a4a9c; --purple-d: #4e3578; --purple-l: #f1ecf8; }
+.inapp { background: #fff7d6; color: #5a4600; font-size: 14px; padding: 10px 14px; line-height: 1.5; border-bottom: 1px solid #ecd98f; }
+.inapp a { color: var(--purple-d); font-weight: 800; margin-left: 6px; }
+#guide { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: none; align-items: flex-end; justify-content: center; z-index: 99; }
+#guide.on { display: flex; }
+.gbox { background: #fff; width: 100%; max-width: 520px; border-radius: 20px 20px 0 0; padding: 22px 22px 28px; font-size: 16px; line-height: 1.65; color: #222; }
+.gt { display: block; font-size: 20px; margin-bottom: 10px; color: var(--purple-d); }
+.gl { padding-left: 22px; margin: 8px 0; } .gl li { margin: 8px 0; }
+.gw { background: var(--purple-l); border-radius: 10px; padding: 10px 12px; font-size: 15px; }
+.gs { color: #777; font-size: 13.5px; }
+.gn { font-size: 14.5px; color: #555; border-top: 1px dashed #ddd; padding-top: 10px; margin-top: 12px; }
+.gbtn, .gclose, .gcopy { display: block; width: 100%; text-align: center; border-radius: 12px; padding: 13px; font-size: 16px; font-weight: 800; margin-top: 10px; border: 0; text-decoration: none; font-family: inherit; }
+.gbtn { background: var(--purple); color: #fff; }
+.gcopy { background: #fff; color: var(--purple-d); border: 1.5px solid var(--purple); }
+.gclose { background: #eee; color: #444; }
+.standalone [data-save] { display: none !important; }
+</style></head><body data-page="book" data-key="adhd"><div class="bar"><a class="back" href="./">‹ 책장</a><span>ADHD가 아닌데 ADHD처럼 보이는</span><span><a href="#toc">목차</a> <a href="#" id="openall" style="background:#fff;color:var(--purple);border:1.5px solid var(--purple)">펼치기</a></span></div>
+
+<section class="cover">
+  <div class="series">맘들의 정보터 아이 마음·발달 가이드</div>
+  <div class="keyword">진짜일까, 비슷한 걸까?</div>
+  <div class="title">ADHD가 아닌데<br>ADHD처럼 보이는<br>아이들의 특징</div>
+  <div class="hook">"우리 아이, 정말 ADHD일까요? 제가 잘못 키운 걸까요?"<br>유사 ADHD를 만드는 6가지 원인 · 감별 3대 축<br>진짜 vs 비슷한 신호 15 · 부모가 피해야 할 행동 15 · 진료 전 준비</div>
+  <div class="tags"><span>육아</span><span>4-7세</span><span>8-13세</span><span>ADHD</span><span>집중력</span><span>훈육</span></div>
+  <div class="cover-foot">
+    지은이 <b>건강마컨</b><br>
+    펴낸곳 <b>맘들의 정보터</b><br>
+    <span class="muted">2026년 10월 기준</span>
+  </div>
+</section>
+
+<section id="toc" class="pb">
+  <h1 class="sec">목차</h1>
+  <table class="toc">
+    <tr><td class="k"><a href="#start">시작</a></td><td><a href="#start">프롤로그 · 잠든 아이 얼굴을 보며 검색하던 부모님께</a></td></tr>
+    <tr><td class="k"><a href="#ch1">1장</a></td><td><a href="#ch1">이해하기 · ADHD는 '산만함'이 아니라 '조절'의 문제 · 비슷해 보이게 만드는 6가지</a></td></tr>
+    <tr><td class="k"><a href="#ch2">2장</a></td><td><a href="#ch2">감별의 원칙 · 언제부터 · 어디서나 · 얼마나 힘든가</a></td></tr>
+    <tr><td class="k"><a href="#ch3">3장</a></td><td><a href="#ch3">실전 1 · 진짜 vs 비슷한 신호 비교 (신호 1~15)</a></td></tr>
+    <tr><td class="k"><a href="#ch4">4장</a></td><td><a href="#ch4">실전 2 · 진단과 상관없이 피해야 할 부모 행동 (행동 16~30)</a></td></tr>
+    <tr><td class="k"><a href="#appx">5장</a></td><td><a href="#appx">부록 · 2주 관찰 기록표 · 진료 전 준비 3가지 · 욱하지 않는 STOP 카드</a></td></tr>
+    <tr><td class="k"><a href="#end">끝</a></td><td><a href="#end">에필로그 · 자주 묻는 질문 · 이용 안내 · 면책조항 · 판권</a></td></tr>
+  </table>
+  <div class="notice red">
+    <b>이 책은 진단 도구가 아니에요.</b> ADHD 진단은 소아청소년정신건강의학과 전문의가 면담, 행동 평가, 필요한 검사를 종합해 내려요. 아이가 자해·자살을 언급하거나 심한 공격성으로 다치는 일이 생기면 <b>109</b>(자살예방상담, 24시간), <b>1577-0199</b>(정신건강 위기상담), 응급 시 <b>119</b>.
+  </div>
+  <p></p>
+  <div class="notice">
+    이 책은 일반적인 아동 발달·정신건강 안내를 바탕으로 한 <b>부모 교육 참고 자료</b>예요. '유사 ADHD'는 정식 진단명이 아니라, ADHD와 비슷해 보이는 다른 원인을 부르는 생활 속 표현이에요.
+  </div>
+</section>
+
+<section id="start" class="pb">
+  <h2 class="pt">프롤로그 · 잠든 아이 얼굴을 보며 검색하던 부모님께</h2>
+  <p>담임 선생님의 "수업 시간에 좀 산만해요" 한마디, 놀이터에서 혼자 뛰어다니는 아이를 보던 다른 엄마의 눈빛. 그날 밤 잠든 아이 얼굴을 보며 'ADHD 증상'을 검색하셨나요. 체크리스트의 절반이 우리 아이 같아서 더 무서워지셨을지도 몰라요.</p>
+  <p>먼저 말씀드릴게요. <b>ADHD는 부모가 잘못 키워서 생기는 병이 아니에요.</b> 그리고 산만해 보이는 아이가 모두 ADHD인 것도 아니에요. 잠이 부족해도, 불안해도, 글을 읽기 어려워도, 잘 안 들려도 아이는 산만해 보여요. 원인이 다르면 해법도 완전히 달라요.</p>
+  <p>이 책은 두 가지를 도와 드려요. 하나는 <b>우리 아이를 정확히 보는 눈</b>, 다른 하나는 진단이 무엇이든 <b>아이를 더 힘들게 만드는 부모 행동을 멈추는 것</b>이에요.</p>
+  <div class="mentor">
+    <div class="lb">멘토의 따뜻한 조언</div>
+    <p>검색창의 체크리스트로 아이를 판정하지 마세요. 대신 오늘부터 <b>2주 동안 관찰 기록</b>을 써 보세요. 언제, 어디서, 무엇이 어려웠는지. 그 기록은 불안을 줄여 주고, 혹시 진료를 받게 되면 가장 중요한 자료가 돼요.</p>
+  </div>
+  <h4>이 책 사용법</h4>
+  <ol class="use">
+    <li>1~2장에서 <b>비슷해 보이게 만드는 6가지 원인</b>과 <b>감별 3대 축</b>을 먼저 확인해요.</li>
+    <li>3장에서 걱정되는 모습을 찾아 진짜·비슷한 신호를 비교하고, 4장에서 오늘 멈출 행동 하나를 골라요.</li>
+    <li>부록의 기록표를 2주 쓰고, 필요하면 <b>진료 전 준비 3가지</b>를 챙겨 상담을 받아요.</li>
+  </ol>
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_adhd_shelf" data-hit="shop-adhd" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1upN-hG0l8a8I-iJSPaCH2hlogaD4z4rw/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+</section>
+
+<section id="ch1" class="pb">
+  <div class="ch-head compact">
+    <div class="lab">제1장 · 이해하기</div>
+    <div class="big">산만함 ≠ ADHD</div>
+    <div class="sub">ADHD는 '조절'의 문제 · 비슷해 보이게 만드는 6가지</div>
+    <div class="desc">ADHD는 하기 싫어서 안 하는 게 아니라, 알면서도 브레이크와 시동이 제때 걸리지 않는 상태예요.</div>
+  </div>
+  <h3>ADHD의 세 가지 축</h3>
+  <table class="t">
+    <tr><th style="width:24%">축</th><th>이렇게 나타나요</th></tr>
+    <tr><td>부주의</td><td>재미없는 일에서 주의를 유지하기 어려움 · 물건 자주 잃어버림 · 지시를 끝까지 따르기 힘듦</td></tr>
+    <tr><td>과잉행동</td><td>앉아 있어야 할 때 계속 움직임 · 나이에 비해 과하게 말이 많음</td></tr>
+    <tr><td>충동성</td><td>차례를 기다리기 어려움 · 질문이 끝나기 전에 대답 · 남의 활동에 끼어듦</td></tr>
+  </table>
+  <p class="small">※ 핵심은 '있다/없다'가 아니라 <b>나이에 비해 지나치고, 오래 지속되며, 생활에 지장을 주는가</b>예요. 재밌는 게임에 몇 시간 집중하는 아이도 ADHD일 수 있어요.</p>
+  <h3>ADHD처럼 보이게 만드는 6가지 원인</h3>
+  <table class="t">
+    <tr><th style="width:24%">원인</th><th>이런 단서가 있어요</th></tr>
+    <tr><td>① 수면 부족·수면 문제</td><td>코골이·입 벌리고 자기·늦은 취침. 아이는 피곤하면 오히려 더 들뜨고 산만해져요</td></tr>
+    <tr><td>② 불안·스트레스</td><td>이사·전학·동생 출생·부부 갈등 뒤 시작. 걱정이 머리를 차지해 집중이 안 돼요</td></tr>
+    <tr><td>③ 학습·언어의 어려움</td><td>읽기·쓰기 시간에만 유독 산만. 못 따라가니 딴짓을 해요</td></tr>
+    <tr><td>④ 시력·청력 문제</td><td>칠판 앞에서만, 시끄러운 곳에서만 집중 못 함. 되묻기가 잦아요</td></tr>
+    <tr><td>⑤ 생활·화면 환경</td><td>강한 자극(짧은 영상·게임)에 익숙해 느린 활동을 지루해함. 규칙이 매번 달라요</td></tr>
+    <tr><td>⑥ 나이에 맞지 않는 기대</td><td>반에서 생일이 늦거나, 기대가 아이 발달보다 높을 때 상대적으로 산만해 보여요</td></tr>
+  </table>
+  <p class="small">※ 이 원인들은 ADHD와 <b>함께</b> 있을 수도 있어요. 둘 중 하나를 고르는 게 아니라 전체를 살피는 게 중요해요.</p>
+</section>
+
+<section id="ch2" class="pb">
+  <div class="ch-head">
+    <div class="lab">제2장 · 감별의 원칙</div>
+    <div class="big">3대 축으로 보기</div>
+    <div class="sub">언제부터 · 어디서나 · 얼마나 힘든가</div>
+    <div class="desc">전문가들도 한 장면이 아니라 '시간·장소·영향'의 패턴으로 판단해요.</div>
+  </div>
+  <table class="t tl">
+    <tr><th style="width:20%">축</th><th style="width:38%">ADHD 가능성을 높이는 쪽</th><th>다른 원인 가능성을 높이는 쪽</th></tr>
+    <tr><td class="g">언제부터</td><td>어릴 때부터 꾸준히. 진단 기준상 여러 증상이 12세 이전에 나타나요</td><td>특정 사건(이사·전학·동생) 뒤에 갑자기 시작</td></tr>
+    <tr><td class="y">어디서나</td><td>집·학교·학원 등 <b>두 곳 이상</b>에서 비슷하게 나타남</td><td>특정 장소·과목·사람 앞에서만</td></tr>
+    <tr><td class="r">얼마나 힘든가</td><td>6개월 이상 이어지며 학업·친구 관계·가정생활에 분명한 지장</td><td>짜증은 나지만 생활은 대체로 유지</td></tr>
+  </table>
+  <h3>흔한 착각 3가지</h3>
+  <table class="t">
+    <tr><th style="width:31%">✕ 흔한 오해</th><th style="width:37%">실제로는</th><th>✓ 이렇게 바꿔요</th></tr>
+    <tr><td>"게임은 몇 시간씩 하니 ADHD는 아니다"</td><td>좋아하는 강한 자극엔 ADHD 아이도 몰입해요</td><td>지루한 일에서의 모습을 보기</td></tr>
+    <tr><td>"스마트폰 때문에 ADHD가 생겼다"</td><td>화면이 ADHD를 '만든다'는 근거는 부족해요. 다만 증상을 더 두드러지게 할 수 있어요</td><td>화면을 줄이고 변화를 관찰</td></tr>
+    <tr><td>"진단받으면 낙인이 찍힌다"</td><td>모른 채 지내는 동안 아이는 '나는 문제아'라고 배워요</td><td>평가는 정보일 뿐, 선택은 그다음</td></tr>
+  </table>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>담임 선생님께 짧게 여쭤보세요. <b>"집에서는 이런 모습인데, 학교에서는 어떤가요?"</b> '어디서나'를 확인하는 가장 빠른 방법이에요.</p>
+  </div>
+</section>
+
+<section id="ch3" class="pb">
+  <div class="ch-head compact">
+    <div class="lab">제3장 · 실전 1</div>
+    <div class="big">신호 01 → 15</div>
+    <div class="sub">진짜 vs 비슷한 신호 비교</div>
+    <div class="desc">✕ 줄은 비슷해 보이는 원인 쪽 단서, ✓ 줄은 ADHD 평가를 고려할 단서예요.</div>
+  </div>
+
+  <p class="hint">✕ 흔한 모습을 누르면 ✓ 바꾸는 방법이 펼쳐져요</p><div class="grp">[주의·집중] 신호 1~6</div>
+  <details class="item"><summary><span class="no">01</span><span class="st"><b class="h">숙제 앞에서 10분을 못 버틸 때</b><div class="x">비슷한 쪽: 특정 과목(특히 읽기·쓰기)에서만 그렇고 좋아하는 과목은 잘함</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">ADHD 쪽: 과목과 상관없이 지루한 과제 전반에서 그렇고, 학원·학교에서도 같은 지적을 받아요. 읽기에서만이라면 <b>학습 평가</b>가 먼저예요.</div></div></details>
+  <details class="item"><summary><span class="no">02</span><span class="st"><b class="h">불러도 대답이 없을 때</b><div class="x">비슷한 쪽: 시끄러운 곳에서 특히 못 듣고, 자주 "응?" 하고 되물음</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">ADHD 쪽: 조용한 곳에서도 딴생각에 빠져 못 들어요. 되묻기가 잦다면 <b>청력검사</b>부터 받아 보세요.</div></div></details>
+  <details class="item"><summary><span class="no">03</span><span class="st"><b class="h">칠판 내용을 못 따라갈 때</b><div class="x">비슷한 쪽: 눈을 찡그리거나 가까이 보려 함, 두통 호소</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">ADHD 쪽: 잘 보이는데도 베끼다 중간에 멈추고 다른 데를 봐요. 1년 넘게 안과 검진을 안 했다면 <b>시력검사</b>를 먼저.</div></div></details>
+  <details class="item"><summary><span class="no">04</span><span class="st"><b class="h">물건을 자주 잃어버릴 때</b><div class="x">비슷한 쪽: 정리 습관을 배운 적 없고, 챙겨 주는 어른이 늘 있었음</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">ADHD 쪽: 체크리스트를 줘도 반복되고, 나이에 비해 눈에 띄게 잦아요. 먼저 <b>현관 체크리스트</b>로 2주 지켜보세요.</div></div></details>
+  <details class="item"><summary><span class="no">05</span><span class="st"><b class="h">멍하니 딴생각할 때</b><div class="x">비슷한 쪽: 최근 걱정거리(친구·가정 변화)가 있고, 표정이 어두움</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">ADHD 쪽(주의력 결핍 우세형): 어릴 때부터 '조용한 몽상가'였고 실수가 잦아요. 산만하게 뛰지 않아 <b>놓치기 쉬운 유형</b>이에요.</div></div></details>
+  <details class="item"><summary><span class="no">06</span><span class="st"><b class="h">아침마다 준비가 늦을 때</b><div class="x">비슷한 쪽: 늦게 자서 아침에 멍함, 주말엔 괜찮음</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">ADHD 쪽: 충분히 자도 순서를 놓치고 다른 데로 새요. 수면 시간부터 확인하세요. 초등생은 대체로 <b>밤 9~12시간</b> 수면이 권장돼요.</div></div></details>
+
+  <div class="grp">[움직임·충동] 신호 7~11</div>
+  <details class="item"><summary><span class="no">07</span><span class="st"><b class="h">가만히 못 앉아 있을 때</b><div class="x">비슷한 쪽: 하루 종일 실내에 있었거나 몸 놀이가 부족한 날만 심함</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">ADHD 쪽: 충분히 뛰어논 날에도, 식사·예배·공연처럼 앉아야 하는 모든 상황에서 힘들어요.</div></div></details>
+  <details class="item"><summary><span class="no">08</span><span class="st"><b class="h">저녁만 되면 더 날뛸 때</b><div class="x">비슷한 쪽: 피곤할수록 흥분, 코골이·뒤척임이 있음</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">ADHD 쪽: 시간대와 상관없이 비슷해요. 코골이·수면 중 무호흡이 의심되면 <b>소아청소년과·이비인후과</b> 상담을 받아요.</div></div></details>
+  <details class="item"><summary><span class="no">09</span><span class="st"><b class="h">차례를 못 기다릴 때</b><div class="x">비슷한 쪽: 형제 사이·집에서만 그렇고, 기관에선 잘 기다림</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">ADHD 쪽: 놀이·수업·게임 어디서나 끼어들어 친구 관계에 문제가 생겨요.</div></div></details>
+  <details class="item"><summary><span class="no">10</span><span class="st"><b class="h">위험한 행동을 자주 할 때</b><div class="x">비슷한 쪽: 새 환경에서 흥분했을 때 일시적</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">ADHD 쪽: 길에 뛰어들기·높은 곳 오르기가 반복되고 다치는 일이 잦아요. 안전 규칙은 진단과 상관없이 <b>몸으로 연습</b>시켜요.</div></div></details>
+  <details class="item"><summary><span class="no">11</span><span class="st"><b class="h">말이 끝나기 전에 대답할 때</b><div class="x">비슷한 쪽: 관심 있는 주제에서만 흥분해서</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">ADHD 쪽: 수업 중에도 손 들기 전에 말하고, 알면서도 멈추지 못해 스스로 속상해해요.</div></div></details>
+
+  <div class="grp">[감정·관계] 신호 12~15</div>
+  <details class="item"><summary><span class="no">12</span><span class="st"><b class="h">작은 일에 폭발할 때</b><div class="x">비슷한 쪽: 최근 스트레스 사건 뒤 시작, 우울·불안 표정</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">ADHD 쪽: 감정 조절의 어려움이 어릴 때부터 이어져요. 우울·불안은 ADHD와 함께 오기도 하니 <b>둘 다 평가</b>받는 게 좋아요.</div></div></details>
+  <details class="item"><summary><span class="no">13</span><span class="st"><b class="h">친구와 자주 다툴 때</b><div class="x">비슷한 쪽: 특정 친구·특정 반에서만</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">ADHD 쪽: 의도와 달리 끼어들기·규칙 어기기로 반복적으로 갈등이 생겨요. "왜 나만 미워해" 같은 말이 늘어요.</div></div></details>
+  <details class="item"><summary><span class="no">14</span><span class="st"><b class="h">"나는 바보야"라고 할 때</b><div class="x">"그런 말 하지 마!"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">원인이 무엇이든 자존감이 무너지고 있다는 신호예요. "어려운 거랑 네가 바보인 건 달라." 지금 <b>가장 먼저 돌볼 것</b>은 이 마음이에요.</div><div class="sos">"죽고 싶다", "사라지고 싶다"는 말은 나이와 상관없이 바로 전문가와 연결하세요. 109 · 1577-0199.</div></div></details>
+  <details class="item"><summary><span class="no">15</span><span class="st"><b class="h">집에선 괜찮은데 학교에서만 지적받을 때</b><div class="x">"선생님이 우리 애를 싫어하나 봐."</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">집은 일대일이라 증상이 덜 보일 수 있어요. 반대로 학교 환경(자리·과제 수준)이 원인일 수도 있어요. <b>교사와 관찰을 나누는 것</b>이 가장 정확해요.</div></div></details>
+</section>
+
+<section id="ch4" class="pb">
+  <div class="ch-head compact">
+    <div class="lab">제4장 · 실전 2</div>
+    <div class="big">행동 16 → 30</div>
+    <div class="sub">진단과 상관없이 피해야 할 부모 행동</div>
+    <div class="desc">ADHD든 아니든, 이 행동들은 아이를 더 산만하고 더 아프게 만들어요.</div>
+  </div>
+
+  <div class="grp">[말이 남기는 상처] 16~21</div>
+  <details class="item"><summary><span class="no">16</span><span class="st"><b class="h">"너 ADHD 아니야?"</b><div class="x">화가 나서 진단명을 꼬리표처럼 쓰기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">진단명은 비난의 도구가 되는 순간 아이 정체성이 돼요. 행동만 짚어요. "지금 숙제가 10분 넘게 멈춰 있어."</div></div></details>
+  <details class="item"><summary><span class="no">17</span><span class="st"><b class="h">"몇 번을 말해!"</b><div class="x">같은 지시를 소리 높여 반복</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">가까이 가서 눈을 맞추고 <b>한 번에 한 가지</b>, 아이가 지시를 따라 말하게 해요. "뭐 하기로 했지?"</div></div></details>
+  <details class="item"><summary><span class="no">18</span><span class="st"><b class="h">"형은 안 그랬는데"</b><div class="x">형제·친구와 비교</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">비교는 노력할 이유를 없애요. 비교 대상은 <b>어제의 아이</b>. "어제보다 3분 더 앉아 있었네."</div></div></details>
+  <details class="item"><summary><span class="no">19</span><span class="st"><b class="h">"넌 왜 맨날 그 모양이야"</b><div class="x">'맨날·항상'으로 전체를 규정</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">"오늘 이 부분이 어려웠구나"처럼 <b>지금, 이 행동</b>으로 좁혀요.</div></div></details>
+  <details class="item"><summary><span class="no">20</span><span class="st"><b class="h">다른 사람 앞에서 흉보기</b><div class="x">"얘가 원래 정신이 없어요."</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">아이는 다 들어요. 남 앞에선 <b>잘한 점</b>만 말하고, 걱정은 아이 없는 자리에서.</div></div></details>
+  <details class="item"><summary><span class="no">21</span><span class="st"><b class="h">칭찬은 없고 지적만</b><div class="x">잘할 땐 조용, 못할 때만 반응</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">지적 1번에 구체적 칭찬 여러 번을 목표로 해요. "의자에 앉아서 시작했네", "연필 먼저 꺼냈구나."</div></div></details>
+
+  <div class="grp">[훈육 방식의 착각] 22~26</div>
+  <details class="item"><summary><span class="no">22</span><span class="st"><b class="h">긴 설교</b><div class="x">10분짜리 훈계</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">주의가 짧은 아이에겐 첫 문장만 남아요. <b>짧게, 한 번, 바로 다음 행동</b>.</div></div></details>
+  <details class="item"><summary><span class="no">23</span><span class="st"><b class="h">체벌·위협</b><div class="x">"한 번만 더 하면 맞는다."</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">체벌은 아동학대가 될 수 있고, 공포는 충동 조절을 더 떨어뜨려요. 미리 정한 <b>자연스러운 결과</b>(게임 시간 줄이기 등)를 차분히 적용해요.</div></div></details>
+  <details class="item"><summary><span class="no">24</span><span class="st"><b class="h">규칙이 기분 따라 바뀜</b><div class="x">오늘은 되고 내일은 안 됨</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">예측 가능한 환경이 조절의 바탕이에요. 규칙은 <b>3개 이내</b>, 종이에 써서 붙여요.</div></div></details>
+  <details class="item"><summary><span class="no">25</span><span class="st"><b class="h">멀리서 지시</b><div class="x">주방에서 "씻어!" 외치기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">어깨를 가볍게 터치하고 눈을 맞춘 뒤 말해요. 들은 것과 이해한 것은 달라요.</div></div></details>
+  <details class="item"><summary><span class="no">26</span><span class="st"><b class="h">큰 과제를 통째로</b><div class="x">"방 치워."</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">"책 먼저 책장에." 끝나면 다음 하나. 잘게 쪼개면 <b>완료 경험</b>이 쌓여요.</div></div></details>
+
+  <div class="grp">[환경과 부모 자신] 27~30</div>
+  <details class="item"><summary><span class="no">27</span><span class="st"><b class="h">잠을 뒤로 미루기</b><div class="x">학원·숙제로 밤 11시 취침</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">수면 부족은 산만함을 키우는 가장 흔한 원인이에요. 숙제를 줄여서라도 <b>취침 시간을 먼저</b> 지켜요.</div></div></details>
+  <details class="item"><summary><span class="no">28</span><span class="st"><b class="h">공부 책상 위의 자극</b><div class="x">책상에 장난감·휴대폰·태블릿</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">책상엔 그날 과제 하나만. 휴대폰은 다른 방에. 짧은 과제 + 짧은 휴식(예: 15분 + 5분)으로 나눠요.</div></div></details>
+  <details class="item"><summary><span class="no">29</span><span class="st"><b class="h">검사를 무조건 미루기</b><div class="x">"크면 괜찮아지겠지."</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">관찰 기록에서 3대 축이 모두 해당된다면 평가를 받아 보세요. 평가 결과가 괜찮다면 <b>안심도 정보</b>예요.</div></div></details>
+  <details class="item"><summary><span class="no">30</span><span class="st"><b class="h">부모 자신을 돌보지 않기</b><div class="x">"내가 더 참으면 돼."</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">지친 부모는 더 쉽게 폭발해요. 배우자와 교대, 하루 10분 혼자 시간, 필요하면 <b>부모 상담</b>도 치료의 일부예요.</div><div class="tip">이미 소리를 질렀다면 "아까 엄마가 크게 화내서 미안해" 한마디로 회복하세요. 회복 대화가 관계를 지켜요.</div></div></details>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>16~30 중 우리 집에서 가장 자주 하는 행동 <b>하나</b>에 표시하고, 오늘부터 일주일 그것만 멈춰 보세요.</p>
+  </div>
+</section>
+
+<section id="appx" class="pb">
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_adhd_shelf" data-hit="shop-adhd" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1upN-hG0l8a8I-iJSPaCH2hlogaD4z4rw/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="chk nobreak">
+    <div class="ct">2주 관찰 기록표</div>
+    <div class="cs">하루 1줄 · 해석 말고 장면 · 학교 이야기는 교사에게 들은 그대로</div>
+    <table class="log">
+      <tr><th style="width:11%">날짜</th><th style="width:15%">장소</th><th>어려웠던 장면 (사실만)</th><th style="width:15%">전날 수면</th><th style="width:19%">잘된 점</th></tr>
+      <tr><td>예) 10/5</td><td>집·숙제</td><td style="text-align:left">수학 문제 3개 풀고 일어나 5번 돌아다님</td><td>9시간</td><td style="text-align:left">타이머 쓰니 15분 앉음</td></tr>
+      <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    </table>
+  </div>
+  <div class="chk nobreak" style="margin-top:5mm">
+    <div class="ct">진료 전, 부모가 준비할 3가지</div>
+    <div class="cs">어디서 시작할까: 소아청소년과 상담 또는 소아청소년정신건강의학과</div>
+    <table class="t">
+      <tr><th style="width:24%">준비</th><th>내용</th></tr>
+      <tr><td>① 관찰 기록</td><td>위 기록표 2주 분량 · 언제부터 시작됐는지 · 집과 학교에서의 차이</td></tr>
+      <tr><td>② 바깥의 눈</td><td>담임 선생님의 관찰 메모, 생활기록부·알림장 기록, 학원 선생님 의견</td></tr>
+      <tr><td>③ 배경 정보</td><td>출생·발달 과정, 수면 습관(코골이 포함), 시력·청력 검사 시기, 최근 가정의 큰 변화, 가족 중 비슷한 어려움</td></tr>
+    </table>
+    <p class="small">※ 진단 뒤의 치료(약물, 부모 교육, 행동 치료 등)는 전문의와 충분히 상의해 결정해요. 어떤 선택도 이 책의 범위가 아니에요.</p>
+  </div>
+</section>
+
+<section class="pb">
+  <div class="card">
+    <div class="ct">욱하지 않는 STOP 4단계 카드</div>
+    <div class="cs">화가 치밀 때 꺼내 보세요 · 부모의 뇌도 화가 나면 '납치'돼요</div>
+    <div class="cols">
+      <div>
+        <div class="cg"><span class="gh">S · 멈추기 (Stop)</span><ol>
+          <li><span class="i">✓</span>말하던 걸 멈추고 입 다물기</li></ol></div>
+        <div class="cg"><span class="gh">T · 숨 쉬기 (Take a breath)</span><ol>
+          <li><span class="i">✓</span>4초 들이쉬고 6초 내쉬기, 세 번</li></ol></div>
+      </div>
+      <div>
+        <div class="cg"><span class="gh">O · 관찰하기 (Observe)</span><ol>
+          <li><span class="i">✓</span>"지금 아이는 못 하는 걸까, 안 하는 걸까?"</li></ol></div>
+        <div class="cg"><span class="gh">P · 한 문장 (Proceed)</span><ol>
+          <li><span class="i">✓</span>"지금은 ○○할 시간이야. 같이 시작하자."</li></ol></div>
+      </div>
+    </div>
+  </div>
+  <div class="card" style="margin-top:5mm">
+    <div class="ct">오늘의 구체적 칭찬 10문장</div>
+    <div class="cs">결과보다 시작과 과정을 · 하루 5번 이상</div>
+    <div class="cols">
+      <div><div class="cg"><ol>
+        <li><span class="i">1</span>"말하기 전에 스스로 시작했네."</li>
+        <li><span class="i">2</span>"끝까지 앉아서 해냈구나."</li>
+        <li><span class="i">3</span>"차례를 기다려 줬네. 고마워."</li>
+        <li><span class="i">4</span>"화났는데 말로 했구나."</li>
+        <li><span class="i">5</span>"어려운데도 다시 해 봤네."</li></ol></div></div>
+      <div><div class="cg"><ol>
+        <li><span class="i">6</span>"가방을 혼자 챙겼구나."</li>
+        <li><span class="i">7</span>"동생한테 먼저 양보했네."</li>
+        <li><span class="i">8</span>"실수하고 바로 고쳤구나."</li>
+        <li><span class="i">9</span>"멈추라고 했을 때 멈췄네."</li>
+        <li><span class="i">10</span>"오늘 어제보다 5분 더 했어."</li></ol></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="end" class="pb">
+  <h2 class="pt">에필로그 · 아이는 문제가 아니라 도움이 필요한 거예요</h2>
+  <p>진단이 ADHD이든 아니든, 오늘 밤 아이에게 필요한 건 같아요. <b>"너는 문제아가 아니야. 어려운 게 있을 뿐이고, 엄마 아빠가 같이 방법을 찾을 거야."</b> 원인을 아는 건 아이를 이름 붙이기 위해서가 아니라 맞는 도움을 주기 위해서예요.</p>
+  <div class="mentor">
+    <div class="lb">멘토의 마지막 한마디</div>
+    <p>잠든 아이 얼굴을 보며 자책하던 밤은 이제 접어 두세요. 부모님이 이 책을 끝까지 읽었다는 것 자체가 아이에게 가장 든든한 신호예요. 내일 아침 첫마디는 지적 대신 <b>"잘 잤어? 오늘도 같이 해 보자."</b></p>
+  </div>
+  <h2 class="pt" style="margin-top:6mm">자주 묻는 질문</h2>
+  <div class="faq">
+    <div class="q">Q. 몇 살부터 평가를 받을 수 있나요?</div>
+    <p class="a">A. 나이에 따라 평가 방식이 달라요. 유아기엔 발달 특성상 판단이 어려울 수 있어 경과를 보기도 하고, 생활 지장이 크면 더 일찍 상담하기도 해요. 걱정되면 나이와 상관없이 소아청소년과 상담부터 시작하세요.</p>
+    <div class="q">Q. 스마트폰을 끊으면 좋아지나요?</div>
+    <p class="a">A. 화면 시간을 줄이고 수면·운동을 늘리면 많은 아이가 나아져요. 그래도 3대 축이 그대로라면 다른 원인이나 ADHD를 함께 살펴보세요.</p>
+    <div class="q">Q. 담임 선생님께 검사 얘기를 꺼내도 될까요?</div>
+    <p class="a">A. 진단을 묻기보다 관찰을 부탁하세요. "집에서 이런 모습이 보여서요. 학교에서는 어떤지 알려 주시면 큰 도움이 될 것 같아요."</p>
+  </div>
+</section>
+
+<section class="pb">
+  <h2 class="pt">이용 안내</h2>
+  <ol class="guide">
+    <li>이 책은 2026년 10월 기준 일반적인 아동 발달·정신건강 안내와 널리 쓰이는 진단 기준의 개요를 바탕으로 정리한 <b>교육 참고 자료</b>입니다. 이 책의 비교와 기록표는 진단 도구가 아닙니다.</li>
+    <li>개별 아동의 상태와 환경에 따라 결과가 다를 수 있으며, 이 책은 특정 결과를 보장하지 않습니다.</li>
+    <li>ADHD를 포함한 모든 진단과 치료 결정은 소아청소년정신건강의학과 등 전문의의 평가가 우선합니다. 위기 상황에서는 109, 1577-0199, 119 등 공인된 기관에 바로 연락하십시오.</li>
+  </ol>
+  <div class="disc">
+    <div class="dh">[면책조항 및 안내 고지]</div>
+    <p>본 전자책은 교육적 참고 목적으로 작성되었으며 의학적 진단, 약물 처방, 심리 치료를 <b>대신할 수 없습니다.</b> 진단을 받은 아동의 치료 방법 변경은 반드시 주치의와 상의하십시오. 본서의 정보를 활용한 판단과 결과에 대해 저자와 펴낸곳의 법적 책임은 제한됩니다.</p>
+  </div>
+  <h2 class="pt" style="margin-top:5mm">책임 및 저작권 안내</h2>
+  <ol class="guide">
+    <li>책 속의 배너와 링크는 저자가 운영하는 채널 및 판매처로 연결되며, 링크 이동 후의 상품 정보·가격·구매 조건은 각 판매 페이지의 안내가 우선합니다. 이 책의 본문은 특정 상품의 효능이나 효과를 보증하지 않습니다.</li>
+    <li>이 책의 저작권은 건강마컨에게 있으며, 개인적 이용(가정 내 인쇄 및 기록표·카드 인쇄 포함)을 제외한 무단 복제·배포·재판매·공중송신·2차 가공을 금합니다.</li>
+    <li>내용 오류나 개선 의견이 있으시면 맘들의 정보터 채널로 알려 주십시오. 확인 후 개정판에 반영하겠습니다.</li>
+  </ol>
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_adhd_shelf" data-hit="shop-adhd" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1upN-hG0l8a8I-iJSPaCH2hlogaD4z4rw/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="colophon" style="margin-top:3mm;padding-top:3mm">
+    <div class="bt">《ADHD가 아닌데 ADHD처럼 보이는 아이들의 특징》</div>
+    지은이 건강마컨 · 펴낸곳 맘들의 정보터<br>
+    2026년 10월 기준 개정판<br>
+    ⓒ 건강마컨. All rights reserved.
+  </div>
+</section>
+
+<div id="guide"><div class="gbox"></div></div><script>window.SHELF={"ch": "jungbo", "short": "정보터 책장"};</script><script>
+(function(){
+  var C = window.SHELF, NS = /localhost|127\.0\.0\.1|^$/.test(location.hostname) ? 'oxy-books-test' : 'oxy-books';
+  function hit(k){ try { fetch('https://abacus.jasoncameron.dev/hit/' + NS + '/' + C.ch + '-' + k, {mode:'cors', keepalive:true}).catch(function(){}); } catch(e){} }
+  window.shelfHit = hit;
+  var ua = navigator.userAgent;
+  var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  var android = /Android/i.test(ua), ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var kakao = /KAKAOTALK/i.test(ua);
+  var inapp = kakao || /Instagram|FBAN|FBAV|FB_IAB|NAVER\(|NAVER|Line\/|DaumApps|Threads|BAND\//i.test(ua);
+  var samsung = /SamsungBrowser/i.test(ua);
+  if (standalone) document.documentElement.classList.add('standalone');
+  var page = document.body.dataset.page;
+  var first = !sessionStorage.getItem('sh_seen'); sessionStorage.setItem('sh_seen', '1');
+  if (page === 'shelf') { hit('open'); if (first && (standalone || /from=home/.test(location.search))) hit('home'); }
+  else { hit('book-' + document.body.dataset.key); if (first && standalone) hit('home'); }
+
+  var deferred = null;
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred = e; });
+  window.addEventListener('appinstalled', function(){ hit('installed'); });
+
+  var here = location.href.split('#')[0];
+  function chromeIntent(){ return 'intent://' + location.host + location.pathname + location.search + '#Intent;scheme=https;package=com.android.chrome;end'; }
+  function guideHTML(){
+    var s = '<b class="gt">📌 홈 화면에 책장 저장하기</b>';
+    if (inapp) {
+      s += '<p class="gw">지금은 인스타·카톡·네이버 같은 <b>앱 안 화면</b>이라 바로 저장이 안 돼요. 먼저 Chrome이나 Safari로 열어 주세요.</p>';
+      if (kakao) s += '<a class="gbtn" href="kakaotalk://web/openExternal?url=' + encodeURIComponent(here) + '">기본 브라우저로 열기</a>';
+      else if (android) s += '<a class="gbtn" href="' + chromeIntent() + '">Chrome으로 열기</a><p class="gs">안 열리면: 오른쪽 위 <b>⋮</b> → <b>다른 브라우저로 열기</b>(또는 Chrome에서 열기)</p>';
+      else s += '<ol class="gl"><li>오른쪽 위(또는 아래) <b>···</b> 누르기</li><li><b>Safari로 열기</b>(외부 브라우저로 열기) 누르기</li><li>Safari에서 이 버튼을 한 번 더 누르면 저장 방법이 나와요</li></ol>';
+      s += '<button class="gcopy" type="button">주소 복사하기</button><p class="gs">주소를 복사해 Chrome·Safari 주소창에 붙여 넣어도 돼요.</p>';
+    } else if (ios) {
+      s += '<ol class="gl"><li>화면 아래 가운데 <b>공유 버튼(□↑)</b> 누르기<br><span class="gs">버튼이 안 보이면 화면을 살짝 위로 올려 보세요</span></li><li>목록을 올려서 <b>「홈 화면에 추가」</b> 누르기</li><li>오른쪽 위 <b>「추가」</b> 누르면 끝!</li></ol>';
+    } else if (samsung) {
+      s += '<ol class="gl"><li>화면 아래 <b>≡ (메뉴)</b> 누르기</li><li><b>「현재 페이지 추가」</b> → <b>「홈 화면」</b></li><li><b>「추가」</b> 누르면 끝!</li></ol>';
+    } else {
+      s += '<ol class="gl"><li>오른쪽 위 <b>⋮</b> 누르기</li><li><b>「홈 화면에 추가」</b> 또는 <b>「앱 설치」</b> 누르기</li><li><b>「추가」</b>(설치) 누르면 끝!</li></ol>';
+    }
+    s += '<p class="gn">저장하면 홈 화면에 <b>' + C.short + '</b> 아이콘이 생겨요. 새 책이 나오면 책장에 저절로 늘어나요.</p><button class="gclose" type="button">닫기</button>';
+    return s;
+  }
+  function openGuide(){
+    hit('savebtn');
+    if (deferred && !inapp) { var d = deferred; deferred = null; d.prompt(); d.userChoice.then(function(r){ if (r.outcome === 'accepted') hit('installed'); }); return; }
+    var m = document.getElementById('guide');
+    m.querySelector('.gbox').innerHTML = guideHTML(); m.classList.add('on');
+    var cp = m.querySelector('.gcopy');
+    if (cp) cp.onclick = function(){ (navigator.clipboard ? navigator.clipboard.writeText(here) : Promise.reject()).then(function(){ cp.textContent = '복사됐어요 ✓'; }, function(){ prompt('이 주소를 복사하세요', here); }); };
+    m.querySelector('.gclose').onclick = function(){ m.classList.remove('on'); };
+  }
+  document.getElementById('guide').addEventListener('click', function(e){ if (e.target.id === 'guide') this.classList.remove('on'); });
+  document.querySelectorAll('[data-save]').forEach(function(b){ b.addEventListener('click', function(e){ e.preventDefault(); openGuide(); }); });
+  document.querySelectorAll('a[data-hit]').forEach(function(a){ a.addEventListener('click', function(){ hit(a.dataset.hit); }); });
+  if (inapp && !standalone) {
+    var b = document.createElement('div'); b.className = 'inapp';
+    b.innerHTML = '📌 홈 화면에 저장하려면 <b>' + (ios ? 'Safari로' : 'Chrome으로') + ' 열기</b>가 필요해요 <a href="#" data-save>방법</a>';
+    document.body.insertBefore(b, document.body.firstChild);
+    b.querySelector('a').addEventListener('click', function(e){ e.preventDefault(); openGuide(); });
+  }
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function(){});
+
+  // 체크 칸 저장 · 모두 펼치기 (책 쪽)
+  var key = 'ebook_' + (document.body.dataset.key || 'shelf'), saved = {};
+  try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch(e) {}
+  document.querySelectorAll('label.ck input').forEach(function(box, i){
+    box.checked = !!saved[i];
+    box.addEventListener('change', function(){ saved[i] = box.checked; localStorage.setItem(key, JSON.stringify(saved)); });
+  });
+  var all = document.getElementById('openall');
+  if (all) all.addEventListener('click', function(e){ e.preventDefault();
+    var items = document.querySelectorAll('details.item'); var open = !items[0].open;
+    items.forEach(function(d){ d.open = open; }); all.textContent = open ? '모두 접기' : '모두 펼치기'; });
+  // 마지막으로 본 책 기억
+  if (page === 'book') localStorage.setItem('sh_last', JSON.stringify({k: document.body.dataset.key, t: document.title}));
+  var last = document.getElementById('last');
+  if (last) { try { var l = JSON.parse(localStorage.getItem('sh_last')); var a = document.querySelector('.book[data-k="' + l.k + '"]');
+    if (a) { last.innerHTML = '📖 이어 읽기 · <a href="' + a.getAttribute('href') + '">' + a.querySelector('.bt').textContent + '</a>'; last.hidden = false; } } catch(e) {} }
+})();
+</script></body></html>

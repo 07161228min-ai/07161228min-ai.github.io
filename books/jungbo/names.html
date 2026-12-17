@@ -1,0 +1,633 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>2026 우리 아기 이름 200선 _ 맘들의 정보터</title><meta name="theme-color" content="#6a4a9c"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="정보터 책장"><style>
+  @page { size: A4; margin: 20mm 17mm 18mm; }
+  :root {
+    --purple: #6a4a9c; --purple-d: #4e3578; --purple-l: #f1ecf8;
+    --green: #3d8a68; --green-l: #eef7f2; --coral: #e2736c; --red: #d64545;
+    --text: #232323; --gray: #6b6b6b; --line: #e3e0e8;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body { font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; color: var(--text); font-size: 10.6pt; line-height: 1.75; word-break: keep-all; }
+  p { margin: 0 0 9pt; }
+  b, strong { font-weight: 700; }
+  .pb { break-before: page; }
+  .nobreak { break-inside: avoid; }
+
+  /* cover */
+  .cover { height: 257mm; display: flex; flex-direction: column; padding-top: 18mm; }
+  .series { color: var(--green); font-weight: 700; font-size: 11pt; margin-bottom: 14mm; }
+  .keyword { color: var(--purple); font-size: 56pt; font-weight: 900; line-height: 1.1; margin-bottom: 4mm; letter-spacing: -1px; }
+  .title { font-size: 25pt; font-weight: 800; line-height: 1.38; margin-bottom: 7mm; }
+  .hook { color: var(--gray); font-size: 12.5pt; line-height: 1.7; margin-bottom: 6mm; }
+  .tags span { display: inline-block; border: 1px solid #d9d6de; border-radius: 20px; padding: 1px 11px; font-size: 8.8pt; color: #555; margin: 0 5px 5px 0; }
+  .cover-foot { margin-top: auto; font-size: 10pt; line-height: 1.9; border-bottom: 1px solid var(--line); padding-bottom: 5mm; }
+  .cover-foot b { color: var(--purple); }
+  .cover-foot .muted { color: var(--gray); font-size: 9pt; }
+
+  /* toc */
+  h1.sec { font-size: 15pt; font-weight: 800; margin: 0 0 6mm; padding-bottom: 3mm; border-bottom: 2px solid var(--text); }
+  table.toc { width: 100%; border-collapse: collapse; margin-bottom: 7mm; }
+  table.toc td { padding: 7px 4px; border-bottom: 1px solid var(--line); font-size: 10.4pt; vertical-align: top; }
+  table.toc td.k { width: 14mm; color: var(--purple); font-weight: 800; }
+  .notice { background: #f7f6f9; border: 1px solid var(--line); border-radius: 6px; padding: 10px 14px; font-size: 9.4pt; color: #555; line-height: 1.7; }
+  .notice.red { background: #fdf2f1; border-color: #f0c8c4; color: #8a2f2a; }
+
+  /* section titles */
+  h2.pt { font-size: 15pt; font-weight: 800; margin: 0 0 5mm; }
+  h3 { font-size: 12.4pt; color: var(--purple); font-weight: 800; margin: 7mm 0 3mm; }
+  h4 { font-size: 11pt; font-weight: 800; margin: 5mm 0 2mm; }
+  h3, h4 { break-after: avoid; page-break-after: avoid; }
+
+  .mentor { background: var(--purple-l); border-left: 4px solid var(--purple); border-radius: 0 6px 6px 0; padding: 10px 15px; margin: 5mm 0; break-inside: avoid; }
+  .mentor .lb { font-size: 8.8pt; color: var(--purple); font-weight: 800; margin-bottom: 2px; }
+  .mentor p { margin: 0; }
+
+  ol.use, ul.dot { padding-left: 18px; margin: 0 0 9pt; }
+  ol.use li, ul.dot li { margin-bottom: 4px; }
+
+  /* banners */
+  .banners { border: 1.5px solid #e8a9a2; background: #fdf7f5; border-radius: 4px; padding: 14px 26px; margin: 0 0 9mm; break-inside: avoid; }
+  .banners a { display: block; text-align: center; color: #fff; text-decoration: none; font-weight: 700; font-size: 10.4pt; padding: 10px 6px; margin: 9px 0; border-radius: 3px; box-shadow: 3px 3px 0 rgba(0,0,0,.18); }
+  .b1 { background: #e7756f; } .b2 { background: #4fa486; } .b3 { background: #9b7bc6; }
+
+  /* chapter head */
+  .ch-head { border-top: 3px solid var(--purple); padding-top: 4mm; margin-bottom: 6mm; break-inside: avoid; }
+  .ch-head .lab { color: var(--green); font-size: 9.4pt; font-weight: 700; }
+  .ch-head .big { color: var(--purple); font-size: 27pt; font-weight: 900; line-height: 1.25; margin: 1mm 0 1mm; }
+  .ch-head .sub { font-size: 14pt; font-weight: 800; line-height: 1.4; margin-bottom: 2mm; }
+  .ch-head .desc { color: var(--gray); font-size: 10pt; }
+  .ch-head.compact .big { font-size: 21pt; }
+  .ch-head.compact { margin-bottom: 3mm; }
+
+  /* tables */
+  table.t { width: 100%; border-collapse: collapse; margin: 2mm 0 6mm; font-size: 9.4pt; line-height: 1.55; break-inside: avoid; }
+  table.t th { background: var(--purple-l); color: var(--purple-d); text-align: left; padding: 5px 8px; font-weight: 800; border-bottom: 1.5px solid #cfc2e4; }
+  table.t td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.t td:first-child { font-weight: 700; }
+  .tl td.g { background: #e6f5ea; font-weight: 800; color: #1d6b37; }
+  .tl td.y { background: #fff6d9; font-weight: 800; color: #8a6200; }
+  .tl td.r { background: #fde7e5; font-weight: 800; color: #a12a22; }
+
+  /* summary */
+  .sum { background: var(--green-l); border: 1.5px solid #b9dcc9; border-radius: 6px; padding: 11px 16px; margin: 6mm 0 8mm; break-inside: avoid; }
+  .sum .lb { color: var(--green); font-weight: 800; font-size: 9.4pt; margin-bottom: 3px; }
+  .sum p { margin: 0; font-size: 10.6pt; }
+
+  /* steps */
+  .step { border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; margin: 0 0 3mm; break-inside: avoid; }
+  .step .n { display: inline-block; background: var(--purple); color: #fff; font-weight: 800; font-size: 9pt; padding: 1px 9px; border-radius: 10px; margin-right: 6px; }
+  .step .h { font-weight: 800; font-size: 11pt; }
+  .step p { margin: 4px 0 0; font-size: 10pt; }
+  .step .say { color: var(--purple-d); font-weight: 700; }
+
+  /* items */
+  .grp { display: block; width: fit-content; background: var(--purple); color: #fff; font-weight: 800; font-size: 10pt; padding: 3px 12px; border-radius: 4px; margin: 3mm 0 3mm; break-after: avoid; page-break-after: avoid; }
+  .item { border: 1px solid var(--line); border-radius: 8px; padding: 5px 12px 4px; margin: 0 0 2mm; break-inside: avoid; }
+  .item .hd { font-weight: 800; font-size: 10.4pt; margin-bottom: 2px; }
+  .item .hd .no { color: #9a9a9a; margin-right: 6px; }
+  .item .x { color: #444; font-size: 9.2pt; margin-bottom: 2px; }
+  .item .x::before { content: "✕"; color: var(--red); font-weight: 900; margin-right: 6px; }
+  .item .o { background: var(--purple-l); border-left: 4px solid var(--purple); padding: 3px 9px; font-weight: 700; font-size: 9.4pt; line-height: 1.5; margin-bottom: 3px; }
+  .item .o::before { content: "✓"; display: inline-block; background: var(--green); color: #fff; width: 15px; height: 15px; line-height: 15px; text-align: center; border-radius: 3px; font-size: 9pt; margin-right: 6px; }
+  .item .tip { color: var(--gray); font-size: 8.6pt; line-height: 1.45; }
+  .item .tip::before { content: "💡 "; }
+  .item .sos { color: var(--red); font-size: 8.6pt; font-weight: 700; line-height: 1.45; margin-top: 2px; }
+  .item .sos::before { content: "🚨 "; }
+
+  /* card */
+  .card { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; break-inside: avoid; }
+  .card .ct { text-align: center; font-size: 14pt; font-weight: 900; color: var(--purple-d); }
+  .card .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 9px; }
+  .cols { display: flex; gap: 14px; }
+  .cols > div { flex: 1; }
+  .cg { margin-bottom: 8px; }
+  .cg .gh { display: inline-block; background: var(--green); color: #fff; font-size: 8.6pt; font-weight: 800; padding: 1px 9px; border-radius: 3px; margin-bottom: 3px; }
+  .cg ol { margin: 0; padding-left: 0; list-style: none; font-size: 8.9pt; line-height: 1.6; }
+  .cg ol li { display: flex; gap: 6px; }
+  .cg ol li .i { color: var(--purple); font-weight: 800; min-width: 15px; }
+  .call { background: #fdf2f1; border: 1.5px dashed #e39a93; border-radius: 8px; padding: 8px 12px; font-size: 9pt; line-height: 1.65; margin-top: 4px; }
+  .call b { color: var(--red); }
+
+  /* flow chart */
+  .flow { display: flex; flex-direction: column; gap: 0; }
+  .flow .fs { display: flex; align-items: center; gap: 10px; border: 1.5px solid #cfc2e4; border-radius: 8px; padding: 6px 12px; background: #fff; }
+  .flow .fs .tm { flex: 0 0 22mm; color: var(--purple); font-weight: 900; font-size: 9.6pt; }
+  .flow .fs .qq { flex: 1; font-weight: 700; font-size: 9.8pt; }
+  .flow .fs .aa { flex: 0 0 52mm; font-size: 9pt; color: var(--green); font-weight: 700; }
+  .flow .ar { text-align: center; color: #b3a3d1; font-size: 9pt; line-height: 1.2; }
+  .flow .fs.red { border-color: #e9a29c; background: #fdf2f1; }
+  .flow .fs.red .tm, .flow .fs.red .aa { color: var(--red); }
+
+  /* checklist */
+  .chk { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; }
+  .chk .ct { text-align: center; font-size: 13pt; font-weight: 900; color: var(--purple-d); }
+  .chk .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 8px; }
+  .chk ul { list-style: none; padding: 0; margin: 2px 0 8px; font-size: 9.4pt; line-height: 1.55; }
+  .chk ul li { padding: 3px 0; border-bottom: 1px dotted #ddd; }
+  .chk ul li::before { content: "☐"; margin-right: 7px; color: var(--purple); }
+  .fill { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; table-layout: fixed; }
+  .fill td { border: 1px solid #ddd; padding: 6px 8px; }
+  .fill td:nth-child(odd) { background: var(--purple-l); font-weight: 700; width: 20%; }
+  .fill td:nth-child(even) { width: 30%; }
+  .small { font-size: 8.6pt; color: var(--gray); line-height: 1.6; }
+
+  table.q { width: 100%; border-collapse: collapse; font-size: 9.6pt; margin: 2mm 0 4mm; }
+  table.q td { border-bottom: 1px solid var(--line); padding: 3.5px 6px; vertical-align: middle; }
+  table.q td.n { width: 8mm; color: var(--purple); font-weight: 800; }
+  table.q td.b { width: 16mm; text-align: center; color: var(--purple); font-weight: 700; white-space: nowrap; }
+  table.q tr.hot td.n::after { content: "★"; color: #e85d4a; margin-left: 1px; }
+
+  table.log { width: 100%; border-collapse: collapse; font-size: 9pt; margin: 2mm 0 4mm; }
+  table.log th { background: var(--purple-l); color: var(--purple-d); padding: 5px 4px; border: 1px solid #d8cdea; font-weight: 800; }
+  table.log td { border: 1px solid #e0d8ec; padding: 9px 5px; text-align: center; }
+  table.log td:first-child { font-weight: 700; background: #faf8fd; }
+
+  table.memo { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; }
+  table.memo td { border: 1px solid #ddd3ea; padding: 7px 8px; vertical-align: top; }
+  table.memo td.lbl { background: var(--purple-l); font-weight: 700; width: 24%; }
+  .lines { height: 9mm; border-bottom: 1px dotted #aaa; }
+
+  .faq .q { font-weight: 800; margin-top: 4mm; }
+  .faq .a { margin: 1mm 0 0; }
+
+  ol.guide { padding-left: 18px; font-size: 9.2pt; line-height: 1.6; }
+  ol.guide li { margin-bottom: 3px; }
+  .disc { border: 2px solid #333; border-radius: 4px; padding: 10px 14px; margin: 4mm 0; font-size: 9.3pt; line-height: 1.65; break-inside: avoid; }
+  .disc .dh { font-weight: 900; font-size: 11pt; margin-bottom: 4px; }
+  .disc p { margin: 0 0 6px; }
+  .colophon { margin-top: 5mm; padding-top: 4mm; border-top: 1px solid var(--line); text-align: center; font-size: 9.6pt; line-height: 1.7; color: #444; }
+  .colophon .bt { font-size: 12pt; font-weight: 900; color: var(--text); }
+
+
+.ch-head.compact{margin-bottom:2mm}.grp{margin:2mm 0 2mm}
+table.nm{width:100%;border-collapse:collapse;margin:1mm 0 2mm;font-size:8.5pt}
+table.nm td{border:1px solid #e3dcef;padding:2px 5px;vertical-align:top;line-height:1.3}
+table.nm td b{color:#6a4a9c;font-size:10pt;margin-right:3px}
+table.nm td .n{color:#999;font-size:7.5pt;margin-right:2px}
+table.sn{width:100%;border-collapse:collapse;margin:1.5mm 0 2.5mm;font-size:9pt}
+table.sn th{background:#f1ebf8;color:#6a4a9c;border:1px solid #e3dcef;padding:3px 6px;width:12%}
+table.sn td{border:1px solid #e3dcef;padding:3px 6px;line-height:1.5}
+
+
+@page { size: auto; }
+html { background: #efedf3; }
+body { max-width: 640px; margin: 0 auto; background: #fff; font-size: 17px; line-height: 1.75; padding: 0 0 90px; }
+section { padding: 26px 20px 10px; scroll-margin-top: 56px; }
+.pb { break-before: auto; border-top: 10px solid #efedf3; }
+p { margin: 0 0 12px; }
+.cover { height: auto; min-height: 78vh; padding-top: 40px; }
+.series { font-size: 15px; margin-bottom: 28px; }
+.keyword { font-size: 40px; }
+.title { font-size: 24px; }
+.hook { font-size: 16px; }
+.tags span { font-size: 13px; }
+.cover-foot { font-size: 15px; margin-top: 30px; }
+.cover-foot .muted { font-size: 13px; }
+h1.sec, h2.pt { font-size: 22px; }
+h3 { font-size: 19px; margin: 26px 0 10px; }
+h4 { font-size: 17px; }
+table.toc td { font-size: 16px; padding: 13px 4px; }
+table.toc td.k { width: 52px; }
+table.toc a { color: inherit; text-decoration: none; display: block; }
+table.toc a::after { content: " ›"; color: var(--purple); font-weight: 800; }
+table.t { display: block; overflow-x: auto; }
+table.t th, table.t td { font-size: 15px; padding: 7px 8px; line-height: 1.55; }
+.notice { font-size: 15px; }
+.small, .muted { font-size: 14px; }
+.ch-head .big { font-size: 34px !important; }
+.ch-head .lab, .ch-head .sub, .ch-head .desc { font-size: 15px !important; }
+.mentor p, .sum p { font-size: 16px; }
+.grp { font-size: 16px; margin: 18px 0 8px !important; }
+.cols { display: block !important; }
+.chk .ct, .card .ct { font-size: 19px; }
+.chk .cs, .card .cs { font-size: 14px; }
+.chk td, .card li, .card td { font-size: 15px; }
+.faq .q { font-size: 17px; } .faq .a { font-size: 16px; }
+.guide li, .disc p { font-size: 14px; }
+.colophon { font-size: 14px; }
+/* 누르면 펼치는 항목 */
+details.item { border: 1px solid var(--line); border-radius: 12px; margin: 0 0 10px !important; padding: 0 !important; background: #fff; }
+details.item summary { list-style: none; cursor: pointer; padding: 12px 14px; display: flex; gap: 10px; align-items: flex-start; }
+details.item summary::-webkit-details-marker { display: none; }
+details.item .no { min-width: 30px; height: 26px; border-radius: 13px; background: var(--purple); color: #fff !important;
+  font-size: 13px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin: 1px 0 0 !important; }
+details.item .st { flex: 1; }
+details.item .st b.h { display: block; font-size: 17px; font-weight: 800; line-height: 1.45; }
+details.item .st .x { font-size: 14.5px !important; color: #555; margin: 3px 0 0 !important; font-weight: 400; }
+details.item .ar { color: var(--purple); font-size: 18px; transition: transform .2s; margin-top: 1px; }
+details.item[open] .ar { transform: rotate(90deg); }
+details.item[open] summary { background: var(--purple-l); border-radius: 12px 12px 0 0; }
+details.item .bd { padding: 10px 14px 12px 14px; }
+.blank { display: inline-block; width: 64px; border-bottom: 1.5px solid #999; margin: 0 3px; }
+table.memo, table.memo tbody { display: block; width: 100%; } table.memo tr { display: flex; } table.memo td { font-size: 15px; } table.memo td.lbl { flex: 0 0 74px; }
+* { overflow-wrap: anywhere; }
+details.item .o { font-size: 16px !important; line-height: 1.6 !important; }
+details.item .tip, details.item .sos { font-size: 14.5px !important; margin-top: 6px; }
+.hint { font-size: 14px; color: var(--gray); text-align: center; margin: 0 0 12px; }
+/* 체크 칸 */
+label.ck { display: inline-flex; align-items: center; gap: 3px; cursor: pointer; margin: 2px 10px 2px 0; }
+label.ck input { width: 19px; height: 19px; accent-color: var(--purple); margin: 0 2px 0 0; }
+/* 위쪽 막대·버튼 */
+.bar { position: sticky; top: 0; z-index: 9; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line);
+  display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; font-size: 14px; font-weight: 800; color: var(--purple-d); }
+.bar a { background: var(--purple); color: #fff; text-decoration: none; border-radius: 18px; padding: 6px 14px; font-size: 14px; }
+.cta { margin: 22px 0; }
+.cta .ch { text-align: center; font-weight: 800; font-size: 17px; margin-bottom: 10px; }
+.cta a { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); border: 2px solid var(--purple);
+  border-radius: 14px; padding: 12px 14px; margin-bottom: 10px; background: #fff; }
+.cta a .ic { font-size: 26px; }
+.cta a b { display: block; font-size: 17px; color: var(--purple-d); }
+.cta a small { display: block; font-size: 13.5px; color: var(--gray); }
+.cta a .ar { margin-left: auto; color: var(--purple); font-weight: 900; font-size: 22px; }
+.navtop { display: none; }
+
+
+.bar { gap: 8px; }
+.bar > span:nth-child(2) { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar > span:last-child { display: flex; gap: 6px; flex: 0 0 auto; }
+.bar a { white-space: nowrap; flex: 0 0 auto; }
+.bar .back { background: #fff !important; color: var(--purple) !important; border: 1.5px solid var(--purple); }
+.cta .ch { font-size: 17px; }
+.more { text-align: center; font-size: 13.5px; color: #888; margin: 4px 0 18px; line-height: 1.9; }
+.more a { color: #666; }
+
+
+:root { --purple: #6a4a9c; --purple-d: #4e3578; --purple-l: #f1ecf8; }
+.inapp { background: #fff7d6; color: #5a4600; font-size: 14px; padding: 10px 14px; line-height: 1.5; border-bottom: 1px solid #ecd98f; }
+.inapp a { color: var(--purple-d); font-weight: 800; margin-left: 6px; }
+#guide { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: none; align-items: flex-end; justify-content: center; z-index: 99; }
+#guide.on { display: flex; }
+.gbox { background: #fff; width: 100%; max-width: 520px; border-radius: 20px 20px 0 0; padding: 22px 22px 28px; font-size: 16px; line-height: 1.65; color: #222; }
+.gt { display: block; font-size: 20px; margin-bottom: 10px; color: var(--purple-d); }
+.gl { padding-left: 22px; margin: 8px 0; } .gl li { margin: 8px 0; }
+.gw { background: var(--purple-l); border-radius: 10px; padding: 10px 12px; font-size: 15px; }
+.gs { color: #777; font-size: 13.5px; }
+.gn { font-size: 14.5px; color: #555; border-top: 1px dashed #ddd; padding-top: 10px; margin-top: 12px; }
+.gbtn, .gclose, .gcopy { display: block; width: 100%; text-align: center; border-radius: 12px; padding: 13px; font-size: 16px; font-weight: 800; margin-top: 10px; border: 0; text-decoration: none; font-family: inherit; }
+.gbtn { background: var(--purple); color: #fff; }
+.gcopy { background: #fff; color: var(--purple-d); border: 1.5px solid var(--purple); }
+.gclose { background: #eee; color: #444; }
+.standalone [data-save] { display: none !important; }
+</style></head><body data-page="book" data-key="names"><div class="bar"><a class="back" href="./">‹ 책장</a><span>평생 후회 없는 2026 우리 아기 </span><span><a href="#toc">목차</a> <a href="#" id="openall" style="background:#fff;color:var(--purple);border:1.5px solid var(--purple)">펼치기</a></span></div>
+
+<section class="cover">
+  <div class="series">맘들의 정보터 출산 준비 가이드</div>
+  <div class="keyword">소리 내어 불러 보세요</div>
+  <div class="title">평생 후회 없는<br>2026 우리 아기 이름 200선</div>
+  <div class="hook">"예쁘긴 한데 너무 흔해." "다 예쁜데?" 고르다 지친 예비 부모님께<br>인기 이름 30 · 흔하지 않은 이름 60 · 성씨별 매칭 80 · 세련된 이름 30<br>출생신고 전 실수 제로 체크리스트 · 부부 최종 후보표</div>
+  <div class="tags"><span>육아</span><span>출산준비</span><span>아기이름</span><span>작명</span><span>출생신고</span><span>인명용한자</span></div>
+  <div class="cover-foot">
+    지은이 <b>건강마컨</b><br>
+    펴낸곳 <b>맘들의 정보터</b><br>
+    <span class="muted">2026년 10월 기준</span>
+  </div>
+</section>
+
+<section id="toc" class="pb">
+  <h1 class="sec">목차</h1>
+  <table class="toc">
+    <tr><td class="k"><a href="#start">시작</a></td><td><a href="#start">프롤로그 · 새벽 2시, 이름 검색창 앞의 예비 부모님께</a></td></tr>
+    <tr><td class="k"><a href="#ch1">1장</a></td><td><a href="#ch1">요즘 흐름 · 인기 이름 30 (남아 15 · 여아 15)</a></td></tr>
+    <tr><td class="k"><a href="#ch2">2장</a></td><td><a href="#ch2">이름 짓기의 원칙 · 3대 착각 vs 소리·뜻·쓰임 3단계</a></td></tr>
+    <tr><td class="k"><a href="#ch3">3장</a></td><td><a href="#ch3">우리 아기만의 특별함 · 흔하지 않은 이름 60 (남아 30 · 여아 30)</a></td></tr>
+    <tr><td class="k"><a href="#ch4">4장</a></td><td><a href="#ch4">성씨별 매칭 80 (김·이·박·최·정·강·조·윤) · 세련된 이름 30 (외자·중성·글로벌)</a></td></tr>
+    <tr><td class="k"><a href="#appx">5장</a></td><td><a href="#appx">부록 · 출생신고 전 실수 제로 체크리스트 · 부부 최종 후보표</a></td></tr>
+    <tr><td class="k"><a href="#end">끝</a></td><td><a href="#end">에필로그 · 자주 묻는 질문 · 이용 안내 · 면책조항 · 판권</a></td></tr>
+  </table>
+  <div class="notice">
+    이 책의 이름 목록은 발음·어감·최근 등록 경향을 바탕으로 정리한 <b>참고 자료</b>예요. 이름이 아이의 운명·건강·성공을 좌우한다는 주장은 담지 않았어요. 출생신고 기한, 인명용 한자 등 행정 정보는 2026년 10월 기준이며, 신고 전 <b>대법원 전자가족관계등록시스템</b>이나 주민센터에서 최종 확인하세요.
+  </div>
+</section>
+
+<section id="start" class="pb">
+  <h2 class="pt">프롤로그 · 새벽 2시, 이름 검색창 앞의 예비 부모님께</h2>
+  <p>배에 손을 얹고 "너 이름 뭐라고 지어 줄까" 혼잣말하는 밤이 많으시죠. 검색창에 '2026 아기 이름'을 쳐 봐도 비슷비슷한 목록뿐이고, 배우자는 "다 예쁜데?" 하고, 집안에서는 돌림자 이야기가 나와요. 작명소 비용도 만만치 않고요.</p>
+  <p>이 책은 하나의 목적으로 만들었어요. <b>우리 부부가 직접, 마음에 쏙 드는 이름을 고를 수 있게 돕는 것.</b> 그래서 이름을 나열만 하지 않고 어감, 성씨와의 궁합, 부를 때의 느낌을 함께 적었어요. 그리고 출생신고 창구에서 "이 한자는 안 됩니다"라는 말을 듣지 않도록 꼭 확인할 것들도 정리했어요.</p>
+  <div class="mentor">
+    <div class="lb">멘토의 따뜻한 조언</div>
+    <p>이름은 눈으로 고르지 말고 <b>입으로 고르세요.</b> 성까지 붙여 소리 내어 다섯 번 불러 보고, "○○아, 밥 먹자!" "○○ 씨, 들어오세요"처럼 아기 때와 어른이 된 뒤를 모두 상상해 보세요. 입에 착 붙는 이름이 결국 남아요.</p>
+  </div>
+  <h4>이 책 사용법</h4>
+  <ol class="use">
+    <li>1~4장을 훑으며 마음에 드는 이름에 <b>무조건 표시</b>해요. 10개든 20개든 많을수록 좋아요.</li>
+    <li>5장의 <b>실수 제로 체크리스트</b>로 걸러요. 한자·영문 표기·놀림 소지를 확인하면 절반은 자연스럽게 탈락해요.</li>
+    <li>남은 후보를 <b>부부 최종 후보표</b>에 별점으로 매겨 3개로 좁혀요.</li>
+  </ol>
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_names_shelf" data-hit="shop-names" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1dSubTKijrilhxASTocZlk424HZXru_SJ/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+</section>
+
+<section id="ch1" class="pb">
+  <div class="ch-head compact">
+    <div class="lab">제1장 · 요즘 흐름</div>
+    <div class="big">인기 이름 30</div>
+    <div class="sub">두 글자 · 부드러운 발음 · 중성적 어감</div>
+    <div class="desc">유행을 피하고 싶어도 지금 무엇이 인기인지는 알아야 해요. 그래야 피할 것과 참고할 것이 보여요.</div>
+  </div>
+  <h3>2026년 이름 트렌드 4가지</h3>
+  <table class="t">
+    <tr><th style="width:26%">흐름</th><th>내용</th></tr>
+    <tr><td>두 글자, 짧고 부드럽게</td><td>받침이 적고 모음이 열린 이름이 대세예요. 부르기 쉽고 쓰기 쉬워요</td></tr>
+    <tr><td>중성적 어감</td><td>지안·서윤·하율·이든처럼 남녀 모두 쓰는 이름이 늘었어요</td></tr>
+    <tr><td>특정 음절 집중</td><td>남아는 '준·우·도·시', 여아는 '서·윤·아·하'에 몰려요. 흔한 이름이 싫다면 이 음절부터 피해요</td></tr>
+    <tr><td>순한글 이름</td><td>하람·라온·다올·한결처럼 한자 없이 짓는 경우도 꾸준해요. 한글 이름도 법적으로 문제없어요</td></tr>
+  </table>
+  <p class="small">※ 인터넷의 '아기 이름 순위'는 대부분 대법원 전자가족관계등록시스템의 출생신고 이름 현황을 옮긴 것으로, 집계 시점에 따라 순위가 바뀌는 잠정치예요. 최근 몇 년간 남아는 도윤·이준·시우·하준, 여아는 서아·이서·서윤·하윤 등이 최상위권을 오가고 있어요. 순위는 '요즘 이런 어감을 좋아하는구나' 정도로만 보세요.</p>
+  <h3>남아 인기 이름 15</h3>
+  <table class="nm">
+    <tr><td><span class="n">01</span><b>도윤</b>부드럽지만 흐리지 않음</td><td><span class="n">02</span><b>이준</b>발음이 또렷함</td><td><span class="n">03</span><b>시우</b>받침 없이 가장 부드러움</td></tr>
+    <tr><td><span class="n">04</span><b>하준</b>개방감 + 안정감</td><td><span class="n">05</span><b>태오</b>짧고 시원, 영문 표기 쉬움</td><td><span class="n">06</span><b>서준</b>스테디셀러, 겹칠 확률 높음</td></tr>
+    <tr><td><span class="n">07</span><b>은우</b>맑고 선한 어감</td><td><span class="n">08</span><b>지후</b>가볍고 밝은 소리</td><td><span class="n">09</span><b>유준</b>'준' 계열 중 부드러운 편</td></tr>
+    <tr><td><span class="n">10</span><b>준우</b>또렷함과 부드러움 반반</td><td><span class="n">11</span><b>도현</b>받침이 주는 무게감</td><td><span class="n">12</span><b>선우</b>기억에 남음 (선우 씨 집안은 피하기)</td></tr>
+    <tr><td><span class="n">13</span><b>로운</b>순한글 계열 인기</td><td><span class="n">14</span><b>지안</b>남녀 공용, 단정함</td><td><span class="n">15</span><b>시윤</b>조용히 올라오는 중</td></tr>
+  </table>
+  <h3>여아 인기 이름 15</h3>
+  <table class="nm">
+    <tr><td><span class="n">16</span><b>서윤</b>단정하고 품위 있음</td><td><span class="n">17</span><b>이서</b>매끄럽지만 흔함 (이씨는 피하기)</td><td><span class="n">18</span><b>서아</b>받침 없이 예쁜 소리</td></tr>
+    <tr><td><span class="n">19</span><b>하윤</b>밝고 따뜻한 만능형</td><td><span class="n">20</span><b>지아</b>가볍고 명랑함</td><td><span class="n">21</span><b>아윤</b>부드럽게 열리는 소리</td></tr>
+    <tr><td><span class="n">22</span><b>하린</b>'린'의 맑은 울림</td><td><span class="n">23</span><b>수아</b>순하고 깨끗한 어감</td><td><span class="n">24</span><b>유나</b>영문 Yuna가 깔끔함</td></tr>
+    <tr><td><span class="n">25</span><b>소율</b>또랑또랑, 기억에 남음</td><td><span class="n">26</span><b>아린</b>맑고 여린 느낌</td><td><span class="n">27</span><b>채아</b>산뜻하고 짧음</td></tr>
+    <tr><td><span class="n">28</span><b>다인</b>단단하고 야무짐</td><td><span class="n">29</span><b>시아</b>글로벌 감각 (Sia)</td><td><span class="n">30</span><b>윤아</b>정갈함 (유명인 연상 참고)</td></tr>
+  </table>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>30개 중 소리가 마음에 드는 이름 3개를 골라 <b>"내가 이 이름을 좋아하는 이유는 <span class="blank"></span>"</b>을 적어 보세요. 받침이 없어서? 밝아서? 이 한 줄이 다음 장의 기준선이 돼요.</p>
+  </div>
+</section>
+
+<section id="ch2" class="pb">
+  <div class="ch-head">
+    <div class="lab">제2장 · 이름 짓기의 원칙</div>
+    <div class="big">소리 → 뜻 → 쓰임</div>
+    <div class="sub">흔한 착각 3가지 vs 이름 짓기 3단계</div>
+    <div class="desc">좋은 이름은 비싼 이름이 아니라, 평생 불러도 편하고 아이가 자랑스러워하는 이름이에요.</div>
+  </div>
+  <h3>흔한 착각 3가지</h3>
+  <table class="t">
+    <tr><th style="width:31%">✕ 흔한 착각</th><th style="width:37%">실제로는</th><th>✓ 이렇게 바꿔요</th></tr>
+    <tr><td>"1위 이름이 제일 좋은 이름"</td><td>반에 같은 이름이 둘셋이면 성까지 붙여 불려요</td><td>인기 이름은 '어감 힌트'로만</td></tr>
+    <tr><td>"특이할수록 개성 있다"</td><td>한 번에 안 읽히면 평생 "네? 다시요?"를 들어요</td><td>읽는 순간 발음되는 이름</td></tr>
+    <tr><td>"한자 뜻만 좋으면 된다"</td><td>부르는 건 소리예요. 뜻은 설명해야 알아요</td><td>소리 먼저, 뜻은 그다음</td></tr>
+  </table>
+  <h3>이름 짓기 3단계</h3>
+  <div class="step"><span class="n">1단계</span><span class="h">소리 · 성까지 붙여 다섯 번</span>
+    <p class="say">"김하율, 김하율…" 받침이 부딪히거나 발음이 뭉개지지 않는지, 아기 때와 어른이 됐을 때 모두 어울리는지.</p></div>
+  <div class="step"><span class="n">2단계</span><span class="h">뜻 · 한글 또는 인명용 한자</span>
+    <p>한자를 쓴다면 대법원 <b>인명용 한자</b>에 있는 글자인지 꼭 확인해요. 순한글이라면 뜻이 자연스럽게 읽히는지 봐요.</p></div>
+  <div class="step"><span class="n">3단계</span><span class="h">쓰임 · 영문 표기·별명·형제 이름</span>
+    <p>여권 영문 표기, 놀림으로 변형될 소지, 형제자매 이름과의 조화를 확인해요.</p></div>
+  <div class="mentor">
+    <div class="lb">인기 이름, 이렇게 활용하세요</div>
+    <p>좋아하는 이름의 <b>소리 구조</b>를 찾아보세요. '도윤'이 좋다면 도하·도경·시윤 계열을, '이서'가 좋다면 리원·세아·서린 계열을 보면 덜 겹치면서 비슷한 느낌의 이름을 찾을 수 있어요.</p>
+  </div>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>1장에서 고른 3개를 <b>성까지 붙여 소리 내어</b> 다섯 번씩 불러 보세요. 배우자에게도 불러 달라고 해 보세요.</p>
+  </div>
+</section>
+
+<section id="ch3" class="pb">
+  <div class="ch-head compact">
+    <div class="lab">제3장 · 우리 아기만의 특별함</div>
+    <div class="big">흔하지 않은 이름 60</div>
+    <div class="sub">낯설지 않지만 자주 겹치지 않는 이름</div>
+    <div class="desc">선정 기준: ① 읽는 순간 발음된다 ② 설명 없이 어감이 좋다 ③ 놀림으로 변형되기 어렵다</div>
+  </div>
+  <h3>남아 30</h3>
+  <table class="nm">
+    <tr><td><span class="n">31</span><b>하람</b>순한글, 안정적</td><td><span class="n">32</span><b>라온</b>'즐거운'의 옛말 느낌</td><td><span class="n">33</span><b>이든</b>국내외 자연스러움</td></tr>
+    <tr><td><span class="n">34</span><b>온유</b>따뜻하고 순함</td><td><span class="n">35</span><b>다온</b>밝고 받침 부담 적음</td><td><span class="n">36</span><b>한결</b>뜻이 바로 읽힘</td></tr>
+    <tr><td><span class="n">37</span><b>채운</b>고운 빛깔의 구름</td><td><span class="n">38</span><b>하온</b>아주 부드러운 발음</td><td><span class="n">39</span><b>리안</b>글로벌 감각</td></tr>
+    <tr><td><span class="n">40</span><b>시완</b>단단하되 무겁지 않음</td><td><span class="n">41</span><b>도하</b>'도' 계열 중 덜 겹침</td><td><span class="n">42</span><b>재하</b>균형 잡힌 어감</td></tr>
+    <tr><td><span class="n">43</span><b>유담</b>단정함이 포인트</td><td><span class="n">44</span><b>시온</b>맑고 조용함 (종교 연상 참고)</td><td><span class="n">45</span><b>지운</b>'지' 계열 중 덜 겹침</td></tr>
+    <tr><td><span class="n">46</span><b>서온</b>익숙함 + 신선함</td><td><span class="n">47</span><b>태이</b>짧고 산뜻함</td><td><span class="n">48</span><b>도경</b>어른 이미지가 좋음</td></tr>
+    <tr><td><span class="n">49</span><b>우담</b>묵직하되 딱딱하지 않음</td><td><span class="n">50</span><b>예온</b>단정함 + 온기</td><td><span class="n">51</span><b>주안</b>차분하고 안정적</td></tr>
+    <tr><td><span class="n">52</span><b>시원</b>밝고 활달한 인상</td><td><span class="n">53</span><b>서율</b>'율' 계열 중 부드러움</td><td><span class="n">54</span><b>은성</b>받침 두 개의 무게감</td></tr>
+    <tr><td><span class="n">55</span><b>재이</b>영문 Jay로 자연스러움</td><td><span class="n">56</span><b>단우</b>짧고 단정함</td><td><span class="n">57</span><b>해온</b>밝은 기운의 어감</td></tr>
+    <tr><td><span class="n">58</span><b>로하</b>가볍고 이국적</td><td><span class="n">59</span><b>정후</b>클래식하고 믿음직함</td><td><span class="n">60</span><b>윤재</b>부드러운 안정감</td></tr>
+  </table>
+  <h3>여아 30</h3>
+  <table class="nm">
+    <tr><td><span class="n">61</span><b>다솜</b>'사랑'의 옛말 느낌</td><td><span class="n">62</span><b>나린</b>맑고 고운 소리</td><td><span class="n">63</span><b>가온</b>'가운데'의 순한글 느낌</td></tr>
+    <tr><td><span class="n">64</span><b>새봄</b>뜻이 바로 그려짐</td><td><span class="n">65</span><b>소담</b>소박하고 탐스러움</td><td><span class="n">66</span><b>예린</b>단정하고 맑음</td></tr>
+    <tr><td><span class="n">67</span><b>은재</b>차분한 중성미</td><td><span class="n">68</span><b>단비</b>반가운 비, 밝은 인상</td><td><span class="n">69</span><b>해나</b>영문 Hannah와 통함</td></tr>
+    <tr><td><span class="n">70</span><b>리아</b>짧고 글로벌</td><td><span class="n">71</span><b>세아</b>'이서' 대안으로 좋음</td><td><span class="n">72</span><b>서린</b>세련되고 덜 흔함</td></tr>
+    <tr><td><span class="n">73</span><b>리원</b>부드러운 울림</td><td><span class="n">74</span><b>유하</b>흐르듯 부드러움</td><td><span class="n">75</span><b>이솔</b>맑고 산뜻함</td></tr>
+    <tr><td><span class="n">76</span><b>윤슬</b>햇빛에 반짝이는 물결</td><td><span class="n">77</span><b>하늬</b>순한글, 시원한 바람</td><td><span class="n">78</span><b>다올</b>좋은 일이 다 오는 느낌</td></tr>
+    <tr><td><span class="n">79</span><b>라엘</b>이국적이고 우아함</td><td><span class="n">80</span><b>지음</b>마음을 알아주는 벗</td><td><span class="n">81</span><b>연우</b>부드러운 중성미</td></tr>
+    <tr><td><span class="n">82</span><b>수하</b>잔잔하고 단정함</td><td><span class="n">83</span><b>채이</b>짧고 산뜻함</td><td><span class="n">84</span><b>소이</b>작고 사랑스러운 소리</td></tr>
+    <tr><td><span class="n">85</span><b>은솔</b>맑은 소나무 느낌</td><td><span class="n">86</span><b>하랑</b>밝고 경쾌함</td><td><span class="n">87</span><b>이라</b>짧고 우아함</td></tr>
+    <tr><td><span class="n">88</span><b>도담</b>야무지게 자라는 느낌</td><td><span class="n">89</span><b>시하</b>시원하고 맑음</td><td><span class="n">90</span><b>여울</b>물살의 순한글 이름</td></tr>
+  </table>
+  <p class="small">※ 순한글 이름의 뜻 풀이는 어감을 돕기 위한 설명이에요. 한자를 붙인다면 인명용 한자인지 꼭 확인하세요.</p>
+</section>
+
+<section id="ch4" class="pb">
+  <div class="ch-head compact">
+    <div class="lab">제4장 · 성씨와 세련됨</div>
+    <div class="big">성씨별 매칭 80 + 30</div>
+    <div class="sub">부르기 예쁜 성씨 궁합 · 외자·중성·글로벌</div>
+    <div class="desc">같은 이름도 성에 따라 소리가 달라져요. 성씨 받침과 이름 첫소리의 만남을 꼭 들어 보세요.</div>
+  </div>
+  <h3>성씨 궁합 3원칙</h3>
+  <table class="t">
+    <tr><th style="width:30%">원칙</th><th>예시</th></tr>
+    <tr><td>성에 받침이 있으면</td><td>이름이 'ㅇ'으로 시작할 때 소리가 이어져요. 박+은우 → [바근우]. 꼭 소리 내어 확인해요</td></tr>
+    <tr><td>같은 소리 반복 피하기</td><td>이+이서, 윤+윤아, 정+정우처럼 성과 첫 글자가 같으면 발음이 어색해요</td></tr>
+    <tr><td>모음 리듬 맞추기</td><td>성이 무거운 소리(강·정)면 이름은 가볍게, 성이 가벼우면(이·조) 받침 있는 이름도 잘 어울려요</td></tr>
+  </table>
+  <table class="sn">
+    <tr><th>김</th><td>91 하율 · 92 서진 · 93 도아 · 94 지호 · 95 예준 · 96 나윤 · 97 시현 · 98 가은 · 99 태린 · 100 로아</td></tr>
+    <tr><th>이</th><td>101 하진 · 102 서후 · 103 도연 · 104 채윤 · 105 준서 · 106 수빈 · 107 윤서 · 108 시은 · 109 재윤 · 110 다율</td></tr>
+    <tr><th>박</th><td>111 서하 · 112 지율 · 113 도훈 · 114 하은 · 115 시영 · 116 주원 · 117 채린 · 118 태윤 · 119 소연 · 120 민재</td></tr>
+    <tr><th>최</th><td>121 서연 · 122 우진 · 123 하나 · 124 윤우 · 125 지원 · 126 은채 · 127 도율 · 128 예나 · 129 건희 · 130 수호</td></tr>
+    <tr><th>정</th><td>131 서우 · 132 다은 · 133 민호 · 134 유진 · 135 지수 · 136 하겸 · 137 예서 · 138 태경 · 139 가윤 · 140 윤채</td></tr>
+    <tr><th>강</th><td>141 민서 · 142 시후 · 143 하연 · 144 도겸 · 145 유리 · 146 지환 · 147 서희 · 148 준호 · 149 다연 · 150 은찬</td></tr>
+    <tr><th>조</th><td>151 은서 · 152 하민 · 153 서빈 · 154 예찬 · 155 지윤 · 156 도은 · 157 시안 · 158 현우 · 159 나연 · 160 유찬</td></tr>
+    <tr><th>윤</th><td>161 가람 · 162 서현 · 163 도진 · 164 지민 · 165 하영 · 166 태민 · 167 소희 · 168 재원 · 169 아라 · 170 준혁</td></tr>
+  </table>
+  <h3>부드럽고 세련된 이름 30</h3>
+  <table class="sn">
+    <tr><th>외자</th><td>171 윤 · 172 결 · 173 준 · 174 현 · 175 율 · 176 린 · 177 솔 · 178 담 · 179 온 · 180 휘 <span class="muted">(성과 붙여 두 글자가 되니 리듬이 짧고 강렬해요)</span></td></tr>
+    <tr><th>중성</th><td>181 이현 · 182 해솔 · 183 주하 · 184 연재 · 185 은호 · 186 한빛 · 187 노을 · 188 새온 · 189 라율 · 190 하빈</td></tr>
+    <tr><th>글로벌</th><td>191 루아 · 192 레아 · 193 노아 · 194 이안 · 195 에린 · 196 다니 · 197 리오 · 198 한나 · 199 제이 · 200 유니</td></tr>
+  </table>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>우리 성씨 줄에서 마음에 드는 이름을 골라 1~3장 후보와 합쳐 <b>10개 이내</b>로 만들어 보세요. 다음은 5장 체크리스트예요.</p>
+  </div>
+</section>
+
+<section id="appx" class="pb">
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_names_shelf" data-hit="shop-names" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1dSubTKijrilhxASTocZlk424HZXru_SJ/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="chk nobreak">
+    <div class="ct">출생신고 전 실수 제로 체크리스트</div>
+    <div class="cs">2026년 10월 기준 · 신고 전 대법원 전자가족관계등록시스템 또는 주민센터에서 최종 확인</div>
+    <table class="t">
+      <tr><th style="width:26%">확인할 것</th><th>내용</th></tr>
+      <tr><td><label class="ck"><input type="checkbox">신고 기한</label></td><td>출생일로부터 <b>1개월 이내</b> 신고해야 해요 (「가족관계의 등록 등에 관한 법률」). 늦으면 과태료가 부과될 수 있어요. 병원에서 바로 신청하는 출생신고 서비스가 가능한지도 확인해요</td></tr>
+      <tr><td><label class="ck"><input type="checkbox">글자 수</label></td><td>성을 뺀 이름은 원칙적으로 <b>5자 이내</b>예요</td></tr>
+      <tr><td><label class="ck"><input type="checkbox">사용 가능한 글자</label></td><td>한글 또는 대법원규칙이 정한 <b>인명용 한자</b>만 쓸 수 있어요. 인명용 한자는 2024년 개정으로 9,389자예요</td></tr>
+      <tr><td><label class="ck"><input type="checkbox">한자 조회</label></td><td>대법원 전자가족관계등록시스템의 '인명용 한자 조회'에서 글자마다 확인해요. 작명 앱·사이트 결과만 믿지 마세요</td></tr>
+      <tr><td><label class="ck"><input type="checkbox">영문 표기</label></td><td>여권 영문 이름은 출생신고가 아니라 여권 신청 때 정해지지만, 미리 정해 두면 좋아요. 영어권에서 이상한 뜻이 되지 않는지 확인해요</td></tr>
+      <tr><td><label class="ck"><input type="checkbox">놀림 소지</label></td><td>성과 붙였을 때, 초성만 남겼을 때, 별명으로 변형될 때를 모두 소리 내어 확인해요</td></tr>
+      <tr><td><label class="ck"><input type="checkbox">가족 이름</label></td><td>가까운 친척과 같은 이름, 형제자매와 너무 비슷한 이름은 아닌지</td></tr>
+      <tr><td><label class="ck"><input type="checkbox">검색해 보기</label></td><td>같은 이름의 유명인·사건이 크게 연상되지 않는지 한 번 검색해 봐요</td></tr>
+    </table>
+    <p class="small">※ 출생신고 뒤 이름을 바꾸려면 가정법원의 개명 허가가 필요해요. 신고 전 한 번 더 확인하는 게 가장 쉬운 길이에요.</p>
+  </div>
+</section>
+
+<section class="pb">
+  <div class="chk nobreak">
+    <div class="ct">부부 최종 후보표</div>
+    <div class="cs">각자 별점(★1~5)을 따로 매긴 뒤 합산 · 상위 3개를 일주일 동안 태명처럼 불러 보기</div>
+    <table class="log">
+      <tr><th style="width:15%">후보 이름</th><th style="width:11%">한자</th><th style="width:12%">소리 (엄마)</th><th style="width:12%">소리 (아빠)</th><th style="width:12%">성과 궁합</th><th style="width:12%">체크리스트</th><th>합계 · 메모</th></tr>
+      <tr><td>예) 하율</td><td>순한글</td><td>★★★★★</td><td>★★★★</td><td>★★★★</td><td>통과</td><td style="text-align:left">13 · 김하율 부르기 좋음</td></tr>
+      <tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    </table>
+  </div>
+  <div class="card" style="margin-top:5mm">
+    <div class="ct">의견이 갈릴 때 쓰는 3가지 방법</div>
+    <div class="cs">이름 고르기는 부부의 첫 육아 협상이에요</div>
+    <div class="cols">
+      <div><div class="cg"><ol>
+        <li><span class="i">1</span>각자 '절대 안 되는 이름'만 먼저 지우기</li>
+        <li><span class="i">2</span>남은 후보를 일주일씩 태명처럼 불러 보기</li></ol></div></div>
+      <div><div class="cg"><ol>
+        <li><span class="i">3</span>한 사람의 1순위는 이름, 다른 사람의 1순위는 애칭으로 쓰기</li>
+        <li><span class="i">💡</span>마지막엔 소리 내어 불렀을 때 둘 다 웃음이 나는 이름</li></ol></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="end" class="pb">
+  <h2 class="pt">에필로그 · 이름보다 더 중요한 것</h2>
+  <p>어떤 이름을 고르든, 그 이름을 특별하게 만드는 건 결국 <b>그 이름을 부르는 목소리</b>예요. 처음 품에 안고 부를 때, 첫걸음을 뗄 때, 학교에 보낼 때. 수천 번 다정하게 불린 이름은 어떤 이름이든 아이에게 가장 좋은 이름이 돼요.</p>
+  <div class="mentor">
+    <div class="lb">멘토의 마지막 한마디</div>
+    <p>너무 오래 고민하지 않으셔도 괜찮아요. 고민한 시간만큼 이미 사랑이 담겼어요. 마지막 후보를 정했다면 배 위에 손을 얹고 불러 주세요. <b>"○○아, 엄마 아빠가 기다리고 있어."</b></p>
+  </div>
+  <h2 class="pt" style="margin-top:6mm">자주 묻는 질문</h2>
+  <div class="faq">
+    <div class="q">Q. 순한글 이름만 써도 괜찮나요?</div>
+    <p class="a">A. 네. 법은 한글 또는 인명용 한자를 쓰도록 하고 있어 한글 이름만으로도 아무 문제가 없어요.</p>
+    <div class="q">Q. 돌림자를 꼭 따라야 하나요?</div>
+    <p class="a">A. 법적 의무는 없어요. 가족과 충분히 이야기하고, 돌림자를 쓰더라도 성까지 붙여 소리가 자연스러운지 꼭 들어 보세요.</p>
+    <div class="q">Q. 출생신고 후 이름이 마음에 안 들면요?</div>
+    <p class="a">A. 개명은 가능하지만 가정법원 허가 절차가 필요해요. 신고 전에 체크리스트로 한 번 더 확인하는 게 가장 좋아요.</p>
+    <div class="q">Q. 작명 앱 결과를 믿어도 되나요?</div>
+    <p class="a">A. 아이디어를 얻는 용도로는 좋아요. 다만 인명용 한자 여부만큼은 반드시 대법원 시스템에서 직접 확인하세요.</p>
+  </div>
+</section>
+
+<section class="pb">
+  <h2 class="pt">이용 안내</h2>
+  <ol class="guide">
+    <li>이 책은 2026년 10월 기준 「가족관계의 등록 등에 관한 법률」, 대법원 인명용 한자 기준과 공개된 출생신고 이름 경향을 바탕으로 정리한 <b>참고 자료</b>입니다. 순위·통계는 집계 시점에 따라 달라질 수 있으며, 제도는 개정될 수 있습니다.</li>
+    <li>이름 목록과 어감 설명은 저자의 참고 의견이며, 특정 이름이 아이의 운명·건강·성공을 좌우한다는 주장을 담고 있지 않습니다.</li>
+    <li>출생신고 전 대법원 전자가족관계등록시스템(efamily.scourt.go.kr) 또는 관할 시·구·읍·면 사무소에서 최종 확인하십시오.</li>
+  </ol>
+  <div class="disc">
+    <div class="dh">[면책조항 및 안내 고지]</div>
+    <p>본 전자책은 정보 제공 목적으로 작성되었으며 법률 자문이나 작명 서비스를 <b>대신할 수 없습니다.</b> 이 책을 참고해 결정한 이름과 행정 처리 결과에 대한 최종 판단은 보호자에게 있으며, 저자와 펴낸곳의 법적 책임은 제한됩니다.</p>
+  </div>
+  <h2 class="pt" style="margin-top:5mm">책임 및 저작권 안내</h2>
+  <ol class="guide">
+    <li>책 속의 배너와 링크는 저자가 운영하는 채널 및 판매처로 연결되며, 링크 이동 후의 상품 정보·가격·구매 조건은 각 판매 페이지의 안내가 우선합니다. 이 책의 본문은 특정 상품의 효능이나 효과를 보증하지 않습니다.</li>
+    <li>이 책의 저작권은 건강마컨에게 있으며, 개인적 이용(가정 내 인쇄 및 후보표 인쇄 포함)을 제외한 무단 복제·배포·재판매·공중송신·2차 가공을 금합니다.</li>
+    <li>내용 오류나 개선 의견이 있으시면 맘들의 정보터 채널로 알려 주십시오. 확인 후 개정판에 반영하겠습니다.</li>
+  </ol>
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_names_shelf" data-hit="shop-names" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1dSubTKijrilhxASTocZlk424HZXru_SJ/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="colophon" style="margin-top:3mm;padding-top:3mm">
+    <div class="bt">《평생 후회 없는 2026 우리 아기 이름 200선》</div>
+    지은이 건강마컨 · 펴낸곳 맘들의 정보터<br>
+    2026년 10월 기준 개정판<br>
+    ⓒ 건강마컨. All rights reserved.
+  </div>
+</section>
+
+<div id="guide"><div class="gbox"></div></div><script>window.SHELF={"ch": "jungbo", "short": "정보터 책장"};</script><script>
+(function(){
+  var C = window.SHELF, NS = /localhost|127\.0\.0\.1|^$/.test(location.hostname) ? 'oxy-books-test' : 'oxy-books';
+  function hit(k){ try { fetch('https://abacus.jasoncameron.dev/hit/' + NS + '/' + C.ch + '-' + k, {mode:'cors', keepalive:true}).catch(function(){}); } catch(e){} }
+  window.shelfHit = hit;
+  var ua = navigator.userAgent;
+  var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  var android = /Android/i.test(ua), ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var kakao = /KAKAOTALK/i.test(ua);
+  var inapp = kakao || /Instagram|FBAN|FBAV|FB_IAB|NAVER\(|NAVER|Line\/|DaumApps|Threads|BAND\//i.test(ua);
+  var samsung = /SamsungBrowser/i.test(ua);
+  if (standalone) document.documentElement.classList.add('standalone');
+  var page = document.body.dataset.page;
+  var first = !sessionStorage.getItem('sh_seen'); sessionStorage.setItem('sh_seen', '1');
+  if (page === 'shelf') { hit('open'); if (first && (standalone || /from=home/.test(location.search))) hit('home'); }
+  else { hit('book-' + document.body.dataset.key); if (first && standalone) hit('home'); }
+
+  var deferred = null;
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred = e; });
+  window.addEventListener('appinstalled', function(){ hit('installed'); });
+
+  var here = location.href.split('#')[0];
+  function chromeIntent(){ return 'intent://' + location.host + location.pathname + location.search + '#Intent;scheme=https;package=com.android.chrome;end'; }
+  function guideHTML(){
+    var s = '<b class="gt">📌 홈 화면에 책장 저장하기</b>';
+    if (inapp) {
+      s += '<p class="gw">지금은 인스타·카톡·네이버 같은 <b>앱 안 화면</b>이라 바로 저장이 안 돼요. 먼저 Chrome이나 Safari로 열어 주세요.</p>';
+      if (kakao) s += '<a class="gbtn" href="kakaotalk://web/openExternal?url=' + encodeURIComponent(here) + '">기본 브라우저로 열기</a>';
+      else if (android) s += '<a class="gbtn" href="' + chromeIntent() + '">Chrome으로 열기</a><p class="gs">안 열리면: 오른쪽 위 <b>⋮</b> → <b>다른 브라우저로 열기</b>(또는 Chrome에서 열기)</p>';
+      else s += '<ol class="gl"><li>오른쪽 위(또는 아래) <b>···</b> 누르기</li><li><b>Safari로 열기</b>(외부 브라우저로 열기) 누르기</li><li>Safari에서 이 버튼을 한 번 더 누르면 저장 방법이 나와요</li></ol>';
+      s += '<button class="gcopy" type="button">주소 복사하기</button><p class="gs">주소를 복사해 Chrome·Safari 주소창에 붙여 넣어도 돼요.</p>';
+    } else if (ios) {
+      s += '<ol class="gl"><li>화면 아래 가운데 <b>공유 버튼(□↑)</b> 누르기<br><span class="gs">버튼이 안 보이면 화면을 살짝 위로 올려 보세요</span></li><li>목록을 올려서 <b>「홈 화면에 추가」</b> 누르기</li><li>오른쪽 위 <b>「추가」</b> 누르면 끝!</li></ol>';
+    } else if (samsung) {
+      s += '<ol class="gl"><li>화면 아래 <b>≡ (메뉴)</b> 누르기</li><li><b>「현재 페이지 추가」</b> → <b>「홈 화면」</b></li><li><b>「추가」</b> 누르면 끝!</li></ol>';
+    } else {
+      s += '<ol class="gl"><li>오른쪽 위 <b>⋮</b> 누르기</li><li><b>「홈 화면에 추가」</b> 또는 <b>「앱 설치」</b> 누르기</li><li><b>「추가」</b>(설치) 누르면 끝!</li></ol>';
+    }
+    s += '<p class="gn">저장하면 홈 화면에 <b>' + C.short + '</b> 아이콘이 생겨요. 새 책이 나오면 책장에 저절로 늘어나요.</p><button class="gclose" type="button">닫기</button>';
+    return s;
+  }
+  function openGuide(){
+    hit('savebtn');
+    if (deferred && !inapp) { var d = deferred; deferred = null; d.prompt(); d.userChoice.then(function(r){ if (r.outcome === 'accepted') hit('installed'); }); return; }
+    var m = document.getElementById('guide');
+    m.querySelector('.gbox').innerHTML = guideHTML(); m.classList.add('on');
+    var cp = m.querySelector('.gcopy');
+    if (cp) cp.onclick = function(){ (navigator.clipboard ? navigator.clipboard.writeText(here) : Promise.reject()).then(function(){ cp.textContent = '복사됐어요 ✓'; }, function(){ prompt('이 주소를 복사하세요', here); }); };
+    m.querySelector('.gclose').onclick = function(){ m.classList.remove('on'); };
+  }
+  document.getElementById('guide').addEventListener('click', function(e){ if (e.target.id === 'guide') this.classList.remove('on'); });
+  document.querySelectorAll('[data-save]').forEach(function(b){ b.addEventListener('click', function(e){ e.preventDefault(); openGuide(); }); });
+  document.querySelectorAll('a[data-hit]').forEach(function(a){ a.addEventListener('click', function(){ hit(a.dataset.hit); }); });
+  if (inapp && !standalone) {
+    var b = document.createElement('div'); b.className = 'inapp';
+    b.innerHTML = '📌 홈 화면에 저장하려면 <b>' + (ios ? 'Safari로' : 'Chrome으로') + ' 열기</b>가 필요해요 <a href="#" data-save>방법</a>';
+    document.body.insertBefore(b, document.body.firstChild);
+    b.querySelector('a').addEventListener('click', function(e){ e.preventDefault(); openGuide(); });
+  }
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function(){});
+
+  // 체크 칸 저장 · 모두 펼치기 (책 쪽)
+  var key = 'ebook_' + (document.body.dataset.key || 'shelf'), saved = {};
+  try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch(e) {}
+  document.querySelectorAll('label.ck input').forEach(function(box, i){
+    box.checked = !!saved[i];
+    box.addEventListener('change', function(){ saved[i] = box.checked; localStorage.setItem(key, JSON.stringify(saved)); });
+  });
+  var all = document.getElementById('openall');
+  if (all) all.addEventListener('click', function(e){ e.preventDefault();
+    var items = document.querySelectorAll('details.item'); var open = !items[0].open;
+    items.forEach(function(d){ d.open = open; }); all.textContent = open ? '모두 접기' : '모두 펼치기'; });
+  // 마지막으로 본 책 기억
+  if (page === 'book') localStorage.setItem('sh_last', JSON.stringify({k: document.body.dataset.key, t: document.title}));
+  var last = document.getElementById('last');
+  if (last) { try { var l = JSON.parse(localStorage.getItem('sh_last')); var a = document.querySelector('.book[data-k="' + l.k + '"]');
+    if (a) { last.innerHTML = '📖 이어 읽기 · <a href="' + a.getAttribute('href') + '">' + a.querySelector('.bt').textContent + '</a>'; last.hidden = false; } } catch(e) {} }
+})();
+</script></body></html>

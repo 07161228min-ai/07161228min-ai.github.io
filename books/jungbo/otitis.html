@@ -1,0 +1,660 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>아기 중이염 30가지 · 귀 잡아당김·밤새 보챔부터 병원 신호까지 _ 맘들의 정보터</title><meta name="theme-color" content="#6a4a9c"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="정보터 책장"><style>
+  @page { size: A4; margin: 20mm 17mm 18mm; }
+  :root {
+    --purple: #6a4a9c; --purple-d: #4e3578; --purple-l: #f1ecf8;
+    --green: #3d8a68; --green-l: #eef7f2; --coral: #e2736c; --red: #d64545;
+    --text: #232323; --gray: #6b6b6b; --line: #e3e0e8;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body { font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; color: var(--text); font-size: 10.6pt; line-height: 1.75; word-break: keep-all; }
+  p { margin: 0 0 9pt; }
+  b, strong { font-weight: 700; }
+  .pb { break-before: page; }
+  .nobreak { break-inside: avoid; }
+
+  /* cover */
+  .cover { height: 257mm; display: flex; flex-direction: column; padding-top: 18mm; }
+  .series { color: var(--green); font-weight: 700; font-size: 11pt; margin-bottom: 14mm; }
+  .keyword { color: var(--purple); font-size: 56pt; font-weight: 900; line-height: 1.1; margin-bottom: 4mm; letter-spacing: -1px; }
+  .title { font-size: 25pt; font-weight: 800; line-height: 1.38; margin-bottom: 7mm; }
+  .hook { color: var(--gray); font-size: 12.5pt; line-height: 1.7; margin-bottom: 6mm; }
+  .tags span { display: inline-block; border: 1px solid #d9d6de; border-radius: 20px; padding: 1px 11px; font-size: 8.8pt; color: #555; margin: 0 5px 5px 0; }
+  .cover-foot { margin-top: auto; font-size: 10pt; line-height: 1.9; border-bottom: 1px solid var(--line); padding-bottom: 5mm; }
+  .cover-foot b { color: var(--purple); }
+  .cover-foot .muted { color: var(--gray); font-size: 9pt; }
+
+  /* toc */
+  h1.sec { font-size: 15pt; font-weight: 800; margin: 0 0 6mm; padding-bottom: 3mm; border-bottom: 2px solid var(--text); }
+  table.toc { width: 100%; border-collapse: collapse; margin-bottom: 7mm; }
+  table.toc td { padding: 7px 4px; border-bottom: 1px solid var(--line); font-size: 10.4pt; vertical-align: top; }
+  table.toc td.k { width: 14mm; color: var(--purple); font-weight: 800; }
+  .notice { background: #f7f6f9; border: 1px solid var(--line); border-radius: 6px; padding: 10px 14px; font-size: 9.4pt; color: #555; line-height: 1.7; }
+  .notice.red { background: #fdf2f1; border-color: #f0c8c4; color: #8a2f2a; }
+
+  /* section titles */
+  h2.pt { font-size: 15pt; font-weight: 800; margin: 0 0 5mm; }
+  h3 { font-size: 12.4pt; color: var(--purple); font-weight: 800; margin: 7mm 0 3mm; }
+  h4 { font-size: 11pt; font-weight: 800; margin: 5mm 0 2mm; }
+  h3, h4 { break-after: avoid; page-break-after: avoid; }
+
+  .mentor { background: var(--purple-l); border-left: 4px solid var(--purple); border-radius: 0 6px 6px 0; padding: 10px 15px; margin: 5mm 0; break-inside: avoid; }
+  .mentor .lb { font-size: 8.8pt; color: var(--purple); font-weight: 800; margin-bottom: 2px; }
+  .mentor p { margin: 0; }
+
+  ol.use, ul.dot { padding-left: 18px; margin: 0 0 9pt; }
+  ol.use li, ul.dot li { margin-bottom: 4px; }
+
+  /* banners */
+  .banners { border: 1.5px solid #e8a9a2; background: #fdf7f5; border-radius: 4px; padding: 14px 26px; margin: 0 0 9mm; break-inside: avoid; }
+  .banners a { display: block; text-align: center; color: #fff; text-decoration: none; font-weight: 700; font-size: 10.4pt; padding: 10px 6px; margin: 9px 0; border-radius: 3px; box-shadow: 3px 3px 0 rgba(0,0,0,.18); }
+  .b1 { background: #e7756f; } .b2 { background: #4fa486; } .b3 { background: #9b7bc6; }
+
+  /* chapter head */
+  .ch-head { border-top: 3px solid var(--purple); padding-top: 4mm; margin-bottom: 6mm; break-inside: avoid; }
+  .ch-head .lab { color: var(--green); font-size: 9.4pt; font-weight: 700; }
+  .ch-head .big { color: var(--purple); font-size: 27pt; font-weight: 900; line-height: 1.25; margin: 1mm 0 1mm; }
+  .ch-head .sub { font-size: 14pt; font-weight: 800; line-height: 1.4; margin-bottom: 2mm; }
+  .ch-head .desc { color: var(--gray); font-size: 10pt; }
+  .ch-head.compact .big { font-size: 21pt; }
+  .ch-head.compact { margin-bottom: 3mm; }
+
+  /* tables */
+  table.t { width: 100%; border-collapse: collapse; margin: 2mm 0 6mm; font-size: 9.4pt; line-height: 1.55; break-inside: avoid; }
+  table.t th { background: var(--purple-l); color: var(--purple-d); text-align: left; padding: 5px 8px; font-weight: 800; border-bottom: 1.5px solid #cfc2e4; }
+  table.t td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.t td:first-child { font-weight: 700; }
+  .tl td.g { background: #e6f5ea; font-weight: 800; color: #1d6b37; }
+  .tl td.y { background: #fff6d9; font-weight: 800; color: #8a6200; }
+  .tl td.r { background: #fde7e5; font-weight: 800; color: #a12a22; }
+
+  /* summary */
+  .sum { background: var(--green-l); border: 1.5px solid #b9dcc9; border-radius: 6px; padding: 11px 16px; margin: 6mm 0 8mm; break-inside: avoid; }
+  .sum .lb { color: var(--green); font-weight: 800; font-size: 9.4pt; margin-bottom: 3px; }
+  .sum p { margin: 0; font-size: 10.6pt; }
+
+  /* steps */
+  .step { border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; margin: 0 0 3mm; break-inside: avoid; }
+  .step .n { display: inline-block; background: var(--purple); color: #fff; font-weight: 800; font-size: 9pt; padding: 1px 9px; border-radius: 10px; margin-right: 6px; }
+  .step .h { font-weight: 800; font-size: 11pt; }
+  .step p { margin: 4px 0 0; font-size: 10pt; }
+  .step .say { color: var(--purple-d); font-weight: 700; }
+
+  /* items */
+  .grp { display: block; width: fit-content; background: var(--purple); color: #fff; font-weight: 800; font-size: 10pt; padding: 3px 12px; border-radius: 4px; margin: 3mm 0 3mm; break-after: avoid; page-break-after: avoid; }
+  .item { border: 1px solid var(--line); border-radius: 8px; padding: 5px 12px 4px; margin: 0 0 2mm; break-inside: avoid; }
+  .item .hd { font-weight: 800; font-size: 10.4pt; margin-bottom: 2px; }
+  .item .hd .no { color: #9a9a9a; margin-right: 6px; }
+  .item .x { color: #444; font-size: 9.2pt; margin-bottom: 2px; }
+  .item .x::before { content: "✕"; color: var(--red); font-weight: 900; margin-right: 6px; }
+  .item .o { background: var(--purple-l); border-left: 4px solid var(--purple); padding: 3px 9px; font-weight: 700; font-size: 9.4pt; line-height: 1.5; margin-bottom: 3px; }
+  .item .o::before { content: "✓"; display: inline-block; background: var(--green); color: #fff; width: 15px; height: 15px; line-height: 15px; text-align: center; border-radius: 3px; font-size: 9pt; margin-right: 6px; }
+  .item .tip { color: var(--gray); font-size: 8.6pt; line-height: 1.45; }
+  .item .tip::before { content: "💡 "; }
+  .item .sos { color: var(--red); font-size: 8.6pt; font-weight: 700; line-height: 1.45; margin-top: 2px; }
+  .item .sos::before { content: "🚨 "; }
+
+  /* card */
+  .card { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; break-inside: avoid; }
+  .card .ct { text-align: center; font-size: 14pt; font-weight: 900; color: var(--purple-d); }
+  .card .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 9px; }
+  .cols { display: flex; gap: 14px; }
+  .cols > div { flex: 1; }
+  .cg { margin-bottom: 8px; }
+  .cg .gh { display: inline-block; background: var(--green); color: #fff; font-size: 8.6pt; font-weight: 800; padding: 1px 9px; border-radius: 3px; margin-bottom: 3px; }
+  .cg ol { margin: 0; padding-left: 0; list-style: none; font-size: 8.9pt; line-height: 1.6; }
+  .cg ol li { display: flex; gap: 6px; }
+  .cg ol li .i { color: var(--purple); font-weight: 800; min-width: 15px; }
+  .call { background: #fdf2f1; border: 1.5px dashed #e39a93; border-radius: 8px; padding: 8px 12px; font-size: 9pt; line-height: 1.65; margin-top: 4px; }
+  .call b { color: var(--red); }
+
+  /* flow chart */
+  .flow { display: flex; flex-direction: column; gap: 0; }
+  .flow .fs { display: flex; align-items: center; gap: 10px; border: 1.5px solid #cfc2e4; border-radius: 8px; padding: 6px 12px; background: #fff; }
+  .flow .fs .tm { flex: 0 0 22mm; color: var(--purple); font-weight: 900; font-size: 9.6pt; }
+  .flow .fs .qq { flex: 1; font-weight: 700; font-size: 9.8pt; }
+  .flow .fs .aa { flex: 0 0 52mm; font-size: 9pt; color: var(--green); font-weight: 700; }
+  .flow .ar { text-align: center; color: #b3a3d1; font-size: 9pt; line-height: 1.2; }
+  .flow .fs.red { border-color: #e9a29c; background: #fdf2f1; }
+  .flow .fs.red .tm, .flow .fs.red .aa { color: var(--red); }
+
+  /* checklist */
+  .chk { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; }
+  .chk .ct { text-align: center; font-size: 13pt; font-weight: 900; color: var(--purple-d); }
+  .chk .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 8px; }
+  .chk ul { list-style: none; padding: 0; margin: 2px 0 8px; font-size: 9.4pt; line-height: 1.55; }
+  .chk ul li { padding: 3px 0; border-bottom: 1px dotted #ddd; }
+  .chk ul li::before { content: "☐"; margin-right: 7px; color: var(--purple); }
+  .fill { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; table-layout: fixed; }
+  .fill td { border: 1px solid #ddd; padding: 6px 8px; }
+  .fill td:nth-child(odd) { background: var(--purple-l); font-weight: 700; width: 20%; }
+  .fill td:nth-child(even) { width: 30%; }
+  .small { font-size: 8.6pt; color: var(--gray); line-height: 1.6; }
+
+  table.q { width: 100%; border-collapse: collapse; font-size: 9.6pt; margin: 2mm 0 4mm; }
+  table.q td { border-bottom: 1px solid var(--line); padding: 3.5px 6px; vertical-align: middle; }
+  table.q td.n { width: 8mm; color: var(--purple); font-weight: 800; }
+  table.q td.b { width: 16mm; text-align: center; color: var(--purple); font-weight: 700; white-space: nowrap; }
+  table.q tr.hot td.n::after { content: "★"; color: #e85d4a; margin-left: 1px; }
+
+  table.log { width: 100%; border-collapse: collapse; font-size: 9pt; margin: 2mm 0 4mm; }
+  table.log th { background: var(--purple-l); color: var(--purple-d); padding: 5px 4px; border: 1px solid #d8cdea; font-weight: 800; }
+  table.log td { border: 1px solid #e0d8ec; padding: 9px 5px; text-align: center; }
+  table.log td:first-child { font-weight: 700; background: #faf8fd; }
+
+  table.memo { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; }
+  table.memo td { border: 1px solid #ddd3ea; padding: 7px 8px; vertical-align: top; }
+  table.memo td.lbl { background: var(--purple-l); font-weight: 700; width: 24%; }
+  .lines { height: 9mm; border-bottom: 1px dotted #aaa; }
+
+  .faq .q { font-weight: 800; margin-top: 4mm; }
+  .faq .a { margin: 1mm 0 0; }
+
+  ol.guide { padding-left: 18px; font-size: 9.2pt; line-height: 1.6; }
+  ol.guide li { margin-bottom: 3px; }
+  .disc { border: 2px solid #333; border-radius: 4px; padding: 10px 14px; margin: 4mm 0; font-size: 9.3pt; line-height: 1.65; break-inside: avoid; }
+  .disc .dh { font-weight: 900; font-size: 11pt; margin-bottom: 4px; }
+  .disc p { margin: 0 0 6px; }
+  .colophon { margin-top: 5mm; padding-top: 4mm; border-top: 1px solid var(--line); text-align: center; font-size: 9.6pt; line-height: 1.7; color: #444; }
+  .colophon .bt { font-size: 12pt; font-weight: 900; color: var(--text); }
+
+.item{margin-bottom:1.5mm;padding:4px 11px 3px}.item .o{line-height:1.42;font-size:9.1pt}.item .x{font-size:8.9pt;margin-bottom:1px}.item .hd{font-size:10.2pt;margin-bottom:1px}.item .tip,.item .sos{font-size:8.4pt}.grp{margin:2mm 0 2mm}.tight .item{padding:3px 11px 2px;margin-bottom:1.2mm}.tight .item .o{line-height:1.36}.tight .sum{margin:3mm 0 0;padding:8px 14px}
+
+@page { size: auto; }
+html { background: #efedf3; }
+body { max-width: 640px; margin: 0 auto; background: #fff; font-size: 17px; line-height: 1.75; padding: 0 0 90px; }
+section { padding: 26px 20px 10px; scroll-margin-top: 56px; }
+.pb { break-before: auto; border-top: 10px solid #efedf3; }
+p { margin: 0 0 12px; }
+.cover { height: auto; min-height: 78vh; padding-top: 40px; }
+.series { font-size: 15px; margin-bottom: 28px; }
+.keyword { font-size: 40px; }
+.title { font-size: 24px; }
+.hook { font-size: 16px; }
+.tags span { font-size: 13px; }
+.cover-foot { font-size: 15px; margin-top: 30px; }
+.cover-foot .muted { font-size: 13px; }
+h1.sec, h2.pt { font-size: 22px; }
+h3 { font-size: 19px; margin: 26px 0 10px; }
+h4 { font-size: 17px; }
+table.toc td { font-size: 16px; padding: 13px 4px; }
+table.toc td.k { width: 52px; }
+table.toc a { color: inherit; text-decoration: none; display: block; }
+table.toc a::after { content: " ›"; color: var(--purple); font-weight: 800; }
+table.t { display: block; overflow-x: auto; }
+table.t th, table.t td { font-size: 15px; padding: 7px 8px; line-height: 1.55; }
+.notice { font-size: 15px; }
+.small, .muted { font-size: 14px; }
+.ch-head .big { font-size: 34px !important; }
+.ch-head .lab, .ch-head .sub, .ch-head .desc { font-size: 15px !important; }
+.mentor p, .sum p { font-size: 16px; }
+.grp { font-size: 16px; margin: 18px 0 8px !important; }
+.cols { display: block !important; }
+.chk .ct, .card .ct { font-size: 19px; }
+.chk .cs, .card .cs { font-size: 14px; }
+.chk td, .card li, .card td { font-size: 15px; }
+.faq .q { font-size: 17px; } .faq .a { font-size: 16px; }
+.guide li, .disc p { font-size: 14px; }
+.colophon { font-size: 14px; }
+/* 누르면 펼치는 항목 */
+details.item { border: 1px solid var(--line); border-radius: 12px; margin: 0 0 10px !important; padding: 0 !important; background: #fff; }
+details.item summary { list-style: none; cursor: pointer; padding: 12px 14px; display: flex; gap: 10px; align-items: flex-start; }
+details.item summary::-webkit-details-marker { display: none; }
+details.item .no { min-width: 30px; height: 26px; border-radius: 13px; background: var(--purple); color: #fff !important;
+  font-size: 13px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin: 1px 0 0 !important; }
+details.item .st { flex: 1; }
+details.item .st b.h { display: block; font-size: 17px; font-weight: 800; line-height: 1.45; }
+details.item .st .x { font-size: 14.5px !important; color: #555; margin: 3px 0 0 !important; font-weight: 400; }
+details.item .ar { color: var(--purple); font-size: 18px; transition: transform .2s; margin-top: 1px; }
+details.item[open] .ar { transform: rotate(90deg); }
+details.item[open] summary { background: var(--purple-l); border-radius: 12px 12px 0 0; }
+details.item .bd { padding: 10px 14px 12px 14px; }
+.blank { display: inline-block; width: 64px; border-bottom: 1.5px solid #999; margin: 0 3px; }
+table.memo, table.memo tbody { display: block; width: 100%; } table.memo tr { display: flex; } table.memo td { font-size: 15px; } table.memo td.lbl { flex: 0 0 74px; }
+* { overflow-wrap: anywhere; }
+details.item .o { font-size: 16px !important; line-height: 1.6 !important; }
+details.item .tip, details.item .sos { font-size: 14.5px !important; margin-top: 6px; }
+.hint { font-size: 14px; color: var(--gray); text-align: center; margin: 0 0 12px; }
+/* 체크 칸 */
+label.ck { display: inline-flex; align-items: center; gap: 3px; cursor: pointer; margin: 2px 10px 2px 0; }
+label.ck input { width: 19px; height: 19px; accent-color: var(--purple); margin: 0 2px 0 0; }
+/* 위쪽 막대·버튼 */
+.bar { position: sticky; top: 0; z-index: 9; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line);
+  display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; font-size: 14px; font-weight: 800; color: var(--purple-d); }
+.bar a { background: var(--purple); color: #fff; text-decoration: none; border-radius: 18px; padding: 6px 14px; font-size: 14px; }
+.cta { margin: 22px 0; }
+.cta .ch { text-align: center; font-weight: 800; font-size: 17px; margin-bottom: 10px; }
+.cta a { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); border: 2px solid var(--purple);
+  border-radius: 14px; padding: 12px 14px; margin-bottom: 10px; background: #fff; }
+.cta a .ic { font-size: 26px; }
+.cta a b { display: block; font-size: 17px; color: var(--purple-d); }
+.cta a small { display: block; font-size: 13.5px; color: var(--gray); }
+.cta a .ar { margin-left: auto; color: var(--purple); font-weight: 900; font-size: 22px; }
+.navtop { display: none; }
+
+
+.bar { gap: 8px; }
+.bar > span:nth-child(2) { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar > span:last-child { display: flex; gap: 6px; flex: 0 0 auto; }
+.bar a { white-space: nowrap; flex: 0 0 auto; }
+.bar .back { background: #fff !important; color: var(--purple) !important; border: 1.5px solid var(--purple); }
+.cta .ch { font-size: 17px; }
+.more { text-align: center; font-size: 13.5px; color: #888; margin: 4px 0 18px; line-height: 1.9; }
+.more a { color: #666; }
+
+
+:root { --purple: #6a4a9c; --purple-d: #4e3578; --purple-l: #f1ecf8; }
+.inapp { background: #fff7d6; color: #5a4600; font-size: 14px; padding: 10px 14px; line-height: 1.5; border-bottom: 1px solid #ecd98f; }
+.inapp a { color: var(--purple-d); font-weight: 800; margin-left: 6px; }
+#guide { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: none; align-items: flex-end; justify-content: center; z-index: 99; }
+#guide.on { display: flex; }
+.gbox { background: #fff; width: 100%; max-width: 520px; border-radius: 20px 20px 0 0; padding: 22px 22px 28px; font-size: 16px; line-height: 1.65; color: #222; }
+.gt { display: block; font-size: 20px; margin-bottom: 10px; color: var(--purple-d); }
+.gl { padding-left: 22px; margin: 8px 0; } .gl li { margin: 8px 0; }
+.gw { background: var(--purple-l); border-radius: 10px; padding: 10px 12px; font-size: 15px; }
+.gs { color: #777; font-size: 13.5px; }
+.gn { font-size: 14.5px; color: #555; border-top: 1px dashed #ddd; padding-top: 10px; margin-top: 12px; }
+.gbtn, .gclose, .gcopy { display: block; width: 100%; text-align: center; border-radius: 12px; padding: 13px; font-size: 16px; font-weight: 800; margin-top: 10px; border: 0; text-decoration: none; font-family: inherit; }
+.gbtn { background: var(--purple); color: #fff; }
+.gcopy { background: #fff; color: var(--purple-d); border: 1.5px solid var(--purple); }
+.gclose { background: #eee; color: #444; }
+.standalone [data-save] { display: none !important; }
+</style></head><body data-page="book" data-key="otitis"><div class="bar"><a class="back" href="./">‹ 책장</a><span>아기 중이염 30가지</span><span><a href="#toc">목차</a> <a href="#" id="openall" style="background:#fff;color:var(--purple);border:1.5px solid var(--purple)">펼치기</a></span></div>
+
+<section class="cover">
+  <div class="series">맘들의 정보터 겨울 건강 가이드</div>
+  <div class="keyword">귀를 자꾸 만져요</div>
+  <div class="title">아기 중이염 30가지<br>귀 잡아당김·밤새 보챔부터 병원 신호까지</div>
+  <div class="hook">"감기 끝났나 했는데 밤새 울어요." "자꾸 귀를 잡아당겨요."<br>감기 뒤에 잘 오는 중이염, 집에서 볼 것 · 할 것 · 병원 갈 때를 30가지로<br>증상 기록표 · 진료실 메모 · 🔴 바로 병원 신호 카드</div>
+  <div class="tags"><span>육아</span><span>0~7세</span><span>중이염</span><span>아기 귀</span><span>겨울 감기</span><span>병원 신호</span></div>
+  <div class="cover-foot">
+    지은이 <b>건강마컨</b><br>
+    펴낸곳 <b>맘들의 정보터</b><br>
+    <span class="muted">2026년 12월 기준</span>
+  </div>
+</section>
+
+<section id="toc" class="pb">
+  <h1 class="sec">목차</h1>
+  <table class="toc">
+    <tr><td class="k"><a href="#start">시작</a></td><td><a href="#start">프롤로그 · 감기 끝난 줄 알았던 밤</a></td></tr>
+    <tr><td class="k">1장</td><td>중이염은 왜 아기에게 잘 생길까 · 아기가 보내는 신호 · 우리 아이 귀 신호등</td></tr>
+    <tr><td class="k"><a href="#ch2">2장</a></td><td><a href="#ch2">원칙 · 중이염 3대 착각 vs "관찰 · 기록 · 진료 · 끝까지" 4원칙</a></td></tr>
+    <tr><td class="k"><a href="#ch3">3장</a></td><td><a href="#ch3">실전 1 · 의심될 때 살펴보기와 집에서 돌보기 (상황 1~15)</a></td></tr>
+    <tr><td class="k"><a href="#ch4">4장</a></td><td><a href="#ch4">실전 2 · 진료받을 때 · 낫는 동안 · 다시 안 걸리게 · 🔴 바로 병원 (상황 16~30)</a></td></tr>
+    <tr><td class="k"><a href="#appx">5장</a></td><td><a href="#appx">부록 · 증상 기록표 · 진료실 메모 · 핵심 20</a></td></tr>
+    <tr><td class="k">끝</td><td>에필로그 · 자주 묻는 질문 · 이용 안내 · 면책조항 · 판권</td></tr>
+  </table>
+  <div class="notice red">
+    <b>이럴 땐 기다리지 말고 바로 병원에 가세요.</b> 생후 3개월 미만 아기가 38℃ 이상 열이 날 때 · 귀에서 고름이나 피가 나올 때 · 귀 뒤가 붓고 빨개지거나 귀가 앞으로 튀어나와 보일 때 · 아이가 축 처지고 잘 깨지 않거나 목을 잘 못 움직일 때 · 얼굴 한쪽이 처질 때 · 소변이 눈에 띄게 줄고 입이 마를 때. 숨쉬기 힘들어하거나 깨워도 반응이 없으면 <b>119</b>에 연락하세요.
+  </div>
+  <p></p>
+  <div class="notice">
+    이 책은 감기 뒤에 귀를 아파하는 아이(0~7세)를 돌보는 부모를 위해 정리한 <b>생활 참고 자료</b>예요. 질병관리청 국가건강정보포털과 대한소아청소년과학회 등에서 안내하는 기본 수칙을 집에서 쓰기 쉽게 풀었어요. 진단과 치료는 반드시 <b>소아청소년과 진료</b>로 정하고, 약은 처방과 안내를 따르세요. 아이마다 증상과 경과가 다르며, 자세한 이용 안내와 면책조항은 책 마지막에 있습니다.
+  </div>
+</section>
+
+<section id="start" class="pb">
+  <h2 class="pt">프롤로그 · 감기 끝난 줄 알았던 밤</h2>
+  <p>콧물이 조금 줄어서 "이제 다 나았나 보다" 했던 저녁. 잘 자던 아기가 새벽에 갑자기 자지러지게 울어요. 안아 주면 잠깐 그치다 눕히면 또 울고, 한쪽 귀를 자꾸 손으로 잡아당겨요. 열을 재 보니 조금 높아요.</p>
+  <p>아이를 키우다 보면 이런 밤을 한 번쯤 만나요. 감기 뒤에 귀 안쪽(중이)에 염증이 생기는 <b>중이염</b>은 어린아이에게 흔한 병이에요. 흔하다는 건, 엄마가 미리 알아 두면 덜 당황할 수 있다는 뜻이기도 해요.</p>
+  <p>이 책은 "언제 지켜봐도 되고, 언제 바로 병원에 가야 하는지"를 가르는 데 집중했어요. 집에서 할 일, 진료실에서 물어볼 것, 낫는 동안 챙길 것, 다시 덜 걸리게 하는 생활까지 30가지로 정리했어요.</p>
+  <div class="mentor">
+    <div class="lb">멘토의 따뜻한 조언</div>
+    <p>중이염은 엄마가 진단하는 병이 아니라 <b>진료실에서 귀 안을 봐야 아는 병</b>이에요. 엄마의 몫은 "잘 보고, 잘 적고, 제때 데려가기". 그것만으로 충분해요.</p>
+  </div>
+  <h4>이 책 사용법</h4>
+  <ol class="use">
+    <li>목차 아래 <b>빨간 상자</b>와 4장 끝의 🔴 신호부터 읽고 사진으로 저장해 두세요.</li>
+    <li>3장은 의심될 때 살펴보기와 집에서 돌보기, 4장은 진료받을 때와 낫는 동안, 다시 덜 걸리게 하는 생활이에요. ✕는 흔한 방식, ✓는 이렇게 해 보기, 💡는 팁, 🔴는 바로 병원이에요.</li>
+    <li>부록 <b>증상 기록표</b>에 열·귀 만짐·잠·먹는 양을 적어 진료 때 보여 주세요.</li>
+  </ol>
+</section>
+
+<section class="pb">
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_otitis_shelf" data-hit="shop-otitis" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1DoDlTiOHgh0He1PS0oUQVtnjW-8fhWYa/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="ch-head">
+    <div class="lab">제1장 · 중이염은 왜 아기에게 잘 생길까</div>
+    <div class="big">감기 → 귀</div>
+    <div class="sub">아기 귀의 구조 · 아기가 보내는 신호 · 우리 아이 귀 신호등</div>
+    <div class="desc">코와 귀는 안쪽에서 이어져 있어요. 그래서 감기가 귀로 번지기 쉬워요.</div>
+  </div>
+  <h3>아이에게 중이염이 잘 생기는 이유</h3>
+  <table class="t">
+    <tr><th style="width:24%">이유</th><th>이렇게 이해해요</th></tr>
+    <tr><td>① 짧고 눕힌 관</td><td>코 뒤와 귀 안쪽을 잇는 관(이관)이 어른보다 짧고 수평에 가까워, 콧물 속 세균·바이러스가 귀로 넘어가기 쉬워요</td></tr>
+    <tr><td>② 잦은 감기</td><td>어린이집·형제 등으로 감기에 자주 걸리면 중이염도 따라오기 쉬워요</td></tr>
+    <tr><td>③ 누워서 먹기</td><td>젖병을 물고 누운 채 먹으면 우유가 코 뒤쪽으로 넘어갈 수 있어요</td></tr>
+    <tr><td>④ 담배 연기</td><td>간접흡연은 코와 귀 안쪽을 자극해 중이염 위험을 높이는 요인으로 알려져 있어요</td></tr>
+  </table>
+  <h3>말 못 하는 아기가 보내는 신호</h3>
+  <table class="t">
+    <tr><th style="width:36%">이런 모습이 보이면</th><th>이렇게 생각해 볼 수 있어요</th></tr>
+    <tr><td>한쪽 귀를 자꾸 만지거나 잡아당김</td><td>귀가 불편할 수 있어요 (이앓이·졸릴 때도 만지니 다른 신호와 함께 봐요)</td></tr>
+    <tr><td>눕히면 더 울고, 밤에 자주 깸</td><td>누우면 귀 안 압력 때문에 더 아플 수 있어요</td></tr>
+    <tr><td>젖병·젖을 빨다 울며 뗌</td><td>빨 때 귀가 아파서일 수 있어요</td></tr>
+    <tr><td>감기 끝 무렵 다시 열</td><td>감기 뒤 합병증일 수 있으니 진료를 봐요</td></tr>
+    <tr><td>불러도 반응이 둔하고 TV 소리를 키움</td><td>귀 안에 물(삼출액)이 차 있을 수 있어요 · 진료로 확인</td></tr>
+  </table>
+  <h3>우리 아이 귀 신호등</h3>
+  <table class="t">
+    <tr><th style="width:16%">신호</th><th style="width:46%">이런 모습이 보여요</th><th>이때 할 일</th></tr>
+    <tr><td>🔴 빨강</td><td>3개월 미만 38℃ 이상 · 귀에서 고름·피 · 귀 뒤 붓고 빨개짐 · 축 처짐 · 목을 잘 못 움직임 · 얼굴 한쪽 처짐 · 소변 줄고 입 마름</td><td><b>바로 병원</b> · 숨쉬기 힘들면 119</td></tr>
+    <tr><td>🟡 노랑</td><td>귀를 만지며 보채고 열이 남 · 밤에 자주 깸 · 잘 안 먹음</td><td>오늘~내일 <b>소아청소년과 진료</b> · 증상 기록</td></tr>
+    <tr><td>🟢 초록</td><td>열 없고 잘 먹고 잘 놀며, 귀를 가끔 만지기만 함</td><td>지켜보며 기록 · 다른 신호가 생기면 진료</td></tr>
+  </table>
+  <p class="small">※ 아이 상태를 진단하는 표가 아니라, 병원에 언제 갈지 고르는 <b>참고 기준</b>이에요. 애매하면 진료가 먼저예요.</p>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>중이염은 <b>감기 끝 무렵</b>에 잘 찾아와요. 아이가 감기에 걸렸다면 오늘부터 귀 만짐·밤잠·열을 메모장에 한 줄씩 적어 보세요.</p>
+  </div>
+</section>
+
+<section id="ch2" class="pb">
+  <div class="ch-head">
+    <div class="lab">제2장 · 원칙</div>
+    <div class="big">짐작 → 진료</div>
+    <div class="sub">중이염 3대 착각 vs "관찰 · 기록 · 진료 · 끝까지" 4원칙</div>
+    <div class="desc">귀 안은 집에서 볼 수 없어요. 엄마는 잘 보고 적고, 판단은 진료실에서.</div>
+  </div>
+  <h3>중이염 3대 착각</h3>
+  <table class="t">
+    <tr><th style="width:31%">✕ 흔한 오해</th><th style="width:37%">실제로는</th><th>✓ 이렇게 바꿔요</th></tr>
+    <tr><td>"귀를 만지면 무조건 중이염"</td><td>졸릴 때·이 날 때도 귀를 만져요</td><td>"열·보챔·밤잠과 같이 보기"</td></tr>
+    <tr><td>"귀에 물 들어가서 생긴 거야"</td><td>중이염은 대부분 감기 뒤 코 쪽에서 넘어온 염증이에요</td><td>"감기 관리가 귀 관리"</td></tr>
+    <tr><td>"안 아파하면 약 그만 먹여도 돼"</td><td>증상이 줄어도 처방 기간과 재진은 의사 안내를 따라요</td><td>"끝까지, 안내대로"</td></tr>
+  </table>
+  <h3>4원칙: 관찰 · 기록 · 진료 · 끝까지</h3>
+  <div class="step"><span class="n">1</span><span class="h">관찰 — 귀만 보지 말고 아이 전체를</span>
+    <p>귀 만짐 하나보다 <b>열 · 먹는 양 · 잠 · 노는 모습 · 소변</b>을 같이 봐요. 잘 먹고 잘 노는지가 가장 중요한 단서예요.</p></div>
+  <div class="step"><span class="n">2</span><span class="h">기록 — 시각과 숫자로</span>
+    <p>"어젯밤 많이 울었어요"보다 <b>"새벽 2시 38.5℃, 오른쪽 귀 만짐"</b>이 진료에 훨씬 도움이 돼요. 부록 기록표를 써 보세요.</p></div>
+  <div class="step"><span class="n">3</span><span class="h">진료 — 귀 안은 의사가</span>
+    <p>중이염인지, 지켜볼지, 약이 필요한지는 <b>귀 안을 직접 본 의사</b>가 정해요. 🔴 신호는 기다리지 않아요.</p></div>
+  <div class="step"><span class="n">4</span><span class="h">끝까지 — 약과 재진은 안내대로</span>
+    <p>처방받은 약은 <b>정해진 기간 끝까지</b>, 다시 오라는 날엔 꼭 다시 가요. 귀 안에 남은 물은 증상이 없어도 확인이 필요할 수 있어요.</p>
+    <p class="say">"잘 보고 → 숫자로 적고 → 진료실에서 확인하고 → 안내대로 끝까지"</p></div>
+  <p class="small">처음엔 2번 "기록"만 해도 진료가 훨씬 수월해져요.</p>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>중이염은 <b>짐작보다 진료</b>. 오늘 휴대폰 메모에 "열 · 귀 · 잠 · 먹는 양" 네 칸을 만들어 두세요.</p>
+  </div>
+</section>
+
+<section id="ch3" class="pb tight">
+  <div class="ch-head compact">
+    <div class="lab">제3장 · 실전 1</div>
+    <div class="big">상황 01 → 15</div>
+    <div class="sub">의심될 때 살펴보기와 집에서 돌보기</div>
+    <div class="desc">아이를 편하게 해 주는 일과, 하지 말아야 할 일을 나눠요.</div>
+  </div>
+
+  <p class="hint">✕ 흔한 모습을 누르면 ✓ 바꾸는 방법이 펼쳐져요</p><div class="grp">[의심될 때 살펴보기] 상황 1~7</div>
+  <details class="item"><summary><span class="no">01</span><span class="st"><b class="h">아기가 한쪽 귀를 자꾸 잡아당길 때</b><div class="x">"중이염이다!" 하고 바로 결론</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">귀 만짐은 졸릴 때·이 날 때도 보여요. <b>열 · 보챔 · 밤잠 · 먹는 양</b>이 같이 달라졌는지 함께 봐요.</div></div></details>
+  <details class="item"><summary><span class="no">02</span><span class="st"><b class="h">감기 끝 무렵 다시 열이 날 때</b><div class="x">"감기 덜 나았나 보다" 하고 며칠 기다리기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">감기 뒤에 열이 다시 오르거나 보채면 <b>중이염 같은 합병증</b>일 수 있어요. 소아청소년과에서 귀를 확인해 봐요.</div></div></details>
+  <details class="item"><summary><span class="no">03</span><span class="st"><b class="h">눕히면 더 크게 울 때</b><div class="x">계속 눕혀서 재우려고 애쓰기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">누우면 귀가 더 불편할 수 있어요. 잠시 <b>안아서 상체를 조금 세워</b> 달래 주고, 다른 신호도 같이 적어 둬요.</div></div></details>
+  <details class="item"><summary><span class="no">04</span><span class="st"><b class="h">젖병을 빨다 울며 뗄 때</b><div class="x">"배 안 고픈가 보다" 하고 치우기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">빠는 동작에 귀가 아플 수 있어요. <b>조금씩 자주</b> 먹이고, 먹은 양과 소변 횟수를 기록해요.</div></div></details>
+  <details class="item"><summary><span class="no">05</span><span class="st"><b class="h">열을 잴 때</b><div class="x">이마 짚어 보고 "좀 뜨겁네"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">체온계로 재고 <b>시각과 숫자</b>를 적어요. 같은 체온계·같은 부위로 재야 비교가 쉬워요.</div><div class="sos">생후 3개월 미만 아기가 38℃ 이상이면 바로 진료를 받아요.</div></div></details>
+  <details class="item"><summary><span class="no">06</span><span class="st"><b class="h">귀에서 노란 물이 묻어 나올 때</b><div class="x">면봉으로 귀 안까지 닦아 내기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">귀 바깥에 묻은 것만 <b>깨끗한 거즈로 살짝</b> 닦고, 귀 안에는 아무것도 넣지 않아요.</div><div class="sos">귀에서 고름이나 피가 나오면 바로 진료를 받아요.</div></div></details>
+  <details class="item"><summary><span class="no">07</span><span class="st"><b class="h">불러도 반응이 둔해 보일 때</b><div class="x">"딴짓하느라 그래"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">귀 안에 물이 차면 잘 안 들릴 수 있어요. 아프지 않아도 <b>진료 때 꼭 말해요</b>.</div></div></details>
+
+  <div class="grp">[집에서 돌보기] 상황 8~15</div>
+  <details class="item"><summary><span class="no">08</span><span class="st"><b class="h">열이 나고 많이 보챌 때</b><div class="x">어른 약을 조금 덜어 먹이기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">해열·진통제는 <b>의사·약사 안내대로, 아이 체중에 맞게</b> 먹여요. 어른 약을 나눠 먹이지 않아요.</div><div class="tip">약 이름과 먹인 시각을 기록표에 적어 두면 중복을 막을 수 있어요.</div></div></details>
+  <details class="item"><summary><span class="no">09</span><span class="st"><b class="h">귀가 아파 보일 때</b><div class="x">인터넷에서 본 귀약·민간요법 넣기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">귀 안에 오일·약·물 등을 <b>임의로 넣지 않아요</b>. 귀약은 진료 후 처방받았을 때만 안내대로.</div></div></details>
+  <details class="item"><summary><span class="no">10</span><span class="st"><b class="h">물을 잘 안 마실 때</b><div class="x">"한 끼쯤 괜찮아" 하고 넘기기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">열이 나면 수분이 더 필요해요. 모유·분유를 <b>조금씩 자주</b>(6개월이 지난 아기는 물도). 소변 횟수를 세어 봐요.</div><div class="sos">소변이 눈에 띄게 줄고, 입이 마르고, 울어도 눈물이 적으면 바로 진료를 받아요.</div></div></details>
+  <details class="item"><summary><span class="no">11</span><span class="st"><b class="h">콧물이 줄줄 흐를 때</b><div class="x">세게 빨아내거나 "흥!" 세게 풀게 하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">아기 코는 <b>부드럽게</b> 닦아요. 큰 아이는 한쪽씩 살살 풀게 가르쳐요.</div></div></details>
+  <details class="item"><summary><span class="no">12</span><span class="st"><b class="h">방이 건조할 때</b><div class="x">난방만 세게, 가습은 없이</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">실내 습도는 <b>40~60%</b> 정도가 무난해요. 가습기는 매일 물을 갈고 자주 씻어요.</div></div></details>
+  <details class="item"><summary><span class="no">13</span><span class="st"><b class="h">아픈 날 잠을 못 잘 때</b><div class="x">밤새 이리저리 옮겨 재우기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">조용하고 어둡게, 평소 잠 의식(씻기·책·자장가)을 짧게라도 지켜요. 아이가 편한 자세로 안아 달래요.</div></div></details>
+  <details class="item"><summary><span class="no">14</span><span class="st"><b class="h">목욕해도 될지 망설일 때</b><div class="x">며칠씩 아예 안 씻기기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">컨디션이 괜찮으면 <b>미지근한 물로 짧게</b> 씻겨도 돼요. 귀에 물이 들어가면 바깥만 수건으로 톡톡.</div></div></details>
+  <details class="item"><summary><span class="no">15</span><span class="st"><b class="h">어린이집에 보내도 될지 고민될 때</b><div class="x">열 내리자마자 바로 등원</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">중이염 자체가 옮는 건 아니지만 감기는 옮아요. <b>열이 있고 처질 땐 쉬고</b>, 등원 기준은 의사·어린이집과 상의해요.</div></div></details>
+
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>집에서는 <b>편하게 · 수분 · 기록</b>, 귀 안에는 <b>아무것도 넣지 않기</b>. 오늘 아이 소변 횟수를 한 번 세어 보세요.</p>
+  </div>
+</section>
+
+<section id="ch4" class="pb tight">
+  <div class="ch-head compact">
+    <div class="lab">제4장 · 실전 2</div>
+    <div class="big">상황 16 → 30</div>
+    <div class="sub">진료받을 때 · 낫는 동안 · 다시 덜 걸리게 · 🔴 바로 병원</div>
+    <div class="desc">진료실에서 잘 묻고, 안내대로 끝까지, 생활로 덜 걸리게.</div>
+  </div>
+
+  <div class="grp">[진료받을 때] 상황 16~19</div>
+  <details class="item"><summary><span class="no">16</span><span class="st"><b class="h">진료실에서 말이 꼬일 때</b><div class="x">"그냥 많이 아팠어요"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">부록 <b>진료실 메모</b>를 보여 주며 언제부터·열 몇 도·어느 쪽 귀·먹은 약을 차례로 말해요.</div></div></details>
+  <details class="item"><summary><span class="no">17</span><span class="st"><b class="h">"지켜보자"는 말을 들었을 때</b><div class="x">"약도 안 주네" 하고 서운해하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">아이 나이·증상에 따라 <b>약 없이 경과를 보는 경우</b>도 있어요. 언제 다시 와야 하는지, 어떤 모습이면 바로 와야 하는지 물어 적어 둬요.</div></div></details>
+  <details class="item"><summary><span class="no">18</span><span class="st"><b class="h">약을 처방받았을 때</b><div class="x">좋아지면 남은 약은 버리기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">처방받은 약은 <b>끝까지 안내대로</b> 먹여요. 먹다 토하거나 발진이 생기면 임의로 멈추지 말고 병원에 문의해요.</div></div></details>
+  <details class="item"><summary><span class="no">19</span><span class="st"><b class="h">재진 날짜를 받았을 때</b><div class="x">"이제 괜찮은데" 하고 안 가기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">증상이 없어도 <b>귀 안에 물이 남았는지</b> 확인이 필요할 수 있어요. 달력에 재진 날짜를 적어요.</div></div></details>
+
+  <div class="grp">[낫는 동안] 상황 20~22</div>
+  <details class="item"><summary><span class="no">20</span><span class="st"><b class="h">며칠 지나도 좋아지지 않을 때</b><div class="x">같은 약을 계속 먹이며 기다리기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">치료 중인데도 열이나 통증이 이어지면 <b>재진 날짜 전이라도</b> 다시 진료를 봐요.</div></div></details>
+  <details class="item"><summary><span class="no">21</span><span class="st"><b class="h">비행기·높은 곳에 갈 일이 있을 때</b><div class="x">그대로 일정 진행</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">귀가 아픈 중이라면 <b>여행 전 의사와 상의</b>해요. 이착륙 때는 젖·젖병(6개월이 지난 아기는 물도)을 빨게 하면 도움이 될 수 있어요.</div></div></details>
+  <details class="item"><summary><span class="no">22</span><span class="st"><b class="h">자꾸 재발할 때</b><div class="x">"우리 애는 원래 그래"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">중이염이 잦거나 귀 안 물이 오래가면 <b>청력 확인</b>이 필요한지 소아청소년과·이비인후과와 상의해요.</div></div></details>
+
+  <div class="grp">[다시 덜 걸리게] 상황 23~26</div>
+  <details class="item"><summary><span class="no">23</span><span class="st"><b class="h">젖병 물고 누워서 먹을 때</b><div class="x">눕혀서 먹이며 재우기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">먹일 땐 <b>머리를 조금 세워</b> 안고 먹여요. 젖병을 문 채 잠들게 두지 않아요.</div></div></details>
+  <details class="item"><summary><span class="no">24</span><span class="st"><b class="h">집 안·차 안에서 담배 냄새가 날 때</b><div class="x">"베란다에서 피우니까 괜찮아"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">간접흡연은 아이 코와 귀에 좋지 않아요. 아이 주변은 <b>완전 금연</b>, 흡연 뒤엔 옷을 갈아입고 손을 씻어요.</div></div></details>
+  <details class="item"><summary><span class="no">25</span><span class="st"><b class="h">감기가 유행하는 계절</b><div class="x">손 씻기는 외출 뒤 한 번만</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">외출 뒤·식사 전·코 닦은 뒤 <b>가족 모두 손 씻기</b>. 감기가 줄면 중이염도 줄어요.</div></div></details>
+  <details class="item"><summary><span class="no">26</span><span class="st"><b class="h">예방접종 일정이 밀렸을 때</b><div class="x">"아플 때 지나서 나중에"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">국가예방접종 일정은 <b>예방접종도우미</b>에서 확인하고, 밀린 접종은 소아청소년과와 상의해 맞춰요.</div></div></details>
+
+  <div class="grp">[🔴 바로 병원] 상황 27~30</div>
+  <details class="item"><summary><span class="no">27</span><span class="st"><b class="h">생후 3개월 미만 아기가 열이 날 때</b><div class="x">해열제 먹이고 아침까지 기다리기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">생후 3개월 미만 아기가 <b>38℃ 이상</b>이면 밤이라도 바로 진료를 받아요.</div><div class="sos">바로 병원</div></div></details>
+  <details class="item"><summary><span class="no">28</span><span class="st"><b class="h">귀 뒤가 붓고 빨개질 때</b><div class="x">"부딪혔나?" 하고 지켜보기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">귀 뒤 뼈 쪽이 붓고 빨갛고 아파하거나, 귀가 앞으로 밀려 보이면 <b>바로 진료</b>를 받아요.</div><div class="sos">바로 병원</div></div></details>
+  <details class="item"><summary><span class="no">29</span><span class="st"><b class="h">축 처지고 목을 잘 못 움직일 때</b><div class="x">"아파서 피곤한가 보다"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">심하게 처지고 잘 깨지 않거나, 목이 뻣뻣해 고개를 잘 못 숙이거나, 심하게 토하면 <b>바로 응급 진료</b>를 받아요.</div><div class="sos">바로 병원 · 깨워도 반응이 없으면 119</div></div></details>
+  <details class="item"><summary><span class="no">30</span><span class="st"><b class="h">얼굴 한쪽이 이상해 보일 때</b><div class="x">"잠이 덜 깼나?"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">웃을 때 입꼬리 한쪽이 처지거나 한쪽 눈이 잘 안 감기면 <b>바로 진료</b>를 받아요. 어지러워 비틀거릴 때도 마찬가지예요.</div><div class="sos">바로 병원</div></div></details>
+
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>약은 <b>끝까지 안내대로</b>, 재진은 <b>꼭</b>, 🔴 신호는 <b>기다리지 않기</b>. 오늘 아래 신호 카드를 사진으로 저장해 두세요.</p>
+  </div>
+</section>
+
+<section id="appx" class="pb">
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_otitis_shelf" data-hit="shop-otitis" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1DoDlTiOHgh0He1PS0oUQVtnjW-8fhWYa/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="chk nobreak">
+    <div class="ct">우리 아이 귀 · 열 증상 기록표</div>
+    <div class="cs">시각과 숫자로 · 진료 때 그대로 보여 주세요</div>
+    <table class="log">
+      <tr><th style="width:15%">날짜·시각</th><th style="width:11%">체온</th><th style="width:16%">귀 (만짐·어느 쪽)</th><th style="width:15%">먹은 양</th><th style="width:11%">소변</th><th style="width:15%">먹인 약·시각</th><th>잠·기분</th></tr>
+      <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    </table>
+  </div>
+  <div class="chk nobreak" style="margin-top:6mm">
+    <div class="ct">진료실 메모</div>
+    <div class="cs">진료 전에 채우고, 의사 설명은 그 자리에서 적어요</div>
+    <table class="memo">
+      <tr><td class="lbl">언제부터</td><td><span class="blank"></span> 월 <span class="blank"></span> 일부터 · 감기 시작 <span class="blank"></span> 일</td><td class="lbl">가장 높은 열</td><td><span class="blank"></span> ℃ (<span class="blank"></span> 시)</td></tr>
+      <tr><td class="lbl">어느 쪽 귀</td><td><label class="ck"><input type="checkbox">오른쪽 </label><label class="ck"><input type="checkbox">왼쪽 </label><label class="ck"><input type="checkbox">양쪽</label></td><td class="lbl">귀 분비물</td><td><label class="ck"><input type="checkbox">없음 </label><label class="ck"><input type="checkbox">있음 (색 </label><span class="blank"></span>)</td></tr>
+      <tr><td class="lbl">먹인 약</td><td colspan="3"><div class="lines"></div></td></tr>
+      <tr><td class="lbl">의사 설명</td><td colspan="3"><div class="lines"></div></td></tr>
+      <tr><td class="lbl">약 기간·재진</td><td colspan="3">약 <span class="blank"></span> 일분 · 재진 <span class="blank"></span> 월 <span class="blank"></span> 일 · 바로 다시 와야 할 모습: <span class="blank"></span></td></tr>
+    </table>
+  </div>
+</section>
+
+<section class="pb">
+  <div class="card">
+    <div class="ct">아기 중이염 핵심 20</div>
+    <div class="cs">맘들의 정보터 · 사진으로 저장해 두세요</div>
+    <div class="cols">
+      <div>
+        <div class="cg"><span class="gh">살펴보기</span><ol>
+          <li><span class="i">1</span>귀 만짐은 다른 신호와 같이.</li>
+          <li><span class="i">2</span>감기 끝 다시 열 = 진료.</li>
+          <li><span class="i">3</span>체온은 시각·숫자로.</li>
+          <li><span class="i">4</span>소변 횟수 세기.</li>
+          <li><span class="i">5</span>반응 둔하면 진료 때 말하기.</li></ol></div>
+        <div class="cg"><span class="gh">집에서</span><ol>
+          <li><span class="i">6</span>귀 안엔 아무것도 넣지 않기.</li>
+          <li><span class="i">7</span>해열제는 안내대로·체중대로.</li>
+          <li><span class="i">8</span>수분은 조금씩 자주.</li>
+          <li><span class="i">9</span>습도 40~60%.</li>
+          <li><span class="i">10</span>코는 부드럽게.</li></ol></div>
+      </div>
+      <div>
+        <div class="cg"><span class="gh">진료와 끝까지</span><ol>
+          <li><span class="i">11</span>진료실 메모 들고 가기.</li>
+          <li><span class="i">12</span>"지켜보자"도 치료 계획.</li>
+          <li><span class="i">13</span>약은 끝까지 안내대로.</li>
+          <li><span class="i">14</span>재진은 꼭.</li>
+          <li><span class="i">15</span>누워서 젖병 X · 담배 연기 X.</li></ol></div>
+        <div class="cg"><span class="gh">🔴 바로 병원</span><ol>
+          <li><span class="i">16</span>3개월 미만 38℃ 이상.</li>
+          <li><span class="i">17</span>귀에서 고름·피.</li>
+          <li><span class="i">18</span>귀 뒤 붓고 빨개짐.</li>
+          <li><span class="i">19</span>축 처짐·목 뻣뻣·얼굴 한쪽 처짐.</li>
+          <li><span class="i">20</span>소변 줄고 입 마름.</li></ol></div>
+        <div class="call">
+          <b>🚑 숨쉬기 힘들거나 반응이 없으면 119</b><br>
+          가까운 소아청소년과 번호도 저장해 두세요
+        </div>
+      </div>
+    </div>
+  </div>
+  <p class="small" style="margin-top:3mm">※ 이 카드는 일반 정보를 요약한 것으로 의료진의 진료를 대신하지 않습니다.</p>
+
+  <h2 class="pt" style="margin-top:9mm">에필로그 · 다음 감기엔 덜 당황하는 밤</h2>
+  <p>그날 새벽, 엄마는 휴대폰 메모에 적었어요. "2시 10분, 38.4℃, 오른쪽 귀 만짐, 분유 반만." 아침에 소아청소년과에서 메모를 보여 주자 진료가 금방 끝났어요. 귀 안을 본 의사 선생님이 앞으로 며칠 어떻게 지켜볼지, 언제 다시 오면 되는지 알려 주었죠.</p>
+  <p>중이염은 한 번으로 끝나지 않을 수도 있어요. 하지만 두 번째엔 엄마가 달라져 있어요. 무엇을 보고, 무엇을 적고, 언제 데려가야 하는지 알거든요. 그거면 충분해요.</p>
+  <div class="mentor">
+    <div class="lb">멘토의 마지막 한마디</div>
+    <p>엄마가 모든 걸 알 필요는 없어요. <b>"이건 바로 가야 하는 신호"</b>, 아래 🔴 신호만 기억하고, 나머지는 진료실과 함께 풀어 가면 돼요.</p>
+  </div>
+</section>
+
+<section class="pb">
+  <h2 class="pt">자주 묻는 질문</h2>
+  <div class="faq">
+    <div class="q">Q. 중이염은 항상 약을 먹어야 하나요?</div>
+    <p class="a">A. 아이 나이와 증상, 귀 안 상태에 따라 달라요. 약을 바로 쓰는 경우도, 경과를 보는 경우도 있어요. <b>진료한 의사의 판단</b>을 따르고, 언제 다시 와야 하는지 꼭 물어보세요.</p>
+    <div class="q">Q. 목욕이나 수영하다 귀에 물이 들어가서 생긴 건가요?</div>
+    <p class="a">A. 흔히 말하는 중이염(급성 중이염)은 대부분 <b>감기 뒤 코 쪽에서 넘어온 염증</b>이에요. 귀 바깥쪽 염증(외이도염)과는 달라요. 어떤 경우인지는 진료로 확인해요.</p>
+    <div class="q">Q. 중이염이 다른 아이에게 옮나요?</div>
+    <p class="a">A. 중이염 자체보다 <b>원인이 된 감기</b>가 옮을 수 있어요. 손 씻기와 기침 예절을 지키고, 열이 나고 처질 땐 쉬어요.</p>
+    <div class="q">Q. 자주 걸리면 수술해야 하나요?</div>
+    <p class="a">A. 재발이 잦거나 귀 안의 물이 오래 빠지지 않으면 청력 검사와 추가 치료를 상의할 수 있어요. 아이마다 다르니 <b>소아청소년과·이비인후과</b>와 상의해요.</p>
+    <div class="q">Q. 밤에 갑자기 아파하는데 병원이 문을 닫았어요.</div>
+    <p class="a">A. 🔴 신호가 있으면 응급실로, 숨쉬기 힘들거나 반응이 없으면 119에 연락해요. 그렇지 않으면 아이를 편하게 해 주고 기록하며, 다음 날 진료를 받아요. 동네 <b>야간·휴일 진료 소아청소년과</b>를 미리 알아 두면 좋아요.</p>
+  </div>
+
+  <h2 class="pt" style="margin-top:8mm">이용 안내</h2>
+  <ol class="guide">
+    <li>이 책은 2026년 12월 기준으로 질병관리청 국가건강정보포털, 대한소아청소년과학회 등에서 안내하는 소아 중이염 관련 기본 수칙을 바탕으로, 부모가 집에서 참고할 수 있게 정리한 <b>생활 참고 자료</b>입니다.</li>
+    <li>이 책은 특정 약을 추천하지 않으며, 약의 종류·용량·기간은 반드시 진료한 의사와 약사의 안내를 따르십시오.</li>
+    <li>"귀 신호등", "4원칙" 등은 이해를 돕기 위한 정리이며 진단 기준이 아닙니다. 애매할 때는 진료를 먼저 받으십시오.</li>
+    <li>🔴 신호는 대표적인 예이며, 이 밖에도 평소와 다른 모습이 보이면 의료기관에 문의하십시오. 응급 상황에는 119에 연락하십시오.</li>
+  </ol>
+  <div class="disc">
+    <div class="dh">[면책조항 및 안내 고지]</div>
+    <p>본 전자책은 2026년 12월 기준 공개된 보건 당국·전문 학회의 정보를 참고하여 부모의 이해를 돕기 위해 작성된 <b>일반 교육용 참고 자료</b>이며, 의학적 진단·치료를 대신하지 않습니다.</p>
+    <p>아이의 증상과 경과는 저마다 다릅니다. 열, 귀 통증, 귀 분비물, 처짐, 탈수 신호 등이 있으면 <b>본서를 참고하기에 앞서 의료기관</b>에서 진료를 받으십시오. 약은 반드시 처방과 안내에 따라 사용하십시오.</p>
+    <p>관련 안내는 이후 바뀔 수 있습니다. 이 책은 질병관리청·대한소아청소년과학회와 관련이 없습니다.</p>
+  </div>
+</section>
+
+<section class="pb">
+  <h2 class="pt">책임 및 저작권 안내</h2>
+  <ol class="guide">
+    <li>저자와 펴낸곳은 정보의 정확성을 위해 노력하였으나, 이 책의 내용을 근거로 한 개인의 판단과 그로 인해 발생한 결과에 대해 법적 책임을 지지 않습니다.</li>
+    <li>전자책 안에 닥터코어런 제품 안내가 들어 있어요. 책 속의 🎁 배너는 닥터코어런 스토어로 연결되며, 링크 이동 후의 상품 정보·가격·구매 조건은 각 판매 페이지의 안내가 우선합니다. 이 책의 본문은 특정 상품의 효능이나 효과를 보증하지 않습니다.</li>
+    <li>이 책의 저작권은 건강마컨에게 있으며, 개인적 이용(가정 내 인쇄 및 기록표·메모 인쇄 포함)을 제외한 무단 복제·배포·재판매·공중송신·2차 가공을 금합니다.</li>
+    <li>내용 오류나 개선 의견이 있으시면 맘들의 정보터 채널로 알려 주십시오. 확인 후 개정판에 반영하겠습니다.</li>
+  </ol>
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_otitis_shelf" data-hit="shop-otitis" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1DoDlTiOHgh0He1PS0oUQVtnjW-8fhWYa/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="colophon">
+    <div class="bt">《아기 중이염 30가지》</div>
+    귀 잡아당김·밤새 보챔부터 병원 신호까지<br>
+    지은이 건강마컨 · 펴낸곳 맘들의 정보터<br>
+    2026년 12월 기준 초판<br>
+    ⓒ 건강마컨. All rights reserved.
+  </div>
+</section>
+
+<div id="guide"><div class="gbox"></div></div><script>window.SHELF={"ch": "jungbo", "short": "정보터 책장"};</script><script>
+(function(){
+  var C = window.SHELF, NS = /localhost|127\.0\.0\.1|^$/.test(location.hostname) ? 'oxy-books-test' : 'oxy-books';
+  function hit(k){ try { fetch('https://abacus.jasoncameron.dev/hit/' + NS + '/' + C.ch + '-' + k, {mode:'cors', keepalive:true}).catch(function(){}); } catch(e){} }
+  window.shelfHit = hit;
+  var ua = navigator.userAgent;
+  var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  var android = /Android/i.test(ua), ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var kakao = /KAKAOTALK/i.test(ua);
+  var inapp = kakao || /Instagram|FBAN|FBAV|FB_IAB|NAVER\(|NAVER|Line\/|DaumApps|Threads|BAND\//i.test(ua);
+  var samsung = /SamsungBrowser/i.test(ua);
+  if (standalone) document.documentElement.classList.add('standalone');
+  var page = document.body.dataset.page;
+  var first = !sessionStorage.getItem('sh_seen'); sessionStorage.setItem('sh_seen', '1');
+  if (page === 'shelf') { hit('open'); if (first && (standalone || /from=home/.test(location.search))) hit('home'); }
+  else { hit('book-' + document.body.dataset.key); if (first && standalone) hit('home'); }
+
+  var deferred = null;
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred = e; });
+  window.addEventListener('appinstalled', function(){ hit('installed'); });
+
+  var here = location.href.split('#')[0];
+  function chromeIntent(){ return 'intent://' + location.host + location.pathname + location.search + '#Intent;scheme=https;package=com.android.chrome;end'; }
+  function guideHTML(){
+    var s = '<b class="gt">📌 홈 화면에 책장 저장하기</b>';
+    if (inapp) {
+      s += '<p class="gw">지금은 인스타·카톡·네이버 같은 <b>앱 안 화면</b>이라 바로 저장이 안 돼요. 먼저 Chrome이나 Safari로 열어 주세요.</p>';
+      if (kakao) s += '<a class="gbtn" href="kakaotalk://web/openExternal?url=' + encodeURIComponent(here) + '">기본 브라우저로 열기</a>';
+      else if (android) s += '<a class="gbtn" href="' + chromeIntent() + '">Chrome으로 열기</a><p class="gs">안 열리면: 오른쪽 위 <b>⋮</b> → <b>다른 브라우저로 열기</b>(또는 Chrome에서 열기)</p>';
+      else s += '<ol class="gl"><li>오른쪽 위(또는 아래) <b>···</b> 누르기</li><li><b>Safari로 열기</b>(외부 브라우저로 열기) 누르기</li><li>Safari에서 이 버튼을 한 번 더 누르면 저장 방법이 나와요</li></ol>';
+      s += '<button class="gcopy" type="button">주소 복사하기</button><p class="gs">주소를 복사해 Chrome·Safari 주소창에 붙여 넣어도 돼요.</p>';
+    } else if (ios) {
+      s += '<ol class="gl"><li>화면 아래 가운데 <b>공유 버튼(□↑)</b> 누르기<br><span class="gs">버튼이 안 보이면 화면을 살짝 위로 올려 보세요</span></li><li>목록을 올려서 <b>「홈 화면에 추가」</b> 누르기</li><li>오른쪽 위 <b>「추가」</b> 누르면 끝!</li></ol>';
+    } else if (samsung) {
+      s += '<ol class="gl"><li>화면 아래 <b>≡ (메뉴)</b> 누르기</li><li><b>「현재 페이지 추가」</b> → <b>「홈 화면」</b></li><li><b>「추가」</b> 누르면 끝!</li></ol>';
+    } else {
+      s += '<ol class="gl"><li>오른쪽 위 <b>⋮</b> 누르기</li><li><b>「홈 화면에 추가」</b> 또는 <b>「앱 설치」</b> 누르기</li><li><b>「추가」</b>(설치) 누르면 끝!</li></ol>';
+    }
+    s += '<p class="gn">저장하면 홈 화면에 <b>' + C.short + '</b> 아이콘이 생겨요. 새 책이 나오면 책장에 저절로 늘어나요.</p><button class="gclose" type="button">닫기</button>';
+    return s;
+  }
+  function openGuide(){
+    hit('savebtn');
+    if (deferred && !inapp) { var d = deferred; deferred = null; d.prompt(); d.userChoice.then(function(r){ if (r.outcome === 'accepted') hit('installed'); }); return; }
+    var m = document.getElementById('guide');
+    m.querySelector('.gbox').innerHTML = guideHTML(); m.classList.add('on');
+    var cp = m.querySelector('.gcopy');
+    if (cp) cp.onclick = function(){ (navigator.clipboard ? navigator.clipboard.writeText(here) : Promise.reject()).then(function(){ cp.textContent = '복사됐어요 ✓'; }, function(){ prompt('이 주소를 복사하세요', here); }); };
+    m.querySelector('.gclose').onclick = function(){ m.classList.remove('on'); };
+  }
+  document.getElementById('guide').addEventListener('click', function(e){ if (e.target.id === 'guide') this.classList.remove('on'); });
+  document.querySelectorAll('[data-save]').forEach(function(b){ b.addEventListener('click', function(e){ e.preventDefault(); openGuide(); }); });
+  document.querySelectorAll('a[data-hit]').forEach(function(a){ a.addEventListener('click', function(){ hit(a.dataset.hit); }); });
+  if (inapp && !standalone) {
+    var b = document.createElement('div'); b.className = 'inapp';
+    b.innerHTML = '📌 홈 화면에 저장하려면 <b>' + (ios ? 'Safari로' : 'Chrome으로') + ' 열기</b>가 필요해요 <a href="#" data-save>방법</a>';
+    document.body.insertBefore(b, document.body.firstChild);
+    b.querySelector('a').addEventListener('click', function(e){ e.preventDefault(); openGuide(); });
+  }
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function(){});
+
+  // 체크 칸 저장 · 모두 펼치기 (책 쪽)
+  var key = 'ebook_' + (document.body.dataset.key || 'shelf'), saved = {};
+  try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch(e) {}
+  document.querySelectorAll('label.ck input').forEach(function(box, i){
+    box.checked = !!saved[i];
+    box.addEventListener('change', function(){ saved[i] = box.checked; localStorage.setItem(key, JSON.stringify(saved)); });
+  });
+  var all = document.getElementById('openall');
+  if (all) all.addEventListener('click', function(e){ e.preventDefault();
+    var items = document.querySelectorAll('details.item'); var open = !items[0].open;
+    items.forEach(function(d){ d.open = open; }); all.textContent = open ? '모두 접기' : '모두 펼치기'; });
+  // 마지막으로 본 책 기억
+  if (page === 'book') localStorage.setItem('sh_last', JSON.stringify({k: document.body.dataset.key, t: document.title}));
+  var last = document.getElementById('last');
+  if (last) { try { var l = JSON.parse(localStorage.getItem('sh_last')); var a = document.querySelector('.book[data-k="' + l.k + '"]');
+    if (a) { last.innerHTML = '📖 이어 읽기 · <a href="' + a.getAttribute('href') + '">' + a.querySelector('.bt').textContent + '</a>'; last.hidden = false; } } catch(e) {} }
+})();
+</script></body></html>

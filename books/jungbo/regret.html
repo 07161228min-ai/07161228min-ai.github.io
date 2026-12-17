@@ -1,0 +1,692 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>엄마들이 가장 많이 후회하는 육아 50가지 _ 맘들의 정보터</title><meta name="theme-color" content="#6a4a9c"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="정보터 책장"><style>
+  @page { size: A4; margin: 20mm 17mm 18mm; }
+  :root {
+    --purple: #6a4a9c; --purple-d: #4e3578; --purple-l: #f1ecf8;
+    --green: #3d8a68; --green-l: #eef7f2; --coral: #e2736c; --red: #d64545;
+    --text: #232323; --gray: #6b6b6b; --line: #e3e0e8;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body { font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; color: var(--text); font-size: 10.6pt; line-height: 1.75; word-break: keep-all; }
+  p { margin: 0 0 9pt; }
+  b, strong { font-weight: 700; }
+  .pb { break-before: page; }
+  .nobreak { break-inside: avoid; }
+
+  /* cover */
+  .cover { height: 257mm; display: flex; flex-direction: column; padding-top: 18mm; }
+  .series { color: var(--green); font-weight: 700; font-size: 11pt; margin-bottom: 14mm; }
+  .keyword { color: var(--purple); font-size: 56pt; font-weight: 900; line-height: 1.1; margin-bottom: 4mm; letter-spacing: -1px; }
+  .title { font-size: 25pt; font-weight: 800; line-height: 1.38; margin-bottom: 7mm; }
+  .hook { color: var(--gray); font-size: 12.5pt; line-height: 1.7; margin-bottom: 6mm; }
+  .tags span { display: inline-block; border: 1px solid #d9d6de; border-radius: 20px; padding: 1px 11px; font-size: 8.8pt; color: #555; margin: 0 5px 5px 0; }
+  .cover-foot { margin-top: auto; font-size: 10pt; line-height: 1.9; border-bottom: 1px solid var(--line); padding-bottom: 5mm; }
+  .cover-foot b { color: var(--purple); }
+  .cover-foot .muted { color: var(--gray); font-size: 9pt; }
+
+  /* toc */
+  h1.sec { font-size: 15pt; font-weight: 800; margin: 0 0 6mm; padding-bottom: 3mm; border-bottom: 2px solid var(--text); }
+  table.toc { width: 100%; border-collapse: collapse; margin-bottom: 7mm; }
+  table.toc td { padding: 7px 4px; border-bottom: 1px solid var(--line); font-size: 10.4pt; vertical-align: top; }
+  table.toc td.k { width: 14mm; color: var(--purple); font-weight: 800; }
+  .notice { background: #f7f6f9; border: 1px solid var(--line); border-radius: 6px; padding: 10px 14px; font-size: 9.4pt; color: #555; line-height: 1.7; }
+  .notice.red { background: #fdf2f1; border-color: #f0c8c4; color: #8a2f2a; }
+
+  /* section titles */
+  h2.pt { font-size: 15pt; font-weight: 800; margin: 0 0 5mm; }
+  h3 { font-size: 12.4pt; color: var(--purple); font-weight: 800; margin: 7mm 0 3mm; }
+  h4 { font-size: 11pt; font-weight: 800; margin: 5mm 0 2mm; }
+  h3, h4 { break-after: avoid; page-break-after: avoid; }
+
+  .mentor { background: var(--purple-l); border-left: 4px solid var(--purple); border-radius: 0 6px 6px 0; padding: 10px 15px; margin: 5mm 0; break-inside: avoid; }
+  .mentor .lb { font-size: 8.8pt; color: var(--purple); font-weight: 800; margin-bottom: 2px; }
+  .mentor p { margin: 0; }
+
+  ol.use, ul.dot { padding-left: 18px; margin: 0 0 9pt; }
+  ol.use li, ul.dot li { margin-bottom: 4px; }
+
+  /* banners */
+  .banners { border: 1.5px solid #e8a9a2; background: #fdf7f5; border-radius: 4px; padding: 14px 26px; margin: 0 0 9mm; break-inside: avoid; }
+  .banners a { display: block; text-align: center; color: #fff; text-decoration: none; font-weight: 700; font-size: 10.4pt; padding: 10px 6px; margin: 9px 0; border-radius: 3px; box-shadow: 3px 3px 0 rgba(0,0,0,.18); }
+  .b1 { background: #e7756f; } .b2 { background: #4fa486; } .b3 { background: #9b7bc6; }
+
+  /* chapter head */
+  .ch-head { border-top: 3px solid var(--purple); padding-top: 4mm; margin-bottom: 6mm; break-inside: avoid; }
+  .ch-head .lab { color: var(--green); font-size: 9.4pt; font-weight: 700; }
+  .ch-head .big { color: var(--purple); font-size: 27pt; font-weight: 900; line-height: 1.25; margin: 1mm 0 1mm; }
+  .ch-head .sub { font-size: 14pt; font-weight: 800; line-height: 1.4; margin-bottom: 2mm; }
+  .ch-head .desc { color: var(--gray); font-size: 10pt; }
+  .ch-head.compact .big { font-size: 21pt; }
+  .ch-head.compact { margin-bottom: 3mm; }
+
+  /* tables */
+  table.t { width: 100%; border-collapse: collapse; margin: 2mm 0 6mm; font-size: 9.4pt; line-height: 1.55; break-inside: avoid; }
+  table.t th { background: var(--purple-l); color: var(--purple-d); text-align: left; padding: 5px 8px; font-weight: 800; border-bottom: 1.5px solid #cfc2e4; }
+  table.t td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.t td:first-child { font-weight: 700; }
+  .tl td.g { background: #e6f5ea; font-weight: 800; color: #1d6b37; }
+  .tl td.y { background: #fff6d9; font-weight: 800; color: #8a6200; }
+  .tl td.r { background: #fde7e5; font-weight: 800; color: #a12a22; }
+
+  /* summary */
+  .sum { background: var(--green-l); border: 1.5px solid #b9dcc9; border-radius: 6px; padding: 11px 16px; margin: 6mm 0 8mm; break-inside: avoid; }
+  .sum .lb { color: var(--green); font-weight: 800; font-size: 9.4pt; margin-bottom: 3px; }
+  .sum p { margin: 0; font-size: 10.6pt; }
+
+  /* steps */
+  .step { border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; margin: 0 0 3mm; break-inside: avoid; }
+  .step .n { display: inline-block; background: var(--purple); color: #fff; font-weight: 800; font-size: 9pt; padding: 1px 9px; border-radius: 10px; margin-right: 6px; }
+  .step .h { font-weight: 800; font-size: 11pt; }
+  .step p { margin: 4px 0 0; font-size: 10pt; }
+  .step .say { color: var(--purple-d); font-weight: 700; }
+
+  /* items */
+  .grp { display: block; width: fit-content; background: var(--purple); color: #fff; font-weight: 800; font-size: 10pt; padding: 3px 12px; border-radius: 4px; margin: 3mm 0 3mm; break-after: avoid; page-break-after: avoid; }
+  .item { border: 1px solid var(--line); border-radius: 8px; padding: 5px 12px 4px; margin: 0 0 2mm; break-inside: avoid; }
+  .item .hd { font-weight: 800; font-size: 10.4pt; margin-bottom: 2px; }
+  .item .hd .no { color: #9a9a9a; margin-right: 6px; }
+  .item .x { color: #444; font-size: 9.2pt; margin-bottom: 2px; }
+  .item .x::before { content: "✕"; color: var(--red); font-weight: 900; margin-right: 6px; }
+  .item .o { background: var(--purple-l); border-left: 4px solid var(--purple); padding: 3px 9px; font-weight: 700; font-size: 9.4pt; line-height: 1.5; margin-bottom: 3px; }
+  .item .o::before { content: "✓"; display: inline-block; background: var(--green); color: #fff; width: 15px; height: 15px; line-height: 15px; text-align: center; border-radius: 3px; font-size: 9pt; margin-right: 6px; }
+  .item .tip { color: var(--gray); font-size: 8.6pt; line-height: 1.45; }
+  .item .tip::before { content: "💡 "; }
+  .item .sos { color: var(--red); font-size: 8.6pt; font-weight: 700; line-height: 1.45; margin-top: 2px; }
+  .item .sos::before { content: "🚨 "; }
+
+  /* card */
+  .card { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; break-inside: avoid; }
+  .card .ct { text-align: center; font-size: 14pt; font-weight: 900; color: var(--purple-d); }
+  .card .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 9px; }
+  .cols { display: flex; gap: 14px; }
+  .cols > div { flex: 1; }
+  .cg { margin-bottom: 8px; }
+  .cg .gh { display: inline-block; background: var(--green); color: #fff; font-size: 8.6pt; font-weight: 800; padding: 1px 9px; border-radius: 3px; margin-bottom: 3px; }
+  .cg ol { margin: 0; padding-left: 0; list-style: none; font-size: 8.9pt; line-height: 1.6; }
+  .cg ol li { display: flex; gap: 6px; }
+  .cg ol li .i { color: var(--purple); font-weight: 800; min-width: 15px; }
+  .call { background: #fdf2f1; border: 1.5px dashed #e39a93; border-radius: 8px; padding: 8px 12px; font-size: 9pt; line-height: 1.65; margin-top: 4px; }
+  .call b { color: var(--red); }
+
+  /* flow chart */
+  .flow { display: flex; flex-direction: column; gap: 0; }
+  .flow .fs { display: flex; align-items: center; gap: 10px; border: 1.5px solid #cfc2e4; border-radius: 8px; padding: 6px 12px; background: #fff; }
+  .flow .fs .tm { flex: 0 0 22mm; color: var(--purple); font-weight: 900; font-size: 9.6pt; }
+  .flow .fs .qq { flex: 1; font-weight: 700; font-size: 9.8pt; }
+  .flow .fs .aa { flex: 0 0 52mm; font-size: 9pt; color: var(--green); font-weight: 700; }
+  .flow .ar { text-align: center; color: #b3a3d1; font-size: 9pt; line-height: 1.2; }
+  .flow .fs.red { border-color: #e9a29c; background: #fdf2f1; }
+  .flow .fs.red .tm, .flow .fs.red .aa { color: var(--red); }
+
+  /* checklist */
+  .chk { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; }
+  .chk .ct { text-align: center; font-size: 13pt; font-weight: 900; color: var(--purple-d); }
+  .chk .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 8px; }
+  .chk ul { list-style: none; padding: 0; margin: 2px 0 8px; font-size: 9.4pt; line-height: 1.55; }
+  .chk ul li { padding: 3px 0; border-bottom: 1px dotted #ddd; }
+  .chk ul li::before { content: "☐"; margin-right: 7px; color: var(--purple); }
+  .fill { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; table-layout: fixed; }
+  .fill td { border: 1px solid #ddd; padding: 6px 8px; }
+  .fill td:nth-child(odd) { background: var(--purple-l); font-weight: 700; width: 20%; }
+  .fill td:nth-child(even) { width: 30%; }
+  .small { font-size: 8.6pt; color: var(--gray); line-height: 1.6; }
+
+  table.q { width: 100%; border-collapse: collapse; font-size: 9.6pt; margin: 2mm 0 4mm; }
+  table.q td { border-bottom: 1px solid var(--line); padding: 3.5px 6px; vertical-align: middle; }
+  table.q td.n { width: 8mm; color: var(--purple); font-weight: 800; }
+  table.q td.b { width: 16mm; text-align: center; color: var(--purple); font-weight: 700; white-space: nowrap; }
+  table.q tr.hot td.n::after { content: "★"; color: #e85d4a; margin-left: 1px; }
+
+  table.log { width: 100%; border-collapse: collapse; font-size: 9pt; margin: 2mm 0 4mm; }
+  table.log th { background: var(--purple-l); color: var(--purple-d); padding: 5px 4px; border: 1px solid #d8cdea; font-weight: 800; }
+  table.log td { border: 1px solid #e0d8ec; padding: 9px 5px; text-align: center; }
+  table.log td:first-child { font-weight: 700; background: #faf8fd; }
+
+  table.memo { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; }
+  table.memo td { border: 1px solid #ddd3ea; padding: 7px 8px; vertical-align: top; }
+  table.memo td.lbl { background: var(--purple-l); font-weight: 700; width: 24%; }
+  .lines { height: 9mm; border-bottom: 1px dotted #aaa; }
+
+  .faq .q { font-weight: 800; margin-top: 4mm; }
+  .faq .a { margin: 1mm 0 0; }
+
+  ol.guide { padding-left: 18px; font-size: 9.2pt; line-height: 1.6; }
+  ol.guide li { margin-bottom: 3px; }
+  .disc { border: 2px solid #333; border-radius: 4px; padding: 10px 14px; margin: 4mm 0; font-size: 9.3pt; line-height: 1.65; break-inside: avoid; }
+  .disc .dh { font-weight: 900; font-size: 11pt; margin-bottom: 4px; }
+  .disc p { margin: 0 0 6px; }
+  .colophon { margin-top: 5mm; padding-top: 4mm; border-top: 1px solid var(--line); text-align: center; font-size: 9.6pt; line-height: 1.7; color: #444; }
+  .colophon .bt { font-size: 12pt; font-weight: 900; color: var(--text); }
+
+
+
+@page { size: auto; }
+html { background: #efedf3; }
+body { max-width: 640px; margin: 0 auto; background: #fff; font-size: 17px; line-height: 1.75; padding: 0 0 90px; }
+section { padding: 26px 20px 10px; scroll-margin-top: 56px; }
+.pb { break-before: auto; border-top: 10px solid #efedf3; }
+p { margin: 0 0 12px; }
+.cover { height: auto; min-height: 78vh; padding-top: 40px; }
+.series { font-size: 15px; margin-bottom: 28px; }
+.keyword { font-size: 40px; }
+.title { font-size: 24px; }
+.hook { font-size: 16px; }
+.tags span { font-size: 13px; }
+.cover-foot { font-size: 15px; margin-top: 30px; }
+.cover-foot .muted { font-size: 13px; }
+h1.sec, h2.pt { font-size: 22px; }
+h3 { font-size: 19px; margin: 26px 0 10px; }
+h4 { font-size: 17px; }
+table.toc td { font-size: 16px; padding: 13px 4px; }
+table.toc td.k { width: 52px; }
+table.toc a { color: inherit; text-decoration: none; display: block; }
+table.toc a::after { content: " ›"; color: var(--purple); font-weight: 800; }
+table.t { display: block; overflow-x: auto; }
+table.t th, table.t td { font-size: 15px; padding: 7px 8px; line-height: 1.55; }
+.notice { font-size: 15px; }
+.small, .muted { font-size: 14px; }
+.ch-head .big { font-size: 34px !important; }
+.ch-head .lab, .ch-head .sub, .ch-head .desc { font-size: 15px !important; }
+.mentor p, .sum p { font-size: 16px; }
+.grp { font-size: 16px; margin: 18px 0 8px !important; }
+.cols { display: block !important; }
+.chk .ct, .card .ct { font-size: 19px; }
+.chk .cs, .card .cs { font-size: 14px; }
+.chk td, .card li, .card td { font-size: 15px; }
+.faq .q { font-size: 17px; } .faq .a { font-size: 16px; }
+.guide li, .disc p { font-size: 14px; }
+.colophon { font-size: 14px; }
+/* 누르면 펼치는 항목 */
+details.item { border: 1px solid var(--line); border-radius: 12px; margin: 0 0 10px !important; padding: 0 !important; background: #fff; }
+details.item summary { list-style: none; cursor: pointer; padding: 12px 14px; display: flex; gap: 10px; align-items: flex-start; }
+details.item summary::-webkit-details-marker { display: none; }
+details.item .no { min-width: 30px; height: 26px; border-radius: 13px; background: var(--purple); color: #fff !important;
+  font-size: 13px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin: 1px 0 0 !important; }
+details.item .st { flex: 1; }
+details.item .st b.h { display: block; font-size: 17px; font-weight: 800; line-height: 1.45; }
+details.item .st .x { font-size: 14.5px !important; color: #555; margin: 3px 0 0 !important; font-weight: 400; }
+details.item .ar { color: var(--purple); font-size: 18px; transition: transform .2s; margin-top: 1px; }
+details.item[open] .ar { transform: rotate(90deg); }
+details.item[open] summary { background: var(--purple-l); border-radius: 12px 12px 0 0; }
+details.item .bd { padding: 10px 14px 12px 14px; }
+.blank { display: inline-block; width: 64px; border-bottom: 1.5px solid #999; margin: 0 3px; }
+table.memo, table.memo tbody { display: block; width: 100%; } table.memo tr { display: flex; } table.memo td { font-size: 15px; } table.memo td.lbl { flex: 0 0 74px; }
+* { overflow-wrap: anywhere; }
+details.item .o { font-size: 16px !important; line-height: 1.6 !important; }
+details.item .tip, details.item .sos { font-size: 14.5px !important; margin-top: 6px; }
+.hint { font-size: 14px; color: var(--gray); text-align: center; margin: 0 0 12px; }
+/* 체크 칸 */
+label.ck { display: inline-flex; align-items: center; gap: 3px; cursor: pointer; margin: 2px 10px 2px 0; }
+label.ck input { width: 19px; height: 19px; accent-color: var(--purple); margin: 0 2px 0 0; }
+/* 위쪽 막대·버튼 */
+.bar { position: sticky; top: 0; z-index: 9; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line);
+  display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; font-size: 14px; font-weight: 800; color: var(--purple-d); }
+.bar a { background: var(--purple); color: #fff; text-decoration: none; border-radius: 18px; padding: 6px 14px; font-size: 14px; }
+.cta { margin: 22px 0; }
+.cta .ch { text-align: center; font-weight: 800; font-size: 17px; margin-bottom: 10px; }
+.cta a { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); border: 2px solid var(--purple);
+  border-radius: 14px; padding: 12px 14px; margin-bottom: 10px; background: #fff; }
+.cta a .ic { font-size: 26px; }
+.cta a b { display: block; font-size: 17px; color: var(--purple-d); }
+.cta a small { display: block; font-size: 13.5px; color: var(--gray); }
+.cta a .ar { margin-left: auto; color: var(--purple); font-weight: 900; font-size: 22px; }
+.navtop { display: none; }
+
+
+.bar { gap: 8px; }
+.bar > span:nth-child(2) { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar > span:last-child { display: flex; gap: 6px; flex: 0 0 auto; }
+.bar a { white-space: nowrap; flex: 0 0 auto; }
+.bar .back { background: #fff !important; color: var(--purple) !important; border: 1.5px solid var(--purple); }
+.cta .ch { font-size: 17px; }
+.more { text-align: center; font-size: 13.5px; color: #888; margin: 4px 0 18px; line-height: 1.9; }
+.more a { color: #666; }
+
+
+:root { --purple: #6a4a9c; --purple-d: #4e3578; --purple-l: #f1ecf8; }
+.inapp { background: #fff7d6; color: #5a4600; font-size: 14px; padding: 10px 14px; line-height: 1.5; border-bottom: 1px solid #ecd98f; }
+.inapp a { color: var(--purple-d); font-weight: 800; margin-left: 6px; }
+#guide { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: none; align-items: flex-end; justify-content: center; z-index: 99; }
+#guide.on { display: flex; }
+.gbox { background: #fff; width: 100%; max-width: 520px; border-radius: 20px 20px 0 0; padding: 22px 22px 28px; font-size: 16px; line-height: 1.65; color: #222; }
+.gt { display: block; font-size: 20px; margin-bottom: 10px; color: var(--purple-d); }
+.gl { padding-left: 22px; margin: 8px 0; } .gl li { margin: 8px 0; }
+.gw { background: var(--purple-l); border-radius: 10px; padding: 10px 12px; font-size: 15px; }
+.gs { color: #777; font-size: 13.5px; }
+.gn { font-size: 14.5px; color: #555; border-top: 1px dashed #ddd; padding-top: 10px; margin-top: 12px; }
+.gbtn, .gclose, .gcopy { display: block; width: 100%; text-align: center; border-radius: 12px; padding: 13px; font-size: 16px; font-weight: 800; margin-top: 10px; border: 0; text-decoration: none; font-family: inherit; }
+.gbtn { background: var(--purple); color: #fff; }
+.gcopy { background: #fff; color: var(--purple-d); border: 1.5px solid var(--purple); }
+.gclose { background: #eee; color: #444; }
+.standalone [data-save] { display: none !important; }
+</style></head><body data-page="book" data-key="regret"><div class="bar"><a class="back" href="./">‹ 책장</a><span>엄마들이 가장 많이 후회하는 육아 5</span><span><a href="#toc">목차</a> <a href="#" id="openall" style="background:#fff;color:var(--purple);border:1.5px solid var(--purple)">펼치기</a></span></div>
+
+<section class="cover">
+  <div class="series">맘들의 정보터 엄마 마음 가이드</div>
+  <div class="keyword">지나고 보니</div>
+  <div class="title">엄마들이 가장 많이<br>후회하는 육아 50가지<br>완벽한 엄마 대신, 행복한 엄마로</div>
+  <div class="hook">"아이 재우고 나서, 또 혼자 울었어요."<br>지나고 보면 괜찮았던 것들과 정말 챙겨야 할 몇 가지<br>죄책감을 내려놓고 오늘의 아이를 즐기는 법</div>
+  <div class="tags"><span>육아</span><span>엄마 마음</span><span>죄책감</span><span>번아웃</span><span>훈육</span><span>워킹맘</span></div>
+  <div class="cover-foot">
+    지은이 <b>건강마컨</b><br>
+    펴낸곳 <b>맘들의 정보터</b><br>
+    <span class="muted">2026년 10월 기준</span>
+  </div>
+</section>
+
+<section id="toc" class="pb">
+  <h1 class="sec">목차</h1>
+  <table class="toc">
+    <tr><td class="k"><a href="#start">시작</a></td><td><a href="#start">프롤로그 · 오늘도 밤마다 우는 세상의 모든 엄마에게</a></td></tr>
+    <tr><td class="k">1장</td><td>왜 후회할까 · 후회의 세 갈래와 엄마 마음 신호등</td></tr>
+    <tr><td class="k"><a href="#ch2">2장</a></td><td><a href="#ch2">마음 원칙 · 3대 착각 vs 3초 멈춤과 회복 4단계</a></td></tr>
+    <tr><td class="k"><a href="#ch3">3장</a></td><td><a href="#ch3">후회 1 지나고 보면 괜찮았던 것들 · 감정과 훈육 (후회 1~25)</a></td></tr>
+    <tr><td class="k"><a href="#ch4">4장</a></td><td><a href="#ch4">후회 2 훈육의 마무리 · "엄마"에 가려 잃어버린 나 (후회 26~50)</a></td></tr>
+    <tr><td class="k"><a href="#appx">5장</a></td><td><a href="#appx">부록 · 50가지 한 장 요약 · 바꿔 쓰는 말 6 · 완벽주의·번아웃 자가 점검</a></td></tr>
+    <tr><td class="k"><a href="#end">끝</a></td><td><a href="#end">에필로그 · 자주 묻는 질문 · 이용 안내 · 면책조항 · 판권</a></td></tr>
+  </table>
+  <div class="notice red">
+    <b>이런 마음이 2주 이상 이어지면 혼자 견디지 마세요.</b> 이유 없이 눈물이 나고 아무것도 하기 싫을 때, 아이가 예쁘다는 느낌이 들지 않을 때, 잠을 못 자거나 계속 자고만 싶을 때는 산부인과·정신건강의학과·보건소 정신건강복지센터에 이야기하세요. 스스로를 해치고 싶은 생각이 들면 지금 바로 자살예방상담전화 <b>109</b> 또는 정신건강위기상담전화 <b>1577-0199</b>(24시간)에 연락하세요.
+  </div>
+  <p></p>
+  <div class="notice">
+    이 책은 육아에 지친 부모님께 일반적인 양육 정보와 마음의 위로를 드리기 위한 <b>참고 자료</b>예요. 심리 상담, 발달 검사, 의학적 진단을 대신하지 않아요. 책 속 상황들은 흔히 겪는 일을 재구성한 것이에요.
+  </div>
+</section>
+
+<section id="start" class="pb">
+  <h2 class="pt">프롤로그 · 오늘도 밤마다 우는 세상의 모든 엄마에게</h2>
+  <p>오늘 하루도 정말 고생 많았어요. 혹시 오늘도 그랬나요? 나도 모르게 큰 소리를 냈고, 아이가 놀란 눈으로 올려다봤고, 그 눈빛이 하루 종일 마음에 걸렸죠. 그리고 밤에 새근새근 잠든 얼굴을 보는 순간 참았던 눈물이 툭 떨어졌을 거예요.</p>
+  <p>먼저 이 말부터 전할게요. <b>미안해서 우는 그 마음 자체가, 당신이 좋은 엄마라는 가장 확실한 증거예요.</b></p>
+  <p>우리가 이렇게 힘든 건 부족해서가 아니라, 세상이 엄마에게 요구하는 기준이 애초에 사람이 닿을 수 없는 높이에 있기 때문이에요. 완벽하게 먹이고, 완벽하게 재우고, 절대 화내지 않고, 일도 집도 표정도 늘 온화하게. 이걸 다 해내는 엄마는 세상에 없어요.</p>
+  <p>이 책에는 먼저 그 길을 걸어간 엄마들이 가장 많이 후회하는 50가지가 담겨 있어요. 겁을 주려는 게 아니에요. 오히려 <b>그토록 후회했던 일의 대부분이 아이에게 큰 상처가 되지 않았고, 아이는 생각보다 훨씬 튼튼하게 자란다</b>는 걸 보여 드리고 싶어서예요. 그리고 정말 중요한 몇 가지는 오늘부터 조금 다르게 하는 법을 함께 나누고 싶어서요.</p>
+  <div class="mentor">
+    <div class="lb">멘토의 따뜻한 조언</div>
+    <p>당신은 부족한 엄마가 아니에요. <b>그저 너무 애쓰고 있는 엄마</b>일 뿐이에요. 따뜻한 차 한 잔 곁에 두고, 한 번에 다 읽으려 하지 말고 하루 몇 꼭지씩만 읽어 주세요.</p>
+  </div>
+  <h4>이 책 사용법</h4>
+  <ol class="use">
+    <li>✕는 그때 했던 생각이나 행동, ✓는 지나고 보니 알게 된 것과 오늘부터 해 볼 것이에요.</li>
+    <li>마음에 콕 박히는 문장은 캡처해서 휴대폰 배경화면으로 두세요. 힘든 순간 그 한 문장이 붙잡아 줘요.</li>
+    <li>부록의 <b>자가 점검</b>은 나를 평가하는 게 아니라, 내가 얼마나 애쓰고 있는지 알아차리기 위한 거예요.</li>
+  </ol>
+</section>
+
+<section class="pb">
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_regret_shelf" data-hit="shop-regret" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/17TcvQnHW7WF9xtKqq_W__bbcl9vGuRZh/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="ch-head">
+    <div class="lab">제1장 · 왜 후회할까</div>
+    <div class="big">사랑해서예요</div>
+    <div class="sub">후회의 세 갈래와 엄마 마음 신호등</div>
+    <div class="desc">거의 모든 후회는 아이를 너무 사랑해서 생긴 거예요.</div>
+  </div>
+  <h3>엄마들의 후회는 세 갈래로 나뉘어요</h3>
+  <table class="t">
+    <tr><th style="width:26%">갈래</th><th style="width:40%">어떤 후회일까</th><th>지나고 보니</th></tr>
+    <tr><td>① 발달·영유아기<br>(후회 1~17)</td><td>비교, 조기교육, 수유·수면·이유식 완벽주의, 발달 속도 조급함</td><td>대부분 아이 인생에 흔적도 남기지 않았어요. 남은 건 그 시절 엄마 마음의 온도예요</td></tr>
+    <tr><td>② 감정·훈육<br>(후회 18~35)</td><td>소리 지르기, 협박, 비교, 사과하지 않기, 재촉</td><td>화를 낸 것보다 <b>회복하지 않은 것</b>이 더 오래 남았어요</td></tr>
+    <tr><td>③ 엄마 자신<br>(후회 36~50)</td><td>나를 돌보지 않음, 워킹맘 죄책감, 도움 못 청함, 번아웃 방치</td><td>가장 오래, 가장 사무치게 남는 후회예요</td></tr>
+  </table>
+  <div class="mentor">
+    <div class="lb">기억할 한 가지</div>
+    <p>소아정신과 의사 위니컷은 완벽한 엄마가 아니라 <b>"충분히 좋은 엄마(good enough mother)"</b>가 아이에게 건강하다고 했어요. 적당히 실수하고 적당히 부족한 엄마 곁에서 아이는 오히려 세상을 견디는 힘을 배워요.</p>
+  </div>
+  <h3>엄마 마음 신호등 · 지금 나는 어디쯤일까?</h3>
+  <table class="t tl">
+    <tr><th style="width:22%">단계</th><th style="width:46%">이런 때예요</th><th>이렇게 해요</th></tr>
+    <tr><td class="g">🟢 지친 날</td><td>화내고 후회하지만, 쉬면 다시 아이가 예쁘고 웃을 일이 있어요</td><td>이 책의 회복 4단계와 나를 위한 10분</td></tr>
+    <tr><td class="y">🟡 번아웃 주의</td><td>늘 피곤하고 짜증이 잦고, 나로서 좋아하던 것이 기억나지 않아요</td><td>가족에게 구체적으로 도움 요청, 쉼을 일정에 넣기</td></tr>
+    <tr><td class="r">🔴 도움이 필요해요</td><td>2주 이상 우울·무기력, 아이가 예쁘지 않음, 다 그만두고 싶다는 생각이 자주 들어요</td><td>정신건강복지센터·병원 상담. 위험하면 109·1577-0199</td></tr>
+  </table>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>오늘 밤, 비교 대상을 딱 한 명으로 줄여 보세요. 옆집 아이가 아니라 <b>"어제의 우리 아이"</b>예요. 그리고 아이의 못난이 표정 사진 한 장을 찍어 두세요. 훗날의 나에게 주는 선물이에요.</p>
+  </div>
+</section>
+
+<section id="ch2" class="pb">
+  <div class="ch-head">
+    <div class="lab">제2장 · 마음 원칙</div>
+    <div class="big">착각 → 회복</div>
+    <div class="sub">3대 착각 vs 3초 멈춤과 회복 4단계</div>
+    <div class="desc">목표는 화내지 않는 엄마가 아니라, 화낸 뒤에 잘 돌아오는 엄마예요.</div>
+  </div>
+  <h3>좋은 엄마에 대한 3대 착각</h3>
+  <table class="t">
+    <tr><th style="width:31%">✕ 흔한 오해</th><th style="width:37%">실제로는</th><th>✓ 이렇게 바꿔요</th></tr>
+    <tr><td>"좋은 엄마는 화를 안 낸다"</td><td>화가 나는 건 잠이 부족하고 혼자 감당하는 게 많아 마음 그릇이 넘쳤다는 신호예요</td><td>"화내도 돌아와서 회복하면 된다"</td></tr>
+    <tr><td>"참고 희생하는 게 사랑이다"</td><td>무조건적인 희생은 원망과 번아웃으로 돌아와요</td><td>"나를 채운 뒤 넘치는 것을 나누기"</td></tr>
+    <tr><td>"오래 같이 있어야 애착이 생긴다"</td><td>중요한 건 시간의 길이보다 함께 있을 때의 밀도예요</td><td>"짧아도 온전히 집중한 15분"</td></tr>
+  </table>
+  <h3>욱하는 순간 · 3초 멈춤</h3>
+  <div class="step"><span class="n">1초</span><span class="h">멈춤 — 입을 꾹 다물기</span>
+    <p>이때 나온 말은 거의 후회로 남아요.</p></div>
+  <div class="step"><span class="n">2초</span><span class="h">숨 — 코로 깊게 들이쉬고 길게 내쉬기</span>
+    <p>속으로 "아, 나 지금 화가 많이 났구나" 하고 감정에 이름을 붙여요.</p></div>
+  <div class="step"><span class="n">3초</span><span class="h">돌아섬 — 몸을 반보 돌려 시선 떼기</span>
+    <p class="say">"엄마 잠깐 물 마시고 올게." (찬물로 손 씻기 5초)</p></div>
+  <p class="small">※ 미리 외워 둘 주문: "얘는 나를 화나게 하려는 게 아니라, 아직 서툰 거야." 그리고 "이게 10년 뒤에도 화낼 일일까?"</p>
+  <h3>이미 화를 냈다면 · 회복 4단계</h3>
+  <table class="t">
+    <tr><th style="width:22%">단계</th><th>이렇게 말해요</th></tr>
+    <tr><td>① 사실 인정</td><td>"아까 엄마가 큰 소리로 말했지."</td></tr>
+    <tr><td>② 사과</td><td>"놀랐지. 미안해."</td></tr>
+    <tr><td>③ 책임 분리</td><td>"엄마가 화가 나서 그런 거야. 네가 나빠서가 아니야."</td></tr>
+    <tr><td>④ 사랑 확인</td><td>(꼭 안아 주며) "그래도 엄마는 너를 정말 사랑해."</td></tr>
+  </table>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>오늘 화가 나면 딱 한 번만 3초 멈춤을 해 보세요. 실패해도 괜찮아요. 열 번 중 한 번 멈췄다면 어제보다 나아진 거예요. 육아는 100점이 아니라 <b>어제보다 반 점</b> 나아지는 게임이에요.</p>
+  </div>
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_regret_shelf" data-hit="shop-regret" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/17TcvQnHW7WF9xtKqq_W__bbcl9vGuRZh/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+</section>
+
+<section id="ch3" class="pb">
+  <div class="ch-head compact">
+    <div class="lab">제3장 · 후회 1</div>
+    <div class="big">후회 01 → 25</div>
+    <div class="sub">지나고 보면 괜찮았던 것들 · 감정과 훈육</div>
+    <div class="desc">"아, 이거 나만 그런 게 아니었구나" 하고 어깨의 힘을 빼 보세요.</div>
+  </div>
+
+  <p class="hint">✕ 흔한 모습을 누르면 ✓ 바꾸는 방법이 펼쳐져요</p><div class="grp">[발달 · 영유아기] 후회 1~17</div>
+  <details class="item"><summary><span class="no">01</span><span class="st"><b class="h">옆집 아이, 사촌 아이와 끊임없이 비교한 것</b><div class="x">돌잔치 날 걷는 옆집 아이를 보고 웃지도 못하고 돌아오기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">발달에는 넓은 정상 범위가 있고, 아이마다 그 안에서 자기 속도로 자라요. 비교하고 싶을 땐 딱 한 사람, "어제의 우리 아이"하고만 비교해요.</div></div></details>
+  <details class="item"><summary><span class="no">02</span><span class="st"><b class="h">전집·교구에 욕심내며 돈을 쏟아부은 것</b><div class="x">비싼 전집을 들였는데 아이는 택배 상자를 더 좋아하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">어린 아이의 뇌는 비싼 교구보다 부모와 주고받는 상호작용으로 자라요. 많이 사기보다 몇 권을 함께 반복해 읽는 게 훨씬 힘이 세요.</div></div></details>
+  <details class="item"><summary><span class="no">03</span><span class="st"><b class="h">모유냐 분유냐, 수유 방식에 죄책감을 가진 것</b><div class="x">분유를 먹이며 매일 아이에게 "미안해" 속삭이기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">잘 먹고 잘 크는 아이에게 그건 방법의 차이일 뿐 사랑의 크기가 아니에요. 아이가 기억하는 건 젖병이 아니라 안고 눈 맞춰 준 품이에요.</div></div></details>
+  <details class="item"><summary><span class="no">04</span><span class="st"><b class="h">재우는 것에 목숨 걸며 수면 전쟁을 벌인 것</b><div class="x">수면 책 다섯 권을 비교하며 매일 밤 실패에 자책하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">잘 자는 시기는 기질마다 달라요. 못 재운다고 무능한 게 아니에요. 오늘도 못 잤다면 완벽한 수면교육보다 <b>낮에 내가 20분 눈 붙이는 것</b>이 더 급해요.</div><div class="tip">어떤 방법을 쓰든 잠자리는 등을 대고 바로 눕히기, 평평하고 빈 잠자리가 기본이에요.</div></div></details>
+  <details class="item"><summary><span class="no">05</span><span class="st"><b class="h">이유식을 완벽하게 만들려 스스로를 몰아붙인 것</b><div class="x">매끼 다른 유기농 메뉴, 사진 기록까지 하다 지쳐 버리기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">완벽한 이유식보다 즐거운 식탁이 중요해요. 시판·반조리 이유식도 괜찮아요. 아낀 힘으로 눈 맞추며 "냠냠 맛있다" 해 주세요.</div></div></details>
+  <details class="item"><summary><span class="no">06</span><span class="st"><b class="h">뒤집기·걷기·말문 등 발달 이정표에 조급해한 것</b><div class="x">밤마다 "18개월 말 안 함"을 검색하며 불안해하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">발달은 계단처럼 한동안 잠잠하다 훌쩍 뛰어올라요. 걱정되는 부분이 계속되면 영유아 검진이나 전문가 상담이 가장 든든해요. 대개는 "조금 느린 정상"이에요.</div></div></details>
+  <details class="item"><summary><span class="no">07</span><span class="st"><b class="h">한글·영어 조기교육을 너무 서두른 것</b><div class="x">네 살 아이를 붙잡고 앉혀 한글 떼기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">이 시기에 가장 중요한 건 "배움은 즐겁다"는 첫 경험이에요. 억지로 앉히면 글자는 얻어도 호기심을 잃을 수 있어요. 지금은 신나게 노는 게 최고의 공부예요.</div></div></details>
+  <details class="item"><summary><span class="no">08</span><span class="st"><b class="h">아이가 아플 때 "내 탓"이라며 자신을 벌준 것</b><div class="x">입원한 아이 옆에서 "내가 얇게 입혀서" 밤새 자책하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">아이는 크면서 아프고 다치며 자라요. 아플 때 필요한 건 무너진 엄마가 아니라 침착하게 이마를 짚어 주는 엄마예요. 자책 대신 간호에 힘을 써요.</div></div></details>
+  <details class="item"><summary><span class="no">09</span><span class="st"><b class="h">걱정하느라 예쁜 순간을 사진으로 남기지 못한 것</b><div class="x">힘들고 예민해서 신생아 시절 사진이 몇 장 없기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">힘든 날일수록 하루 한 장, 흔들린 사진이라도 찍어 두세요. 나중에 나를 살리는 건 완벽한 순간이 아니라 평범한 오늘의 사진이에요.</div></div></details>
+  <details class="item"><summary><span class="no">10</span><span class="st"><b class="h">영상을 보여 줬다고 자신을 죄인 취급한 것</b><div class="x">밥할 때 틀어 준 30분 영상 때문에 하루 종일 죄책감</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">미디어는 "어떻게 쓰느냐"의 문제예요. 시간을 정하고 가능하면 함께 보며 이야기 나누면 돼요. 숨 돌리기 위한 짧은 영상은 죄가 아니라 생존의 지혜예요.</div><div class="tip">어린 아이일수록 영상은 짧게, 혼자 오래 보지 않게 하는 것이 일반적인 권고예요.</div></div></details>
+  <details class="item"><summary><span class="no">11</span><span class="st"><b class="h">"제대로 못 놀아 줬다"며 놀이의 질에 집착한 것</b><div class="x">대단한 오감놀이를 준비해야 놀아 주는 거라고 생각하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">아이에게 최고의 장난감은 엄마의 얼굴과 목소리예요. 휴대폰 내려놓고 아이가 시키는 대로 따라 주는 <b>10분의 온전한 집중</b>이면 충분해요.</div></div></details>
+  <details class="item"><summary><span class="no">12</span><span class="st"><b class="h">배변훈련을 남들 속도에 맞춰 서두른 것</b><div class="x">기관 입소 날짜에 맞춰 급하게 기저귀 떼기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">배변은 몸이 준비되면 놀랄 만큼 쉽게 돼요. 준비 안 된 아이를 다그치면 서로 상처만 남아요. 실수해도 웃어 주는 여유가 가장 빠른 길이에요.</div></div></details>
+  <details class="item"><summary><span class="no">13</span><span class="st"><b class="h">낯가림·분리불안을 "문제"로 여기고 조바심 낸 것</b><div class="x">엄마한테만 붙어 있는 아이를 사회성 부족이라 걱정하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">낯가림과 분리불안은 "엄마는 특별한 사람"이라는 걸 알게 된 건강한 발달 신호예요. 충분히 안아 주면 아이는 안심하고 스스로 세상으로 나가요.</div></div></details>
+  <details class="item"><summary><span class="no">14</span><span class="st"><b class="h">몸무게·성장 곡선 백분위에 집착한 것</b><div class="x">하위 10%라는 말에 매끼 억지로 먹이기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">백분위는 순위표가 아니라 참고선이에요. 자기 곡선을 꾸준히 따라 크고 잘 놀면 대개 괜찮아요. 억지로 먹이면 "밥 = 스트레스"가 돼요.</div><div class="sos">곡선이 갑자기 떨어지거나 체중이 줄면 진료를 받아 보세요.</div></div></details>
+  <details class="item"><summary><span class="no">15</span><span class="st"><b class="h">남의 육아법을 따라 하다 내 아이를 놓친 것</b><div class="x">유명한 방법이 우리 아이에게만 안 통한다고 좌절하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">우리 아이를 나만큼 오래 관찰한 전문가는 없어요. 육아법은 참고서일 뿐 정답지는 아이 안에 있어요. "우리 애한텐 안 맞네" 하고 갈아탈 줄 아는 게 진짜 고수예요.</div></div></details>
+  <details class="item"><summary><span class="no">16</span><span class="st"><b class="h">집을 늘 완벽하게 치우려 아이와의 시간을 미룬 것</b><div class="x">"엄마 이거 봐"를 스무 번 듣고도 청소만 하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">어린 아이가 있는 집은 원래 어질러져 있는 게 정상이에요. 반짝이는 집은 나중에 만들 수 있지만, "엄마 이거 봐" 하고 불러 주는 시기는 금방 지나가요.</div></div></details>
+  <details class="item"><summary><span class="no">17</span><span class="st"><b class="h">어린이집에 일찍 보냈다고 죄책감을 느낀 것</b><div class="x">복직하며 "내가 아이를 버렸나" 자책하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">좋은 기관에서 아이는 또래와 어울리며 자라요. 아침에 꼭 안아 주고 저녁에 반갑게 맞아 주면, 아이는 "엄마는 늘 돌아온다"는 믿음 속에 안전하게 자라요.</div></div></details>
+
+  <div class="grp">[감정 · 훈육] 후회 18~25</div>
+  <details class="item"><summary><span class="no">18</span><span class="st"><b class="h">나도 모르게 욱하고 소리를 지른 것</b><div class="x">별일 아닌 일에 소리치고, 움찔하는 아이를 보며 철렁하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">소리를 질렀다면 그다음이 더 중요해요. 잠시 뒤 눈높이에 앉아 2장의 회복 4단계를 해 주세요. 실수하고 회복하는 부모가 아이에게 진짜 건강한 본보기예요.</div></div></details>
+  <details class="item"><summary><span class="no">19</span><span class="st"><b class="h">손이 먼저 나간 것 (체벌)</b><div class="x">울컥해서 때리고 아이보다 내가 더 놀라 화장실에서 울기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">체벌은 "무서움"만 가르치고 "왜 안 되는지"는 가르치지 못해요. 손이 나갈 것 같으면 그 자리를 잠깐 떠나 물 한 잔. 그 작은 습관이 나와 아이를 지켜요.</div><div class="tip">우리나라는 2021년 민법 개정으로 부모의 징계권 조항이 삭제되었어요. 체벌은 훈육 방법이 될 수 없어요.</div></div></details>
+  <details class="item"><summary><span class="no">20</span><span class="st"><b class="h">훈육과 화풀이를 구분하지 못한 것</b><div class="x">내가 피곤한 날엔 같은 행동도 더 크게 혼내기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">구분법은 하나예요. "지금 이건 아이를 위한 걸까, 내 분을 푸는 걸까?" 후자라면 멈추세요. 훈육은 화가 가라앉은 뒤에 해도 늦지 않아요.</div></div></details>
+  <details class="item"><summary><span class="no">21</span><span class="st"><b class="h">"엄마 그냥 간다!" 협박으로 통제한 것</b><div class="x">마트에서 "두고 간다" 하고 돌아서기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">"두고 간다"는 말은 버려질 수 있다는 깊은 공포를 심어요. 대신 선택지를 주세요. "이제 갈 시간이야. 걸어갈래, 엄마 손 잡고 갈래?"</div></div></details>
+  <details class="item"><summary><span class="no">22</span><span class="st"><b class="h">다른 사람들 앞에서 아이를 혼낸 것</b><div class="x">친척들 앞에서 크게 혼내고 고개 숙인 아이를 보기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">여러 사람 앞의 꾸중은 수치심을 남겨요. <b>혼내는 건 둘이서, 칭찬은 여럿 앞에서.</b> 아이 자존감을 지키는 황금률이에요.</div></div></details>
+  <details class="item"><summary><span class="no">23</span><span class="st"><b class="h">형제·자매를 서로 비교한 것</b><div class="x">"언니는 안 그러는데 너는 왜 그래?"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">비교는 열등감과 서열을 심어요. "너는 이런 게 참 멋져"처럼 각자의 고유함을 짚어 주세요. 비교당하지 않은 아이가 형제도 미워하지 않아요.</div></div></details>
+  <details class="item"><summary><span class="no">24</span><span class="st"><b class="h">"뚝 그쳐!" 감정을 억누르라고 가르친 것</b><div class="x">울면 무조건 그치라고만 하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">감정은 억누른다고 사라지지 않고 쌓여요. "속상했구나", "화가 났구나" 하고 이름을 붙여 주세요. 감정을 이해받은 아이가 나중에 스스로 다스릴 줄 알아요.</div></div></details>
+  <details class="item"><summary><span class="no">25</span><span class="st"><b class="h">아이 말을 끝까지 듣지 않고 자른 것</b><div class="x">"알겠어, 알겠어" 하며 말 끊기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">"내 말을 들어 준다"는 경험은 자존감의 뿌리예요. 하던 일을 멈추고 3초만 눈을 맞춰 주세요. 지금 못 들으면 "밥 먹고 꼭 들을게" 약속하고 지키면 돼요.</div></div></details>
+
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>"~해야 한다"는 문장 하나를 골라 <b>"~안 해도 괜찮아"</b>로 바꿔 소리 내어 말해 보세요. 예) "이유식은 직접 만들어야 해" → "시판 이유식도 괜찮아."</p>
+  </div>
+</section>
+
+<section id="ch4" class="pb">
+  <div class="ch-head compact">
+    <div class="lab">제4장 · 후회 2</div>
+    <div class="big">후회 26 → 50</div>
+    <div class="sub">훈육의 마무리 · "엄마"에 가려 잃어버린 나</div>
+    <div class="desc">엄마가 행복하지 않으면 아이도 행복하기 어려워요. 나를 돌보는 건 이기적인 게 아니라 아이를 위한 투자예요.</div>
+  </div>
+
+  <div class="grp">[감정 · 훈육의 마무리] 후회 26~35</div>
+  <details class="item"><summary><span class="no">26</span><span class="st"><b class="h">엄마가 먼저 사과할 줄 몰랐던 것</b><div class="x">부모가 사과하면 위신이 선다고 생각하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">부모의 사과는 "사람은 실수하면 사과하는 거야"를 몸으로 가르치는 최고의 교육이에요. 사과받은 아이가 사과할 줄 아는 어른으로 자라요.</div></div></details>
+  <details class="item"><summary><span class="no">27</span><span class="st"><b class="h">완벽한 훈육법을 찾아 헤매다 일관성을 잃은 것</b><div class="x">이 책 저 책 따라 하며 기준을 매번 바꾸기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">아이에게 필요한 건 완벽한 방법이 아니라 예측 가능한 기준이에요. "우리 집은 이건 이래" 하는 단순한 규칙 몇 개를 꾸준히 지키세요.</div></div></details>
+  <details class="item"><summary><span class="no">28</span><span class="st"><b class="h">서툰 실수를 나무란 것</b><div class="x">도우려다 우유를 쏟은 아이에게 "조심하랬지!"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">실수를 혼내면 "도전하면 혼난다"를 배워요. "괜찮아, 같이 닦자." 실수해도 안전하다고 느끼는 아이가 겁 없이 도전해요.</div></div></details>
+  <details class="item"><summary><span class="no">29</span><span class="st"><b class="h">결과만 칭찬하고 과정은 못 본 것</b><div class="x">"100점 최고! 천재네!"만 외치기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">결과 칭찬은 실패를 두려워하게 만들 수 있어요. 과정을 칭찬하세요. "포기 안 하고 끝까지 한 게 멋져." 노력을 칭찬받은 아이가 어려운 일에도 도전해요.</div></div></details>
+  <details class="item"><summary><span class="no">30</span><span class="st"><b class="h">겁을 줘서 통제한 것</b><div class="x">"말 안 들으면 경찰 아저씨가 잡아가!"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">도움을 줄 사람을 무서운 존재로 만들면 위험할 때 도움을 못 청해요. 이유를 설명해 주세요. "차가 위험해서 손을 잡는 거야."</div></div></details>
+  <details class="item"><summary><span class="no">31</span><span class="st"><b class="h">"빨리빨리!" 늘 재촉한 것</b><div class="x">아침마다 "빨리"를 백 번 외치기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">아이의 시간은 어른보다 느리게 흘러요. 아침이 전쟁이라면 바꿀 건 아이가 아니라 <b>엄마의 시간표</b>예요. 10분 일찍 시작해 보세요.</div></div></details>
+  <details class="item"><summary><span class="no">32</span><span class="st"><b class="h">혼낸 뒤 화해하지 않고 넘어간 것</b><div class="x">어색해서 그냥 넘기고, 아이는 서먹함을 하루 종일 품기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">훈육의 마지막 단계는 회복이에요. 꼭 안아 주며 "그래도 엄마는 너를 사랑해." 이 한 번이 "혼나도 사랑은 변하지 않는다"는 안정감을 심어요.</div></div></details>
+  <details class="item"><summary><span class="no">33</span><span class="st"><b class="h">내 기분에 따라 기준이 오락가락한 것</b><div class="x">기분 좋을 땐 넘어가고, 안 좋을 땐 폭발하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">기준이 흔들리면 아이는 "무엇이 잘못인지"가 아니라 "엄마 기분"을 살펴요. "절대 안 되는 것" 두세 가지만 기분과 상관없이 지키고, 나머지는 좀 관대해도 괜찮아요.</div></div></details>
+  <details class="item"><summary><span class="no">34</span><span class="st"><b class="h">아이 앞에서 부부싸움을 한 것</b><div class="x">크게 다투고, 구석에서 귀를 막은 아이를 발견하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">다투는 걸 봤다면 <b>화해하는 모습도</b> 보여 주세요. "엄마 아빠가 다퉜지만 잘 이야기해서 풀었어." 갈등과 회복을 함께 본 아이가 건강한 관계를 배워요.</div></div></details>
+  <details class="item"><summary><span class="no">35</span><span class="st"><b class="h">"미안해"라는 말을 아낀 것</b><div class="x">내 잘못인 줄 알면서 어물쩍 넘어가기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">아이는 완벽한 부모가 아니라 진실한 부모를 원해요. 오늘 미안한 일이 있었다면, 잠들기 전에 꼭 전해 주세요.</div></div></details>
+
+  <div class="grp">[엄마라는 이름에 가려진 나] 후회 36~50</div>
+  <details class="item"><summary><span class="no">36</span><span class="st"><b class="h">"완벽한 엄마"가 되려고 스스로를 몰아붙인 것</b><div class="x">모든 걸 잘하려다 아무것도 즐기지 못하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">아이는 완벽한 엄마가 아니라 웃는 엄마를 원해요. 완벽을 내려놓는 건 포기가 아니라 지혜예요. 충분히 좋은 엄마면 충분해요.</div></div></details>
+  <details class="item"><summary><span class="no">37</span><span class="st"><b class="h">나를 돌보는 걸 사치라 여긴 것</b><div class="x">옷 한 벌 사는 것도 아이에게 미안해서 못 하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">비행기 산소마스크는 어른이 먼저 써야 아이를 도울 수 있어요. 하루 10분, 차 한 잔, 좋아하는 노래 한 곡. 그 작은 채움이 다시 웃게 해요.</div></div></details>
+  <details class="item"><summary><span class="no">38</span><span class="st"><b class="h">워킹맘의 죄책감에 매일 시달린 것</b><div class="x">회사에선 아이 생각, 집에선 일 생각에 어디서도 죄인 같기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">일하는 엄마의 아이도 건강하게 잘 자라요. 열심히 일하는 뒷모습은 좋은 삶의 본보기가 돼요. 죄책감 대신 자부심을 가지세요.</div></div></details>
+  <details class="item"><summary><span class="no">39</span><span class="st"><b class="h">함께 있는 시간의 "양"에만 집착한 것</b><div class="x">종일 붙어 있으면서 휴대폰만 보기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">하루 한 번, 휴대폰 내려놓고 아이만 바라보는 <b>15분 "스페셜 타임"</b>을 만드세요. 짧아도 온전한 집중이 아이 마음을 가득 채워요.</div></div></details>
+  <details class="item"><summary><span class="no">40</span><span class="st"><b class="h">SNS 속 엄마들과 나를 비교한 것</b><div class="x">화면 속 우아한 엄마들을 보며 나만 엉망이라고 느끼기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">SNS는 각자 삶에서 가장 예쁜 순간만 편집한 하이라이트예요. 내 실시간 현실과 비교하는 건 불공평한 게임이에요. 힘들면 피드를 끄고 눈앞의 아이를 보세요.</div></div></details>
+  <details class="item"><summary><span class="no">41</span><span class="st"><b class="h">도움을 청하지 못하고 혼자 다 짊어진 것</b><div class="x">"엄마니까 내가 해야지" 하다 몸이 아파 쓰러지기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">도움을 청하는 건 무능이 아니라 용기예요. 배우자, 가족, 이웃, 아이돌봄서비스까지 손을 내미세요. 혼자 무너지는 엄마보다 도움받아 웃는 엄마가 백 배 나아요.</div></div></details>
+  <details class="item"><summary><span class="no">42</span><span class="st"><b class="h">배우자와 육아를 나누지 못하고 원망만 쌓은 것</b><div class="x">"도와줄까?"에 "됐어" 하고, 혼자 힘들다며 원망하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">배우자는 독심술사가 아니에요. "알아서 좀 해" 대신 <b>"목욕은 당신이 맡아 줘"</b>처럼 구체적으로 부탁하세요. 육아는 돕는 일이 아니라 함께하는 일이에요.</div></div></details>
+  <details class="item"><summary><span class="no">43</span><span class="st"><b class="h">내 꿈을 포기하고 아이를 원망한 것</b><div class="x">"너 때문에 다 포기했어"라는 말을 무심코 하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">내 삶을 아이에게 저당 잡히면 그 무게가 아이의 짐이 돼요. 작게라도 나를 위한 배움, 일, 취미의 씨앗을 남겨 두세요. 자기 삶을 사랑하는 엄마가 아이에게도 그걸 가르쳐요.</div></div></details>
+  <details class="item"><summary><span class="no">44</span><span class="st"><b class="h">내 죄책감을 아이에게 티 낸 것</b><div class="x">자꾸 "엄마가 미안해, 미안해" 하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">지나친 죄책감 표현은 "엄마가 나 때문에 불행한가" 하는 부담을 줘요. 미안함은 마음에 담고, 아이 앞에서는 반가운 얼굴로 맞아 주세요.</div></div></details>
+  <details class="item"><summary><span class="no">45</span><span class="st"><b class="h">"엄마니까 참아야지" 희생을 미덕으로 여긴 것</b><div class="x">먹고 싶은 것도 자고 싶은 것도 다 참다 어느 날 짜증으로 터지기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">건강한 사랑은 나를 갈아 넣는 게 아니라 나를 채운 뒤 나누는 거예요. 가끔은 "엄마도 이거 좀 하고 올게"라고 말하세요. 그건 지속 가능한 사랑이에요.</div></div></details>
+  <details class="item"><summary><span class="no">46</span><span class="st"><b class="h">취미·친구·나만의 시간을 모두 없앤 것</b><div class="x">"나"라는 사람이 사라진 것 같은 느낌</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">"엄마" 말고 "나"로 있는 시간이 마음의 산소예요. 일주일에 한 번이라도 친구를 만나거나 좋아하는 걸 하세요. 더 오래 웃으며 육아하기 위한 충전이에요.</div></div></details>
+  <details class="item"><summary><span class="no">47</span><span class="st"><b class="h">몸과 마음의 번아웃을 방치한 것</b><div class="x">이유 없이 눈물이 나는데 "엄마가 그러면 안 되지" 하고 참기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">번아웃과 산후우울은 의지가 약해서가 아니라 몸과 마음의 정직한 신호예요. 참을 일이 아니라 돌볼 일이에요. 주변에 말하고, 필요하면 전문가의 도움을 받으세요.</div><div class="sos">2주 이상 이어지거나 스스로를 해치고 싶은 생각이 들면 109, 1577-0199(24시간).</div></div></details>
+  <details class="item"><summary><span class="no">48</span><span class="st"><b class="h">힘든 모습만 아이에게 보인 것</b><div class="x">"엄마 안 힘들어?" 하고 묻는 아이 앞에서 한숨 쉬기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">억지로 밝은 척할 필요는 없지만, 내가 진짜 즐거운 순간을 아이와 나눠요. 행복한 엄마의 모습은 아이에게 "어른이 되는 건 좋은 일"이라는 선물이에요.</div></div></details>
+  <details class="item"><summary><span class="no">49</span><span class="st"><b class="h">"지금 이 순간"을 즐기지 못하고 걱정만 한 것</b><div class="x">빨리 크기만 바라다 지나고 나서 그 시절을 그리워하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">힘든 이 시절이 지나면 가장 그리운 시절이 돼요. 오늘의 작은 손, 이 웃음소리는 다시 오지 않아요. 걱정은 잠시 접고 지금을 누리세요.</div></div></details>
+  <details class="item"><summary><span class="no">50</span><span class="st"><b class="h">정작 나 자신은 한 번도 칭찬하지 않은 것</b><div class="x">아이에게는 매일 "잘했어", 나에게는 한 번도 안 하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">오늘도 아이를 먹이고 재우고 지켜 낸 당신은 누구보다 칭찬받을 사람이에요. 매일 밤 거울 속 나에게 말해 주세요. <b>"오늘도 정말 애썼어. 너 참 좋은 엄마야."</b></div></div></details>
+
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>오늘 ① 나를 위한 10분을 예약하고 ② 배우자나 가족에게 구체적인 부탁 하나를 하고 ③ 잠들기 전 거울 앞에서 "오늘도 참 애썼어"라고 소리 내어 말해 보세요.</p>
+  </div>
+</section>
+
+<section id="appx" class="pb">
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_regret_shelf" data-hit="shop-regret" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/17TcvQnHW7WF9xtKqq_W__bbcl9vGuRZh/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="card">
+    <div class="ct">냉장고에 붙이는 "지나고 보니" 한 장 요약</div>
+    <div class="cs">맘들의 정보터 · 핵심은 하나, "거의 다, 지나고 보면 괜찮았다"</div>
+    <div class="cols">
+      <div>
+        <div class="cg"><span class="gh">내려놓아도 괜찮아요</span><ol>
+          <li><span class="i">1</span>비교는 어제의 우리 아이하고만.</li>
+          <li><span class="i">2</span>비싼 교구보다 같은 책 반복.</li>
+          <li><span class="i">3</span>수유·이유식은 방법의 차이일 뿐.</li>
+          <li><span class="i">4</span>발달은 계단식, 대개 조금 느린 정상.</li>
+          <li><span class="i">5</span>조기교육보다 즐거운 첫 배움.</li>
+          <li><span class="i">6</span>어질러진 집은 정상이에요.</li>
+          <li><span class="i">7</span>짧은 영상은 생존의 지혜.</li></ol></div>
+        <div class="cg"><span class="gh">꼭 챙길 것</span><ol>
+          <li><span class="i">8</span>화냈다면 회복 4단계.</li>
+          <li><span class="i">9</span>협박·체벌 대신 선택지.</li>
+          <li><span class="i">10</span>혼내는 건 둘이서, 칭찬은 여럿 앞에서.</li>
+          <li><span class="i">11</span>감정엔 이름 붙여 주기.</li>
+          <li><span class="i">12</span>결과보다 과정 칭찬.</li>
+          <li><span class="i">13</span>"절대 안 되는 것" 2~3개만 일관되게.</li></ol></div>
+      </div>
+      <div>
+        <div class="cg"><span class="gh">나를 지키기</span><ol>
+          <li><span class="i">14</span>하루 10분, 나를 위한 시간.</li>
+          <li><span class="i">15</span>하루 15분 스페셜 타임이면 충분.</li>
+          <li><span class="i">16</span>부탁은 구체적으로.</li>
+          <li><span class="i">17</span>SNS는 남의 하이라이트.</li>
+          <li><span class="i">18</span>"엄마"말고 "나"로 있는 시간.</li>
+          <li><span class="i">19</span>번아웃은 참지 말고 말하기.</li>
+          <li><span class="i">20</span>오늘도 애쓴 나를 칭찬하기.</li></ol></div>
+        <div class="call">
+          <b>💗 마음이 너무 힘들 때</b><br>
+          정신건강위기상담 <b>1577-0199</b> · 자살예방상담 <b>109</b> (24시간)<br>
+          가까운 보건소 정신건강복지센터 · 육아종합지원센터
+        </div>
+      </div>
+    </div>
+  </div>
+  <h3 style="margin-top:7mm">바꿔 쓰는 말 6 · 오늘 하나만 골라 써 보세요</h3>
+  <table class="t">
+    <tr><th style="width:22%">이럴 때</th><th style="width:34%">✕ 무심코 하는 말</th><th>✓ 바꿔 쓰는 말</th></tr>
+    <tr><td>울고 떼쓸 때</td><td>"뚝! 뭘 이런 걸로 울어?"</td><td>"많이 속상했구나. 다 울고 나면 이야기하자."</td></tr>
+    <tr><td>실수했을 때</td><td>"거봐, 조심하랬지."</td><td>"괜찮아, 실수하면서 배우는 거야. 다음엔 어떻게 할까?"</td></tr>
+    <tr><td>잘 해냈을 때</td><td>"역시 천재야!"</td><td>"어려웠을 텐데 끝까지 했네. 그 마음이 멋지다."</td></tr>
+    <tr><td>형제가 다퉜을 때</td><td>"형이 참아야지."</td><td>"둘 다 화났구나. 한 명씩 이야기해 볼래?"</td></tr>
+    <tr><td>무섭다고 할 때</td><td>"겁쟁이처럼 굴지 마."</td><td>"무서울 수 있어. 준비되면 같이 해 보자."</td></tr>
+    <tr><td>잠들기 전</td><td>(아무 말 없이)</td><td>"오늘도 네가 있어서 엄마는 참 행복했어. 사랑해."</td></tr>
+  </table>
+</section>
+
+<section class="pb">
+  <div class="chk nobreak">
+    <div class="ct">자가 점검 1 · 나의 육아 완벽주의 지수</div>
+    <div class="cs">나를 평가하려는 게 아니라, 내가 얼마나 애쓰는지 알아차리기 위한 거예요</div>
+    <table class="q">
+      <tr><td class="n">1</td><td>육아서나 전문가 말대로 못 하면 불안하고 죄책감이 든다</td><td class="b"><label class="ck"><input type="checkbox">해당</label></td></tr>
+      <tr><td class="n">2</td><td>다른 아이와 우리 아이를 자주 비교하게 된다</td><td class="b"><label class="ck"><input type="checkbox">해당</label></td></tr>
+      <tr><td class="n">3</td><td>아이에게 한 번 화내면 하루 종일 죄책감에 시달린다</td><td class="b"><label class="ck"><input type="checkbox">해당</label></td></tr>
+      <tr><td class="n">4</td><td>집안일·아이·나 모두 완벽해야 마음이 놓인다</td><td class="b"><label class="ck"><input type="checkbox">해당</label></td></tr>
+      <tr><td class="n">5</td><td>남에게 아이를 맡기면 불안해서 잘 못 맡긴다</td><td class="b"><label class="ck"><input type="checkbox">해당</label></td></tr>
+      <tr><td class="n">6</td><td>"이 정도면 됐어"라고 스스로 만족한 적이 거의 없다</td><td class="b"><label class="ck"><input type="checkbox">해당</label></td></tr>
+      <tr><td class="n">7</td><td>아이의 작은 실수나 문제도 내 탓처럼 느껴진다</td><td class="b"><label class="ck"><input type="checkbox">해당</label></td></tr>
+      <tr><td class="n">8</td><td>SNS 속 다른 엄마를 보면 위축되거나 조급해진다</td><td class="b"><label class="ck"><input type="checkbox">해당</label></td></tr>
+    </table>
+    <div class="score" style="display:flex;gap:8px">
+      <div style="flex:1;background:#e6f5ea;border-radius:8px;padding:8px 10px;font-size:9.2pt"><b>🟢 0~2개 · 균형형</b>지금의 여유를 잘 지켜 가세요.</div>
+      <div style="flex:1;background:#fff6d9;border-radius:8px;padding:8px 10px;font-size:9.2pt"><b>🟡 3~5개 · 노력형</b>쉽게 지칠 수 있어요. "적당히"를 연습할 때예요.</div>
+      <div style="flex:1;background:#fde7e5;border-radius:8px;padding:8px 10px;font-size:9.2pt"><b>🔴 6개 이상 · 경보</b>4장의 "나를 지키기"를 오늘의 최우선으로.</div>
+    </div>
+  </div>
+
+  <div class="chk nobreak" style="margin-top:6mm">
+    <div class="ct">자가 점검 2 · 엄마 번아웃 체크</div>
+    <div class="cs">최근 2주를 떠올리며 체크해요 · 진단이 아니라 참고용이에요</div>
+    <table class="q">
+      <tr><td class="n">1</td><td>아침에 눈뜨는 것조차 버겁고 늘 피곤하다</td><td class="b"><label class="ck"><input type="checkbox">해당</label></td></tr>
+      <tr class="hot"><td class="n">2</td><td>아이가 예쁘다는 감정이 잘 느껴지지 않는다</td><td class="b"><label class="ck"><input type="checkbox">해당</label></td></tr>
+      <tr><td class="n">3</td><td>사소한 일에도 짜증이 폭발하거나 눈물이 난다</td><td class="b"><label class="ck"><input type="checkbox">해당</label></td></tr>
+      <tr><td class="n">4</td><td>내가 "나"로서 무엇을 좋아했는지 기억나지 않는다</td><td class="b"><label class="ck"><input type="checkbox">해당</label></td></tr>
+      <tr><td class="n">5</td><td>아무도 나를 알아주지 않는 것 같아 외롭다</td><td class="b"><label class="ck"><input type="checkbox">해당</label></td></tr>
+      <tr class="hot"><td class="n">6</td><td>이유 없이 무기력하고 아무것도 하기 싫다</td><td class="b"><label class="ck"><input type="checkbox">해당</label></td></tr>
+      <tr><td class="n">7</td><td>잘 자지 못하거나, 반대로 계속 자고만 싶다</td><td class="b"><label class="ck"><input type="checkbox">해당</label></td></tr>
+      <tr class="hot"><td class="n">8</td><td>"다 그만두고 싶다"는 생각이 문득문득 든다</td><td class="b"><label class="ck"><input type="checkbox">해당</label></td></tr>
+    </table>
+    <div style="display:flex;gap:8px">
+      <div style="flex:1;background:#e6f5ea;border-radius:8px;padding:8px 10px;font-size:9.2pt"><b>🟢 0~2개</b>잘 버티고 있어요. 나를 위한 시간은 계속 챙겨요.</div>
+      <div style="flex:1;background:#fff6d9;border-radius:8px;padding:8px 10px;font-size:9.2pt"><b>🟡 3~5개 · 주의보</b>도움을 청하고, 쉼을 "해야 할 일"로 만들어요.</div>
+      <div style="flex:1;background:#fde7e5;border-radius:8px;padding:8px 10px;font-size:9.2pt"><b>🔴 6개 이상 · 적신호</b>혼자 참지 말고 정신건강복지센터·병원 상담을.</div>
+    </div>
+    <p class="small" style="margin-top:3mm">★ 표시(2·6·8번)가 2주 넘게 이어지면 개수와 관계없이 상담을 권해요. 높은 점수는 부족해서가 아니라 <b>그동안 너무 오래, 너무 혼자 애써 왔다는 뜻</b>이에요.</p>
+  </div>
+</section>
+
+<section id="end" class="pb">
+  <h2 class="pt">에필로그 · 당신은 이미, 충분히 좋은 엄마예요</h2>
+  <p>이 책을 읽으며 몇 번은 눈물이 났을지도 몰라요. "나도 그랬는데", "나만 그런 게 아니었구나" 하면서요. 그건 후회의 눈물이 아니라, 오래 참아 온 마음이 이제야 위로받는 눈물이에요.</p>
+  <p>50가지 후회를 함께 봤지만, 이 책이 하고 싶은 말은 한 문장이에요. <b>"거의 모든 후회는 아이를 너무 사랑해서 생긴 것"</b>. 사랑하지 않았다면 후회도 없었을 거예요.</p>
+  <div class="mentor">
+    <div class="lb">멘토의 마지막 한마디</div>
+    <p>아이는 완벽한 엄마를 원한 적이 한 번도 없어요. 가끔 실수해도 자기를 사랑해 주고 함께 웃어 주는 <b>지금의 당신</b>이면 돼요. 오늘 밤엔 잠든 아이 이마에 입 맞추며, 당신 자신도 한 번 안아 주세요. 그동안 정말 애 많이 썼어요.</p>
+  </div>
+  <h2 class="pt" style="margin-top:8mm">자주 묻는 질문</h2>
+  <div class="faq">
+    <div class="q">Q. 아이한테 자꾸 화를 내요. 저 정말 나쁜 엄마인가요?</div>
+    <p class="a">A. 아니에요. 화가 잦다는 건 그만큼 지쳐 있다는 신호예요. 중요한 건 화를 아예 안 내는 게 아니라 화낸 뒤에 다시 연결되는 거예요. 그리고 화가 잦다면 아이 문제가 아니라 내가 쉬어야 한다는 신호일 수 있어요.</p>
+    <div class="q">Q. 워킹맘이라 함께 있는 시간이 너무 적어요.</div>
+    <p class="a">A. 아이에게 필요한 건 시간의 총량보다 함께할 때의 밀도예요. 하루 15분이라도 휴대폰을 내려놓고 아이 눈을 보며 놀아 주세요. 죄책감 대신 짧은 순간을 진하게 만드는 데 힘을 써요.</p>
+    <div class="q">Q. 우리 아이만 느린 것 같아 불안해요.</div>
+    <p class="a">A. 발달에는 넓은 정상 범위가 있어요. 다만 여러 영역에서 눈에 띄게 늦거나 걱정이 계속되면 영유아 건강검진이나 발달 전문가 상담을 받아 보세요. 막연한 불안보다 정확한 확인이 마음을 편하게 해 줘요.</p>
+    <div class="q">Q. 가끔 다 도망치고 싶어요. 이상한 걸까요?</div>
+    <p class="a">A. 전혀요. 지칠 만큼 최선을 다해 왔다는 뜻이에요. 다만 그 마음이 너무 자주, 너무 무겁게 든다면 혼자 견디지 말고 주변이나 전문가에게 꼭 털어놓으세요.</p>
+  </div>
+</section>
+
+<section class="pb">
+  <h2 class="pt">이용 안내</h2>
+  <ol class="guide">
+    <li>이 책은 2026년 10월 기준으로 공개된 일반적인 아동 발달·양육 정보를 바탕으로, 육아에 지친 부모님이 참고하고 위로받을 수 있도록 정리한 <b>교육 참고 자료</b>입니다.</li>
+    <li>책 속 상황은 흔히 겪는 일을 재구성한 것이며 특정 개인의 이야기가 아닙니다. 이 책의 내용은 특정한 육아 결과를 <b>보장하지 않습니다.</b></li>
+    <li>자가 점검표는 <b>진단 도구가 아닙니다.</b> 아이의 발달이나 정서, 부모님 자신의 마음 건강에 대한 걱정이 계속되면 소아청소년과, 발달 전문기관, 정신건강 전문가와 상담하십시오.</li>
+    <li>상담 전화, 지원 제도 등 외부 서비스의 운영 방식은 바뀔 수 있으니 이용 전에 해당 기관의 안내를 확인하십시오.</li>
+  </ol>
+  <div class="disc">
+    <div class="dh">[면책조항 및 안내 고지]</div>
+    <p>본 전자책은 육아에 지친 부모님께 정보 참고와 심리적 위안을 드리기 위해 작성된 <b>일반 교육용 참고 자료</b>이며, 전문적인 아동 심리 상담, 발달 검사, 의학적 진단이나 치료를 <b>대신할 수 없습니다.</b></p>
+    <p>모든 가정의 환경과 아이의 기질은 다르며, 같은 방법이라도 결과가 다를 수 있습니다. 우울감, 무기력, 자해 생각 등 마음의 위기가 있다면 <b>본서를 참고하기에 앞서</b> 즉시 전문 기관에 도움을 요청하십시오.</p>
+  </div>
+  <h2 class="pt" style="margin-top:5mm">책임 및 저작권 안내</h2>
+  <ol class="guide">
+    <li>저자와 펴낸곳은 정보의 정확성을 위해 노력하였으나, 이 책의 내용을 근거로 한 개인의 판단과 양육, 그로 인해 발생한 결과에 대해 법적 책임을 지지 않습니다.</li>
+    <li>책 속의 배너와 링크는 저자가 운영하는 채널 및 판매처로 연결되며, 링크 이동 후의 상품 정보·가격·구매 조건은 각 판매 페이지의 안내가 우선합니다. 이 책의 본문은 특정 상품의 효능이나 효과를 보증하지 않습니다.</li>
+    <li>이 책의 저작권은 건강마컨에게 있으며, 개인적 이용(가정 내 인쇄 및 요약 카드·자가 점검표 인쇄 포함)을 제외한 무단 복제·배포·재판매·공중송신·2차 가공을 금합니다.</li>
+  </ol>
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_regret_shelf" data-hit="shop-regret" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/17TcvQnHW7WF9xtKqq_W__bbcl9vGuRZh/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="colophon" style="margin-top:3mm;padding-top:3mm">
+    <div class="bt">《엄마들이 가장 많이 후회하는 육아 50가지》</div>
+    지은이 건강마컨 · 펴낸곳 맘들의 정보터<br>
+    2026년 10월 기준 개정판<br>
+    ⓒ 건강마컨. All rights reserved.
+  </div>
+</section>
+
+<div id="guide"><div class="gbox"></div></div><script>window.SHELF={"ch": "jungbo", "short": "정보터 책장"};</script><script>
+(function(){
+  var C = window.SHELF, NS = /localhost|127\.0\.0\.1|^$/.test(location.hostname) ? 'oxy-books-test' : 'oxy-books';
+  function hit(k){ try { fetch('https://abacus.jasoncameron.dev/hit/' + NS + '/' + C.ch + '-' + k, {mode:'cors', keepalive:true}).catch(function(){}); } catch(e){} }
+  window.shelfHit = hit;
+  var ua = navigator.userAgent;
+  var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  var android = /Android/i.test(ua), ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var kakao = /KAKAOTALK/i.test(ua);
+  var inapp = kakao || /Instagram|FBAN|FBAV|FB_IAB|NAVER\(|NAVER|Line\/|DaumApps|Threads|BAND\//i.test(ua);
+  var samsung = /SamsungBrowser/i.test(ua);
+  if (standalone) document.documentElement.classList.add('standalone');
+  var page = document.body.dataset.page;
+  var first = !sessionStorage.getItem('sh_seen'); sessionStorage.setItem('sh_seen', '1');
+  if (page === 'shelf') { hit('open'); if (first && (standalone || /from=home/.test(location.search))) hit('home'); }
+  else { hit('book-' + document.body.dataset.key); if (first && standalone) hit('home'); }
+
+  var deferred = null;
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred = e; });
+  window.addEventListener('appinstalled', function(){ hit('installed'); });
+
+  var here = location.href.split('#')[0];
+  function chromeIntent(){ return 'intent://' + location.host + location.pathname + location.search + '#Intent;scheme=https;package=com.android.chrome;end'; }
+  function guideHTML(){
+    var s = '<b class="gt">📌 홈 화면에 책장 저장하기</b>';
+    if (inapp) {
+      s += '<p class="gw">지금은 인스타·카톡·네이버 같은 <b>앱 안 화면</b>이라 바로 저장이 안 돼요. 먼저 Chrome이나 Safari로 열어 주세요.</p>';
+      if (kakao) s += '<a class="gbtn" href="kakaotalk://web/openExternal?url=' + encodeURIComponent(here) + '">기본 브라우저로 열기</a>';
+      else if (android) s += '<a class="gbtn" href="' + chromeIntent() + '">Chrome으로 열기</a><p class="gs">안 열리면: 오른쪽 위 <b>⋮</b> → <b>다른 브라우저로 열기</b>(또는 Chrome에서 열기)</p>';
+      else s += '<ol class="gl"><li>오른쪽 위(또는 아래) <b>···</b> 누르기</li><li><b>Safari로 열기</b>(외부 브라우저로 열기) 누르기</li><li>Safari에서 이 버튼을 한 번 더 누르면 저장 방법이 나와요</li></ol>';
+      s += '<button class="gcopy" type="button">주소 복사하기</button><p class="gs">주소를 복사해 Chrome·Safari 주소창에 붙여 넣어도 돼요.</p>';
+    } else if (ios) {
+      s += '<ol class="gl"><li>화면 아래 가운데 <b>공유 버튼(□↑)</b> 누르기<br><span class="gs">버튼이 안 보이면 화면을 살짝 위로 올려 보세요</span></li><li>목록을 올려서 <b>「홈 화면에 추가」</b> 누르기</li><li>오른쪽 위 <b>「추가」</b> 누르면 끝!</li></ol>';
+    } else if (samsung) {
+      s += '<ol class="gl"><li>화면 아래 <b>≡ (메뉴)</b> 누르기</li><li><b>「현재 페이지 추가」</b> → <b>「홈 화면」</b></li><li><b>「추가」</b> 누르면 끝!</li></ol>';
+    } else {
+      s += '<ol class="gl"><li>오른쪽 위 <b>⋮</b> 누르기</li><li><b>「홈 화면에 추가」</b> 또는 <b>「앱 설치」</b> 누르기</li><li><b>「추가」</b>(설치) 누르면 끝!</li></ol>';
+    }
+    s += '<p class="gn">저장하면 홈 화면에 <b>' + C.short + '</b> 아이콘이 생겨요. 새 책이 나오면 책장에 저절로 늘어나요.</p><button class="gclose" type="button">닫기</button>';
+    return s;
+  }
+  function openGuide(){
+    hit('savebtn');
+    if (deferred && !inapp) { var d = deferred; deferred = null; d.prompt(); d.userChoice.then(function(r){ if (r.outcome === 'accepted') hit('installed'); }); return; }
+    var m = document.getElementById('guide');
+    m.querySelector('.gbox').innerHTML = guideHTML(); m.classList.add('on');
+    var cp = m.querySelector('.gcopy');
+    if (cp) cp.onclick = function(){ (navigator.clipboard ? navigator.clipboard.writeText(here) : Promise.reject()).then(function(){ cp.textContent = '복사됐어요 ✓'; }, function(){ prompt('이 주소를 복사하세요', here); }); };
+    m.querySelector('.gclose').onclick = function(){ m.classList.remove('on'); };
+  }
+  document.getElementById('guide').addEventListener('click', function(e){ if (e.target.id === 'guide') this.classList.remove('on'); });
+  document.querySelectorAll('[data-save]').forEach(function(b){ b.addEventListener('click', function(e){ e.preventDefault(); openGuide(); }); });
+  document.querySelectorAll('a[data-hit]').forEach(function(a){ a.addEventListener('click', function(){ hit(a.dataset.hit); }); });
+  if (inapp && !standalone) {
+    var b = document.createElement('div'); b.className = 'inapp';
+    b.innerHTML = '📌 홈 화면에 저장하려면 <b>' + (ios ? 'Safari로' : 'Chrome으로') + ' 열기</b>가 필요해요 <a href="#" data-save>방법</a>';
+    document.body.insertBefore(b, document.body.firstChild);
+    b.querySelector('a').addEventListener('click', function(e){ e.preventDefault(); openGuide(); });
+  }
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function(){});
+
+  // 체크 칸 저장 · 모두 펼치기 (책 쪽)
+  var key = 'ebook_' + (document.body.dataset.key || 'shelf'), saved = {};
+  try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch(e) {}
+  document.querySelectorAll('label.ck input').forEach(function(box, i){
+    box.checked = !!saved[i];
+    box.addEventListener('change', function(){ saved[i] = box.checked; localStorage.setItem(key, JSON.stringify(saved)); });
+  });
+  var all = document.getElementById('openall');
+  if (all) all.addEventListener('click', function(e){ e.preventDefault();
+    var items = document.querySelectorAll('details.item'); var open = !items[0].open;
+    items.forEach(function(d){ d.open = open; }); all.textContent = open ? '모두 접기' : '모두 펼치기'; });
+  // 마지막으로 본 책 기억
+  if (page === 'book') localStorage.setItem('sh_last', JSON.stringify({k: document.body.dataset.key, t: document.title}));
+  var last = document.getElementById('last');
+  if (last) { try { var l = JSON.parse(localStorage.getItem('sh_last')); var a = document.querySelector('.book[data-k="' + l.k + '"]');
+    if (a) { last.innerHTML = '📖 이어 읽기 · <a href="' + a.getAttribute('href') + '">' + a.querySelector('.bt').textContent + '</a>'; last.hidden = false; } } catch(e) {} }
+})();
+</script></body></html>

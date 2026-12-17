@@ -1,0 +1,676 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>아이 손바닥이 노래졌어요 30가지 _ 맘들의 정보터</title><meta name="theme-color" content="#6a4a9c"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="정보터 책장"><style>
+  @page { size: A4; margin: 20mm 17mm 18mm; }
+  :root {
+    --purple: #6a4a9c; --purple-d: #4e3578; --purple-l: #f1ecf8;
+    --green: #3d8a68; --green-l: #eef7f2; --coral: #e2736c; --red: #d64545;
+    --text: #232323; --gray: #6b6b6b; --line: #e3e0e8;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body { font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; color: var(--text); font-size: 10.6pt; line-height: 1.75; word-break: keep-all; }
+  p { margin: 0 0 9pt; }
+  b, strong { font-weight: 700; }
+  .pb { break-before: page; }
+  .nobreak { break-inside: avoid; }
+
+  /* cover */
+  .cover { height: 257mm; display: flex; flex-direction: column; padding-top: 18mm; }
+  .series { color: var(--green); font-weight: 700; font-size: 11pt; margin-bottom: 14mm; }
+  .keyword { color: var(--purple); font-size: 56pt; font-weight: 900; line-height: 1.1; margin-bottom: 4mm; letter-spacing: -1px; }
+  .title { font-size: 25pt; font-weight: 800; line-height: 1.38; margin-bottom: 7mm; }
+  .hook { color: var(--gray); font-size: 12.5pt; line-height: 1.7; margin-bottom: 6mm; }
+  .tags span { display: inline-block; border: 1px solid #d9d6de; border-radius: 20px; padding: 1px 11px; font-size: 8.8pt; color: #555; margin: 0 5px 5px 0; }
+  .cover-foot { margin-top: auto; font-size: 10pt; line-height: 1.9; border-bottom: 1px solid var(--line); padding-bottom: 5mm; }
+  .cover-foot b { color: var(--purple); }
+  .cover-foot .muted { color: var(--gray); font-size: 9pt; }
+
+  /* toc */
+  h1.sec { font-size: 15pt; font-weight: 800; margin: 0 0 6mm; padding-bottom: 3mm; border-bottom: 2px solid var(--text); }
+  table.toc { width: 100%; border-collapse: collapse; margin-bottom: 7mm; }
+  table.toc td { padding: 7px 4px; border-bottom: 1px solid var(--line); font-size: 10.4pt; vertical-align: top; }
+  table.toc td.k { width: 14mm; color: var(--purple); font-weight: 800; }
+  .notice { background: #f7f6f9; border: 1px solid var(--line); border-radius: 6px; padding: 10px 14px; font-size: 9.4pt; color: #555; line-height: 1.7; }
+  .notice.red { background: #fdf2f1; border-color: #f0c8c4; color: #8a2f2a; }
+
+  /* section titles */
+  h2.pt { font-size: 15pt; font-weight: 800; margin: 0 0 5mm; }
+  h3 { font-size: 12.4pt; color: var(--purple); font-weight: 800; margin: 7mm 0 3mm; }
+  h4 { font-size: 11pt; font-weight: 800; margin: 5mm 0 2mm; }
+  h3, h4 { break-after: avoid; page-break-after: avoid; }
+
+  .mentor { background: var(--purple-l); border-left: 4px solid var(--purple); border-radius: 0 6px 6px 0; padding: 10px 15px; margin: 5mm 0; break-inside: avoid; }
+  .mentor .lb { font-size: 8.8pt; color: var(--purple); font-weight: 800; margin-bottom: 2px; }
+  .mentor p { margin: 0; }
+
+  ol.use, ul.dot { padding-left: 18px; margin: 0 0 9pt; }
+  ol.use li, ul.dot li { margin-bottom: 4px; }
+
+  /* banners */
+  .banners { border: 1.5px solid #e8a9a2; background: #fdf7f5; border-radius: 4px; padding: 14px 26px; margin: 0 0 9mm; break-inside: avoid; }
+  .banners a { display: block; text-align: center; color: #fff; text-decoration: none; font-weight: 700; font-size: 10.4pt; padding: 10px 6px; margin: 9px 0; border-radius: 3px; box-shadow: 3px 3px 0 rgba(0,0,0,.18); }
+  .b1 { background: #e7756f; } .b2 { background: #4fa486; } .b3 { background: #9b7bc6; }
+
+  /* chapter head */
+  .ch-head { border-top: 3px solid var(--purple); padding-top: 4mm; margin-bottom: 6mm; break-inside: avoid; }
+  .ch-head .lab { color: var(--green); font-size: 9.4pt; font-weight: 700; }
+  .ch-head .big { color: var(--purple); font-size: 27pt; font-weight: 900; line-height: 1.25; margin: 1mm 0 1mm; }
+  .ch-head .sub { font-size: 14pt; font-weight: 800; line-height: 1.4; margin-bottom: 2mm; }
+  .ch-head .desc { color: var(--gray); font-size: 10pt; }
+  .ch-head.compact .big { font-size: 21pt; }
+  .ch-head.compact { margin-bottom: 3mm; }
+
+  /* tables */
+  table.t { width: 100%; border-collapse: collapse; margin: 2mm 0 6mm; font-size: 9.4pt; line-height: 1.55; break-inside: avoid; }
+  table.t th { background: var(--purple-l); color: var(--purple-d); text-align: left; padding: 5px 8px; font-weight: 800; border-bottom: 1.5px solid #cfc2e4; }
+  table.t td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.t td:first-child { font-weight: 700; }
+  .tl td.g { background: #e6f5ea; font-weight: 800; color: #1d6b37; }
+  .tl td.y { background: #fff6d9; font-weight: 800; color: #8a6200; }
+  .tl td.r { background: #fde7e5; font-weight: 800; color: #a12a22; }
+
+  /* summary */
+  .sum { background: var(--green-l); border: 1.5px solid #b9dcc9; border-radius: 6px; padding: 11px 16px; margin: 6mm 0 8mm; break-inside: avoid; }
+  .sum .lb { color: var(--green); font-weight: 800; font-size: 9.4pt; margin-bottom: 3px; }
+  .sum p { margin: 0; font-size: 10.6pt; }
+
+  /* steps */
+  .step { border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; margin: 0 0 3mm; break-inside: avoid; }
+  .step .n { display: inline-block; background: var(--purple); color: #fff; font-weight: 800; font-size: 9pt; padding: 1px 9px; border-radius: 10px; margin-right: 6px; }
+  .step .h { font-weight: 800; font-size: 11pt; }
+  .step p { margin: 4px 0 0; font-size: 10pt; }
+  .step .say { color: var(--purple-d); font-weight: 700; }
+
+  /* items */
+  .grp { display: block; width: fit-content; background: var(--purple); color: #fff; font-weight: 800; font-size: 10pt; padding: 3px 12px; border-radius: 4px; margin: 3mm 0 3mm; break-after: avoid; page-break-after: avoid; }
+  .item { border: 1px solid var(--line); border-radius: 8px; padding: 5px 12px 4px; margin: 0 0 2mm; break-inside: avoid; }
+  .item .hd { font-weight: 800; font-size: 10.4pt; margin-bottom: 2px; }
+  .item .hd .no { color: #9a9a9a; margin-right: 6px; }
+  .item .x { color: #444; font-size: 9.2pt; margin-bottom: 2px; }
+  .item .x::before { content: "✕"; color: var(--red); font-weight: 900; margin-right: 6px; }
+  .item .o { background: var(--purple-l); border-left: 4px solid var(--purple); padding: 3px 9px; font-weight: 700; font-size: 9.4pt; line-height: 1.5; margin-bottom: 3px; }
+  .item .o::before { content: "✓"; display: inline-block; background: var(--green); color: #fff; width: 15px; height: 15px; line-height: 15px; text-align: center; border-radius: 3px; font-size: 9pt; margin-right: 6px; }
+  .item .tip { color: var(--gray); font-size: 8.6pt; line-height: 1.45; }
+  .item .tip::before { content: "💡 "; }
+  .item .sos { color: var(--red); font-size: 8.6pt; font-weight: 700; line-height: 1.45; margin-top: 2px; }
+  .item .sos::before { content: "🚨 "; }
+
+  /* card */
+  .card { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; break-inside: avoid; }
+  .card .ct { text-align: center; font-size: 14pt; font-weight: 900; color: var(--purple-d); }
+  .card .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 9px; }
+  .cols { display: flex; gap: 14px; }
+  .cols > div { flex: 1; }
+  .cg { margin-bottom: 8px; }
+  .cg .gh { display: inline-block; background: var(--green); color: #fff; font-size: 8.6pt; font-weight: 800; padding: 1px 9px; border-radius: 3px; margin-bottom: 3px; }
+  .cg ol { margin: 0; padding-left: 0; list-style: none; font-size: 8.9pt; line-height: 1.6; }
+  .cg ol li { display: flex; gap: 6px; }
+  .cg ol li .i { color: var(--purple); font-weight: 800; min-width: 15px; }
+  .call { background: #fdf2f1; border: 1.5px dashed #e39a93; border-radius: 8px; padding: 8px 12px; font-size: 9pt; line-height: 1.65; margin-top: 4px; }
+  .call b { color: var(--red); }
+
+  /* flow chart */
+  .flow { display: flex; flex-direction: column; gap: 0; }
+  .flow .fs { display: flex; align-items: center; gap: 10px; border: 1.5px solid #cfc2e4; border-radius: 8px; padding: 6px 12px; background: #fff; }
+  .flow .fs .tm { flex: 0 0 22mm; color: var(--purple); font-weight: 900; font-size: 9.6pt; }
+  .flow .fs .qq { flex: 1; font-weight: 700; font-size: 9.8pt; }
+  .flow .fs .aa { flex: 0 0 52mm; font-size: 9pt; color: var(--green); font-weight: 700; }
+  .flow .ar { text-align: center; color: #b3a3d1; font-size: 9pt; line-height: 1.2; }
+  .flow .fs.red { border-color: #e9a29c; background: #fdf2f1; }
+  .flow .fs.red .tm, .flow .fs.red .aa { color: var(--red); }
+
+  /* checklist */
+  .chk { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; }
+  .chk .ct { text-align: center; font-size: 13pt; font-weight: 900; color: var(--purple-d); }
+  .chk .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 8px; }
+  .chk ul { list-style: none; padding: 0; margin: 2px 0 8px; font-size: 9.4pt; line-height: 1.55; }
+  .chk ul li { padding: 3px 0; border-bottom: 1px dotted #ddd; }
+  .chk ul li::before { content: "☐"; margin-right: 7px; color: var(--purple); }
+  .fill { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; table-layout: fixed; }
+  .fill td { border: 1px solid #ddd; padding: 6px 8px; }
+  .fill td:nth-child(odd) { background: var(--purple-l); font-weight: 700; width: 20%; }
+  .fill td:nth-child(even) { width: 30%; }
+  .small { font-size: 8.6pt; color: var(--gray); line-height: 1.6; }
+
+  table.q { width: 100%; border-collapse: collapse; font-size: 9.6pt; margin: 2mm 0 4mm; }
+  table.q td { border-bottom: 1px solid var(--line); padding: 3.5px 6px; vertical-align: middle; }
+  table.q td.n { width: 8mm; color: var(--purple); font-weight: 800; }
+  table.q td.b { width: 16mm; text-align: center; color: var(--purple); font-weight: 700; white-space: nowrap; }
+  table.q tr.hot td.n::after { content: "★"; color: #e85d4a; margin-left: 1px; }
+
+  table.log { width: 100%; border-collapse: collapse; font-size: 9pt; margin: 2mm 0 4mm; }
+  table.log th { background: var(--purple-l); color: var(--purple-d); padding: 5px 4px; border: 1px solid #d8cdea; font-weight: 800; }
+  table.log td { border: 1px solid #e0d8ec; padding: 9px 5px; text-align: center; }
+  table.log td:first-child { font-weight: 700; background: #faf8fd; }
+
+  table.memo { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; }
+  table.memo td { border: 1px solid #ddd3ea; padding: 7px 8px; vertical-align: top; }
+  table.memo td.lbl { background: var(--purple-l); font-weight: 700; width: 24%; }
+  .lines { height: 9mm; border-bottom: 1px dotted #aaa; }
+
+  .faq .q { font-weight: 800; margin-top: 4mm; }
+  .faq .a { margin: 1mm 0 0; }
+
+  ol.guide { padding-left: 18px; font-size: 9.2pt; line-height: 1.6; }
+  ol.guide li { margin-bottom: 3px; }
+  .disc { border: 2px solid #333; border-radius: 4px; padding: 10px 14px; margin: 4mm 0; font-size: 9.3pt; line-height: 1.65; break-inside: avoid; }
+  .disc .dh { font-weight: 900; font-size: 11pt; margin-bottom: 4px; }
+  .disc p { margin: 0 0 6px; }
+  .colophon { margin-top: 5mm; padding-top: 4mm; border-top: 1px solid var(--line); text-align: center; font-size: 9.6pt; line-height: 1.7; color: #444; }
+  .colophon .bt { font-size: 12pt; font-weight: 900; color: var(--text); }
+
+.item{margin-bottom:1.5mm;padding:4px 11px 3px}.item .o{line-height:1.42;font-size:9.1pt}.item .x{font-size:8.9pt;margin-bottom:1px}.item .hd{font-size:10.2pt;margin-bottom:1px}.item .tip,.item .sos{font-size:8.4pt}.grp{margin:2mm 0 2mm}.tight .item{padding:3px 11px 2px;margin-bottom:1.2mm}.tight .item .o{line-height:1.36}.tight .sum{margin:3mm 0 0;padding:8px 14px}
+
+@page { size: auto; }
+html { background: #efedf3; }
+body { max-width: 640px; margin: 0 auto; background: #fff; font-size: 17px; line-height: 1.75; padding: 0 0 90px; }
+section { padding: 26px 20px 10px; scroll-margin-top: 56px; }
+.pb { break-before: auto; border-top: 10px solid #efedf3; }
+p { margin: 0 0 12px; }
+.cover { height: auto; min-height: 78vh; padding-top: 40px; }
+.series { font-size: 15px; margin-bottom: 28px; }
+.keyword { font-size: 40px; }
+.title { font-size: 24px; }
+.hook { font-size: 16px; }
+.tags span { font-size: 13px; }
+.cover-foot { font-size: 15px; margin-top: 30px; }
+.cover-foot .muted { font-size: 13px; }
+h1.sec, h2.pt { font-size: 22px; }
+h3 { font-size: 19px; margin: 26px 0 10px; }
+h4 { font-size: 17px; }
+table.toc td { font-size: 16px; padding: 13px 4px; }
+table.toc td.k { width: 52px; }
+table.toc a { color: inherit; text-decoration: none; display: block; }
+table.toc a::after { content: " ›"; color: var(--purple); font-weight: 800; }
+table.t { display: block; overflow-x: auto; }
+table.t th, table.t td { font-size: 15px; padding: 7px 8px; line-height: 1.55; }
+.notice { font-size: 15px; }
+.small, .muted { font-size: 14px; }
+.ch-head .big { font-size: 34px !important; }
+.ch-head .lab, .ch-head .sub, .ch-head .desc { font-size: 15px !important; }
+.mentor p, .sum p { font-size: 16px; }
+.grp { font-size: 16px; margin: 18px 0 8px !important; }
+.cols { display: block !important; }
+.chk .ct, .card .ct { font-size: 19px; }
+.chk .cs, .card .cs { font-size: 14px; }
+.chk td, .card li, .card td { font-size: 15px; }
+.faq .q { font-size: 17px; } .faq .a { font-size: 16px; }
+.guide li, .disc p { font-size: 14px; }
+.colophon { font-size: 14px; }
+/* 누르면 펼치는 항목 */
+details.item { border: 1px solid var(--line); border-radius: 12px; margin: 0 0 10px !important; padding: 0 !important; background: #fff; }
+details.item summary { list-style: none; cursor: pointer; padding: 12px 14px; display: flex; gap: 10px; align-items: flex-start; }
+details.item summary::-webkit-details-marker { display: none; }
+details.item .no { min-width: 30px; height: 26px; border-radius: 13px; background: var(--purple); color: #fff !important;
+  font-size: 13px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin: 1px 0 0 !important; }
+details.item .st { flex: 1; }
+details.item .st b.h { display: block; font-size: 17px; font-weight: 800; line-height: 1.45; }
+details.item .st .x { font-size: 14.5px !important; color: #555; margin: 3px 0 0 !important; font-weight: 400; }
+details.item .ar { color: var(--purple); font-size: 18px; transition: transform .2s; margin-top: 1px; }
+details.item[open] .ar { transform: rotate(90deg); }
+details.item[open] summary { background: var(--purple-l); border-radius: 12px 12px 0 0; }
+details.item .bd { padding: 10px 14px 12px 14px; }
+.blank { display: inline-block; width: 64px; border-bottom: 1.5px solid #999; margin: 0 3px; }
+table.memo, table.memo tbody { display: block; width: 100%; } table.memo tr { display: flex; } table.memo td { font-size: 15px; } table.memo td.lbl { flex: 0 0 74px; }
+* { overflow-wrap: anywhere; }
+details.item .o { font-size: 16px !important; line-height: 1.6 !important; }
+details.item .tip, details.item .sos { font-size: 14.5px !important; margin-top: 6px; }
+.hint { font-size: 14px; color: var(--gray); text-align: center; margin: 0 0 12px; }
+/* 체크 칸 */
+label.ck { display: inline-flex; align-items: center; gap: 3px; cursor: pointer; margin: 2px 10px 2px 0; }
+label.ck input { width: 19px; height: 19px; accent-color: var(--purple); margin: 0 2px 0 0; }
+/* 위쪽 막대·버튼 */
+.bar { position: sticky; top: 0; z-index: 9; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line);
+  display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; font-size: 14px; font-weight: 800; color: var(--purple-d); }
+.bar a { background: var(--purple); color: #fff; text-decoration: none; border-radius: 18px; padding: 6px 14px; font-size: 14px; }
+.cta { margin: 22px 0; }
+.cta .ch { text-align: center; font-weight: 800; font-size: 17px; margin-bottom: 10px; }
+.cta a { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); border: 2px solid var(--purple);
+  border-radius: 14px; padding: 12px 14px; margin-bottom: 10px; background: #fff; }
+.cta a .ic { font-size: 26px; }
+.cta a b { display: block; font-size: 17px; color: var(--purple-d); }
+.cta a small { display: block; font-size: 13.5px; color: var(--gray); }
+.cta a .ar { margin-left: auto; color: var(--purple); font-weight: 900; font-size: 22px; }
+.navtop { display: none; }
+
+
+.bar { gap: 8px; }
+.bar > span:nth-child(2) { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar > span:last-child { display: flex; gap: 6px; flex: 0 0 auto; }
+.bar a { white-space: nowrap; flex: 0 0 auto; }
+.bar .back { background: #fff !important; color: var(--purple) !important; border: 1.5px solid var(--purple); }
+.cta .ch { font-size: 17px; }
+.more { text-align: center; font-size: 13.5px; color: #888; margin: 4px 0 18px; line-height: 1.9; }
+.more a { color: #666; }
+
+
+:root { --purple: #6a4a9c; --purple-d: #4e3578; --purple-l: #f1ecf8; }
+.inapp { background: #fff7d6; color: #5a4600; font-size: 14px; padding: 10px 14px; line-height: 1.5; border-bottom: 1px solid #ecd98f; }
+.inapp a { color: var(--purple-d); font-weight: 800; margin-left: 6px; }
+#guide { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: none; align-items: flex-end; justify-content: center; z-index: 99; }
+#guide.on { display: flex; }
+.gbox { background: #fff; width: 100%; max-width: 520px; border-radius: 20px 20px 0 0; padding: 22px 22px 28px; font-size: 16px; line-height: 1.65; color: #222; }
+.gt { display: block; font-size: 20px; margin-bottom: 10px; color: var(--purple-d); }
+.gl { padding-left: 22px; margin: 8px 0; } .gl li { margin: 8px 0; }
+.gw { background: var(--purple-l); border-radius: 10px; padding: 10px 12px; font-size: 15px; }
+.gs { color: #777; font-size: 13.5px; }
+.gn { font-size: 14.5px; color: #555; border-top: 1px dashed #ddd; padding-top: 10px; margin-top: 12px; }
+.gbtn, .gclose, .gcopy { display: block; width: 100%; text-align: center; border-radius: 12px; padding: 13px; font-size: 16px; font-weight: 800; margin-top: 10px; border: 0; text-decoration: none; font-family: inherit; }
+.gbtn { background: var(--purple); color: #fff; }
+.gcopy { background: #fff; color: var(--purple-d); border: 1.5px solid var(--purple); }
+.gclose { background: #eee; color: #444; }
+.standalone [data-save] { display: none !important; }
+</style></head><body data-page="book" data-key="yellowpalm"><div class="bar"><a class="back" href="./">‹ 책장</a><span>아이 손바닥이 노래졌어요 30가지</span><span><a href="#toc">목차</a> <a href="#" id="openall" style="background:#fff;color:var(--purple);border:1.5px solid var(--purple)">펼치기</a></span></div>
+
+<section class="cover">
+  <div class="series">맘들의 정보터 겨울 건강 가이드</div>
+  <div class="keyword">눈 흰자부터!</div>
+  <div class="title">아이 손바닥이<br>노래졌어요 30가지<br>귤·당근 때문일까, 황달일까 구별하는 법</div>
+  <div class="hook">"귤 좀 먹었더니 손바닥이 노래요… 괜찮은 걸까요?"<br>눈 흰자 · 소변 색 · 변 색 · 아이 컨디션 4가지만 보면 돼요<br>1주 음식 일기 · 병원 갈 때 메모까지</div>
+  <div class="tags"><span>육아</span><span>0~7세</span><span>손바닥 노란색</span><span>귤 많이 먹은 아이</span><span>황달 구별</span><span>겨울 건강</span></div>
+  <div class="cover-foot">
+    지은이 <b>건강마컨</b><br>
+    펴낸곳 <b>맘들의 정보터</b><br>
+    <span class="muted">2026년 12월 기준</span>
+  </div>
+</section>
+
+<section id="toc" class="pb">
+  <h1 class="sec">목차</h1>
+  <table class="toc">
+    <tr><td class="k"><a href="#start">시작</a></td><td><a href="#start">프롤로그 · 귤 한 상자 다음 날, 노래진 손바닥</a></td></tr>
+    <tr><td class="k"><a href="#ch1">1장</a></td><td><a href="#ch1">손바닥이 노래지는 이유 · 음식 때문 vs 황달 · 우리 아이 신호등</a></td></tr>
+    <tr><td class="k"><a href="#ch2">2장</a></td><td><a href="#ch2">원칙 · 3대 착각 vs "눈 흰자 · 소변·변 색 · 컨디션 · 식단 기록" 4단계</a></td></tr>
+    <tr><td class="k"><a href="#ch3">3장</a></td><td><a href="#ch3">실전 1 · 집에서 살펴보기와 식단 바꾸기 (방법 1~15)</a></td></tr>
+    <tr><td class="k"><a href="#ch4">4장</a></td><td><a href="#ch4">실전 2 · 아기·신생아 · 병원 가야 할 신호 · 진료 준비 (방법 16~30)</a></td></tr>
+    <tr><td class="k"><a href="#appx">5장</a></td><td><a href="#appx">부록 · 1주 음식 일기 · 병원 갈 때 메모 · 핵심 20</a></td></tr>
+    <tr><td class="k">끝</td><td>에필로그 · 자주 묻는 질문 · 이용 안내 · 면책조항 · 판권</td></tr>
+  </table>
+  <div class="notice red">
+    <b>이럴 땐 책보다 병원이 먼저예요.</b> <b>눈 흰자까지 노랗거나</b>, 소변이 진한 갈색이거나, 변이 <b>흰색·회색·연한 크림색</b>이거나, 아이가 처지고 잘 먹지 않거나 열·구토·배 아픔이 함께 있으면 바로 소아청소년과 진료를 받으세요. <b>신생아</b>가 노랗거나, 생후 2주가 지나도 노란 기가 남아 있으면 집에서 지켜보지 말고 진료를 받으세요.
+  </div>
+  <p></p>
+  <div class="notice">
+    이 책은 손바닥·발바닥이 노래진 아이를 보고 걱정하는 부모를 위해 정리한 <b>생활 참고 자료</b>예요. 질병관리청 국가건강정보포털 등에서 안내하는 황달·영유아 건강의 기본 내용을 바탕으로, 집에서 무엇을 살펴보고 언제 병원에 가야 하는지를 정리했어요(2026년 12월 기준). 진단을 대신하지 않으며, 아이 상태는 저마다 다르니 걱정되면 소아청소년과 의사와 상의하세요. 자세한 이용 안내와 면책조항은 책 마지막에 있습니다.
+  </div>
+</section>
+
+<section id="start" class="pb">
+  <h2 class="pt">프롤로그 · 귤 한 상자 다음 날, 노래진 손바닥</h2>
+  <p>겨울이면 거실 한쪽에 귤 상자가 놓여요. 아이는 앉은 자리에서 하나, 둘, 다섯 개. 저녁엔 당근이 들어간 카레, 간식은 고구마. 그러다 목욕시키던 엄마가 멈칫해요. "어? 손바닥이 왜 이렇게 노랗지?"</p>
+  <p>검색창에 "아이 손바닥 노란색"을 치면 "황달", "간" 같은 무서운 단어가 먼저 보여요. 마음이 쿵 내려앉죠. 그런데 많은 경우는 <b>귤·당근·호박·고구마처럼 주황색 음식</b>을 많이 먹어서 생기는 변화예요. 이걸 <b>카로틴혈증</b>이라고 불러요.</p>
+  <p>중요한 건 "음식 때문일 거야" 하고 넘기기 전에, <b>딱 4가지</b>를 확인하는 거예요. 눈 흰자, 소변 색, 변 색, 아이 컨디션. 이 책은 그 4가지를 집에서 차분히 보는 법과, 바로 병원에 가야 하는 신호를 30가지로 정리했어요.</p>
+  <div class="mentor">
+    <div class="lb">멘토의 따뜻한 조언</div>
+    <p>겁먹기 전에 <b>밝은 낮에 아이 눈 흰자</b>부터 보세요. 손바닥만 노랗고 눈 흰자가 하얗다면 숨 한 번 고르고, 이 책의 순서대로 살펴보면 돼요. 그래도 마음이 놓이지 않으면 진료를 받는 게 정답이에요.</p>
+  </div>
+  <h4>이 책 사용법 · 겁내지 말고, 놓치지도 말고</h4>
+  <ol class="use">
+    <li>1~2장에서 <b>음식 때문과 황달의 차이</b>, <b>4단계 확인 순서</b>를 먼저 익혀 두세요.</li>
+    <li>3장은 집에서 살펴보고 식단을 바꾸는 방법, 4장은 아기·신생아와 병원에 가야 할 신호예요. ✕는 흔한 실수, ✓는 이렇게 해 보기, 💡는 팁, 🔴는 꼭 지킬 것이에요.</li>
+    <li>부록의 <b>1주 음식 일기</b>에 아이가 먹은 주황색 음식을 적고, 손바닥 색 변화를 함께 기록해요.</li>
+    <li>진료를 받을 땐 <b>병원 갈 때 메모</b>를 채워 가면 짧은 진료 시간에도 빠짐없이 전할 수 있어요.</li>
+  </ol>
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_yellowpalm_shelf" data-hit="shop-yellowpalm" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1TmEGCinOm1Q7m3JxAHS5di9NZPotUn5f/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+</section>
+
+<section id="ch1" class="pb">
+  <div class="ch-head">
+    <div class="lab">제1장 · 손바닥이 노래지는 이유</div>
+    <div class="big">주황색 음식 vs 황달</div>
+    <div class="sub">음식 때문인지, 몸의 신호인지 · 우리 아이 신호등</div>
+    <div class="desc">손바닥 색만으로는 알 수 없어요. 눈 흰자와 소변·변 색, 아이 컨디션을 같이 봐야 해요.</div>
+  </div>
+  <h3>음식 때문(카로틴혈증) vs 황달, 이렇게 달라요</h3>
+  <table class="t">
+    <tr><th style="width:22%">살펴볼 곳</th><th style="width:39%">음식 때문일 때 (카로틴혈증)</th><th>황달일 수 있을 때</th></tr>
+    <tr><td>👀 눈 흰자</td><td><b>하얗게</b> 그대로예요</td><td>눈 흰자까지 <b>노랗게</b> 보여요</td></tr>
+    <tr><td>✋ 노란 곳</td><td>손바닥 · 발바닥 · 코 옆처럼 피부가 두꺼운 곳 위주</td><td>얼굴·몸 전체 피부가 노래지기도 해요</td></tr>
+    <tr><td>💧 소변</td><td>평소와 비슷해요</td><td>콜라·진한 갈색처럼 <b>진해질</b> 수 있어요</td></tr>
+    <tr><td>💩 변</td><td>평소 색이에요</td><td><b>흰색·회색·연한 크림색</b>이 될 수 있어요</td></tr>
+    <tr><td>🧒 컨디션</td><td>잘 놀고 잘 먹어요</td><td>처짐 · 잘 안 먹음 · 열 · 구토 · 배 아픔이 함께 있기도 해요</td></tr>
+    <tr><td>🍊 식단</td><td>귤·당근·호박·고구마 등을 많이·자주 먹었어요</td><td>먹은 것과 관계없이 나타나요</td></tr>
+  </table>
+  <p class="small">※ 카로틴혈증은 베타카로틴이 많은 음식을 많이 먹어 피부가 노랗게 보이는 상태로, 보통 그 음식을 줄이면 시간이 지나며 서서히 돌아와요. 다만 위 표는 집에서 살펴보는 <b>참고 기준</b>일 뿐, 진단은 진료로 해요.</p>
+
+  <h3>노랗게 만드는 대표 음식</h3>
+  <table class="t">
+    <tr><th style="width:26%">종류</th><th>예시</th></tr>
+    <tr><td>🍊 과일</td><td>귤 · 오렌지 · 망고 · 단감 · 살구</td></tr>
+    <tr><td>🥕 채소</td><td>당근 · 단호박 · 고구마 · 시금치 같은 진한 녹황색 채소</td></tr>
+    <tr><td>🍼 기타</td><td>당근·호박을 많이 넣은 이유식 · 주스 · 퓌레</td></tr>
+  </table>
+
+  <h3>우리 아이 신호등</h3>
+  <table class="t">
+    <tr><th style="width:18%">신호</th><th style="width:44%">이런 모습이 보여요</th><th>이때 할 일</th></tr>
+    <tr><td>🔴 빨강</td><td>눈 흰자가 노래요 · 진한 갈색 소변 · 흰색·회색 변 · 처짐·열·구토·배 아픔 · 가려움 · 멍·배 불러 보임 · 신생아가 노래요</td><td><b>바로 소아청소년과</b> (방법 21~27)</td></tr>
+    <tr><td>🟡 노랑</td><td>눈 흰자는 하얀데, 식단을 줄인 뒤 2~3주가 지나도 손바닥 색이 그대로예요</td><td>음식 일기를 들고 <b>진료 예약</b> (방법 28)</td></tr>
+    <tr><td>🟢 초록</td><td>손바닥·발바닥만 노랗고, 눈 흰자 하얗고, 잘 먹고 잘 놀아요</td><td>주황색 음식 줄이고 <b>골고루</b> · 음식 일기 (방법 9~15)</td></tr>
+  </table>
+  <p class="small">※ 아이 상태를 진단하는 표가 아니라, 지금 무엇을 할지 고르는 <b>참고 기준</b>이에요. 애매하면 언제든 진료를 받으세요.</p>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>손바닥이 노랄 때 가장 먼저 볼 곳은 <b>눈 흰자</b>예요. 오늘 낮, 창가 밝은 곳에서 아이 눈 흰자와 손바닥을 같이 살펴보고, 어제 먹은 주황색 음식을 적어 보세요.</p>
+  </div>
+</section>
+
+<section id="ch2" class="pb">
+  <div class="ch-head">
+    <div class="lab">제2장 · 원칙</div>
+    <div class="big">손바닥 → 눈 흰자부터</div>
+    <div class="sub">3대 착각 vs "눈 흰자 · 소변·변 색 · 컨디션 · 식단 기록" 4단계</div>
+    <div class="desc">손바닥 색에 놀라기보다, 정해진 순서대로 살펴보면 마음도 판단도 차분해져요.</div>
+  </div>
+  <h3>노란 손바닥 3대 착각</h3>
+  <table class="t">
+    <tr><th style="width:31%">✕ 흔한 오해</th><th style="width:37%">실제로는</th><th>✓ 이렇게 바꿔요</th></tr>
+    <tr><td>"손바닥이 노래면 무조건 황달이야"</td><td>귤·당근 같은 음식 때문인 경우도 많아요</td><td>"눈 흰자부터 보자"</td></tr>
+    <tr><td>"귤 때문이니까 신경 안 써도 돼"</td><td>음식 때문이라고 단정하면 황달 신호를 놓칠 수 있어요</td><td>"4가지는 꼭 확인"</td></tr>
+    <tr><td>"주황색 음식은 이제 다 끊자"</td><td>아이에게 필요한 영양이 든 음식이라 끊을 필요는 없어요. 양과 횟수가 문제예요</td><td>"끊지 말고 골고루"</td></tr>
+  </table>
+
+  <h3>4단계 확인 순서</h3>
+  <div class="step"><span class="n">1</span><span class="h">눈 흰자 — 밝은 자연광에서</span>
+    <p>형광등·노란 조명 아래선 누구나 노래 보여요. <b>낮에 창가</b>에서 아이 아래 눈꺼풀을 살짝 내려 흰자를 봐요. 흰자가 노랗다면 바로 진료예요.</p></div>
+  <div class="step"><span class="n">2</span><span class="h">소변·변 색 — 오늘 하루</span>
+    <p>소변이 <b>진한 갈색</b>인지, 변이 <b>흰색·회색·연한 크림색</b>인지 봐요. 기저귀를 쓰는 아기는 사진을 찍어 두면 진료 때 도움이 돼요.</p></div>
+  <div class="step"><span class="n">3</span><span class="h">컨디션 — 평소와 같은지</span>
+    <p>잘 먹고, 잘 놀고, 잘 자는지. <b>처짐 · 열 · 구토 · 배 아픔 · 가려움</b>이 함께 있다면 음식 때문으로 보기 어려워요.</p></div>
+  <div class="step"><span class="n">4</span><span class="h">식단 기록 — 최근 1~2주</span>
+    <p>귤·당근·호박·고구마를 얼마나 자주 먹었는지 적어요. 1~3단계가 모두 괜찮다면 주황색 음식을 줄이고 <b>2~3주</b> 지켜보며 기록해요.</p></div>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>순서는 <b>눈 흰자 → 소변·변 색 → 컨디션 → 식단 기록</b>. 오늘 이 네 줄을 휴대폰 메모에 적어 두고, 아이 손바닥이 노래 보일 때마다 꺼내 보세요.</p>
+  </div>
+</section>
+
+<section id="ch3" class="pb tight">
+  <div class="ch-head compact">
+    <div class="lab">제3장 · 실전 1</div>
+    <div class="big">방법 01 → 15</div>
+    <div class="sub">집에서 살펴보기와 식단 바꾸기</div>
+    <div class="desc">밝은 곳에서 차분히 보고, 끊기보다 골고루. 기록이 판단을 도와줘요.</div>
+  </div>
+
+  <p class="hint">✕ 흔한 모습을 누르면 ✓ 바꾸는 방법이 펼쳐져요</p><div class="grp">[집에서 살펴보기] 방법 1~8</div>
+  <details class="item"><summary><span class="no">01</span><span class="st"><b class="h">낮에, 창가에서 보기</b><div class="x">밤에 노란 조명 아래서 보고 깜짝 놀라기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">색은 조명에 따라 달라 보여요. <b>낮 자연광</b>에서 다시 보고, 같은 자리에서 사진을 찍어 두면 며칠 뒤 비교하기 쉬워요.</div></div></details>
+  <details class="item"><summary><span class="no">02</span><span class="st"><b class="h">엄마·아빠 손바닥과 나란히</b><div class="x">아이 손만 보고 "노란가?" 고민</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">어른 손바닥 옆에 <b>나란히 대고</b> 비교해요. 차이가 분명한지, 원래 피부 톤인지 구별하기 쉬워져요.</div></div></details>
+  <details class="item"><summary><span class="no">03</span><span class="st"><b class="h">눈 흰자 보는 법</b><div class="x">아이 눈을 억지로 벌리기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">아이가 위를 보게 하고 <b>아래 눈꺼풀을 살짝 내려</b> 흰자를 봐요. 흰자가 노랗다면 손바닥 색과 관계없이 진료를 받아요.</div><div class="sos">눈 흰자가 노래 보이면 "음식 때문"으로 넘기지 말고 바로 소아청소년과.</div></div></details>
+  <details class="item"><summary><span class="no">04</span><span class="st"><b class="h">노란 곳이 어디인지 보기</b><div class="x">"노랗다"로만 기억하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">손바닥 · 발바닥 · 코 옆처럼 <b>피부 두꺼운 곳만</b>인지, 얼굴·배·등까지 <b>온몸</b>인지 봐요. 온몸이 노래 보이면 진료가 먼저예요.</div></div></details>
+  <details class="item"><summary><span class="no">05</span><span class="st"><b class="h">소변 색 확인</b><div class="x">기저귀·변기 그냥 버리기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">오늘 소변이 <b>콜라·진한 갈색</b>처럼 진한지 봐요. 물을 적게 먹어 진한 노란색인 것과는 달라요. 애매하면 사진으로 남겨요.</div></div></details>
+  <details class="item"><summary><span class="no">06</span><span class="st"><b class="h">변 색 확인</b><div class="x">"응가 했구나" 하고 끝</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">변이 <b>흰색·회색·연한 크림색</b>이면 꼭 진료를 받아요. 사진을 찍어 가면 의사가 판단하는 데 도움이 돼요.</div></div></details>
+  <details class="item"><summary><span class="no">07</span><span class="st"><b class="h">컨디션 한 줄 메모</b><div class="x">"좀 피곤해 보이는데…" 기억만</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">"잘 먹음/잘 안 먹음 · 놀이 · 잠 · 열" 한 줄을 하루 한 번 적어요. 처짐·열·구토·배 아픔·가려움이 있으면 <b>진료</b>예요.</div></div></details>
+  <details class="item"><summary><span class="no">08</span><span class="st"><b class="h">최근 2주 식단 떠올리기</b><div class="x">"귤 좀 먹었나?" 막연하게</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">귤 하루 몇 개, 당근·호박·고구마 몇 번, 주스·퓌레는 얼마나. <b>숫자로</b> 떠올려 적어요. 부록 음식 일기를 써도 좋아요.</div></div></details>
+
+  <div class="grp">[식단 바꾸기] 방법 9~15 · 끊지 말고 골고루</div>
+  <details class="item"><summary><span class="no">09</span><span class="st"><b class="h">귤은 "한 번에 몇 개"를 정하기</b><div class="x">귤 상자를 아이 손 닿는 곳에</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">귤 상자는 <b>아이 손 닿지 않는 곳</b>에 두고, 간식 때 정한 개수만 접시에 담아요. 정하는 기준은 아이 나이·식사량에 맞춰 소아청소년과에서 상의해도 좋아요.</div></div></details>
+  <details class="item"><summary><span class="no">10</span><span class="st"><b class="h">주황색 음식이 겹치지 않게</b><div class="x">당근 카레 + 고구마 간식 + 귤 디저트</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">하루 식단에서 <b>주황색 음식이 겹치지 않게</b> 나눠요. 오늘 저녁이 단호박 죽이라면 간식은 사과·배·바나나처럼 다른 색으로.</div></div></details>
+  <details class="item"><summary><span class="no">11</span><span class="st"><b class="h">주스·퓌레 줄이기</b><div class="x">"과일이니까" 주스를 물처럼</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">주스·퓌레는 같은 양을 빨리, 많이 먹게 돼요. <b>과일은 통째로·조각으로</b>, 목마를 땐 물을 먼저 줘요.</div></div></details>
+  <details class="item"><summary><span class="no">12</span><span class="st"><b class="h">무지개 식단으로 바꾸기</b><div class="x">아이가 좋아하는 것만 반복</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">빨강·초록·흰색·보라 음식을 번갈아 넣어 <b>무지개 접시</b>를 만들어요. 아이와 "오늘 몇 가지 색 먹었지?" 세어 보면 놀이가 돼요.</div><div class="tip">노란 손바닥은 "한 가지를 많이" 먹은 신호일 때가 많아요. 골고루가 답이에요.</div></div></details>
+  <details class="item"><summary><span class="no">13</span><span class="st"><b class="h">이유식 재료 돌려쓰기</b><div class="x">잘 먹는다고 단호박·당근 이유식만 매일</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">이유식은 <b>재료를 돌려 가며</b> 써요. 잘 먹는 재료는 이틀에 한 번처럼 간격을 두고, 다른 채소·곡류·단백질을 함께 넣어요.</div></div></details>
+  <details class="item"><summary><span class="no">14</span><span class="st"><b class="h">할머니 댁 간식도 같이 맞추기</b><div class="x">집에선 줄였는데 주말마다 귤 한 봉지</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">조부모님께 <b>"요즘 귤은 하루 ○개만"</b>처럼 짧게 부탁하고, 대신 드실 간식 목록을 같이 드려요.</div></div></details>
+  <details class="item"><summary><span class="no">15</span><span class="st"><b class="h">줄이고 2~3주 기록하며 기다리기</b><div class="x">하루 줄이고 "왜 안 돌아오지?" 조급</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">음식 때문이라면 색은 <b>천천히</b> 돌아와요. 매주 같은 자리·같은 빛에서 사진을 찍어 비교해요. 2~3주가 지나도 그대로면 진료를 받아요.</div></div></details>
+
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>살펴볼 땐 <b>낮 자연광 · 눈 흰자 · 소변·변 색 · 컨디션</b>, 식단은 <b>끊지 말고 골고루</b>. 오늘 귤 상자를 아이 손 닿지 않는 곳으로 옮기고, 손바닥 사진을 한 장 찍어 두세요.</p>
+  </div>
+</section>
+
+<section id="ch4" class="pb tight">
+  <div class="ch-head compact">
+    <div class="lab">제4장 · 실전 2</div>
+    <div class="big">방법 16 → 30</div>
+    <div class="sub">아기·신생아 · 병원 가야 할 신호 · 진료 준비</div>
+    <div class="desc">신생아는 따로 봐요. 빨간 신호는 기다리지 않아요. 진료는 기록을 들고 가요.</div>
+  </div>
+
+  <div class="grp">[아기·신생아는 따로] 방법 16~20</div>
+  <details class="item"><summary><span class="no">16</span><span class="st"><b class="h">신생아 노란 기는 "음식 때문"이 아니에요</b><div class="x">"신생아는 원래 노랗대" 하고 지켜보기만</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">신생아는 아직 귤·당근을 먹지 않으니 노란 기는 <b>황달을 먼저</b> 생각해요. 노래 보이면 출생한 병원이나 소아청소년과에 꼭 확인해요.</div></div></details>
+  <details class="item"><summary><span class="no">17</span><span class="st"><b class="h">생후 2주가 지나도 노랄 때</b><div class="x">"좀 오래가네" 하고 넘기기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">생후 <b>2주가 지나도</b> 노란 기가 남아 있으면 진료를 받아요. 오래가는 황달은 원인 확인이 필요할 수 있어요.</div><div class="sos">아기 변이 흰색·회색·연한 크림색이면 날짜와 관계없이 바로 진료.</div></div></details>
+  <details class="item"><summary><span class="no">18</span><span class="st"><b class="h">잘 안 먹고 많이 자는 아기</b><div class="x">"순해서 잘 자나 봐"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">노랗고 <b>젖·분유를 잘 안 먹거나</b>, 깨우기 어려울 만큼 자거나, 축 처지면 바로 진료를 받아요.</div></div></details>
+  <details class="item"><summary><span class="no">19</span><span class="st"><b class="h">이유식 시작 뒤 노래진 아기</b><div class="x">"이유식 때문이지" 단정</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">이유식에서 당근·단호박·고구마를 자주 먹었다면 그럴 수 있어요. 그래도 <b>눈 흰자·소변·변 색</b> 확인은 똑같이 해요.</div></div></details>
+  <details class="item"><summary><span class="no">20</span><span class="st"><b class="h">영유아 건강검진 때 물어보기</b><div class="x">검진 날 "별일 없어요" 하고 끝</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">영유아 건강검진이 다가오면 손바닥 사진과 음식 일기를 들고 가 <b>"이 정도는 괜찮은가요?"</b> 하고 물어봐요.</div></div></details>
+
+  <div class="grp">[🔴 바로 병원 가야 할 신호] 방법 21~27</div>
+  <details class="item"><summary><span class="no">21</span><span class="st"><b class="h">눈 흰자가 노랄 때</b><div class="x">손바닥만 보고 "귤 때문"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">눈 흰자까지 노랗다면 음식 때문으로 보기 어려워요. <b>바로 소아청소년과</b>로 가요.</div></div></details>
+  <details class="item"><summary><span class="no">22</span><span class="st"><b class="h">소변이 진한 갈색일 때</b><div class="x">"물을 덜 마셨나?"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">물을 마셔도 소변이 <b>콜라색·진한 갈색</b>이면 진료를 받아요. 소변 사진을 찍어 가요.</div></div></details>
+  <details class="item"><summary><span class="no">23</span><span class="st"><b class="h">변이 흰색·회색일 때</b><div class="x">"먹은 게 그래서겠지"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">변이 <b>흰색·회색·연한 크림색</b>이면 꼭 진료를 받아요. 변 사진은 진료 때 큰 도움이 돼요.</div></div></details>
+  <details class="item"><summary><span class="no">24</span><span class="st"><b class="h">열·구토·배 아픔이 함께 있을 때</b><div class="x">감기인 줄 알고 해열만 신경</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">노란 기와 함께 <b>열 · 구토 · 배 아픔</b>이 있으면 <b>바로 진료</b>를 받아요. 증상이 시작된 날짜를 적어 가요.</div></div></details>
+  <details class="item"><summary><span class="no">25</span><span class="st"><b class="h">처지고 잘 안 먹을 때</b><div class="x">"입맛이 없나 봐"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">평소보다 <b>기운이 없고 잘 먹지 않으면</b> 노란 색과 함께 <b>바로 진료</b>를 받아요.</div></div></details>
+  <details class="item"><summary><span class="no">26</span><span class="st"><b class="h">몸이 가렵다고 긁을 때</b><div class="x">"겨울이라 건조해서"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">노란 기와 함께 <b>가려움</b>이 함께 있으면 단순 건조로 넘기지 말고 <b>바로 진료</b>를 받아요.</div></div></details>
+  <details class="item"><summary><span class="no">27</span><span class="st"><b class="h">멍이 잘 들거나 배가 불러 보일 때</b><div class="x">"놀다 부딪혔나 봐"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">이유 없이 <b>멍이 자주 들거나</b>, 배가 불러 보이면 노란 색과 함께 <b>바로 진료</b>를 받아요.</div><div class="sos">21~27 중 하나라도 있으면 "더 지켜보기" 대신 진료가 먼저예요.</div></div></details>
+
+  <div class="grp">[진료 준비] 방법 28~30</div>
+  <details class="item"><summary><span class="no">28</span><span class="st"><b class="h">줄여도 2~3주 그대로면 예약</b><div class="x">"원래 피부색인가 봐" 하고 포기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">빨간 신호가 없어도, 식단을 줄이고 <b>2~3주가 지나도 그대로</b>면 소아청소년과에서 확인해요. 필요하면 의사가 검사를 안내해요.</div></div></details>
+  <details class="item"><summary><span class="no">29</span><span class="st"><b class="h">사진 3장 챙기기</b><div class="x">진료실에서 "좀 노랬어요"만</div></span><span class="ar">›</span></summary><div class="bd"><div class="o"><b>손바닥 · 눈 흰자 · 변(또는 소변)</b> 사진을 날짜와 함께 챙겨요. 말보다 사진이 정확해요.</div></div></details>
+  <details class="item"><summary><span class="no">30</span><span class="st"><b class="h">병원 갈 때 메모 채우기</b><div class="x">진료 끝나고 "그거 물어볼걸…"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">부록 <b>병원 갈 때 메모</b>에 언제부터 · 어디가 · 먹은 음식 · 함께 있는 증상 · 궁금한 점을 적어 가요. 짧은 진료에도 빠짐없이 전할 수 있어요.</div></div></details>
+
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p><b>신생아는 따로</b>, 빨간 신호는 <b>기다리지 않기</b>, 진료는 <b>사진 3장과 메모</b>를 들고. 오늘 휴대폰 사진첩에 "손바닥 기록" 앨범을 하나 만들어 두세요.</p>
+  </div>
+</section>
+
+<section id="appx" class="pb">
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_yellowpalm_shelf" data-hit="shop-yellowpalm" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1TmEGCinOm1Q7m3JxAHS5di9NZPotUn5f/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="chk nobreak">
+    <div class="ct">1주 음식 일기 · 손바닥 기록</div>
+    <div class="cs">주황색 음식은 ○, 나머지는 한 줄로 · 손바닥 색은 낮에 같은 자리에서 · 🔴 신호가 있으면 기록보다 진료</div>
+    <table class="log">
+      <tr><th style="width:9%">요일</th><th style="width:30%">🍊 주황색 음식 (귤 몇 개·당근·호박·고구마·주스)</th><th style="width:25%">🥗 다른 색 음식</th><th style="width:18%">✋ 손바닥 색</th><th>👀 흰자·💧💩</th></tr>
+      <tr><td>월</td><td></td><td></td><td>진함·같음·옅음</td><td><label class="ck"><input type="checkbox">이상 없음</label></td></tr>
+      <tr><td>화</td><td></td><td></td><td>진함·같음·옅음</td><td><label class="ck"><input type="checkbox">이상 없음</label></td></tr>
+      <tr><td>수</td><td></td><td></td><td>진함·같음·옅음</td><td><label class="ck"><input type="checkbox">이상 없음</label></td></tr>
+      <tr><td>목</td><td></td><td></td><td>진함·같음·옅음</td><td><label class="ck"><input type="checkbox">이상 없음</label></td></tr>
+      <tr><td>금</td><td></td><td></td><td>진함·같음·옅음</td><td><label class="ck"><input type="checkbox">이상 없음</label></td></tr>
+      <tr><td>토</td><td></td><td></td><td>진함·같음·옅음</td><td><label class="ck"><input type="checkbox">이상 없음</label></td></tr>
+      <tr><td>일</td><td></td><td></td><td>진함·같음·옅음</td><td><label class="ck"><input type="checkbox">이상 없음</label></td></tr>
+    </table>
+    <table class="memo" style="margin-top:4mm">
+      <tr><td class="lbl">처음 본 날</td><td><span class="blank"></span> 월 <span class="blank"></span> 일</td><td class="lbl">사진 찍은 날</td><td><span class="blank"></span> / <span class="blank"></span> / <span class="blank"></span></td></tr>
+      <tr><td class="lbl">이번 주 귤</td><td>하루 <span class="blank"></span> 개까지</td><td class="lbl">컨디션</td><td><label class="ck"><input type="checkbox">잘 먹고 잘 놀아요</label></td></tr>
+      <tr><td class="lbl">이번 주 바꾼 것</td><td colspan="3"><div class="lines"></div></td></tr>
+    </table>
+  </div>
+</section>
+
+<section class="pb">
+  <div class="chk">
+    <div class="ct">병원 갈 때 메모</div>
+    <div class="cs">진료 전에 채워 가요 · 사진 3장(손바닥 · 눈 흰자 · 변/소변)과 함께</div>
+    <table class="memo">
+      <tr><td class="lbl">아이 나이</td><td><span class="blank"></span> 세 <span class="blank"></span> 개월</td><td class="lbl">처음 본 날</td><td><span class="blank"></span> 월 <span class="blank"></span> 일</td></tr>
+      <tr><td class="lbl">노란 곳</td><td colspan="3"><label class="ck"><input type="checkbox">손바닥 </label><label class="ck"><input type="checkbox">발바닥 </label><label class="ck"><input type="checkbox">코 옆 </label><label class="ck"><input type="checkbox">얼굴 </label><label class="ck"><input type="checkbox">배</label>·등 <label class="ck"><input type="checkbox">눈 흰자</label></td></tr>
+      <tr><td class="lbl">소변 색</td><td><label class="ck"><input type="checkbox">평소 </label><label class="ck"><input type="checkbox">진한 갈색</label></td><td class="lbl">변 색</td><td><label class="ck"><input type="checkbox">평소 </label><label class="ck"><input type="checkbox">흰색</label>·회색·크림색</td></tr>
+      <tr><td class="lbl">함께 있는 증상</td><td colspan="3"><label class="ck"><input type="checkbox">열 </label><label class="ck"><input type="checkbox">구토 </label><label class="ck"><input type="checkbox">배 아픔 </label><label class="ck"><input type="checkbox">처짐 </label><label class="ck"><input type="checkbox">잘 안 먹음 </label><label class="ck"><input type="checkbox">가려움 </label><label class="ck"><input type="checkbox">멍 </label><label class="ck"><input type="checkbox">없음</label></td></tr>
+      <tr><td class="lbl">최근 많이 먹은 음식</td><td colspan="3"><div class="lines"></div></td></tr>
+      <tr><td class="lbl">식단 바꾼 날</td><td><span class="blank"></span> 월 <span class="blank"></span> 일부터</td><td class="lbl">그 뒤 변화</td><td><label class="ck"><input type="checkbox">옅어짐 </label><label class="ck"><input type="checkbox">그대로 </label><label class="ck"><input type="checkbox">진해짐</label></td></tr>
+      <tr><td class="lbl">평소 먹는 약·영양제</td><td colspan="3"><div class="lines"></div></td></tr>
+      <tr><td class="lbl">궁금한 점 1</td><td colspan="3"><div class="lines"></div></td></tr>
+      <tr><td class="lbl">궁금한 점 2</td><td colspan="3"><div class="lines"></div></td></tr>
+      <tr><td class="lbl">의사 선생님 말씀</td><td colspan="3"><div class="lines"></div><div class="lines"></div></td></tr>
+      <tr><td class="lbl">다음 확인 날</td><td colspan="3"><span class="blank"></span> 월 <span class="blank"></span> 일 · 그때까지 지킬 것: <span class="blank"></span></td></tr>
+    </table>
+    <p class="small">※ 메모는 진료를 돕기 위한 것이에요. 🔴 신호가 있으면 메모를 다 채우지 못해도 바로 진료를 받으세요.</p>
+  </div>
+</section>
+
+<section class="pb">
+  <div class="card">
+    <div class="ct">아이 손바닥 노란색 핵심 20</div>
+    <div class="cs">맘들의 정보터 · 사진으로 저장해 두세요</div>
+    <div class="cols">
+      <div>
+        <div class="cg"><span class="gh">살펴보기</span><ol>
+          <li><span class="i">1</span>낮 자연광에서 보기.</li>
+          <li><span class="i">2</span>어른 손과 나란히.</li>
+          <li><span class="i">3</span>눈 흰자부터.</li>
+          <li><span class="i">4</span>노란 곳이 어디인지.</li>
+          <li><span class="i">5</span>소변·변 색 확인.</li></ol></div>
+        <div class="cg"><span class="gh">식단</span><ol>
+          <li><span class="i">6</span>끊지 말고 골고루.</li>
+          <li><span class="i">7</span>귤은 정한 개수만.</li>
+          <li><span class="i">8</span>주황색 음식 겹치지 않게.</li>
+          <li><span class="i">9</span>주스보다 통과일.</li>
+          <li><span class="i">10</span>무지개 접시.</li></ol></div>
+      </div>
+      <div>
+        <div class="cg"><span class="gh">기다리기</span><ol>
+          <li><span class="i">11</span>2~3주 기록하며.</li>
+          <li><span class="i">12</span>같은 자리 사진.</li>
+          <li><span class="i">13</span>할머니 댁도 같이.</li>
+          <li><span class="i">14</span>이유식 재료 돌리기.</li>
+          <li><span class="i">15</span>그대로면 진료 예약.</li></ol></div>
+        <div class="cg"><span class="gh">🔴 바로 진료</span><ol>
+          <li><span class="i">16</span>눈 흰자가 노래요.</li>
+          <li><span class="i">17</span>진한 갈색 소변.</li>
+          <li><span class="i">18</span>흰색·회색 변.</li>
+          <li><span class="i">19</span>처짐·열·구토·배 아픔·가려움·멍·배 불러 보임.</li>
+          <li><span class="i">20</span>신생아·생후 2주 넘은 노란 기.</li></ol></div>
+        <div class="call">
+          <b>👀 손바닥보다 눈 흰자</b><br>
+          흰자가 노랗다면 음식 때문이 아닐 수 있어요<br>
+          <b>📸 사진 3장 들고 진료</b>
+        </div>
+      </div>
+    </div>
+  </div>
+  <p class="small" style="margin-top:3mm">※ 이 카드는 일반 정보를 요약한 것으로 진료나 전문가 상담을 대신하지 않습니다.</p>
+
+  <h2 class="pt" style="margin-top:9mm">에필로그 · "귤 대장"의 손바닥이 돌아온 날</h2>
+  <p>귤 상자는 베란다로 옮겨졌고, 간식 접시엔 귤 두 개 옆에 사과 한 조각과 바나나가 놓였어요. 아이는 처음엔 "귤 더!"를 외쳤지만, 무지개 접시 놀이에 금방 빠졌죠. 매주 같은 창가에서 찍은 손바닥 사진은 조금씩, 아주 천천히 원래 색으로 돌아왔어요.</p>
+  <p>모든 노란 손바닥이 귤 때문은 아니에요. 그래서 이 책은 "괜찮아요"보다 <b>"이것만은 꼭 보세요"</b>를 먼저 말해요. 눈 흰자, 소변·변 색, 아이 컨디션. 그리고 애매할 땐 진료. 겁내지도, 놓치지도 않는 것. 그게 부모가 할 수 있는 가장 좋은 일이에요.</p>
+  <div class="mentor">
+    <div class="lb">멘토의 마지막 한마디</div>
+    <p>검색보다 <b>밝은 창가</b>가 먼저예요. 눈 흰자를 보고, 기록하고, 마음이 놓이지 않으면 진료를 받으세요. 그건 걱정이 많은 게 아니라 <b>꼼꼼한</b> 거예요.</p>
+  </div>
+</section>
+
+<section class="pb">
+  <h2 class="pt">자주 묻는 질문</h2>
+  <div class="faq">
+    <div class="q">Q. 귤을 하루에 몇 개까지 먹여도 되나요?</div>
+    <p class="a">A. 모든 아이에게 맞는 정해진 개수는 없어요. 아이 나이·체격·하루 식사량에 따라 다르니, 간식으로 정한 만큼만 주고 다른 과일과 번갈아 주세요. 걱정되면 영유아 건강검진이나 진료 때 상의하세요.</p>
+    <div class="q">Q. 음식 때문이라면 몸에 해롭진 않나요?</div>
+    <p class="a">A. 음식 때문에 피부가 노랗게 보이는 경우는 그 음식을 줄이면 보통 시간이 지나며 서서히 돌아온다고 알려져 있어요. 다만 이 판단은 <b>눈 흰자·소변·변 색·컨디션이 모두 괜찮을 때</b>의 이야기예요. 하나라도 걸리면 진료를 받으세요.</p>
+    <div class="q">Q. 색이 돌아오는 데 얼마나 걸리나요?</div>
+    <p class="a">A. 아이마다 달라요. 며칠 만에 바뀌지 않는 게 보통이니 같은 자리·같은 빛에서 매주 사진을 찍어 비교해 보세요. 식단을 줄이고 2~3주가 지나도 그대로라면 진료로 확인해요.</p>
+    <div class="q">Q. 피검사를 꼭 해야 하나요?</div>
+    <p class="a">A. 검사가 필요한지는 의사가 아이 상태를 보고 판단해요. 진료 때 사진과 음식 일기를 보여 주면 판단에 도움이 돼요.</p>
+    <div class="q">Q. 엄마인 저도 손바닥이 노래요.</div>
+    <p class="a">A. 어른도 같은 이유로 노랗게 보일 수 있어요. 다만 어른도 눈 흰자가 노랗거나 소변·변 색이 바뀌었다면 내과 진료를 받으세요.</p>
+  </div>
+
+  <h2 class="pt" style="margin-top:8mm">이용 안내</h2>
+  <ol class="guide">
+    <li>이 책은 2026년 12월 기준으로 질병관리청 국가건강정보포털 등에서 안내하는 황달과 영유아 건강의 기본 내용을 바탕으로, 손바닥이 노래진 아이를 둔 부모가 집에서 살펴볼 순서를 정리한 <b>생활 참고 자료</b>입니다.</li>
+    <li>"우리 아이 신호등", "4단계 확인 순서"는 부모의 판단을 돕기 위한 참고 기준이며, 진단 기준이 아닙니다. 노란 피부의 원인은 다양하며 진단은 반드시 의료진이 합니다.</li>
+    <li>신생아의 노란 기, 눈 흰자의 노란 기, 진한 갈색 소변, 흰색·회색 변, 처짐·열·구토·배 아픔이 있으면 이 책을 참고하기 전에 소아청소년과 진료를 받으십시오.</li>
+    <li>식단 조절은 아이의 성장과 영양을 고려해야 하므로, 특정 음식을 오래 끊거나 크게 바꾸기 전에 의료진과 상의하십시오. 이 책은 특정 약·영양제·건강기능식품을 추천하지 않습니다.</li>
+  </ol>
+  <div class="disc">
+    <div class="dh">[면책조항 및 안내 고지]</div>
+    <p>본 전자책은 2026년 12월 기준 공개된 공공 건강 정보를 참고하여 부모의 이해를 돕기 위해 작성된 <b>일반 교육용 참고 자료</b>이며, 의학적 진단·치료·상담을 대신하지 않습니다.</p>
+    <p>아이의 피부·눈 흰자가 노랗게 보이거나 소변·변 색이 바뀌었거나 평소와 다른 증상이 있으면 <b>본서를 참고하기에 앞서 의료기관</b>에서 진료를 받으십시오. 특히 신생아는 지체 없이 진료를 받으십시오.</p>
+    <p>공공기관의 안내는 이후 바뀔 수 있습니다. 이 책은 질병관리청 등 공공기관과 관련이 없습니다.</p>
+  </div>
+</section>
+
+<section class="pb">
+  <h2 class="pt">책임 및 저작권 안내</h2>
+  <ol class="guide">
+    <li>저자와 펴낸곳은 정보의 정확성을 위해 노력하였으나, 이 책의 내용을 근거로 한 개인의 판단과 그로 인해 발생한 결과에 대해 법적 책임을 지지 않습니다.</li>
+    <li>전자책 안에 닥터코어런 제품 안내가 들어 있어요. 책 속의 🎁 배너는 닥터코어런 스토어로 연결되며, 링크 이동 후의 상품 정보·가격·구매 조건은 각 판매 페이지의 안내가 우선합니다. 이 책의 본문은 특정 상품의 효능이나 효과를 보증하지 않습니다.</li>
+    <li>이 책의 저작권은 건강마컨에게 있으며, 개인적 이용(가정 내 인쇄 및 음식 일기·병원 메모 인쇄 포함)을 제외한 무단 복제·배포·재판매·공중송신·2차 가공을 금합니다.</li>
+    <li>내용 오류나 개선 의견이 있으시면 맘들의 정보터 채널로 알려 주십시오. 확인 후 개정판에 반영하겠습니다.</li>
+  </ol>
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_yellowpalm_shelf" data-hit="shop-yellowpalm" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1TmEGCinOm1Q7m3JxAHS5di9NZPotUn5f/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="colophon">
+    <div class="bt">《아이 손바닥이 노래졌어요 30가지》</div>
+    귤·당근 때문일까, 황달일까 구별하는 법<br>
+    지은이 건강마컨 · 펴낸곳 맘들의 정보터<br>
+    2026년 12월 기준 초판<br>
+    ⓒ 건강마컨. All rights reserved.
+  </div>
+</section>
+
+<div id="guide"><div class="gbox"></div></div><script>window.SHELF={"ch": "jungbo", "short": "정보터 책장"};</script><script>
+(function(){
+  var C = window.SHELF, NS = /localhost|127\.0\.0\.1|^$/.test(location.hostname) ? 'oxy-books-test' : 'oxy-books';
+  function hit(k){ try { fetch('https://abacus.jasoncameron.dev/hit/' + NS + '/' + C.ch + '-' + k, {mode:'cors', keepalive:true}).catch(function(){}); } catch(e){} }
+  window.shelfHit = hit;
+  var ua = navigator.userAgent;
+  var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  var android = /Android/i.test(ua), ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var kakao = /KAKAOTALK/i.test(ua);
+  var inapp = kakao || /Instagram|FBAN|FBAV|FB_IAB|NAVER\(|NAVER|Line\/|DaumApps|Threads|BAND\//i.test(ua);
+  var samsung = /SamsungBrowser/i.test(ua);
+  if (standalone) document.documentElement.classList.add('standalone');
+  var page = document.body.dataset.page;
+  var first = !sessionStorage.getItem('sh_seen'); sessionStorage.setItem('sh_seen', '1');
+  if (page === 'shelf') { hit('open'); if (first && (standalone || /from=home/.test(location.search))) hit('home'); }
+  else { hit('book-' + document.body.dataset.key); if (first && standalone) hit('home'); }
+
+  var deferred = null;
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred = e; });
+  window.addEventListener('appinstalled', function(){ hit('installed'); });
+
+  var here = location.href.split('#')[0];
+  function chromeIntent(){ return 'intent://' + location.host + location.pathname + location.search + '#Intent;scheme=https;package=com.android.chrome;end'; }
+  function guideHTML(){
+    var s = '<b class="gt">📌 홈 화면에 책장 저장하기</b>';
+    if (inapp) {
+      s += '<p class="gw">지금은 인스타·카톡·네이버 같은 <b>앱 안 화면</b>이라 바로 저장이 안 돼요. 먼저 Chrome이나 Safari로 열어 주세요.</p>';
+      if (kakao) s += '<a class="gbtn" href="kakaotalk://web/openExternal?url=' + encodeURIComponent(here) + '">기본 브라우저로 열기</a>';
+      else if (android) s += '<a class="gbtn" href="' + chromeIntent() + '">Chrome으로 열기</a><p class="gs">안 열리면: 오른쪽 위 <b>⋮</b> → <b>다른 브라우저로 열기</b>(또는 Chrome에서 열기)</p>';
+      else s += '<ol class="gl"><li>오른쪽 위(또는 아래) <b>···</b> 누르기</li><li><b>Safari로 열기</b>(외부 브라우저로 열기) 누르기</li><li>Safari에서 이 버튼을 한 번 더 누르면 저장 방법이 나와요</li></ol>';
+      s += '<button class="gcopy" type="button">주소 복사하기</button><p class="gs">주소를 복사해 Chrome·Safari 주소창에 붙여 넣어도 돼요.</p>';
+    } else if (ios) {
+      s += '<ol class="gl"><li>화면 아래 가운데 <b>공유 버튼(□↑)</b> 누르기<br><span class="gs">버튼이 안 보이면 화면을 살짝 위로 올려 보세요</span></li><li>목록을 올려서 <b>「홈 화면에 추가」</b> 누르기</li><li>오른쪽 위 <b>「추가」</b> 누르면 끝!</li></ol>';
+    } else if (samsung) {
+      s += '<ol class="gl"><li>화면 아래 <b>≡ (메뉴)</b> 누르기</li><li><b>「현재 페이지 추가」</b> → <b>「홈 화면」</b></li><li><b>「추가」</b> 누르면 끝!</li></ol>';
+    } else {
+      s += '<ol class="gl"><li>오른쪽 위 <b>⋮</b> 누르기</li><li><b>「홈 화면에 추가」</b> 또는 <b>「앱 설치」</b> 누르기</li><li><b>「추가」</b>(설치) 누르면 끝!</li></ol>';
+    }
+    s += '<p class="gn">저장하면 홈 화면에 <b>' + C.short + '</b> 아이콘이 생겨요. 새 책이 나오면 책장에 저절로 늘어나요.</p><button class="gclose" type="button">닫기</button>';
+    return s;
+  }
+  function openGuide(){
+    hit('savebtn');
+    if (deferred && !inapp) { var d = deferred; deferred = null; d.prompt(); d.userChoice.then(function(r){ if (r.outcome === 'accepted') hit('installed'); }); return; }
+    var m = document.getElementById('guide');
+    m.querySelector('.gbox').innerHTML = guideHTML(); m.classList.add('on');
+    var cp = m.querySelector('.gcopy');
+    if (cp) cp.onclick = function(){ (navigator.clipboard ? navigator.clipboard.writeText(here) : Promise.reject()).then(function(){ cp.textContent = '복사됐어요 ✓'; }, function(){ prompt('이 주소를 복사하세요', here); }); };
+    m.querySelector('.gclose').onclick = function(){ m.classList.remove('on'); };
+  }
+  document.getElementById('guide').addEventListener('click', function(e){ if (e.target.id === 'guide') this.classList.remove('on'); });
+  document.querySelectorAll('[data-save]').forEach(function(b){ b.addEventListener('click', function(e){ e.preventDefault(); openGuide(); }); });
+  document.querySelectorAll('a[data-hit]').forEach(function(a){ a.addEventListener('click', function(){ hit(a.dataset.hit); }); });
+  if (inapp && !standalone) {
+    var b = document.createElement('div'); b.className = 'inapp';
+    b.innerHTML = '📌 홈 화면에 저장하려면 <b>' + (ios ? 'Safari로' : 'Chrome으로') + ' 열기</b>가 필요해요 <a href="#" data-save>방법</a>';
+    document.body.insertBefore(b, document.body.firstChild);
+    b.querySelector('a').addEventListener('click', function(e){ e.preventDefault(); openGuide(); });
+  }
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function(){});
+
+  // 체크 칸 저장 · 모두 펼치기 (책 쪽)
+  var key = 'ebook_' + (document.body.dataset.key || 'shelf'), saved = {};
+  try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch(e) {}
+  document.querySelectorAll('label.ck input').forEach(function(box, i){
+    box.checked = !!saved[i];
+    box.addEventListener('change', function(){ saved[i] = box.checked; localStorage.setItem(key, JSON.stringify(saved)); });
+  });
+  var all = document.getElementById('openall');
+  if (all) all.addEventListener('click', function(e){ e.preventDefault();
+    var items = document.querySelectorAll('details.item'); var open = !items[0].open;
+    items.forEach(function(d){ d.open = open; }); all.textContent = open ? '모두 접기' : '모두 펼치기'; });
+  // 마지막으로 본 책 기억
+  if (page === 'book') localStorage.setItem('sh_last', JSON.stringify({k: document.body.dataset.key, t: document.title}));
+  var last = document.getElementById('last');
+  if (last) { try { var l = JSON.parse(localStorage.getItem('sh_last')); var a = document.querySelector('.book[data-k="' + l.k + '"]');
+    if (a) { last.innerHTML = '📖 이어 읽기 · <a href="' + a.getAttribute('href') + '">' + a.querySelector('.bt').textContent + '</a>'; last.hidden = false; } } catch(e) {} }
+})();
+</script></body></html>

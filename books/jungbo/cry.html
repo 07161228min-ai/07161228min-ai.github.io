@@ -1,0 +1,718 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>아기가 울 때 1분 체크리스트 _ 맘들의 정보터</title><meta name="theme-color" content="#6a4a9c"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="정보터 책장"><style>
+  @page { size: A4; margin: 20mm 17mm 18mm; }
+  :root {
+    --purple: #6a4a9c; --purple-d: #4e3578; --purple-l: #f1ecf8;
+    --green: #3d8a68; --green-l: #eef7f2; --coral: #e2736c; --red: #d64545;
+    --text: #232323; --gray: #6b6b6b; --line: #e3e0e8;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body { font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; color: var(--text); font-size: 10.6pt; line-height: 1.75; word-break: keep-all; }
+  p { margin: 0 0 9pt; }
+  b, strong { font-weight: 700; }
+  .pb { break-before: page; }
+  .nobreak { break-inside: avoid; }
+
+  /* cover */
+  .cover { height: 257mm; display: flex; flex-direction: column; padding-top: 18mm; }
+  .series { color: var(--green); font-weight: 700; font-size: 11pt; margin-bottom: 14mm; }
+  .keyword { color: var(--purple); font-size: 56pt; font-weight: 900; line-height: 1.1; margin-bottom: 4mm; letter-spacing: -1px; }
+  .title { font-size: 25pt; font-weight: 800; line-height: 1.38; margin-bottom: 7mm; }
+  .hook { color: var(--gray); font-size: 12.5pt; line-height: 1.7; margin-bottom: 6mm; }
+  .tags span { display: inline-block; border: 1px solid #d9d6de; border-radius: 20px; padding: 1px 11px; font-size: 8.8pt; color: #555; margin: 0 5px 5px 0; }
+  .cover-foot { margin-top: auto; font-size: 10pt; line-height: 1.9; border-bottom: 1px solid var(--line); padding-bottom: 5mm; }
+  .cover-foot b { color: var(--purple); }
+  .cover-foot .muted { color: var(--gray); font-size: 9pt; }
+
+  /* toc */
+  h1.sec { font-size: 15pt; font-weight: 800; margin: 0 0 6mm; padding-bottom: 3mm; border-bottom: 2px solid var(--text); }
+  table.toc { width: 100%; border-collapse: collapse; margin-bottom: 7mm; }
+  table.toc td { padding: 7px 4px; border-bottom: 1px solid var(--line); font-size: 10.4pt; vertical-align: top; }
+  table.toc td.k { width: 14mm; color: var(--purple); font-weight: 800; }
+  .notice { background: #f7f6f9; border: 1px solid var(--line); border-radius: 6px; padding: 10px 14px; font-size: 9.4pt; color: #555; line-height: 1.7; }
+  .notice.red { background: #fdf2f1; border-color: #f0c8c4; color: #8a2f2a; }
+
+  /* section titles */
+  h2.pt { font-size: 15pt; font-weight: 800; margin: 0 0 5mm; }
+  h3 { font-size: 12.4pt; color: var(--purple); font-weight: 800; margin: 7mm 0 3mm; }
+  h4 { font-size: 11pt; font-weight: 800; margin: 5mm 0 2mm; }
+  h3, h4 { break-after: avoid; page-break-after: avoid; }
+
+  .mentor { background: var(--purple-l); border-left: 4px solid var(--purple); border-radius: 0 6px 6px 0; padding: 10px 15px; margin: 5mm 0; break-inside: avoid; }
+  .mentor .lb { font-size: 8.8pt; color: var(--purple); font-weight: 800; margin-bottom: 2px; }
+  .mentor p { margin: 0; }
+
+  ol.use, ul.dot { padding-left: 18px; margin: 0 0 9pt; }
+  ol.use li, ul.dot li { margin-bottom: 4px; }
+
+  /* banners */
+  .banners { border: 1.5px solid #e8a9a2; background: #fdf7f5; border-radius: 4px; padding: 14px 26px; margin: 0 0 9mm; break-inside: avoid; }
+  .banners a { display: block; text-align: center; color: #fff; text-decoration: none; font-weight: 700; font-size: 10.4pt; padding: 10px 6px; margin: 9px 0; border-radius: 3px; box-shadow: 3px 3px 0 rgba(0,0,0,.18); }
+  .b1 { background: #e7756f; } .b2 { background: #4fa486; } .b3 { background: #9b7bc6; }
+
+  /* chapter head */
+  .ch-head { border-top: 3px solid var(--purple); padding-top: 4mm; margin-bottom: 6mm; break-inside: avoid; }
+  .ch-head .lab { color: var(--green); font-size: 9.4pt; font-weight: 700; }
+  .ch-head .big { color: var(--purple); font-size: 27pt; font-weight: 900; line-height: 1.25; margin: 1mm 0 1mm; }
+  .ch-head .sub { font-size: 14pt; font-weight: 800; line-height: 1.4; margin-bottom: 2mm; }
+  .ch-head .desc { color: var(--gray); font-size: 10pt; }
+  .ch-head.compact .big { font-size: 21pt; }
+  .ch-head.compact { margin-bottom: 3mm; }
+
+  /* tables */
+  table.t { width: 100%; border-collapse: collapse; margin: 2mm 0 6mm; font-size: 9.4pt; line-height: 1.55; break-inside: avoid; }
+  table.t th { background: var(--purple-l); color: var(--purple-d); text-align: left; padding: 5px 8px; font-weight: 800; border-bottom: 1.5px solid #cfc2e4; }
+  table.t td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.t td:first-child { font-weight: 700; }
+  .tl td.g { background: #e6f5ea; font-weight: 800; color: #1d6b37; }
+  .tl td.y { background: #fff6d9; font-weight: 800; color: #8a6200; }
+  .tl td.r { background: #fde7e5; font-weight: 800; color: #a12a22; }
+
+  /* summary */
+  .sum { background: var(--green-l); border: 1.5px solid #b9dcc9; border-radius: 6px; padding: 11px 16px; margin: 6mm 0 8mm; break-inside: avoid; }
+  .sum .lb { color: var(--green); font-weight: 800; font-size: 9.4pt; margin-bottom: 3px; }
+  .sum p { margin: 0; font-size: 10.6pt; }
+
+  /* steps */
+  .step { border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; margin: 0 0 3mm; break-inside: avoid; }
+  .step .n { display: inline-block; background: var(--purple); color: #fff; font-weight: 800; font-size: 9pt; padding: 1px 9px; border-radius: 10px; margin-right: 6px; }
+  .step .h { font-weight: 800; font-size: 11pt; }
+  .step p { margin: 4px 0 0; font-size: 10pt; }
+  .step .say { color: var(--purple-d); font-weight: 700; }
+
+  /* items */
+  .grp { display: block; width: fit-content; background: var(--purple); color: #fff; font-weight: 800; font-size: 10pt; padding: 3px 12px; border-radius: 4px; margin: 3mm 0 3mm; break-after: avoid; page-break-after: avoid; }
+  .item { border: 1px solid var(--line); border-radius: 8px; padding: 5px 12px 4px; margin: 0 0 2mm; break-inside: avoid; }
+  .item .hd { font-weight: 800; font-size: 10.4pt; margin-bottom: 2px; }
+  .item .hd .no { color: #9a9a9a; margin-right: 6px; }
+  .item .x { color: #444; font-size: 9.2pt; margin-bottom: 2px; }
+  .item .x::before { content: "✕"; color: var(--red); font-weight: 900; margin-right: 6px; }
+  .item .o { background: var(--purple-l); border-left: 4px solid var(--purple); padding: 3px 9px; font-weight: 700; font-size: 9.4pt; line-height: 1.5; margin-bottom: 3px; }
+  .item .o::before { content: "✓"; display: inline-block; background: var(--green); color: #fff; width: 15px; height: 15px; line-height: 15px; text-align: center; border-radius: 3px; font-size: 9pt; margin-right: 6px; }
+  .item .tip { color: var(--gray); font-size: 8.6pt; line-height: 1.45; }
+  .item .tip::before { content: "💡 "; }
+  .item .sos { color: var(--red); font-size: 8.6pt; font-weight: 700; line-height: 1.45; margin-top: 2px; }
+  .item .sos::before { content: "🚨 "; }
+
+  /* card */
+  .card { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; break-inside: avoid; }
+  .card .ct { text-align: center; font-size: 14pt; font-weight: 900; color: var(--purple-d); }
+  .card .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 9px; }
+  .cols { display: flex; gap: 14px; }
+  .cols > div { flex: 1; }
+  .cg { margin-bottom: 8px; }
+  .cg .gh { display: inline-block; background: var(--green); color: #fff; font-size: 8.6pt; font-weight: 800; padding: 1px 9px; border-radius: 3px; margin-bottom: 3px; }
+  .cg ol { margin: 0; padding-left: 0; list-style: none; font-size: 8.9pt; line-height: 1.6; }
+  .cg ol li { display: flex; gap: 6px; }
+  .cg ol li .i { color: var(--purple); font-weight: 800; min-width: 15px; }
+  .call { background: #fdf2f1; border: 1.5px dashed #e39a93; border-radius: 8px; padding: 8px 12px; font-size: 9pt; line-height: 1.65; margin-top: 4px; }
+  .call b { color: var(--red); }
+
+  /* flow chart */
+  .flow { display: flex; flex-direction: column; gap: 0; }
+  .flow .fs { display: flex; align-items: center; gap: 10px; border: 1.5px solid #cfc2e4; border-radius: 8px; padding: 6px 12px; background: #fff; }
+  .flow .fs .tm { flex: 0 0 22mm; color: var(--purple); font-weight: 900; font-size: 9.6pt; }
+  .flow .fs .qq { flex: 1; font-weight: 700; font-size: 9.8pt; }
+  .flow .fs .aa { flex: 0 0 52mm; font-size: 9pt; color: var(--green); font-weight: 700; }
+  .flow .ar { text-align: center; color: #b3a3d1; font-size: 9pt; line-height: 1.2; }
+  .flow .fs.red { border-color: #e9a29c; background: #fdf2f1; }
+  .flow .fs.red .tm, .flow .fs.red .aa { color: var(--red); }
+
+  /* checklist */
+  .chk { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; }
+  .chk .ct { text-align: center; font-size: 13pt; font-weight: 900; color: var(--purple-d); }
+  .chk .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 8px; }
+  .chk ul { list-style: none; padding: 0; margin: 2px 0 8px; font-size: 9.4pt; line-height: 1.55; }
+  .chk ul li { padding: 3px 0; border-bottom: 1px dotted #ddd; }
+  .chk ul li::before { content: "☐"; margin-right: 7px; color: var(--purple); }
+  .fill { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; table-layout: fixed; }
+  .fill td { border: 1px solid #ddd; padding: 6px 8px; }
+  .fill td:nth-child(odd) { background: var(--purple-l); font-weight: 700; width: 20%; }
+  .fill td:nth-child(even) { width: 30%; }
+  .small { font-size: 8.6pt; color: var(--gray); line-height: 1.6; }
+
+  table.q { width: 100%; border-collapse: collapse; font-size: 9.6pt; margin: 2mm 0 4mm; }
+  table.q td { border-bottom: 1px solid var(--line); padding: 3.5px 6px; vertical-align: middle; }
+  table.q td.n { width: 8mm; color: var(--purple); font-weight: 800; }
+  table.q td.b { width: 16mm; text-align: center; color: var(--purple); font-weight: 700; white-space: nowrap; }
+  table.q tr.hot td.n::after { content: "★"; color: #e85d4a; margin-left: 1px; }
+
+  table.log { width: 100%; border-collapse: collapse; font-size: 9pt; margin: 2mm 0 4mm; }
+  table.log th { background: var(--purple-l); color: var(--purple-d); padding: 5px 4px; border: 1px solid #d8cdea; font-weight: 800; }
+  table.log td { border: 1px solid #e0d8ec; padding: 9px 5px; text-align: center; }
+  table.log td:first-child { font-weight: 700; background: #faf8fd; }
+
+  table.memo { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; }
+  table.memo td { border: 1px solid #ddd3ea; padding: 7px 8px; vertical-align: top; }
+  table.memo td.lbl { background: var(--purple-l); font-weight: 700; width: 24%; }
+  .lines { height: 9mm; border-bottom: 1px dotted #aaa; }
+
+  .faq .q { font-weight: 800; margin-top: 4mm; }
+  .faq .a { margin: 1mm 0 0; }
+
+  ol.guide { padding-left: 18px; font-size: 9.2pt; line-height: 1.6; }
+  ol.guide li { margin-bottom: 3px; }
+  .disc { border: 2px solid #333; border-radius: 4px; padding: 10px 14px; margin: 4mm 0; font-size: 9.3pt; line-height: 1.65; break-inside: avoid; }
+  .disc .dh { font-weight: 900; font-size: 11pt; margin-bottom: 4px; }
+  .disc p { margin: 0 0 6px; }
+  .colophon { margin-top: 5mm; padding-top: 4mm; border-top: 1px solid var(--line); text-align: center; font-size: 9.6pt; line-height: 1.7; color: #444; }
+  .colophon .bt { font-size: 12pt; font-weight: 900; color: var(--text); }
+
+
+
+@page { size: auto; }
+html { background: #efedf3; }
+body { max-width: 640px; margin: 0 auto; background: #fff; font-size: 17px; line-height: 1.75; padding: 0 0 90px; }
+section { padding: 26px 20px 10px; scroll-margin-top: 56px; }
+.pb { break-before: auto; border-top: 10px solid #efedf3; }
+p { margin: 0 0 12px; }
+.cover { height: auto; min-height: 78vh; padding-top: 40px; }
+.series { font-size: 15px; margin-bottom: 28px; }
+.keyword { font-size: 40px; }
+.title { font-size: 24px; }
+.hook { font-size: 16px; }
+.tags span { font-size: 13px; }
+.cover-foot { font-size: 15px; margin-top: 30px; }
+.cover-foot .muted { font-size: 13px; }
+h1.sec, h2.pt { font-size: 22px; }
+h3 { font-size: 19px; margin: 26px 0 10px; }
+h4 { font-size: 17px; }
+table.toc td { font-size: 16px; padding: 13px 4px; }
+table.toc td.k { width: 52px; }
+table.toc a { color: inherit; text-decoration: none; display: block; }
+table.toc a::after { content: " ›"; color: var(--purple); font-weight: 800; }
+table.t { display: block; overflow-x: auto; }
+table.t th, table.t td { font-size: 15px; padding: 7px 8px; line-height: 1.55; }
+.notice { font-size: 15px; }
+.small, .muted { font-size: 14px; }
+.ch-head .big { font-size: 34px !important; }
+.ch-head .lab, .ch-head .sub, .ch-head .desc { font-size: 15px !important; }
+.mentor p, .sum p { font-size: 16px; }
+.grp { font-size: 16px; margin: 18px 0 8px !important; }
+.cols { display: block !important; }
+.chk .ct, .card .ct { font-size: 19px; }
+.chk .cs, .card .cs { font-size: 14px; }
+.chk td, .card li, .card td { font-size: 15px; }
+.faq .q { font-size: 17px; } .faq .a { font-size: 16px; }
+.guide li, .disc p { font-size: 14px; }
+.colophon { font-size: 14px; }
+/* 누르면 펼치는 항목 */
+details.item { border: 1px solid var(--line); border-radius: 12px; margin: 0 0 10px !important; padding: 0 !important; background: #fff; }
+details.item summary { list-style: none; cursor: pointer; padding: 12px 14px; display: flex; gap: 10px; align-items: flex-start; }
+details.item summary::-webkit-details-marker { display: none; }
+details.item .no { min-width: 30px; height: 26px; border-radius: 13px; background: var(--purple); color: #fff !important;
+  font-size: 13px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin: 1px 0 0 !important; }
+details.item .st { flex: 1; }
+details.item .st b.h { display: block; font-size: 17px; font-weight: 800; line-height: 1.45; }
+details.item .st .x { font-size: 14.5px !important; color: #555; margin: 3px 0 0 !important; font-weight: 400; }
+details.item .ar { color: var(--purple); font-size: 18px; transition: transform .2s; margin-top: 1px; }
+details.item[open] .ar { transform: rotate(90deg); }
+details.item[open] summary { background: var(--purple-l); border-radius: 12px 12px 0 0; }
+details.item .bd { padding: 10px 14px 12px 14px; }
+.blank { display: inline-block; width: 64px; border-bottom: 1.5px solid #999; margin: 0 3px; }
+table.memo, table.memo tbody { display: block; width: 100%; } table.memo tr { display: flex; } table.memo td { font-size: 15px; } table.memo td.lbl { flex: 0 0 74px; }
+* { overflow-wrap: anywhere; }
+details.item .o { font-size: 16px !important; line-height: 1.6 !important; }
+details.item .tip, details.item .sos { font-size: 14.5px !important; margin-top: 6px; }
+.hint { font-size: 14px; color: var(--gray); text-align: center; margin: 0 0 12px; }
+/* 체크 칸 */
+label.ck { display: inline-flex; align-items: center; gap: 3px; cursor: pointer; margin: 2px 10px 2px 0; }
+label.ck input { width: 19px; height: 19px; accent-color: var(--purple); margin: 0 2px 0 0; }
+/* 위쪽 막대·버튼 */
+.bar { position: sticky; top: 0; z-index: 9; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line);
+  display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; font-size: 14px; font-weight: 800; color: var(--purple-d); }
+.bar a { background: var(--purple); color: #fff; text-decoration: none; border-radius: 18px; padding: 6px 14px; font-size: 14px; }
+.cta { margin: 22px 0; }
+.cta .ch { text-align: center; font-weight: 800; font-size: 17px; margin-bottom: 10px; }
+.cta a { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); border: 2px solid var(--purple);
+  border-radius: 14px; padding: 12px 14px; margin-bottom: 10px; background: #fff; }
+.cta a .ic { font-size: 26px; }
+.cta a b { display: block; font-size: 17px; color: var(--purple-d); }
+.cta a small { display: block; font-size: 13.5px; color: var(--gray); }
+.cta a .ar { margin-left: auto; color: var(--purple); font-weight: 900; font-size: 22px; }
+.navtop { display: none; }
+
+
+.bar { gap: 8px; }
+.bar > span:nth-child(2) { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar > span:last-child { display: flex; gap: 6px; flex: 0 0 auto; }
+.bar a { white-space: nowrap; flex: 0 0 auto; }
+.bar .back { background: #fff !important; color: var(--purple) !important; border: 1.5px solid var(--purple); }
+.cta .ch { font-size: 17px; }
+.more { text-align: center; font-size: 13.5px; color: #888; margin: 4px 0 18px; line-height: 1.9; }
+.more a { color: #666; }
+
+
+:root { --purple: #6a4a9c; --purple-d: #4e3578; --purple-l: #f1ecf8; }
+.inapp { background: #fff7d6; color: #5a4600; font-size: 14px; padding: 10px 14px; line-height: 1.5; border-bottom: 1px solid #ecd98f; }
+.inapp a { color: var(--purple-d); font-weight: 800; margin-left: 6px; }
+#guide { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: none; align-items: flex-end; justify-content: center; z-index: 99; }
+#guide.on { display: flex; }
+.gbox { background: #fff; width: 100%; max-width: 520px; border-radius: 20px 20px 0 0; padding: 22px 22px 28px; font-size: 16px; line-height: 1.65; color: #222; }
+.gt { display: block; font-size: 20px; margin-bottom: 10px; color: var(--purple-d); }
+.gl { padding-left: 22px; margin: 8px 0; } .gl li { margin: 8px 0; }
+.gw { background: var(--purple-l); border-radius: 10px; padding: 10px 12px; font-size: 15px; }
+.gs { color: #777; font-size: 13.5px; }
+.gn { font-size: 14.5px; color: #555; border-top: 1px dashed #ddd; padding-top: 10px; margin-top: 12px; }
+.gbtn, .gclose, .gcopy { display: block; width: 100%; text-align: center; border-radius: 12px; padding: 13px; font-size: 16px; font-weight: 800; margin-top: 10px; border: 0; text-decoration: none; font-family: inherit; }
+.gbtn { background: var(--purple); color: #fff; }
+.gcopy { background: #fff; color: var(--purple-d); border: 1.5px solid var(--purple); }
+.gclose { background: #eee; color: #444; }
+.standalone [data-save] { display: none !important; }
+</style></head><body data-page="book" data-key="cry"><div class="bar"><a class="back" href="./">‹ 책장</a><span>😭 아기가 왜 우는지 모르겠을 때</span><span><a href="#toc">목차</a> <a href="#" id="openall" style="background:#fff;color:var(--purple);border:1.5px solid var(--purple)">펼치기</a></span></div>
+
+<section class="cover">
+  <div class="series">맘들의 정보터 우리 아기 성장 가이드</div>
+  <div class="keyword">왜 울까요?</div>
+  <div class="title">아기가 울 때 1분 체크리스트<br>배고픔·졸림·불편·영아산통까지<br>순서대로 확인하는 30가지</div>
+  <div class="hook">"수유도 했고 기저귀도 갈았는데, 왜 계속 울까요?"<br>새벽에 한 손으로 넘겨 보는 1분 순서도 · 원인별 대처<br>병원에 가야 할 신호와 부모를 지키는 5분 루틴까지</div>
+  <div class="tags"><span>육아</span><span>0-12개월</span><span>아기 울음</span><span>영아산통</span><span>수면</span><span>1분 체크</span></div>
+  <div class="cover-foot">
+    지은이 <b>건강마컨</b><br>
+    펴낸곳 <b>맘들의 정보터</b><br>
+    <span class="muted">2026년 10월 기준</span>
+  </div>
+</section>
+
+<section id="toc" class="pb">
+  <h1 class="sec">목차</h1>
+  <table class="toc">
+    <tr><td class="k"><a href="#start">시작</a></td><td><a href="#start">프롤로그 · 새벽 2시, 다 해 줬는데도 우는 아기 앞에서</a></td></tr>
+    <tr><td class="k">1장</td><td>울음 이해하기 · 울음의 5가지 원인과 신호등 판정표</td></tr>
+    <tr><td class="k"><a href="#ch2">2장</a></td><td><a href="#ch2">달래기 원칙 · 3대 착각 vs 1분 순서 공식</a></td></tr>
+    <tr><td class="k"><a href="#ch3">3장</a></td><td><a href="#ch3">체크 1 배고픔 · 졸림 · 몸이 불편할 때 (상황 1~15)</a></td></tr>
+    <tr><td class="k"><a href="#ch4">4장</a></td><td><a href="#ch4">체크 2 가스 · 과자극 · 영아산통 · 병원 신호 · 부모의 한계 (상황 16~30)</a></td></tr>
+    <tr><td class="k"><a href="#appx">5장</a></td><td><a href="#appx">부록 · 냉장고용 1분 순서도 · 핵심 20 카드 · 3일 울음 기록표 · 병원 메모지</a></td></tr>
+    <tr><td class="k">끝</td><td>에필로그 · 자주 묻는 질문 · 이용 안내 · 면책조항 · 판권</td></tr>
+  </table>
+  <div class="notice red">
+    <b>이런 때는 이 책을 덮고 바로 진료를 받으세요.</b> 생후 3개월 미만 아기의 체온이 38.0°C 이상일 때, 숨쉬기 힘들어하거나 입술·얼굴이 파랗거나 잿빛일 때, 축 늘어져 깨워도 반응이 약할 때, 경련을 할 때, 초록색 구토나 피가 섞인 변을 볼 때는 지체하지 말고 응급실로 가거나 119에 연락하세요.
+  </div>
+  <p></p>
+  <div class="notice">
+    이 책은 건강한 영아를 기준으로 한 <b>일반적인 울음 원인과 돌봄 정보</b>를 정리한 참고 자료입니다. 질병을 진단하거나 치료하지 않으며, 소아청소년과 진료를 대신할 수 없습니다. 이른둥이이거나 지병이 있는 아기는 담당 의료진의 안내를 먼저 따르세요. 자세한 이용 안내와 면책조항은 책 마지막에 있습니다.
+  </div>
+</section>
+
+<section id="start" class="pb">
+  <h2 class="pt">프롤로그 · 새벽 2시, 다 해 줬는데도 우는 아기 앞에서</h2>
+  <p>새벽 2시 14분. 수유는 40분 전에 했고, 기저귀는 방금 갈았고, 트림도 시켰어요. 그런데 아기는 얼굴이 빨개지도록 울어요. 옆에서 자던 배우자가 뒤척이고, 시계를 보면 아침까지 아직 다섯 시간이 남았어요.</p>
+  <p>이 순간 대부분의 초보 부모는 같은 생각을 해요. <b>"내가 뭘 놓쳤지? 어디 아픈 건 아닐까? 나는 왜 우리 아기를 못 달래지?"</b></p>
+  <p>그런데요, 아기의 울음은 부모를 평가하는 성적표가 아니에요. 아직 말을 배우지 못한 아기가 쓸 수 있는 <b>유일한 문장</b>일 뿐이에요. 배가 고파도, 졸려도, 기저귀가 축축해도, 방이 더워도, 자극이 너무 많아 지쳐도 아기는 똑같이 "울음"으로 말해요.</p>
+  <p>그래서 새벽에 필요한 건 두꺼운 육아 이론서가 아니라, <b>지금 무엇부터 확인할지 알려 주는 순서 한 장</b>이에요. 이 책은 딱 그 순서를 드리려고 만들었어요.</p>
+  <div class="mentor">
+    <div class="lb">멘토의 따뜻한 조언</div>
+    <p>모든 울음을 멈추게 하는 비법은 없어요. 대신 <b>순서대로 확인하면 당황이 줄고</b>, 당황하지 않는 부모가 가장 빨리 아기를 달래요. 그리고 다 해 봤는데도 운다면, 그건 당신의 실패가 아니라 그 시기의 아기가 원래 그런 거예요.</p>
+  </div>
+  <h4>이 책 사용법 · 한 손으로 넘겨 보는 새벽용 체크북</h4>
+  <ol class="use">
+    <li>1~2장을 먼저 읽고 <b>1분 순서(시계 → 배고픔 → 기저귀 → 체온 → 졸림 → 자극)</b>를 익혀 두세요.</li>
+    <li>3~4장은 지금 상황에 맞는 번호만 골라 읽어도 됩니다. ✕는 흔한 실수, ✓는 이렇게 해 보기, 💡는 팁, 🚨는 진료가 필요한 신호예요.</li>
+    <li>부록의 <b>1분 순서도</b>는 캡처하거나 인쇄해서 냉장고·아기 침대 옆에 붙여 두세요.</li>
+    <li>배우자·조부모·돌봄 선생님과 함께 보세요. 돌보는 사람이 같은 순서를 알면 새벽 교대가 쉬워져요.</li>
+  </ol>
+  <div class="notice" style="margin-top:4mm">
+    본문의 시간·온도·월령 기준은 미국소아과학회(AAP), 영국 국민보건서비스(NHS), 럴러바이 트러스트 등 공개된 육아 권고를 참고한 <b>일반적인 범위</b>예요. 아기마다 차이가 크니 숫자보다 <b>"우리 아기의 평소"</b>를 기준으로 봐 주세요.
+  </div>
+</section>
+
+<section class="pb">
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_cry_shelf" data-hit="shop-cry" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1dIbFe9yNja935u64qxQge1htgp8nerrR/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="ch-head">
+    <div class="lab">제1장 · 울음 이해하기</div>
+    <div class="big">무슨 말일까?</div>
+    <div class="sub">울음의 5가지 원인과 신호등 판정표</div>
+    <div class="desc">울음 하나에 여러 뜻이 담겨 있어요. 먼저 지도를 그려 볼게요.</div>
+  </div>
+  <h3>집에서 확인할 수 있는 울음의 5가지 원인</h3>
+  <table class="t">
+    <tr><th style="width:24%">원인</th><th style="width:42%">이럴 때 의심해요</th><th>이 책에서</th></tr>
+    <tr><td>① 배고픔</td><td>마지막 수유 후 시간이 꽤 지났고, 입을 오물거리거나 손을 빨아요</td><td>상황 1~5</td></tr>
+    <tr><td>② 졸림 · 과피로</td><td>깨어 있던 시간이 길었고, 하품하거나 눈·귀를 비벼요</td><td>상황 6~10</td></tr>
+    <tr><td>③ 몸이 불편함</td><td>기저귀, 더운 방, 끼는 옷, 머리카락 감김 등 눈으로 확인할 수 있는 것</td><td>상황 11~15</td></tr>
+    <tr><td>④ 가스 · 과자극</td><td>먹고 20~40분 뒤 다리를 당기며 울거나, 손님·외출 뒤 유독 심해요</td><td>상황 16~20</td></tr>
+    <tr><td>⑤ 영아산통 패턴</td><td>건강하고 잘 먹는데 매일 저녁 비슷한 시간에 격하게 울어요</td><td>상황 21~24</td></tr>
+  </table>
+  <p>그리고 이 다섯 가지 바깥에 <b>집에서 해결하면 안 되는 영역</b>이 하나 더 있어요. 바로 의학적 위험 신호(상황 25~27)예요. 이때는 달래는 법이 아니라 <b>병원으로 가는 법</b>이 답이에요.</p>
+
+  <h3>원인을 찾을 때 함께 봐야 할 3가지</h3>
+  <table class="t">
+    <tr><th style="width:22%">무엇을</th><th style="width:40%">이렇게 물어보세요</th><th>왜 중요할까요</th></tr>
+    <tr><td>① 시간</td><td>마지막 수유와 마지막 낮잠은 언제였지?</td><td>배고픔과 과피로는 시계로 대부분 걸러져요</td></tr>
+    <tr><td>② 환경</td><td>방이 덥지 않나? 빛·소리·사람이 많지 않았나?</td><td>더위와 과자극은 부모 눈에 잘 안 보여요</td></tr>
+    <tr><td>③ 평소와의 차이</td><td>울음소리나 강도가 평소와 다른가?</td><td>병원 신호를 가르는 가장 중요한 기준이에요</td></tr>
+  </table>
+  <p class="small">※ 세상에서 우리 아기의 "평소"를 가장 잘 아는 사람은 부모예요. ③번 느낌을 믿으세요.</p>
+
+  <h3>신호등 판정표 · 지금 우리 아기는 어디일까?</h3>
+  <table class="t tl">
+    <tr><th style="width:24%">단계</th><th style="width:44%">이런 때예요</th><th>이렇게 해요</th></tr>
+    <tr><td class="g">🟢 집에서 달래기</td><td>잘 먹고 잘 놀다가 우는데, 순서대로 확인하면 대체로 달래져요</td><td>1분 순서대로 확인하고 원인별로 대처해요</td></tr>
+    <tr><td class="y">🟡 소아과 상담</td><td>며칠째 유난히 많이 울고 잘 안 먹음, 토가 잦음, 체중 증가가 걱정됨, 기저귀 발진이 심함</td><td>가까운 시일에 소아청소년과 진료를 받아요</td></tr>
+    <tr><td class="r">🔴 바로 병원 · 119</td><td>3개월 미만 38.0°C 이상, 축 처짐, 숨쉬기 힘듦, 경련, 초록색 구토, 피 섞인 변, 평소와 전혀 다른 울음</td><td>지체하지 말고 응급실 또는 119</td></tr>
+  </table>
+  <p class="small">※ 위 표는 일반적인 구분이며 진단이 아니에요. 판단이 어려우면 한 단계 높게 보고 상담하세요.</p>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>울음은 "뭔가 원한다"는 뜻이지 "부모가 잘못했다"는 뜻이 아니에요. 오늘부터 휴대폰 메모나 육아 앱에 <b>수유 시각</b>을 적어 두세요. 새벽 판단이 훨씬 빨라져요.</p>
+  </div>
+</section>
+
+<section id="ch2" class="pb">
+  <div class="ch-head">
+    <div class="lab">제2장 · 달래기 원칙</div>
+    <div class="big">착각 → 순서</div>
+    <div class="sub">3대 착각 vs 1분 순서 공식</div>
+    <div class="desc">"울음소리만 들으면 알 수 있다"가 가장 흔한 착각이에요.</div>
+  </div>
+  <h3>아기 울음에 대한 3대 착각</h3>
+  <table class="t">
+    <tr><th style="width:31%">✕ 흔한 오해</th><th style="width:37%">실제로는</th><th>✓ 이렇게 바꿔요</th></tr>
+    <tr><td>"울음소리를 들으면 원인을 알 수 있어"</td><td>손 빨기, 다리 당기기 같은 행동 하나도 여러 뜻이 있어요</td><td>"하나로 단정하지 말고 순서대로 지우기"</td></tr>
+    <tr><td>"울 때마다 안으면 손 탄다"</td><td>0~3개월 아기에게 일관되게 반응하는 건 안정감의 바탕이에요</td><td>"지금 안아 주는 건 버릇이 아니라 투자"</td></tr>
+    <tr><td>"못 달래면 내가 부족한 부모야"</td><td>생후 6주 무렵은 원래 울음이 가장 많은 시기예요</td><td>"멈추게 하기보다 안전하게 함께 지나가기"</td></tr>
+  </table>
+
+  <h3>새벽에 그대로 따라 하는 1분 순서</h3>
+  <div class="step"><span class="n">0~10초</span><span class="h">시계 보기 — 마지막 수유는 언제였지?</span>
+    <p>2~3시간이 지났다면 배고픔이 1순위예요. 기록해 두면 3초면 끝나요.</p></div>
+  <div class="step"><span class="n">10~20초</span><span class="h">배고픔 신호 보기 — 입 오물거림, 고개 돌려 찾기, 손 빨기</span>
+    <p>신호가 있으면 수유를 시도해요. 격하게 울고 있다면 먼저 30초 진정부터.</p></div>
+  <div class="step"><span class="n">20~30초</span><span class="h">기저귀 확인 — 앞과 뒤를 모두</span>
+    <p>"방금 갈았는데"라도 다시 봐요. 수유 중이나 직후에 볼일을 보는 일이 아주 흔해요.</p></div>
+  <div class="step"><span class="n">30~40초</span><span class="h">체온 · 옷 · 방 확인 — 손발이 아니라 뒷목과 가슴으로</span>
+    <p>뒷목이 축축하거나 얼굴·귀가 붉으면 더운 거예요. 한 겹 벗겨요.</p></div>
+  <div class="step"><span class="n">40~50초</span><span class="h">졸림 신호 보기 — 하품, 눈·귀 비비기, 멍하니 보기</span>
+    <p>있다면 불을 끄고 재우기 준비로 바로 넘어가요.</p></div>
+  <div class="step"><span class="n">50~60초</span><span class="h">자극 줄이고 안아서 관찰 — 빛·소리·사람 빼기</span>
+    <p>어둡고 조용한 곳에서 한 사람이 안고 반응을 봐요.</p>
+    <p class="say">"시계 → 배고픔 → 기저귀 → 체온 → 졸림 → 자극"</p></div>
+  <p class="small">이 순서를 다 돌았는데도 <b>평소와 다르게</b> 운다면, 4장의 🔴 병원 신호(상황 25~27)를 먼저 확인하세요.</p>
+
+  <h3>가장 헷갈리는 두 가지 · 배고픔 vs 졸림</h3>
+  <table class="t">
+    <tr><th style="width:20%">구분</th><th style="width:40%">배고픔 신호</th><th>졸림 · 과피로 신호</th></tr>
+    <tr><td>입</td><td>입을 오물거리고 무언가를 찾음</td><td>하품, 입을 다물고 칭얼거림</td></tr>
+    <tr><td>손</td><td>손을 입으로 가져가 빪</td><td>손으로 눈·귀·머리를 문지름</td></tr>
+    <tr><td>몸</td><td>젖·젖병 쪽으로 파고듦</td><td>자극에서 고개를 돌리고, 몸을 뒤로 젖힘</td></tr>
+    <tr><td>물려 보면</td><td>바로 빨아 먹음</td><td>몇 모금 빨다 밀어내고 더 크게 울음</td></tr>
+  </table>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>원인을 맞히려 하지 말고 <b>순서대로 지워 나가세요.</b> 오늘 배우자와 "1분 순서"를 한 번 소리 내어 읽어 보세요. 새벽 교대 때 같은 순서로 확인하면 다툼도 줄어요.</p>
+  </div>
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_cry_shelf" data-hit="shop-cry" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1dIbFe9yNja935u64qxQge1htgp8nerrR/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+</section>
+
+<section id="ch3" class="pb">
+  <div class="ch-head compact">
+    <div class="lab">제3장 · 체크 1</div>
+    <div class="big">상황 01 → 15</div>
+    <div class="sub">배고픔 · 졸림 · 몸이 불편할 때</div>
+    <div class="desc">지금 상황과 비슷한 번호를 찾아 읽어 보세요.</div>
+  </div>
+
+  <p class="hint">✕ 흔한 모습을 누르면 ✓ 바꾸는 방법이 펼쳐져요</p><div class="grp">[배고파요] 상황 1~5</div>
+  <details class="item"><summary><span class="no">01</span><span class="st"><b class="h">마지막 수유 후 2~3시간이 지났을 때</b><div class="x">울음소리부터 해석하며 다른 원인을 찾기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">새벽엔 신호 해석보다 <b>시계가 먼저</b>예요. 2시간 이상 지났다면 배고픔 가능성이 높으니 수유를 1순위로 해 보세요.</div><div class="tip">신생아는 하루 8~12회 정도 먹는 경우가 많고, 간격은 날마다 흔들려요. 표는 참고용일 뿐 규칙이 아니에요.</div></div></details>
+  <details class="item"><summary><span class="no">02</span><span class="st"><b class="h">입을 오물거리고 고개를 좌우로 돌릴 때</b><div class="x">울 때까지 기다렸다가 먹이기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">울음은 배고픔의 <b>마지막 신호</b>예요. 입 오물거림, 고개 돌려 찾기, 손을 입으로 가져가기가 이른 신호이고, 이때 먹이면 아기가 편하게 잘 먹어요.</div><div class="tip">한 번 눈에 익으면 다음부터는 계속 보여요. 오늘 수유 전에 의식적으로 찾아보세요.</div></div></details>
+  <details class="item"><summary><span class="no">03</span><span class="st"><b class="h">자지러지게 울어서 젖을 못 물 때</b><div class="x">"안 먹으려 하네" 하고 수유를 포기하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">격하게 울면 숨이 가빠 젖을 물기 어려워요. <b>세로로 안고 등을 30초 정도 토닥여</b> 진정시킨 뒤 물리면 훨씬 수월해요.</div><div class="tip">"안 먹으려는" 게 아니라 "지금은 못 먹는 상태"예요.</div></div></details>
+  <details class="item"><summary><span class="no">04</span><span class="st"><b class="h">방금 먹였는데 30분~1시간 만에 또 찾을 때</b><div class="x">"젖이 부족한가 봐" 하고 혼자 불안해하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">생후 2~3주, 6주, 3개월 무렵 갑자기 자주 먹으려는 <b>성장 급증기</b>, 저녁에 몰아서 먹는 <b>군집수유</b>는 흔한 패턴이에요. 대개 며칠 지나면 다시 안정돼요.</div><div class="tip">분유수유라면 과식으로 토할 수 있으니, 먼저 트림과 빨기 욕구를 확인한 뒤 판단해요.</div><div class="sos">수유량과 체중이 계속 걱정되면 정기 검진 때 체중 증가를 확인하세요.</div></div></details>
+  <details class="item"><summary><span class="no">05</span><span class="st"><b class="h">배는 부른데 계속 빨고 싶어 할 때</b><div class="x">배고픈 줄 알고 계속 먹이기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">신생아에게 <b>빨기는 그 자체로 진정 수단</b>이에요. 깨끗한 손가락이나, 수유가 자리 잡은 뒤라면 공갈젖꼭지로 확인해 볼 수 있어요.</div><div class="tip">모유수유 아기는 수유가 안정된 뒤(대략 생후 3~4주 이후) 공갈젖꼭지를 시작하는 것이 일반적인 권고예요.</div></div></details>
+
+  <div class="grp">[졸리고 피곤해요] 상황 6~10</div>
+  <details class="item"><summary><span class="no">06</span><span class="st"><b class="h">멍하니 한 곳만 보고 움직임이 느려질 때</b><div class="x">"아직 잘 놀고 있네" 하고 계속 놀아 주기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">시선이 흐려지고 반응이 느려지는 건 <b>졸림 1단계</b>예요. 이때가 재우기 골든타임이니 바로 재울 준비를 시작해요.</div><div class="tip">깨어 있을 수 있는 시간은 대략 0~1개월 30~60분, 1~2개월 45~75분, 2~3개월 1시간~1시간 30분이에요. 개인차가 커서 신호가 더 정확해요.</div></div></details>
+  <details class="item"><summary><span class="no">07</span><span class="st"><b class="h">하품하고 눈·귀·머리를 비빌 때</b><div class="x">기분 전환시킨다고 장난감을 흔들기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">졸림 2단계예요. <b>자극을 줄이고 바로 수면 의식</b>으로 넘어가요. 불 끄기 → 소리 하나로 → 세로로 감싸 안기 → 단조로운 리듬 순서예요.</div><div class="tip">우리 아기만의 졸림 신호(예: 오른쪽 눈썹 비비기)를 메모해 두면 다음부터 쉬워요.</div></div></details>
+  <details class="item"><summary><span class="no">08</span><span class="st"><b class="h">몸을 활처럼 젖히며 자지러질 때</b><div class="x">"왜 안 자!" 하며 억지로 눕히기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">졸음이 한계를 넘은 <b>과피로</b> 상태일 수 있어요. 아기는 너무 졸리면 오히려 흥분해요. 눕히기 전에 어둡고 조용한 곳에서 <b>먼저 가라앉히기</b>가 우선이에요.</div><div class="tip">이 상태에서 새 노래, 새 장난감 같은 자극을 더하면 더 심해져요.</div></div></details>
+  <details class="item"><summary><span class="no">09</span><span class="st"><b class="h">젖을 물렸는데 몇 모금 빨다 밀어낼 때</b><div class="x">배고픈 줄 알고 계속 물리기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o"><b>30초 판별법</b>이에요. 바로 빨아 먹으면 배고픔, 몇 모금 빨다 밀어내고 더 크게 울면 졸림일 가능성이 높아요.</div><div class="tip">손을 입으로 → 배고픔, 손으로 눈·귀를 → 졸림. 이것만 기억해도 절반은 맞혀요.</div></div></details>
+  <details class="item"><summary><span class="no">10</span><span class="st"><b class="h">품에서 잠들었는데 눕히면 깰 때</b><div class="x">살짝 잠들자마자 머리부터 내려놓기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">팔이 축 늘어지고 손이 펴질 때까지 기다린 뒤, <b>엉덩이 → 등 → 머리</b> 순서로 내려놓고 가슴에 손을 10~20초 얹어 두었다가 천천히 떼요.</div><div class="tip">잠자리는 항상 <b>등을 대고 바로 눕히기</b>, 평평하고 단단한 매트리스, 베개·이불·인형 없이 비워 두기가 기본이에요.</div><div class="sos">소파나 의자에서 아기를 안은 채 함께 잠들지 마세요.</div></div></details>
+
+  <div class="grp">[몸이 불편해요] 상황 11~15</div>
+  <details class="item"><summary><span class="no">11</span><span class="st"><b class="h">방금 기저귀를 갈았는데 또 울 때</b><div class="x">"방금 갈았으니까" 하고 건너뛰기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">수유 중이나 직후에 볼일을 보는 경우가 아주 많아요. 기저귀 <b>앞과 뒤를 모두</b> 손가락으로 확인하고, 고무줄 자국이 깊지 않은지도 봐요.</div><div class="tip">젖은 기저귀 개수는 충분히 먹고 있는지 보는 가장 쉬운 지표예요.</div></div></details>
+  <details class="item"><summary><span class="no">12</span><span class="st"><b class="h">엉덩이가 빨갛게 짓물렀을 때</b><div class="x">물티슈로 세게 닦고 바로 새 기저귀 채우기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">발진이 있으면 소변이 닿을 때 따가워서 울 수 있어요. <b>미온수로 씻고 완전히 말린 뒤</b> 채우고, 기저귀를 자주 갈아 주세요.</div><div class="sos">진물이 나거나 물집이 잡히거나 며칠 지나도 나아지지 않으면 진료를 받으세요.</div></div></details>
+  <details class="item"><summary><span class="no">13</span><span class="st"><b class="h">방이 덥지 않은지 헷갈릴 때</b><div class="x">손발이 차다고 계속 껴입히고 난방 올리기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">신생아 손발은 원래 차요. <b>뒷목이나 가슴</b>에 손등을 대 보고 축축하거나 얼굴·귀가 붉으면 한 겹 벗겨요. 아기 방은 덥지 않게, 서늘한 쪽이 안전해요.</div><div class="tip">NHS 등은 수면 환경 16~20°C를 권하고, 국내 가정에서는 20~22°C를 넘지 않게 관리하는 경우가 많아요. 습도는 40~60%가 무난해요.</div><div class="sos">과열은 영아돌연사증후군(SIDS)의 위험 요인이에요. 실내에서는 모자를 씌우지 마세요.</div></div></details>
+  <details class="item"><summary><span class="no">14</span><span class="st"><b class="h">이유 없이 갑자기 격하게 울 때</b><div class="x">배앓이겠거니 하고 몸은 살펴보지 않기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">손가락·발가락·손목·발목에 <b>머리카락이나 실밥이 감겨 있지 않은지</b> 펴서 확인해요. 감기면 순환을 막아 심하게 아플 수 있어요.</div><div class="sos">감긴 부위가 붓거나 색이 변했으면 바로 진료를 받으세요.</div></div></details>
+  <details class="item"><summary><span class="no">15</span><span class="st"><b class="h">옷을 입힌 뒤부터 칭얼거릴 때</b><div class="x">예쁜 옷이라 불편해도 그대로 두기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">라벨, 솔기, 단추, 장식이 등이나 목에 배기지 않는지 확인해요. 어른보다 <b>한 겹 더</b> 정도가 일반적인 기준이고, 두세 겹은 과해요.</div><div class="tip">새 옷은 한 번 빨아서 입히면 피부 자극이 줄어요.</div></div></details>
+
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>배고픔은 시계로, 졸림은 하품·눈 비비기로, 불편은 손으로 확인해요. 오늘 <b>온습도계를 아기 잠자리 높이</b>에 두고 지금 온도를 확인해 보세요.</p>
+  </div>
+</section>
+
+<section id="ch4" class="pb">
+  <div class="ch-head compact">
+    <div class="lab">제4장 · 체크 2</div>
+    <div class="big">상황 16 → 30</div>
+    <div class="sub">가스 · 과자극 · 영아산통 · 병원 신호 · 부모의 한계</div>
+    <div class="desc">달래는 법, 병원 가는 법, 그리고 나를 지키는 법까지.</div>
+  </div>
+
+  <div class="grp">[가스 · 자극이 많아요] 상황 16~20</div>
+  <details class="item"><summary><span class="no">16</span><span class="st"><b class="h">먹고 20~40분 뒤 다리를 당기며 울 때</b><div class="x">배고픈 줄 알고 또 먹이기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">수유 중 삼킨 공기로 배가 불편할 수 있어요. <b>세로 트림 → 자전거 타기(다리를 천천히 페달 돌리듯) → 시계 방향 배 마사지</b> 순서로 해 보세요.</div><div class="tip">배 마사지는 수유 직후는 피하고 30분 이상 지난 뒤에 해요. 아기가 싫어하면 바로 멈춰요.</div><div class="sos">배가 딱딱하게 부풀고 만지면 심하게 아파하면 진료를 받으세요.</div></div></details>
+  <details class="item"><summary><span class="no">17</span><span class="st"><b class="h">트림이 잘 안 나올 때</b><div class="x">등을 세게 문지르거나 두드리기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">어깨에 걸치듯 세로로 안고, 손바닥을 오목하게 만들어 <b>등 아래에서 위로 가볍게 토닥</b>여요. 수유 중간과 직후에 나눠서 해 보세요.</div><div class="tip">젖병 각도와 젖꼭지 구멍 크기도 공기를 많이 삼키는지에 영향을 줘요.</div></div></details>
+  <details class="item"><summary><span class="no">18</span><span class="st"><b class="h">손님이 다녀간 날, 외출한 날 저녁에 유독 심할 때</b><div class="x">노래 틀고 장난감 흔들며 자극을 더하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">신생아는 아직 자극을 걸러 내지 못해요. 필요한 건 더하기가 아니라 <b>빼기</b>예요. 빛 빼기 → 소리 하나만 남기기 → 사람 빼기 순서로 줄여요.</div><div class="tip">백색소음은 작은 볼륨으로, 아기 머리에서 멀리 두고 써요.</div></div></details>
+  <details class="item"><summary><span class="no">19</span><span class="st"><b class="h">여러 사람이 번갈아 안을수록 더 울 때</b><div class="x">"내가 해 볼게" 하며 계속 돌아가며 안기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">한 사람이 조용한 방으로 데려가 <b>말도 걸지 않고 그냥 안고</b> 있어요. 부모 가슴에 밀착시켜 안는 피부 접촉도 진정에 도움이 될 수 있어요.</div><div class="sos">안은 채로 부모가 졸리다면 바로 아기를 안전한 잠자리에 눕히세요.</div></div></details>
+  <details class="item"><summary><span class="no">20</span><span class="st"><b class="h">안으면 그치고 눕히면 울 때</b><div class="x">"벌써 손 탔나 봐" 하고 일부러 덜 안아 주기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">등이 바닥에 닿을 때 팔을 뻗치는 <b>모로 반사</b>와 감싸 주던 압박이 사라지는 변화 때문이에요. 버릇이 아니라 반사예요. 상황 10의 눕히기 순서를 써 보세요.</div><div class="tip">0~3개월에 일관되게 반응해 주는 경험이 아기가 세상을 안전하다고 느끼는 바탕이 돼요.</div></div></details>
+
+  <div class="grp">[저녁마다 자지러져요 · 영아산통] 상황 21~24</div>
+  <details class="item"><summary><span class="no">21</span><span class="st"><b class="h">매일 저녁 비슷한 시간에 격하게 울 때</b><div class="x">"어디 아픈 거야" 하며 매일 밤 검색만 하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">건강하고 잘 먹는 아기가 늦은 오후~저녁에 오래 우는 <b>영아산통</b> 패턴일 수 있어요. 보통 생후 2~6주에 시작해 6주 전후로 가장 심하고, 3~4개월 무렵 대개 줄어들어요.</div><div class="tip">3일 동안 울음 시작·끝 시각을 부록 기록표에 적어 보면 패턴이 보여요.</div><div class="sos">발열, 구토, 혈변, 체중 증가 부진이 함께 있으면 영아산통이 아닐 수 있으니 진료를 받으세요.</div></div></details>
+  <details class="item"><summary><span class="no">22</span><span class="st"><b class="h">무엇을 해도 안 달래질 때</b><div class="x">달래는 방법을 몇 초마다 이것저것 바꾸기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">하나씩 쌓아 올리는 <b>5S</b>를 해 보세요. 감싸기 → 안은 채 옆으로 눕히기 → 귀 가까이 낮은 "쉬─" 소리 → 머리를 받친 아주 작은 흔들림 → 빨기.</div><div class="tip">목표를 "울음 멈추기"에서 "안전하게 함께 지나가기"로 바꾸면 훨씬 견딜 만해져요.</div><div class="sos">옆으로 안기는 깨어 있을 때 품에서만 써요. 재울 때는 언제나 등을 대고 바로 눕혀요.</div></div></details>
+  <details class="item"><summary><span class="no">23</span><span class="st"><b class="h">속싸개로 감쌀 때</b><div class="x">다리까지 꽁꽁 펴서 단단히 묶기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">가슴은 손가락 두세 개가 들어갈 만큼 느슨하게, <b>다리는 개구리 자세로 자유롭게</b> 움직이게 감싸요. 얼굴을 덮지 않게 하고 덥지 않은지도 확인해요.</div><div class="sos">아기가 뒤집기를 시도하기 시작하면 속싸개는 바로 중단하세요.</div></div></details>
+  <details class="item"><summary><span class="no">24</span><span class="st"><b class="h">"내가 먹은 음식 때문일까?" 걱정될 때</b><div class="x">혼자 판단해서 여러 음식을 한꺼번에 끊기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">영아산통의 원인은 아직 명확하지 않고, <b>부모의 양육 방식이 원인이라는 근거는 없어요.</b> 식단을 바꾸고 싶다면 먼저 소아청소년과나 수유 전문가와 상의하세요.</div><div class="tip">무리한 식이 제한은 엄마의 회복과 수유에 부담이 될 수 있어요.</div></div></details>
+
+  <div class="grp" style="background:#c0392b">[🔴 바로 병원으로] 상황 25~27</div>
+  <details class="item"><summary><span class="no">25</span><span class="st"><b class="h">생후 3개월 미만인데 열이 날 때</b><div class="x">해열제부터 먹이고 지켜보기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">3개월 미만 아기가 <b>38.0°C 이상</b>이면 겉으로 멀쩡해 보여도 바로 진료가 필요해요. 임의로 해열제를 먹이지 말고 먼저 병원에 연락하세요.</div><div class="tip">이마·귀 체온계 수치는 참고용이에요. 측정 부위와 시각을 메모해 가세요.</div><div class="sos">밤·휴일에는 응급실이나 가까운 달빛어린이병원(야간·휴일 소아 진료)을 이용하세요.</div></div></details>
+  <details class="item"><summary><span class="no">26</span><span class="st"><b class="h">평소와 전혀 다른 울음이거나 축 처질 때</b><div class="x">"오늘따라 순하네" 하고 넘기기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">날카로운 고음 울음, 신음하듯 끙끙대는 울음, <b>안아도 반응이 없고 축 늘어짐</b>, 숨쉬기 힘들어함, 경련, 누르면 사라지지 않는 반점은 바로 응급실 또는 119예요.</div><div class="sos">대천문(숨구멍)이 볼록 튀어나왔거나, 몇 분 간격으로 자지러지다 축 처지기를 반복하면 지체하지 마세요.</div></div></details>
+  <details class="item"><summary><span class="no">27</span><span class="st"><b class="h">토하고, 안 먹고, 기저귀가 마를 때</b><div class="x">"좀 더 지켜보자" 하고 하룻밤 넘기기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o"><b>초록색·짙은 노란색 구토</b>, 분수처럼 뿜는 반복 구토, 피 섞인 변, 두 번 연속 수유 거부, 젖은 기저귀가 확 줄거나 8시간 이상 소변이 없으면 바로 진료를 받으세요.</div><div class="tip">울고 있는 모습을 짧게 영상으로 찍어 가면 진료에 도움이 돼요.</div></div></details>
+
+  <div class="grp">[부모가 한계일 때] 상황 28~30</div>
+  <details class="item"><summary><span class="no">28</span><span class="st"><b class="h">울음소리가 소음처럼 들리고 화가 치밀 때</b><div class="x">이를 악물고 끝까지 혼자 버티기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">아기를 <b>안전한 잠자리에 등을 대고 눕히고, 방을 나와 5분</b> 쉬어요. 4초 들이쉬고 4초 멈추고 6초 내쉬기를 10번, 찬물로 손목 씻기, 누군가에게 "지금 힘들어" 한 줄 보내기.</div><div class="tip">안전하게 눕혀 둔 아기가 잠시 우는 것은 방치가 아니라 보호예요. 5분 뒤 돌아가 다시 확인해요.</div></div></details>
+  <details class="item"><summary><span class="no">29</span><span class="st"><b class="h">어떤 상황에서도 꼭 지킬 한 가지</b><div class="x">달래려고 어깨를 잡고 흔들거나 위로 던졌다 받기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o"><b>아기를 절대 흔들지 마세요.</b> 몇 초의 격한 흔들림으로도 뇌에 심각한 손상이 생길 수 있어요(흔들린 아이 증후군). 머리가 목에서 흔들리는 움직임은 모두 위험해요.</div><div class="sos">조부모, 돌봄 선생님 등 아기를 돌보는 모든 사람이 이 사실을 알고 있어야 해요.</div></div></details>
+  <details class="item"><summary><span class="no">30</span><span class="st"><b class="h">기분이 계속 가라앉고 아기가 예뻐 보이지 않을 때</b><div class="x">"엄마가 이러면 안 되지" 하며 혼자 숨기기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">우울한 기분, 무기력, 아기에게 관심이 생기지 않는 상태가 <b>2주 이상</b> 이어지면 산후우울증일 수 있어요. 의지의 문제가 아니라 도움이 필요한 상태예요. 산부인과·정신건강의학과·보건소에 꼭 이야기하세요.</div><div class="sos">스스로를 해치고 싶은 생각이 들면 지금 바로 자살예방상담전화 109 또는 정신건강위기상담전화 1577-0199에 연락하세요(24시간).</div></div></details>
+
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>가스와 과자극은 "빼기"로, 영아산통은 "함께 지나가기"로, 🔴 신호는 "바로 병원"으로. 오늘 휴대폰에 <b>가까운 소아청소년과·달빛어린이병원·응급실</b> 연락처를 저장하고, 배우자와 "한계가 오면 말없이 교대하기"를 약속해 두세요.</p>
+  </div>
+</section>
+
+<section id="appx" class="pb">
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_cry_shelf" data-hit="shop-cry" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1dIbFe9yNja935u64qxQge1htgp8nerrR/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="chk nobreak">
+    <div class="ct">냉장고에 붙이는 '아기가 울 때' 1분 순서도</div>
+    <div class="cs">캡처하거나 인쇄해서 붙여 두세요 · 위에서 아래로 순서대로 확인해요</div>
+    <div class="flow">
+      <div class="fs"><span class="tm">0~10초</span><span class="qq">마지막 수유가 2시간 넘었나?</span><span class="aa">→ 그렇다면 수유</span></div>
+      <div class="ar">▼</div>
+      <div class="fs"><span class="tm">10~20초</span><span class="qq">입 오물거림 · 손 빨기 · 고개 돌려 찾기?</span><span class="aa">→ 수유 (격하면 30초 진정 먼저)</span></div>
+      <div class="ar">▼</div>
+      <div class="fs"><span class="tm">20~30초</span><span class="qq">기저귀 앞뒤 다 확인했나?</span><span class="aa">→ 젖었거나 발진이면 교체</span></div>
+      <div class="ar">▼</div>
+      <div class="fs"><span class="tm">30~40초</span><span class="qq">뒷목·가슴이 축축한가? 방이 더운가?</span><span class="aa">→ 한 겹 벗기기 · 방 서늘하게</span></div>
+      <div class="ar">▼</div>
+      <div class="fs"><span class="tm">40~50초</span><span class="qq">하품 · 눈 비비기 · 멍하니 보기?</span><span class="aa">→ 불 끄고 수면 의식</span></div>
+      <div class="ar">▼</div>
+      <div class="fs"><span class="tm">50~60초</span><span class="qq">빛 · 소리 · 사람이 많았나?</span><span class="aa">→ 어두운 방에서 한 명이 안기</span></div>
+      <div class="ar">▼</div>
+      <div class="fs"><span class="tm">+ 추가</span><span class="qq">먹고 20~40분 뒤, 다리를 당기나?</span><span class="aa">→ 트림 · 자전거 · 배 마사지</span></div>
+      <div class="ar">▼</div>
+      <div class="fs red"><span class="tm">🔴 확인</span><span class="qq">3개월 미만 38°C↑ · 축 처짐 · 초록 구토 · 평소와 다른 울음?</span><span class="aa">→ 바로 병원 · 119</span></div>
+      <div class="ar">▼</div>
+      <div class="fs red"><span class="tm">💗 나</span><span class="qq">내가 한계에 다다랐나?</span><span class="aa">→ 눕히고 방 나가서 5분</span></div>
+    </div>
+    <p class="small" style="margin-top:3mm">※ 이 순서도는 일반적인 돌봄 순서를 정리한 참고용이며 진단이 아닙니다. 아기 상태가 평소와 다르면 순서와 관계없이 진료를 받으세요.</p>
+  </div>
+</section>
+
+<section class="pb">
+  <div class="card">
+    <div class="ct">새벽에 꺼내 보는 아기 울음 핵심 20</div>
+    <div class="cs">맘들의 정보터 · 배우자·조부모·돌봄 선생님과 함께 보세요</div>
+    <div class="cols">
+      <div>
+        <div class="cg"><span class="gh">순서대로 확인</span><ol>
+          <li><span class="i">1</span>울음은 아기의 유일한 문장이에요.</li>
+          <li><span class="i">2</span>새벽엔 신호보다 시계가 먼저.</li>
+          <li><span class="i">3</span>울음은 배고픔의 마지막 신호.</li>
+          <li><span class="i">4</span>기저귀는 앞뒤 모두 확인.</li>
+          <li><span class="i">5</span>체온은 손발 말고 뒷목·가슴으로.</li></ol></div>
+        <div class="cg"><span class="gh">달래기</span><ol>
+          <li><span class="i">6</span>졸림 골든타임은 멍하니 보기·하품.</li>
+          <li><span class="i">7</span>과피로면 눕히기 전에 먼저 진정.</li>
+          <li><span class="i">8</span>과자극엔 빛→소리→사람 빼기.</li>
+          <li><span class="i">9</span>눕힐 땐 엉덩이부터, 손은 천천히.</li>
+          <li><span class="i">10</span>저녁 영아산통은 함께 지나가기.</li></ol></div>
+      </div>
+      <div>
+        <div class="cg"><span class="gh">안전하게 재우기</span><ol>
+          <li><span class="i">11</span>항상 등을 대고 바로 눕히기.</li>
+          <li><span class="i">12</span>잠자리엔 베개·이불·인형 없이.</li>
+          <li><span class="i">13</span>방은 덥지 않게, 실내 모자 금지.</li>
+          <li><span class="i">14</span>뒤집기 시작하면 속싸개 중단.</li>
+          <li><span class="i">15</span>안은 채 소파에서 잠들지 않기.</li></ol></div>
+        <div class="cg"><span class="gh">🔴 바로 병원 · 💗 나 지키기</span><ol>
+          <li><span class="i">16</span>3개월 미만 38.0°C 이상은 바로 진료.</li>
+          <li><span class="i">17</span>축 처짐·숨 가쁨·경련은 119.</li>
+          <li><span class="i">18</span>초록 구토·혈변·소변 감소는 진료.</li>
+          <li><span class="i">19</span>절대 흔들지 않기.</li>
+          <li><span class="i">20</span>힘들면 눕히고 5분, 도움 요청하기.</li></ol></div>
+        <div class="call">
+          <b>🏥 우리 소아과</b> <span class="blank"></span><br>
+          <b>🌙 야간·휴일(달빛어린이병원)</b> <span class="blank"></span><br>
+          <b>🚑 응급 119</b> · <b>마음이 힘들 때 109</b>
+        </div>
+      </div>
+    </div>
+  </div>
+  <p class="small" style="margin-top:3mm">※ 이 카드는 일반 정보를 요약한 것으로 진단이나 치료를 대신하지 않습니다. 아기 상태가 걱정되면 의료진과 상담하세요.</p>
+
+  <div class="chk nobreak" style="margin-top:7mm">
+    <div class="ct">3일 울음 기록표</div>
+    <div class="cs">영아산통 패턴이 있는지, 무엇이 통했는지 보는 용도예요 · 진료 때 가져가세요</div>
+    <table class="log">
+      <tr><th style="width:22%">기록</th><th>1일차 ( &nbsp; / &nbsp; )</th><th>2일차 ( &nbsp; / &nbsp; )</th><th>3일차 ( &nbsp; / &nbsp; )</th></tr>
+      <tr><td>크게 운 시각 (시작~끝)</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>마지막 수유 시각</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>마지막 낮잠 시각</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>그날 특별한 일 (외출·손님)</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>효과 있었던 방법</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>젖은 기저귀 개수</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+      <tr><td>열 · 구토 · 변 이상</td><td><label class="ck"><input type="checkbox">없음 </label><label class="ck"><input type="checkbox">있음</label></td><td><label class="ck"><input type="checkbox">없음 </label><label class="ck"><input type="checkbox">있음</label></td><td><label class="ck"><input type="checkbox">없음 </label><label class="ck"><input type="checkbox">있음</label></td></tr>
+    </table>
+    <p class="small">※ 3일 동안 비슷한 시간에 울고, 그 외에는 잘 먹고 잘 논다면 영아산통 패턴일 가능성이 있어요. 판단은 소아청소년과에서 받으세요.</p>
+  </div>
+</section>
+
+<section class="pb">
+  <div class="chk">
+    <div class="ct">병원 가는 날 들고 가는 우리 아기 메모지</div>
+    <div class="cs">진료실에서 당황하지 않도록 · 미리 적어 가세요</div>
+    <table class="memo">
+      <tr><td class="lbl">아기 이름 / 날짜</td><td></td><td class="lbl">생후 (주·개월)</td><td></td></tr>
+      <tr><td class="lbl">무엇이 걱정되나요?</td><td colspan="3"><label class="ck"><input type="checkbox">계속 울음 &nbsp; </label><label class="ck"><input type="checkbox">열 &nbsp; </label><label class="ck"><input type="checkbox">구토 &nbsp; </label><label class="ck"><input type="checkbox">잘 안 먹음 &nbsp; </label><label class="ck"><input type="checkbox">소변 감소 &nbsp; </label><label class="ck"><input type="checkbox">변 이상 &nbsp; </label><label class="ck"><input type="checkbox">처짐 &nbsp; </label><label class="ck"><input type="checkbox">발진 &nbsp; </label><label class="ck"><input type="checkbox">기타</label></td></tr>
+      <tr><td class="lbl">언제부터?</td><td>&nbsp;</td><td class="lbl">평소와 다른 점</td><td>&nbsp;</td></tr>
+      <tr><td class="lbl">체온</td><td colspan="3"><span class="blank"></span> °C &nbsp; (측정 부위: <label class="ck"><input type="checkbox">겨드랑이 </label><label class="ck"><input type="checkbox">귀 </label><label class="ck"><input type="checkbox">이마 </label><label class="ck"><input type="checkbox">직장 &nbsp; 측정 시각: </label><span class="blank"></span> )</td></tr>
+      <tr><td class="lbl">마지막 수유</td><td>시각 <span class="blank"></span> / 양 <span class="blank"></span></td><td class="lbl">마지막 소변·대변</td><td>시각 <span class="blank"></span> / 상태 <span class="blank"></span></td></tr>
+      <tr><td class="lbl">울음 기록</td><td colspan="3">하루 중 언제: <label class="ck"><input type="checkbox">새벽 </label><label class="ck"><input type="checkbox">낮 </label><label class="ck"><input type="checkbox">저녁 &nbsp; 지속: </label><span class="blank"></span> 분 &nbsp; (3일 기록표 <label class="ck"><input type="checkbox">가져감)</label></td></tr>
+      <tr><td class="lbl">먹은 약 · 해열제</td><td colspan="3"><div class="lines"></div></td></tr>
+      <tr><td class="lbl">의사에게 묻고 싶은 것</td><td colspan="3"><div class="lines"></div><div class="lines"></div><div class="lines"></div></td></tr>
+    </table>
+    <p class="small">※ 울고 있는 모습이나 이상한 변·구토는 사진이나 짧은 영상으로 찍어 가면 설명이 쉬워져요. 이 메모지는 진료를 돕는 양식이며 진단 결과가 아닙니다.</p>
+  </div>
+
+  <h2 class="pt" style="margin-top:9mm">에필로그 · 다 해 줬는데도 운다면, 그건 당신 탓이 아니에요</h2>
+  <p>다시 새벽 2시예요. 이번에는 조금 다를 거예요. 아기가 울면 먼저 시계를 보고, 기저귀를 만져 보고, 뒷목에 손등을 대 보고, 아기가 눈을 비비는지 볼 거예요. 순서가 있으니 당황이 줄어요.</p>
+  <p>그리고 그 순서를 다 돌았는데도 아기가 운다면, 이제는 이렇게 생각할 수 있어요. <b>"내가 뭘 잘못한 게 아니구나. 지금은 이유 없이 우는 시기구나. 안전하게 안고 함께 지나가면 되는구나."</b></p>
+  <div class="mentor">
+    <div class="lb">멘토의 마지막 한마디</div>
+    <p>완벽하게 달래는 부모가 아니라 <b>안전하게 곁에 있어 주는 부모</b>가 좋은 부모예요. 이 시기는 생각보다 짧아요. 울음은 줄고 표정은 늘고, 어느 날 아기가 당신을 보고 웃을 거예요. 그때까지 당신 자신도 꼭 함께 돌봐 주세요. 잘 먹고, 틈나면 자고, 힘들면 도와 달라고 말하세요.</p>
+  </div>
+</section>
+
+<section class="pb">
+  <h2 class="pt">자주 묻는 질문</h2>
+  <div class="faq">
+    <div class="q">Q. 울 때 바로 안아 주지 않으면 애착에 문제가 생기나요?</div>
+    <p class="a">A. 매번 즉시 반응해야 애착이 생기는 건 아니에요. 중요한 건 완벽함이 아니라 전반적인 일관성이에요. 손을 씻고 가거나 몇 분 늦는 정도로 애착이 상하지 않아요. 오히려 지쳐 무너진 부모가 더 큰 위협이니, 안전하게 눕혀 두고 5분 쉬는 것도 좋은 육아예요.</p>
+    <div class="q">Q. 백색소음, 계속 틀어 둬도 괜찮을까요?</div>
+    <p class="a">A. 진정에 도움이 되는 아기가 많아요. 다만 볼륨은 작게, 기기는 아기 머리에서 멀리 두세요. 아기 귀 바로 옆에서 크게 오래 트는 것은 피하는 것이 좋아요.</p>
+    <div class="q">Q. 영아산통은 언제 끝나나요?</div>
+    <p class="a">A. 대개 생후 6주 전후에 가장 심하고, 3~4개월 무렵이면 줄어드는 경우가 많아요. 지금이 가장 힘들다면 정점 근처일 가능성이 커요. 다만 열·구토·혈변·체중 증가 부진이 함께 있으면 진료를 받으세요.</p>
+    <div class="q">Q. 공갈젖꼭지는 언제부터 써도 되나요?</div>
+    <p class="a">A. 분유수유 아기는 비교적 일찍 써도 되고, 모유수유 아기는 수유가 안정된 뒤(대략 생후 3~4주 이후)를 권하는 경우가 많아요. 줄로 목이나 침대에 묶지 말고, 갈라지거나 변색되면 바로 바꾸고, 꿀이나 설탕물을 묻히지 마세요.</p>
+  </div>
+
+  <h2 class="pt" style="margin-top:8mm">이용 안내</h2>
+  <ol class="guide">
+    <li>이 책은 2026년 10월 기준으로 공개된 일반적인 영아 돌봄 정보를 바탕으로, 0~12개월 아기를 키우는 부모가 울음의 원인을 순서대로 확인하는 데 참고할 수 있도록 정리한 <b>교육 참고 자료</b>입니다.</li>
+    <li>이 책의 설명, 순서도, 신호등 판정표, 기록표 등은 <b>질병의 진단·치료·예방을 보장하지 않으며</b>, 아기의 상태를 판단하는 의학적 도구가 아닙니다.</li>
+    <li>수유 간격, 각성 시간, 실내 온도 등 숫자는 일반적인 참고 범위입니다. 이른둥이, 저체중 출생아, 지병이 있는 아기는 담당 의료진의 지침을 우선하십시오.</li>
+    <li>해열제, 공갈젖꼭지, 속싸개, 백색소음 기기 등 약과 제품의 사용 여부와 방법은 제품 설명서와 의사·약사의 안내를 우선하십시오. 이 책은 특정 제품의 효능을 보증하지 않습니다.</li>
+    <li>🔴로 표시한 신호나 갑작스러운 상태 변화가 있으면 이 책을 읽기 전에 즉시 의료기관을 방문하거나 119에 연락하십시오.</li>
+  </ol>
+  <div class="disc">
+    <div class="dh">[면책조항 및 안내 고지]</div>
+    <p>본 전자책은 2026년 10월 기준 미국소아과학회(AAP), 영국 국민보건서비스(NHS), 럴러바이 트러스트 등에서 공개한 영아 돌봄 관련 일반 정보를 참고하여, 부모의 이해를 돕기 위해 작성된 <b>일반 교육용 참고 자료</b>이며 의료 행위나 의료 상담이 아닙니다.</p>
+    <p>본서의 내용은 소아청소년과 전문의 등 의료 전문가의 진찰, 진단, 치료를 <b>대신할 수 없습니다.</b> 본서의 방법을 따랐을 때 울음이 멈추거나 문제가 해결된다고 <b>보장하지 않으며</b>, 본서를 근거로 진료를 미루어서는 안 됩니다.</p>
+    <p>발열, 호흡 곤란, 축 처짐, 경련, 초록색 구토, 혈변 등이 나타나면 <b>본서를 참고하기에 앞서 즉시 의료기관을 방문</b>하고, 응급 상황에서는 119에 신고하십시오. 가이드라인과 제도는 이후 변경될 수 있습니다.</p>
+  </div>
+</section>
+
+<section class="pb">
+  <h2 class="pt">책임 및 저작권 안내</h2>
+  <ol class="guide">
+    <li>저자와 펴낸곳은 정보의 정확성을 위해 노력하였으나, 이 책의 내용을 근거로 한 개인의 판단과 돌봄, 제품 사용, 그로 인해 발생한 결과에 대해 법적 책임을 지지 않습니다. 아기의 건강에 관한 판단이 필요한 경우 반드시 의료 전문가와 상담하십시오.</li>
+    <li>책 속의 배너와 링크는 저자가 운영하는 채널 및 판매처로 연결되며, 링크 이동 후의 상품 정보·가격·구매 조건은 각 판매 페이지의 안내가 우선합니다. 이 책의 본문은 특정 상품의 효능이나 효과를 보증하지 않습니다.</li>
+    <li>부모의 정서적 어려움이 계속된다면 산부인과, 정신건강의학과, 거주지 보건소 정신건강복지센터에 상담을 요청하십시오. 도움을 요청하는 것은 부모로서의 실패가 아닙니다.</li>
+    <li>이 책의 저작권은 건강마컨에게 있으며, 개인적 이용(가정 내 인쇄 및 순서도·기록표 인쇄 포함)을 제외한 무단 복제·배포·재판매·공중송신·2차 가공을 금합니다.</li>
+    <li>내용 오류나 개선 의견이 있으시면 맘들의 정보터 채널로 알려 주십시오. 확인 후 개정판에 반영하겠습니다.</li>
+  </ol>
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_cry_shelf" data-hit="shop-cry" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1dIbFe9yNja935u64qxQge1htgp8nerrR/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="colophon">
+    <div class="bt">《아기가 울 때 1분 체크리스트》</div>
+    배고픔·졸림·불편·영아산통까지 순서대로 확인하는 30가지<br>
+    지은이 건강마컨 · 펴낸곳 맘들의 정보터<br>
+    2026년 10월 기준 개정판<br>
+    ⓒ 건강마컨. All rights reserved.
+  </div>
+</section>
+
+<div id="guide"><div class="gbox"></div></div><script>window.SHELF={"ch": "jungbo", "short": "정보터 책장"};</script><script>
+(function(){
+  var C = window.SHELF, NS = /localhost|127\.0\.0\.1|^$/.test(location.hostname) ? 'oxy-books-test' : 'oxy-books';
+  function hit(k){ try { fetch('https://abacus.jasoncameron.dev/hit/' + NS + '/' + C.ch + '-' + k, {mode:'cors', keepalive:true}).catch(function(){}); } catch(e){} }
+  window.shelfHit = hit;
+  var ua = navigator.userAgent;
+  var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  var android = /Android/i.test(ua), ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var kakao = /KAKAOTALK/i.test(ua);
+  var inapp = kakao || /Instagram|FBAN|FBAV|FB_IAB|NAVER\(|NAVER|Line\/|DaumApps|Threads|BAND\//i.test(ua);
+  var samsung = /SamsungBrowser/i.test(ua);
+  if (standalone) document.documentElement.classList.add('standalone');
+  var page = document.body.dataset.page;
+  var first = !sessionStorage.getItem('sh_seen'); sessionStorage.setItem('sh_seen', '1');
+  if (page === 'shelf') { hit('open'); if (first && (standalone || /from=home/.test(location.search))) hit('home'); }
+  else { hit('book-' + document.body.dataset.key); if (first && standalone) hit('home'); }
+
+  var deferred = null;
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred = e; });
+  window.addEventListener('appinstalled', function(){ hit('installed'); });
+
+  var here = location.href.split('#')[0];
+  function chromeIntent(){ return 'intent://' + location.host + location.pathname + location.search + '#Intent;scheme=https;package=com.android.chrome;end'; }
+  function guideHTML(){
+    var s = '<b class="gt">📌 홈 화면에 책장 저장하기</b>';
+    if (inapp) {
+      s += '<p class="gw">지금은 인스타·카톡·네이버 같은 <b>앱 안 화면</b>이라 바로 저장이 안 돼요. 먼저 Chrome이나 Safari로 열어 주세요.</p>';
+      if (kakao) s += '<a class="gbtn" href="kakaotalk://web/openExternal?url=' + encodeURIComponent(here) + '">기본 브라우저로 열기</a>';
+      else if (android) s += '<a class="gbtn" href="' + chromeIntent() + '">Chrome으로 열기</a><p class="gs">안 열리면: 오른쪽 위 <b>⋮</b> → <b>다른 브라우저로 열기</b>(또는 Chrome에서 열기)</p>';
+      else s += '<ol class="gl"><li>오른쪽 위(또는 아래) <b>···</b> 누르기</li><li><b>Safari로 열기</b>(외부 브라우저로 열기) 누르기</li><li>Safari에서 이 버튼을 한 번 더 누르면 저장 방법이 나와요</li></ol>';
+      s += '<button class="gcopy" type="button">주소 복사하기</button><p class="gs">주소를 복사해 Chrome·Safari 주소창에 붙여 넣어도 돼요.</p>';
+    } else if (ios) {
+      s += '<ol class="gl"><li>화면 아래 가운데 <b>공유 버튼(□↑)</b> 누르기<br><span class="gs">버튼이 안 보이면 화면을 살짝 위로 올려 보세요</span></li><li>목록을 올려서 <b>「홈 화면에 추가」</b> 누르기</li><li>오른쪽 위 <b>「추가」</b> 누르면 끝!</li></ol>';
+    } else if (samsung) {
+      s += '<ol class="gl"><li>화면 아래 <b>≡ (메뉴)</b> 누르기</li><li><b>「현재 페이지 추가」</b> → <b>「홈 화면」</b></li><li><b>「추가」</b> 누르면 끝!</li></ol>';
+    } else {
+      s += '<ol class="gl"><li>오른쪽 위 <b>⋮</b> 누르기</li><li><b>「홈 화면에 추가」</b> 또는 <b>「앱 설치」</b> 누르기</li><li><b>「추가」</b>(설치) 누르면 끝!</li></ol>';
+    }
+    s += '<p class="gn">저장하면 홈 화면에 <b>' + C.short + '</b> 아이콘이 생겨요. 새 책이 나오면 책장에 저절로 늘어나요.</p><button class="gclose" type="button">닫기</button>';
+    return s;
+  }
+  function openGuide(){
+    hit('savebtn');
+    if (deferred && !inapp) { var d = deferred; deferred = null; d.prompt(); d.userChoice.then(function(r){ if (r.outcome === 'accepted') hit('installed'); }); return; }
+    var m = document.getElementById('guide');
+    m.querySelector('.gbox').innerHTML = guideHTML(); m.classList.add('on');
+    var cp = m.querySelector('.gcopy');
+    if (cp) cp.onclick = function(){ (navigator.clipboard ? navigator.clipboard.writeText(here) : Promise.reject()).then(function(){ cp.textContent = '복사됐어요 ✓'; }, function(){ prompt('이 주소를 복사하세요', here); }); };
+    m.querySelector('.gclose').onclick = function(){ m.classList.remove('on'); };
+  }
+  document.getElementById('guide').addEventListener('click', function(e){ if (e.target.id === 'guide') this.classList.remove('on'); });
+  document.querySelectorAll('[data-save]').forEach(function(b){ b.addEventListener('click', function(e){ e.preventDefault(); openGuide(); }); });
+  document.querySelectorAll('a[data-hit]').forEach(function(a){ a.addEventListener('click', function(){ hit(a.dataset.hit); }); });
+  if (inapp && !standalone) {
+    var b = document.createElement('div'); b.className = 'inapp';
+    b.innerHTML = '📌 홈 화면에 저장하려면 <b>' + (ios ? 'Safari로' : 'Chrome으로') + ' 열기</b>가 필요해요 <a href="#" data-save>방법</a>';
+    document.body.insertBefore(b, document.body.firstChild);
+    b.querySelector('a').addEventListener('click', function(e){ e.preventDefault(); openGuide(); });
+  }
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function(){});
+
+  // 체크 칸 저장 · 모두 펼치기 (책 쪽)
+  var key = 'ebook_' + (document.body.dataset.key || 'shelf'), saved = {};
+  try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch(e) {}
+  document.querySelectorAll('label.ck input').forEach(function(box, i){
+    box.checked = !!saved[i];
+    box.addEventListener('change', function(){ saved[i] = box.checked; localStorage.setItem(key, JSON.stringify(saved)); });
+  });
+  var all = document.getElementById('openall');
+  if (all) all.addEventListener('click', function(e){ e.preventDefault();
+    var items = document.querySelectorAll('details.item'); var open = !items[0].open;
+    items.forEach(function(d){ d.open = open; }); all.textContent = open ? '모두 접기' : '모두 펼치기'; });
+  // 마지막으로 본 책 기억
+  if (page === 'book') localStorage.setItem('sh_last', JSON.stringify({k: document.body.dataset.key, t: document.title}));
+  var last = document.getElementById('last');
+  if (last) { try { var l = JSON.parse(localStorage.getItem('sh_last')); var a = document.querySelector('.book[data-k="' + l.k + '"]');
+    if (a) { last.innerHTML = '📖 이어 읽기 · <a href="' + a.getAttribute('href') + '">' + a.querySelector('.bt').textContent + '</a>'; last.hidden = false; } } catch(e) {} }
+})();
+</script></body></html>

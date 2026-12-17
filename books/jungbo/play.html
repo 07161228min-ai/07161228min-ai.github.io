@@ -1,0 +1,685 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>추운 날 집에서 하는 10분 놀이 30가지 _ 맘들의 정보터</title><meta name="theme-color" content="#6a4a9c"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="정보터 책장"><style>
+  @page { size: A4; margin: 20mm 17mm 18mm; }
+  :root {
+    --purple: #6a4a9c; --purple-d: #4e3578; --purple-l: #f1ecf8;
+    --green: #3d8a68; --green-l: #eef7f2; --coral: #e2736c; --red: #d64545;
+    --text: #232323; --gray: #6b6b6b; --line: #e3e0e8;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body { font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; color: var(--text); font-size: 10.6pt; line-height: 1.75; word-break: keep-all; }
+  p { margin: 0 0 9pt; }
+  b, strong { font-weight: 700; }
+  .pb { break-before: page; }
+  .nobreak { break-inside: avoid; }
+
+  /* cover */
+  .cover { height: 257mm; display: flex; flex-direction: column; padding-top: 18mm; }
+  .series { color: var(--green); font-weight: 700; font-size: 11pt; margin-bottom: 14mm; }
+  .keyword { color: var(--purple); font-size: 56pt; font-weight: 900; line-height: 1.1; margin-bottom: 4mm; letter-spacing: -1px; }
+  .title { font-size: 25pt; font-weight: 800; line-height: 1.38; margin-bottom: 7mm; }
+  .hook { color: var(--gray); font-size: 12.5pt; line-height: 1.7; margin-bottom: 6mm; }
+  .tags span { display: inline-block; border: 1px solid #d9d6de; border-radius: 20px; padding: 1px 11px; font-size: 8.8pt; color: #555; margin: 0 5px 5px 0; }
+  .cover-foot { margin-top: auto; font-size: 10pt; line-height: 1.9; border-bottom: 1px solid var(--line); padding-bottom: 5mm; }
+  .cover-foot b { color: var(--purple); }
+  .cover-foot .muted { color: var(--gray); font-size: 9pt; }
+
+  /* toc */
+  h1.sec { font-size: 15pt; font-weight: 800; margin: 0 0 6mm; padding-bottom: 3mm; border-bottom: 2px solid var(--text); }
+  table.toc { width: 100%; border-collapse: collapse; margin-bottom: 7mm; }
+  table.toc td { padding: 7px 4px; border-bottom: 1px solid var(--line); font-size: 10.4pt; vertical-align: top; }
+  table.toc td.k { width: 14mm; color: var(--purple); font-weight: 800; }
+  .notice { background: #f7f6f9; border: 1px solid var(--line); border-radius: 6px; padding: 10px 14px; font-size: 9.4pt; color: #555; line-height: 1.7; }
+  .notice.red { background: #fdf2f1; border-color: #f0c8c4; color: #8a2f2a; }
+
+  /* section titles */
+  h2.pt { font-size: 15pt; font-weight: 800; margin: 0 0 5mm; }
+  h3 { font-size: 12.4pt; color: var(--purple); font-weight: 800; margin: 7mm 0 3mm; }
+  h4 { font-size: 11pt; font-weight: 800; margin: 5mm 0 2mm; }
+  h3, h4 { break-after: avoid; page-break-after: avoid; }
+
+  .mentor { background: var(--purple-l); border-left: 4px solid var(--purple); border-radius: 0 6px 6px 0; padding: 10px 15px; margin: 5mm 0; break-inside: avoid; }
+  .mentor .lb { font-size: 8.8pt; color: var(--purple); font-weight: 800; margin-bottom: 2px; }
+  .mentor p { margin: 0; }
+
+  ol.use, ul.dot { padding-left: 18px; margin: 0 0 9pt; }
+  ol.use li, ul.dot li { margin-bottom: 4px; }
+
+  /* banners */
+  .banners { border: 1.5px solid #e8a9a2; background: #fdf7f5; border-radius: 4px; padding: 14px 26px; margin: 0 0 9mm; break-inside: avoid; }
+  .banners a { display: block; text-align: center; color: #fff; text-decoration: none; font-weight: 700; font-size: 10.4pt; padding: 10px 6px; margin: 9px 0; border-radius: 3px; box-shadow: 3px 3px 0 rgba(0,0,0,.18); }
+  .b1 { background: #e7756f; } .b2 { background: #4fa486; } .b3 { background: #9b7bc6; }
+
+  /* chapter head */
+  .ch-head { border-top: 3px solid var(--purple); padding-top: 4mm; margin-bottom: 6mm; break-inside: avoid; }
+  .ch-head .lab { color: var(--green); font-size: 9.4pt; font-weight: 700; }
+  .ch-head .big { color: var(--purple); font-size: 27pt; font-weight: 900; line-height: 1.25; margin: 1mm 0 1mm; }
+  .ch-head .sub { font-size: 14pt; font-weight: 800; line-height: 1.4; margin-bottom: 2mm; }
+  .ch-head .desc { color: var(--gray); font-size: 10pt; }
+  .ch-head.compact .big { font-size: 21pt; }
+  .ch-head.compact { margin-bottom: 3mm; }
+
+  /* tables */
+  table.t { width: 100%; border-collapse: collapse; margin: 2mm 0 6mm; font-size: 9.4pt; line-height: 1.55; break-inside: avoid; }
+  table.t th { background: var(--purple-l); color: var(--purple-d); text-align: left; padding: 5px 8px; font-weight: 800; border-bottom: 1.5px solid #cfc2e4; }
+  table.t td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.t td:first-child { font-weight: 700; }
+  .tl td.g { background: #e6f5ea; font-weight: 800; color: #1d6b37; }
+  .tl td.y { background: #fff6d9; font-weight: 800; color: #8a6200; }
+  .tl td.r { background: #fde7e5; font-weight: 800; color: #a12a22; }
+
+  /* summary */
+  .sum { background: var(--green-l); border: 1.5px solid #b9dcc9; border-radius: 6px; padding: 11px 16px; margin: 6mm 0 8mm; break-inside: avoid; }
+  .sum .lb { color: var(--green); font-weight: 800; font-size: 9.4pt; margin-bottom: 3px; }
+  .sum p { margin: 0; font-size: 10.6pt; }
+
+  /* steps */
+  .step { border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; margin: 0 0 3mm; break-inside: avoid; }
+  .step .n { display: inline-block; background: var(--purple); color: #fff; font-weight: 800; font-size: 9pt; padding: 1px 9px; border-radius: 10px; margin-right: 6px; }
+  .step .h { font-weight: 800; font-size: 11pt; }
+  .step p { margin: 4px 0 0; font-size: 10pt; }
+  .step .say { color: var(--purple-d); font-weight: 700; }
+
+  /* items */
+  .grp { display: block; width: fit-content; background: var(--purple); color: #fff; font-weight: 800; font-size: 10pt; padding: 3px 12px; border-radius: 4px; margin: 3mm 0 3mm; break-after: avoid; page-break-after: avoid; }
+  .item { border: 1px solid var(--line); border-radius: 8px; padding: 5px 12px 4px; margin: 0 0 2mm; break-inside: avoid; }
+  .item .hd { font-weight: 800; font-size: 10.4pt; margin-bottom: 2px; }
+  .item .hd .no { color: #9a9a9a; margin-right: 6px; }
+  .item .x { color: #444; font-size: 9.2pt; margin-bottom: 2px; }
+  .item .x::before { content: "✕"; color: var(--red); font-weight: 900; margin-right: 6px; }
+  .item .o { background: var(--purple-l); border-left: 4px solid var(--purple); padding: 3px 9px; font-weight: 700; font-size: 9.4pt; line-height: 1.5; margin-bottom: 3px; }
+  .item .o::before { content: "✓"; display: inline-block; background: var(--green); color: #fff; width: 15px; height: 15px; line-height: 15px; text-align: center; border-radius: 3px; font-size: 9pt; margin-right: 6px; }
+  .item .tip { color: var(--gray); font-size: 8.6pt; line-height: 1.45; }
+  .item .tip::before { content: "💡 "; }
+  .item .sos { color: var(--red); font-size: 8.6pt; font-weight: 700; line-height: 1.45; margin-top: 2px; }
+  .item .sos::before { content: "🚨 "; }
+
+  /* card */
+  .card { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; break-inside: avoid; }
+  .card .ct { text-align: center; font-size: 14pt; font-weight: 900; color: var(--purple-d); }
+  .card .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 9px; }
+  .cols { display: flex; gap: 14px; }
+  .cols > div { flex: 1; }
+  .cg { margin-bottom: 8px; }
+  .cg .gh { display: inline-block; background: var(--green); color: #fff; font-size: 8.6pt; font-weight: 800; padding: 1px 9px; border-radius: 3px; margin-bottom: 3px; }
+  .cg ol { margin: 0; padding-left: 0; list-style: none; font-size: 8.9pt; line-height: 1.6; }
+  .cg ol li { display: flex; gap: 6px; }
+  .cg ol li .i { color: var(--purple); font-weight: 800; min-width: 15px; }
+  .call { background: #fdf2f1; border: 1.5px dashed #e39a93; border-radius: 8px; padding: 8px 12px; font-size: 9pt; line-height: 1.65; margin-top: 4px; }
+  .call b { color: var(--red); }
+
+  /* flow chart */
+  .flow { display: flex; flex-direction: column; gap: 0; }
+  .flow .fs { display: flex; align-items: center; gap: 10px; border: 1.5px solid #cfc2e4; border-radius: 8px; padding: 6px 12px; background: #fff; }
+  .flow .fs .tm { flex: 0 0 22mm; color: var(--purple); font-weight: 900; font-size: 9.6pt; }
+  .flow .fs .qq { flex: 1; font-weight: 700; font-size: 9.8pt; }
+  .flow .fs .aa { flex: 0 0 52mm; font-size: 9pt; color: var(--green); font-weight: 700; }
+  .flow .ar { text-align: center; color: #b3a3d1; font-size: 9pt; line-height: 1.2; }
+  .flow .fs.red { border-color: #e9a29c; background: #fdf2f1; }
+  .flow .fs.red .tm, .flow .fs.red .aa { color: var(--red); }
+
+  /* checklist */
+  .chk { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; }
+  .chk .ct { text-align: center; font-size: 13pt; font-weight: 900; color: var(--purple-d); }
+  .chk .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 8px; }
+  .chk ul { list-style: none; padding: 0; margin: 2px 0 8px; font-size: 9.4pt; line-height: 1.55; }
+  .chk ul li { padding: 3px 0; border-bottom: 1px dotted #ddd; }
+  .chk ul li::before { content: "☐"; margin-right: 7px; color: var(--purple); }
+  .fill { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; table-layout: fixed; }
+  .fill td { border: 1px solid #ddd; padding: 6px 8px; }
+  .fill td:nth-child(odd) { background: var(--purple-l); font-weight: 700; width: 20%; }
+  .fill td:nth-child(even) { width: 30%; }
+  .small { font-size: 8.6pt; color: var(--gray); line-height: 1.6; }
+
+  table.q { width: 100%; border-collapse: collapse; font-size: 9.6pt; margin: 2mm 0 4mm; }
+  table.q td { border-bottom: 1px solid var(--line); padding: 3.5px 6px; vertical-align: middle; }
+  table.q td.n { width: 8mm; color: var(--purple); font-weight: 800; }
+  table.q td.b { width: 16mm; text-align: center; color: var(--purple); font-weight: 700; white-space: nowrap; }
+  table.q tr.hot td.n::after { content: "★"; color: #e85d4a; margin-left: 1px; }
+
+  table.log { width: 100%; border-collapse: collapse; font-size: 9pt; margin: 2mm 0 4mm; }
+  table.log th { background: var(--purple-l); color: var(--purple-d); padding: 5px 4px; border: 1px solid #d8cdea; font-weight: 800; }
+  table.log td { border: 1px solid #e0d8ec; padding: 9px 5px; text-align: center; }
+  table.log td:first-child { font-weight: 700; background: #faf8fd; }
+
+  table.memo { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; }
+  table.memo td { border: 1px solid #ddd3ea; padding: 7px 8px; vertical-align: top; }
+  table.memo td.lbl { background: var(--purple-l); font-weight: 700; width: 24%; }
+  .lines { height: 9mm; border-bottom: 1px dotted #aaa; }
+
+  .faq .q { font-weight: 800; margin-top: 4mm; }
+  .faq .a { margin: 1mm 0 0; }
+
+  ol.guide { padding-left: 18px; font-size: 9.2pt; line-height: 1.6; }
+  ol.guide li { margin-bottom: 3px; }
+  .disc { border: 2px solid #333; border-radius: 4px; padding: 10px 14px; margin: 4mm 0; font-size: 9.3pt; line-height: 1.65; break-inside: avoid; }
+  .disc .dh { font-weight: 900; font-size: 11pt; margin-bottom: 4px; }
+  .disc p { margin: 0 0 6px; }
+  .colophon { margin-top: 5mm; padding-top: 4mm; border-top: 1px solid var(--line); text-align: center; font-size: 9.6pt; line-height: 1.7; color: #444; }
+  .colophon .bt { font-size: 12pt; font-weight: 900; color: var(--text); }
+
+
+
+@page { size: auto; }
+html { background: #efedf3; }
+body { max-width: 640px; margin: 0 auto; background: #fff; font-size: 17px; line-height: 1.75; padding: 0 0 90px; }
+section { padding: 26px 20px 10px; scroll-margin-top: 56px; }
+.pb { break-before: auto; border-top: 10px solid #efedf3; }
+p { margin: 0 0 12px; }
+.cover { height: auto; min-height: 78vh; padding-top: 40px; }
+.series { font-size: 15px; margin-bottom: 28px; }
+.keyword { font-size: 40px; }
+.title { font-size: 24px; }
+.hook { font-size: 16px; }
+.tags span { font-size: 13px; }
+.cover-foot { font-size: 15px; margin-top: 30px; }
+.cover-foot .muted { font-size: 13px; }
+h1.sec, h2.pt { font-size: 22px; }
+h3 { font-size: 19px; margin: 26px 0 10px; }
+h4 { font-size: 17px; }
+table.toc td { font-size: 16px; padding: 13px 4px; }
+table.toc td.k { width: 52px; }
+table.toc a { color: inherit; text-decoration: none; display: block; }
+table.toc a::after { content: " ›"; color: var(--purple); font-weight: 800; }
+table.t { display: block; overflow-x: auto; }
+table.t th, table.t td { font-size: 15px; padding: 7px 8px; line-height: 1.55; }
+.notice { font-size: 15px; }
+.small, .muted { font-size: 14px; }
+.ch-head .big { font-size: 34px !important; }
+.ch-head .lab, .ch-head .sub, .ch-head .desc { font-size: 15px !important; }
+.mentor p, .sum p { font-size: 16px; }
+.grp { font-size: 16px; margin: 18px 0 8px !important; }
+.cols { display: block !important; }
+.chk .ct, .card .ct { font-size: 19px; }
+.chk .cs, .card .cs { font-size: 14px; }
+.chk td, .card li, .card td { font-size: 15px; }
+.faq .q { font-size: 17px; } .faq .a { font-size: 16px; }
+.guide li, .disc p { font-size: 14px; }
+.colophon { font-size: 14px; }
+/* 누르면 펼치는 항목 */
+details.item { border: 1px solid var(--line); border-radius: 12px; margin: 0 0 10px !important; padding: 0 !important; background: #fff; }
+details.item summary { list-style: none; cursor: pointer; padding: 12px 14px; display: flex; gap: 10px; align-items: flex-start; }
+details.item summary::-webkit-details-marker { display: none; }
+details.item .no { min-width: 30px; height: 26px; border-radius: 13px; background: var(--purple); color: #fff !important;
+  font-size: 13px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin: 1px 0 0 !important; }
+details.item .st { flex: 1; }
+details.item .st b.h { display: block; font-size: 17px; font-weight: 800; line-height: 1.45; }
+details.item .st .x { font-size: 14.5px !important; color: #555; margin: 3px 0 0 !important; font-weight: 400; }
+details.item .ar { color: var(--purple); font-size: 18px; transition: transform .2s; margin-top: 1px; }
+details.item[open] .ar { transform: rotate(90deg); }
+details.item[open] summary { background: var(--purple-l); border-radius: 12px 12px 0 0; }
+details.item .bd { padding: 10px 14px 12px 14px; }
+.blank { display: inline-block; width: 64px; border-bottom: 1.5px solid #999; margin: 0 3px; }
+table.memo, table.memo tbody { display: block; width: 100%; } table.memo tr { display: flex; } table.memo td { font-size: 15px; } table.memo td.lbl { flex: 0 0 74px; }
+* { overflow-wrap: anywhere; }
+details.item .o { font-size: 16px !important; line-height: 1.6 !important; }
+details.item .tip, details.item .sos { font-size: 14.5px !important; margin-top: 6px; }
+.hint { font-size: 14px; color: var(--gray); text-align: center; margin: 0 0 12px; }
+/* 체크 칸 */
+label.ck { display: inline-flex; align-items: center; gap: 3px; cursor: pointer; margin: 2px 10px 2px 0; }
+label.ck input { width: 19px; height: 19px; accent-color: var(--purple); margin: 0 2px 0 0; }
+/* 위쪽 막대·버튼 */
+.bar { position: sticky; top: 0; z-index: 9; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line);
+  display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; font-size: 14px; font-weight: 800; color: var(--purple-d); }
+.bar a { background: var(--purple); color: #fff; text-decoration: none; border-radius: 18px; padding: 6px 14px; font-size: 14px; }
+.cta { margin: 22px 0; }
+.cta .ch { text-align: center; font-weight: 800; font-size: 17px; margin-bottom: 10px; }
+.cta a { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); border: 2px solid var(--purple);
+  border-radius: 14px; padding: 12px 14px; margin-bottom: 10px; background: #fff; }
+.cta a .ic { font-size: 26px; }
+.cta a b { display: block; font-size: 17px; color: var(--purple-d); }
+.cta a small { display: block; font-size: 13.5px; color: var(--gray); }
+.cta a .ar { margin-left: auto; color: var(--purple); font-weight: 900; font-size: 22px; }
+.navtop { display: none; }
+
+
+.bar { gap: 8px; }
+.bar > span:nth-child(2) { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar > span:last-child { display: flex; gap: 6px; flex: 0 0 auto; }
+.bar a { white-space: nowrap; flex: 0 0 auto; }
+.bar .back { background: #fff !important; color: var(--purple) !important; border: 1.5px solid var(--purple); }
+.cta .ch { font-size: 17px; }
+.more { text-align: center; font-size: 13.5px; color: #888; margin: 4px 0 18px; line-height: 1.9; }
+.more a { color: #666; }
+
+
+:root { --purple: #6a4a9c; --purple-d: #4e3578; --purple-l: #f1ecf8; }
+.inapp { background: #fff7d6; color: #5a4600; font-size: 14px; padding: 10px 14px; line-height: 1.5; border-bottom: 1px solid #ecd98f; }
+.inapp a { color: var(--purple-d); font-weight: 800; margin-left: 6px; }
+#guide { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: none; align-items: flex-end; justify-content: center; z-index: 99; }
+#guide.on { display: flex; }
+.gbox { background: #fff; width: 100%; max-width: 520px; border-radius: 20px 20px 0 0; padding: 22px 22px 28px; font-size: 16px; line-height: 1.65; color: #222; }
+.gt { display: block; font-size: 20px; margin-bottom: 10px; color: var(--purple-d); }
+.gl { padding-left: 22px; margin: 8px 0; } .gl li { margin: 8px 0; }
+.gw { background: var(--purple-l); border-radius: 10px; padding: 10px 12px; font-size: 15px; }
+.gs { color: #777; font-size: 13.5px; }
+.gn { font-size: 14.5px; color: #555; border-top: 1px dashed #ddd; padding-top: 10px; margin-top: 12px; }
+.gbtn, .gclose, .gcopy { display: block; width: 100%; text-align: center; border-radius: 12px; padding: 13px; font-size: 16px; font-weight: 800; margin-top: 10px; border: 0; text-decoration: none; font-family: inherit; }
+.gbtn { background: var(--purple); color: #fff; }
+.gcopy { background: #fff; color: var(--purple-d); border: 1.5px solid var(--purple); }
+.gclose { background: #eee; color: #444; }
+.standalone [data-save] { display: none !important; }
+</style></head><body data-page="book" data-key="play"><div class="bar"><a class="back" href="./">‹ 책장</a><span>추운 날 집에서 하는 10분 놀이 3</span><span><a href="#toc">목차</a> <a href="#" id="openall" style="background:#fff;color:var(--purple);border:1.5px solid var(--purple)">펼치기</a></span></div>
+
+<section class="cover">
+  <div class="series">맘들의 정보터 겨울 생활 가이드</div>
+  <div class="keyword">딱 10분 집콕 놀이!</div>
+  <div class="title">추운 날 집에서 하는<br>10분 놀이 30가지<br>몸 놀이 · 손 놀이 · 함께 놀이 · 차분 놀이</div>
+  <div class="hook">"엄마, 심심해! 밖에 나가고 싶어!" 추워서 못 나가는 날<br>신문지 · 테이프 · 쿠션 · 양말로 10분이면 충분해요<br>놀이 뽑기판 · 일주일 놀이 기록표까지</div>
+  <div class="tags"><span>육아</span><span>4~7세</span><span>집콕 놀이</span><span>실내 놀이</span><span>겨울</span><span>엄마표 놀이</span></div>
+  <div class="cover-foot">
+    지은이 <b>건강마컨</b><br>
+    펴낸곳 <b>맘들의 정보터</b><br>
+    <span class="muted">2026년 11월 기준</span>
+  </div>
+</section>
+
+<section id="toc" class="pb">
+  <h1 class="sec">목차</h1>
+  <table class="toc">
+    <tr><td class="k"><a href="#start">시작</a></td><td><a href="#start">프롤로그 · 창밖은 찬 바람, 거실은 에너지 폭발</a></td></tr>
+    <tr><td class="k">1장</td><td>추운 날 집이 더 힘든 이유 · 아이 마음 · 우리 아이 에너지 신호등</td></tr>
+    <tr><td class="k"><a href="#ch2">2장</a></td><td><a href="#ch2">원칙 · 집 놀이 3대 착각 vs "10분 · 집에 있는 것 · 아이가 대장 · 끝 신호" 4원칙</a></td></tr>
+    <tr><td class="k"><a href="#ch3">3장</a></td><td><a href="#ch3">실전 1 · 몸 놀이와 손 놀이 (놀이 1~15)</a></td></tr>
+    <tr><td class="k"><a href="#ch4">4장</a></td><td><a href="#ch4">실전 2 · 함께 놀이 · 차분 놀이 · 정리와 안전 (놀이 16~30)</a></td></tr>
+    <tr><td class="k"><a href="#appx">5장</a></td><td><a href="#appx">부록 · 10분 놀이 뽑기판 · 일주일 놀이 기록표 · 핵심 20</a></td></tr>
+    <tr><td class="k">끝</td><td>에필로그 · 자주 묻는 질문 · 이용 안내 · 면책조항 · 판권</td></tr>
+  </table>
+  <div class="notice red">
+    <b>놀기 전에 꼭 확인해요.</b> 뛰는 놀이는 <b>미끄럽지 않은 매트 위</b>에서, 가구 모서리와 넘어질 수 있는 물건은 치우고 해요. 풍선 놀이는 어른이 곁에서 지켜보고, 터진 풍선 조각은 바로 치워요. 놀다가 머리를 부딪친 뒤 토하거나, 평소와 달리 처지고 졸려하면 진료를 받으세요. 작은 물건을 삼켜 숨쉬기 힘들어하면 바로 <b>119</b>.
+  </div>
+  <p></p>
+  <div class="notice">
+    이 책은 추워서 밖에 나가기 어려운 날, 4~7세 아이와 <b>집에 있는 물건으로 10분 동안 할 수 있는 놀이</b>를 정리한 참고 자료예요. 아이 활동 시간은 세계보건기구(WHO)의 「5세 미만 아동의 신체활동·좌식행동·수면 지침」(2019)과 「신체활동·좌식행동 지침」(2020)을 참고했어요(2026년 11월 기준). 놀이 방법은 집에서 쓰기 쉽게 정리한 생활 아이디어이며 특정 효과를 약속하지 않아요. 자세한 이용 안내와 면책조항은 책 마지막에 있습니다.
+  </div>
+</section>
+
+<section id="start" class="pb">
+  <h2 class="pt">프롤로그 · 창밖은 찬 바람, 거실은 에너지 폭발</h2>
+  <p>토요일 아침 9시. 창밖엔 찬 바람이 쌩쌩 부는데, 아이는 벌써 소파 위를 세 번째 뛰어내리고 있어요. "엄마, 심심해! 놀이터 가자!" 패딩을 꺼내 들었다가 다시 넣어요. 오늘은 바깥 놀이가 무리예요.</p>
+  <p>결국 TV를 켜 주면 30분은 조용하지만, 끄는 순간 더 큰 울음이 터져요. 장난감은 이미 다 꺼내 놨고, 엄마 머릿속엔 "또 뭐 하고 놀지?"만 맴돌아요.</p>
+  <p>이 책은 비싼 놀이 도구나 거창한 준비를 말하지 않아요. <b>신문지, 테이프, 쿠션, 양말, 종이컵</b>처럼 집에 이미 있는 것으로 <b>딱 10분</b> 놀 수 있는 방법 30가지를, 아이 기분과 시간대에 맞춰 고를 수 있게 정리했어요.</p>
+  <div class="mentor">
+    <div class="lb">멘토의 따뜻한 조언</div>
+    <p>하루 종일 놀아 줄 필요는 없어요. <b>10분 놀이 몇 번</b>이면 아이도 엄마도 숨통이 트여요. 오늘은 놀이 하나만 골라 타이머를 맞춰 보세요.</p>
+  </div>
+  <h4>이 책 사용법 · 냉장고에 붙이는 우리 집 10분 놀이</h4>
+  <ol class="use">
+    <li>1~2장을 먼저 읽고 <b>에너지 신호등</b>과 <b>집 놀이 4원칙</b>을 익혀 두세요.</li>
+    <li>3장은 몸을 쓰거나 손으로 만드는 놀이, 4장은 함께 하거나 차분해지는 놀이예요. 지금 아이 기분에 맞는 번호만 골라 읽어도 됩니다. ✕는 금방 시들해지는 방식, ✓는 이렇게 해 보기, 💡는 팁, 🔴는 꼭 지킬 것이에요.</li>
+    <li>부록의 <b>10분 놀이 뽑기판</b>은 냉장고에 붙여 두고, 아이가 직접 번호를 고르게 해 보세요.</li>
+    <li><b>일주일 놀이 기록표</b>에 아이가 가장 좋아한 놀이를 적어 두면, 다음 추운 날 고민이 줄어요.</li>
+  </ol>
+</section>
+
+<section class="pb">
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_play_shelf" data-hit="shop-play" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1khujr_QcLpmU5U5WRTFPRVUWpIJ_r-Nm/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="ch-head">
+    <div class="lab">제1장 · 추운 날 집이 더 힘든 이유</div>
+    <div class="big">심심해 → 남은 에너지</div>
+    <div class="sub">집콕 날이 힘든 4가지 이유 · 우리 아이 에너지 신호등</div>
+    <div class="desc">"심심해"는 놀 거리가 없다는 말보다, 몸에 남은 에너지가 많다는 신호일 때가 많아요.</div>
+  </div>
+  <h3>추운 날 집에서 더 힘든 4가지 이유</h3>
+  <table class="t">
+    <tr><th style="width:22%">이유</th><th style="width:44%">이럴 때 더 힘들어요</th><th>이렇게 바꿔요</th></tr>
+    <tr><td>① 남은 에너지</td><td>바깥에서 뛰지 못해 몸이 근질근질, 소파·침대에서 뛰어내릴 때</td><td>오전에 <b>몸 놀이 10분</b> 먼저 (놀이 1~8)</td></tr>
+    <tr><td>② 길어지는 화면</td><td>"조용하니까" TV·영상이 1시간, 2시간 늘어날 때</td><td>화면 시간을 먼저 정하고 그 사이에 <b>10분 놀이</b> 끼우기</td></tr>
+    <tr><td>③ 지친 엄마</td><td>"뭐 하고 놀지?" 매번 새로 생각해야 할 때</td><td>부록 <b>놀이 뽑기판</b>에서 아이가 고르기</td></tr>
+    <tr><td>④ 좁은 공간 · 소리</td><td>거실이 좁고, 뛰면 아랫집이 신경 쓰일 때</td><td>뛰는 놀이는 <b>낮에 매트 위</b>, 저녁엔 차분 놀이 (놀이 23~29)</td></tr>
+  </table>
+  <p class="small">※ 세계보건기구(WHO)는 3~4세 아이가 하루 동안 여러 가지 신체활동을 <b>180분 이상</b>(그중 중간 이상 강도 60분 이상) 하고, 앉아서 화면을 보는 시간은 <b>1시간 이하</b>(적을수록 좋음)로 하도록 권해요(2019). 5세 이상은 하루 평균 <b>60분</b> 이상 중간~격렬한 신체활동을 권해요(2020). 추운 날엔 이 시간을 집 안에서 조금씩 나눠 채운다고 생각하면 쉬워요.</p>
+
+  <h3>아이 마음 들여다보기</h3>
+  <table class="t">
+    <tr><th style="width:36%">아이가 이렇게 말할 때</th><th>사실 이런 마음일 수 있어요</th></tr>
+    <tr><td>"심심해!"</td><td>"몸을 <b>움직이고 싶은데</b> 어떻게 해야 할지 모르겠어"</td></tr>
+    <tr><td>"엄마도 같이 해!"</td><td>"장난감보다 <b>엄마랑 노는 게</b> 제일 재밌어"</td></tr>
+    <tr><td>"한 번만 더!"</td><td>"이제 막 재밌어졌는데 <b>끝나는 게 아쉬워</b>"</td></tr>
+    <tr><td>"내가 할 거야!"</td><td>"내가 <b>정하고 대장 하고</b> 싶어"</td></tr>
+  </table>
+
+  <h3>우리 아이 에너지 신호등</h3>
+  <table class="t">
+    <tr><th style="width:18%">신호</th><th style="width:44%">이런 모습이 보여요</th><th>이때 고를 놀이</th></tr>
+    <tr><td>🔴 빨강</td><td>소파에서 뛰어내리고, 소리 지르고, 형제와 자꾸 부딪쳐요</td><td><b>몸 놀이</b> (놀이 1~8) — 에너지를 먼저 쓰게</td></tr>
+    <tr><td>🟡 노랑</td><td>뭔가 하고 싶은데 집중을 못 하고 왔다 갔다 해요</td><td><b>손 놀이 · 함께 놀이</b> (놀이 9~22)</td></tr>
+    <tr><td>🟢 초록</td><td>졸리거나 칭얼대고, 밥 먹기 전·자기 전이에요</td><td><b>차분 놀이</b> (놀이 23~27)</td></tr>
+  </table>
+  <p class="small">※ 아이를 평가하는 표가 아니라, 지금 어떤 놀이가 맞을지 고르는 <b>참고 기준</b>이에요.</p>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>추운 날 "심심해"는 <b>남은 에너지 · 늘어난 화면 · 지친 엄마 · 좁은 공간</b>이 겹친 신호예요. 오늘 아이가 소파에서 뛰어내리려 하면, 말리기 전에 "우리 신문지 눈싸움 10분 할까?" 먼저 말해 보세요.</p>
+  </div>
+</section>
+
+<section id="ch2" class="pb">
+  <div class="ch-head">
+    <div class="lab">제2장 · 원칙</div>
+    <div class="big">오래 · 많이 → 10분 · 자주</div>
+    <div class="sub">집 놀이 3대 착각 vs "10분 · 집에 있는 것 · 아이가 대장 · 끝 신호" 4원칙</div>
+    <div class="desc">새 장난감보다, 짧게 자주 엄마와 노는 시간이 먼저예요.</div>
+  </div>
+  <h3>집 놀이 3대 착각</h3>
+  <table class="t">
+    <tr><th style="width:31%">✕ 흔한 오해</th><th style="width:37%">실제로는</th><th>✓ 이렇게 바꿔요</th></tr>
+    <tr><td>"제대로 놀아 주려면 1시간은 해야지"</td><td>엄마가 지쳐서 시작을 미루게 돼요. 짧아도 집중해서 노는 게 남아요</td><td>"10분만, 대신 진짜 재밌게"</td></tr>
+    <tr><td>"놀이 도구를 새로 사야 해"</td><td>아이는 신문지 한 장, 상자 하나로도 오래 놀아요</td><td>"오늘은 집에 있는 걸로"</td></tr>
+    <tr><td>"엄마가 다 정해 줘야 해"</td><td>아이가 규칙을 정하면 더 오래, 더 즐겁게 놀아요</td><td>"오늘 대장은 너야"</td></tr>
+  </table>
+
+  <h3>집 놀이 4원칙: 10분 · 집에 있는 것 · 아이가 대장 · 끝 신호</h3>
+  <div class="step"><span class="n">1</span><span class="h">10분 — 타이머로 시작과 끝</span>
+    <p>놀이 하나에 <b>10분 타이머</b>. 짧게 정하면 엄마도 부담 없이 시작하고, 아이도 "끝"을 받아들이기 쉬워요.</p></div>
+  <div class="step"><span class="n">2</span><span class="h">집에 있는 것 — 준비 1분</span>
+    <p>신문지 · 마스킹테이프 · 쿠션 · 양말 · 종이컵 · 상자 · 손전등 · 담요. 이 여덟 가지만 한 바구니에 모아 두면 <b>"놀이 바구니"</b>가 돼요.</p></div>
+  <div class="step"><span class="n">3</span><span class="h">아이가 대장 — 규칙은 아이가</span>
+    <p>"몇 번 던질까?" "누가 먼저 할까?" 아이에게 <b>고르게</b> 해요. 엄마는 따라가는 역할, 위험할 때만 멈춰요.</p></div>
+  <div class="step"><span class="n">4</span><span class="h">끝 신호 — 정리까지가 놀이</span>
+    <p>타이머가 울리면 "마지막 한 번!" 다음 <b>정리 노래</b>. 정리도 놀이처럼 하면 끝나는 순간의 울음이 줄어요(놀이 28).</p>
+    <p class="say">"10분 타이머 맞추고 → 놀이 바구니 꺼내고 → 오늘 대장은 너 → 알람 울리면 마지막 한 번, 그리고 정리 노래"</p></div>
+  <p class="small">처음엔 1번 "10분 타이머"만 해도 충분해요. 나머지는 하나씩 더해요.</p>
+
+  <h3>시간대별로 골라요 (참고 예시)</h3>
+  <table class="t">
+    <tr><th style="width:22%">시간</th><th style="width:38%">이때 아이는</th><th>어울리는 놀이</th></tr>
+    <tr><td>오전 · 주말 아침</td><td>에너지가 가장 많아요</td><td>몸 놀이 1~8 (신문지 눈싸움 · 동물 걷기)</td></tr>
+    <tr><td>하원 후 · 오후</td><td>밖에서 못 논 게 아쉬워요</td><td>몸 놀이 + 손 놀이 9~15 (얼음 구출 · 상자 집)</td></tr>
+    <tr><td>저녁 먹기 전</td><td>배고프고 칭얼대요</td><td>함께 놀이 16~22 (스무고개 · 마트 놀이)</td></tr>
+    <tr><td>자기 전</td><td>몸을 가라앉혀야 해요</td><td>차분 놀이 23~27 (숨 풍선 · 담요 텐트)</td></tr>
+  </table>
+  <p class="small">※ 아이마다 다르니 우리 집에 맞는 순서를 찾는 <b>참고 예시</b>예요.</p>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>집 놀이는 <b>오래보다 10분씩 자주</b>. 오늘 바구니 하나에 신문지·테이프·양말·종이컵을 담아 거실 구석에 "놀이 바구니"를 만들어 보세요.</p>
+  </div>
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_play_shelf" data-hit="shop-play" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1khujr_QcLpmU5U5WRTFPRVUWpIJ_r-Nm/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+</section>
+
+<section id="ch3" class="pb">
+  <div class="ch-head compact">
+    <div class="lab">제3장 · 실전 1</div>
+    <div class="big">놀이 01 → 15</div>
+    <div class="sub">몸 놀이와 손 놀이</div>
+    <div class="desc">먼저 몸으로 에너지를 쓰고, 그다음 손으로 집중해요.</div>
+  </div>
+
+  <p class="hint">✕ 흔한 모습을 누르면 ✓ 바꾸는 방법이 펼쳐져요</p><div class="grp">[몸 놀이] 놀이 1~8 · 🔴 빨강 신호일 때</div>
+  <details class="item"><summary><span class="no">01</span><span class="st"><b class="h">신문지 눈싸움</b><div class="x">신문지를 그냥 던지게 두다 거실이 엉망</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">신문지를 구겨 <b>눈뭉치</b>를 10개쯤 만들고, 소파를 사이에 두고 "눈싸움!" 끝나면 빨래 바구니에 던져 넣는 <b>"눈 치우기"</b>로 마무리해요.</div><div class="tip">손에 잉크가 묻으면 놀이 뒤 손 씻기까지 순서로 정해요.</div></div></details>
+  <details class="item"><summary><span class="no">02</span><span class="st"><b class="h">테이프 길 따라 걷기</b><div class="x">"똑바로 걸어 봐" 말로만</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">마스킹테이프로 바닥에 <b>직선 · 지그재그 · 동그라미</b> 길을 붙여요. 한 발로, 뒤로, 발끝으로 걷기를 아이가 골라요. 끝에 "도착 깃발"을 두면 더 신나요.</div></div></details>
+  <details class="item"><summary><span class="no">03</span><span class="st"><b class="h">쿠션 징검다리</b><div class="x">마룻바닥에 쿠션을 띄엄띄엄</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">"바닥은 차가운 강물!" 쿠션을 징검다리처럼 놓고 건너요. 쿠션은 <b>놀이매트나 러그 위</b>에 두고, 간격은 아이 한 걸음 안으로.</div><div class="sos">🔴 맨 마룻바닥 위 쿠션은 밟으면 미끄러져요. 양말보다 맨발이 덜 미끄러워요.</div></div></details>
+  <details class="item"><summary><span class="no">04</span><span class="st"><b class="h">동물 흉내 걷기</b><div class="x">엄마는 앉아서 "해 봐!"만</div></span><span class="ar">›</span></summary><div class="bd"><div class="o"><b>곰</b>(손발로 엉금엉금) · <b>게</b>(옆으로) · <b>토끼</b>(두 발 콩콩) · <b>개구리</b>(쪼그려 폴짝). 엄마가 동물 이름을 외치면 아이가 바꿔 걷고, 다음엔 아이가 외쳐요.</div></div></details>
+  <details class="item"><summary><span class="no">05</span><span class="st"><b class="h">풍선 바닥에 떨어뜨리지 않기</b><div class="x">풍선을 아이 혼자 들고 놀게 두기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">풍선 하나를 손·머리·무릎으로 톡톡, <b>바닥에 안 떨어뜨리고 몇 번</b> 칠 수 있나 세어요. 숫자를 크게 같이 세면 숫자 놀이도 돼요.</div><div class="sos">🔴 미국 소비자제품안전위원회(CPSC)는 8세 미만 아이가 바람 빠진 풍선이나 터진 조각에 질식할 수 있어 어른이 지켜보라고 안내해요. 터지면 조각을 바로 치워요.</div></div></details>
+  <details class="item"><summary><span class="no">06</span><span class="st"><b class="h">음악 멈추면 얼음</b><div class="x">신나는 노래만 계속 틀어 두기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">노래가 나오면 춤추고, <b>멈추면 얼음!</b> 얼음 자세를 "나무 · 고양이 · 로봇"처럼 정하면 더 웃겨요. 멈추는 순간 몸을 조절하는 연습도 돼요.</div></div></details>
+  <details class="item"><summary><span class="no">07</span><span class="st"><b class="h">이불 김밥 말기</b><div class="x">얼굴까지 덮거나 꽉 조이기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">이불 위에 아이를 눕히고 "단무지 넣고, 시금치 넣고~" 하며 <b>헐렁하게</b> 돌돌 말아요. "김밥 썰기!"에 간지럼 한 번, 다시 풀어 주기.</div><div class="sos">🔴 얼굴과 머리는 늘 이불 밖에. 아이가 "그만"이라고 하면 바로 풀어요.</div></div></details>
+  <details class="item"><summary><span class="no">08</span><span class="st"><b class="h">거실 볼링</b><div class="x">무거운 공으로 유리 가까이에서</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">빈 페트병 6개를 세우고, 양말을 돌돌 만 <b>양말 공</b>으로 굴려요. 쓰러진 병 수만큼 스티커 하나씩. 병 세우기는 아이 몫.</div><div class="tip">페트병에 물을 조금 넣으면 덜 쉽게 쓰러져 더 재밌어요. 뚜껑은 꼭 닫아요.</div></div></details>
+
+  <div class="grp">[손 놀이] 놀이 9~15 · 🟡 노랑 신호일 때</div>
+  <details class="item"><summary><span class="no">09</span><span class="st"><b class="h">양말 짝 찾기 대회</b><div class="x">빨래 개는 동안 아이는 혼자 영상</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">마른 빨래에서 양말만 쏟아 놓고 <b>"짝 찾기 대회!"</b> 색·무늬·크기로 짝을 맞추고, "아빠 양말 · 내 양말"로 나눠요. 집안일이 놀이가 돼요.</div></div></details>
+  <details class="item"><summary><span class="no">10</span><span class="st"><b class="h">종이컵 탑 쌓기</b><div class="x">무너지면 "에이, 못 하네"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">종이컵으로 <b>피라미드 · 성 · 터널</b>을 쌓아요. 무너지면 "우와, 대폭발!" 같이 웃고 다시. 다 쌓으면 양말 공으로 무너뜨리기까지.</div></div></details>
+  <details class="item"><summary><span class="no">11</span><span class="st"><b class="h">휴지심 쌍안경 보물찾기</b><div class="x">"보물 찾아 와" 막연하게</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">휴지심 두 개를 테이프로 붙여 쌍안경을 만들고 <b>"빨간 거 세 개 찾기!"</b>, "동그란 거 찾기!"처럼 미션을 줘요. 색·모양 이름을 자연스럽게 말하게 돼요.</div></div></details>
+  <details class="item"><summary><span class="no">12</span><span class="st"><b class="h">지퍼백 물감 그림</b><div class="x">물감 꺼냈다가 바닥·옷 다 버림</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">튼튼한 지퍼백에 물감 몇 방울을 넣고 <b>입구를 테이프로 한 번 더</b> 막아요. 창문이나 식탁에 붙이고 손가락으로 눌러 그림 그리기. 손이 하나도 안 더러워요.</div></div></details>
+  <details class="item"><summary><span class="no">13</span><span class="st"><b class="h">얼음 속 장난감 구출</b><div class="x">얼음을 맨손으로 오래 만지게 두기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">전날 밤 통에 물을 받아 <b>큰 장난감</b>(블록·인형)을 넣고 얼려요. 다음 날 대야에 꺼내 미지근한 물·숟가락으로 "구출 작전!" 수건을 깔고 해요.</div><div class="sos">🔴 입에 들어갈 만큼 작은 장난감은 넣지 않아요. 놀이 뒤 젖은 바닥은 바로 닦아요.</div></div></details>
+  <details class="item"><summary><span class="no">14</span><span class="st"><b class="h">손전등 그림자 놀이</b><div class="x">불 꺼진 방에서 손전등을 눈에 비추기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">벽에 손전등을 비추고 손으로 <b>강아지 · 새 · 토끼</b> 그림자 만들기. 인형을 비춰 "그림자 극장"도 해요. 엄마가 이야기를 시작하면 아이가 이어 가요.</div><div class="tip">손전등 빛을 눈에 직접 비추지 않기로 놀이 전에 약속해요.</div></div></details>
+  <details class="item"><summary><span class="no">15</span><span class="st"><b class="h">상자 집 꾸미기</b><div class="x">택배 상자를 바로 버리기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">큰 택배 상자에 창문을 그리고(자르는 건 엄마가), 크레파스로 꾸며 <b>"나만의 집"</b>을 만들어요. 다 만들면 안에 들어가 그림책 읽기(놀이 24)로 이어져요.</div><div class="sos">🔴 칼·가위로 자르는 건 어른이 해요. 테이프 심·스테이플러 심이 남아 있지 않은지 확인해요.</div></div></details>
+
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>에너지가 넘칠 땐 <b>몸 놀이 먼저</b>(신문지 눈싸움 · 동물 걷기 · 거실 볼링), 조금 가라앉으면 <b>손 놀이</b>(양말 짝 · 종이컵 탑 · 얼음 구출). 오늘 밤 통에 물을 받아 블록 하나를 얼려 두세요. 내일 아침 "구출 작전"이 기다려요.</p>
+  </div>
+</section>
+
+<section id="ch4" class="pb">
+  <div class="ch-head compact">
+    <div class="lab">제4장 · 실전 2</div>
+    <div class="big">놀이 16 → 30</div>
+    <div class="sub">함께 놀이 · 차분 놀이 · 정리와 안전</div>
+    <div class="desc">말로 노는 10분, 몸을 가라앉히는 10분, 그리고 기분 좋게 끝내는 법.</div>
+  </div>
+
+  <div class="grp">[함께 · 말 놀이] 놀이 16~22</div>
+  <details class="item"><summary><span class="no">16</span><span class="st"><b class="h">동물 스무고개</b><div class="x">엄마만 문제 내고 아이는 맞히기만</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">"다리가 네 개야?" "물에 살아?" 예·아니오로 답하는 질문으로 동물 맞히기. 다음 판은 <b>아이가 문제를 내요</b>. 엄마는 일부러 조금 틀려 줘요.</div></div></details>
+  <details class="item"><summary><span class="no">17</span><span class="st"><b class="h">그림 쪽지 보물찾기</b><div class="x">글로 쓴 단서 (아직 못 읽는 아이)</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">쪽지에 <b>그림 단서</b>(냉장고 · 소파 · 신발장)를 그려 다음 장소로 이어지게 숨겨요. 마지막 쪽지 자리에 간식이나 스티커 하나.</div></div></details>
+  <details class="item"><summary><span class="no">18</span><span class="st"><b class="h">우리 집 마트 놀이</b><div class="x">진짜 돈이나 동전으로</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">장난감·과일에 종이 가격표(1·2·3)를 붙이고 종이 돈으로 사고팔아요. <b>"사과 2개 주세요"</b>처럼 숫자를 쓰며 놀아요. 계산원·손님은 번갈아.</div><div class="sos">🔴 동전은 입에 넣을 수 있어 쓰지 않아요.</div></div></details>
+  <details class="item"><summary><span class="no">19</span><span class="st"><b class="h">거꾸로 하루</b><div class="x">"엄마 말 들어!" 하루 종일</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">10분 동안 <b>아이가 엄마, 엄마가 아이</b>. "엄마"가 된 아이가 "양치하세요~" 말하면 엄마가 투정 부리기. 아이가 평소 엄마 마음을 살짝 알게 돼요.</div></div></details>
+  <details class="item"><summary><span class="no">20</span><span class="st"><b class="h">숟가락 마이크 인터뷰</b><div class="x">휴대폰 녹음·영상으로 대신</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">숟가락을 마이크 삼아 "오늘의 기자!" <b>"제일 좋아하는 음식은?" "커서 뭐 하고 싶어요?"</b> 서로 질문해요. 아빠·할머니 인터뷰도 좋아요.</div></div></details>
+  <details class="item"><summary><span class="no">21</span><span class="st"><b class="h">한 줄씩 이야기 이어 만들기</b><div class="x">엄마가 끝까지 지어서 들려주기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">"옛날에 토끼가 살았는데…" 한 사람이 <b>한 문장씩</b> 이어 가요. 엉뚱할수록 재밌어요. 마지막엔 아이가 제목을 붙여요.</div></div></details>
+  <details class="item"><summary><span class="no">22</span><span class="st"><b class="h">형제가 같이 할 때</b><div class="x">둘이 같은 역할로 겨루다 싸움</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">역할을 나눠요. 거실 볼링이면 <b>첫째는 심판·점수판, 둘째는 선수</b>, 다음 판에 바꾸기. 이기고 지는 놀이보다 "둘이 합쳐 몇 개?" 같이 세는 놀이가 덜 싸워요.</div></div></details>
+
+  <div class="grp">[차분 놀이 · 자기 전] 놀이 23~27 · 🟢 초록 신호일 때</div>
+  <details class="item"><summary><span class="no">23</span><span class="st"><b class="h">배 위 인형 숨 놀이</b><div class="x">"이제 자!" 불만 끄기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">누워서 배 위에 작은 인형을 올리고, <b>숨을 들이쉬면 인형이 올라가고 내쉬면 내려가요</b>. "인형을 천천히 태워 주자" 하며 다섯 번.</div></div></details>
+  <details class="item"><summary><span class="no">24</span><span class="st"><b class="h">담요 텐트 그림책</b><div class="x">밝은 거실에서 그림책 휙휙</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">의자 두 개에 담요를 걸쳐 <b>텐트</b>를 만들고 손전등을 켜요. 그 안에서 그림책 한 권. 텐트에 들어가는 것만으로 자기 전 기분이 바뀌어요.</div><div class="sos">🔴 손전등은 뜨거워지지 않는 LED로, 담요에 오래 대 두지 않아요. 촛불은 쓰지 않아요.</div></div></details>
+  <details class="item"><summary><span class="no">25</span><span class="st"><b class="h">촉감 주머니 맞히기</b><div class="x">보면서 맞히면 금방 시시해짐</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">천 주머니(베갯잇)에 숟가락 · 양말 · 블록 · 귤을 넣고 <b>손만 넣어 만져서</b> 맞히기. "말랑해, 동그래" 느낌을 말로 하게 돼요.</div></div></details>
+  <details class="item"><summary><span class="no">26</span><span class="st"><b class="h">제일 느리게 도착하기</b><div class="x">자기 전에 달리기 시합</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">"이번엔 <b>제일 느린 사람</b>이 이겨!" 거실 끝에서 끝까지 거북이처럼 천천히. 몸을 조절하느라 웃음이 터지고, 숨도 가라앉아요.</div></div></details>
+  <details class="item"><summary><span class="no">27</span><span class="st"><b class="h">내일 옷 고르기 놀이</b><div class="x">아침마다 "이거 입어!" 실랑이</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">자기 전에 내일 날씨를 같이 보고 <b>옷 두 벌 중 하나</b>를 아이가 골라 침대 옆에 놓아요. 놀이처럼 하면 다음 날 아침이 훨씬 수월해요.</div></div></details>
+
+  <div class="grp">[정리 · 안전 · 이럴 땐 멈추기] 놀이 28~30</div>
+  <details class="item"><summary><span class="no">28</span><span class="st"><b class="h">정리도 10초 놀이</b><div class="x">"다 치워!" 한 번에 전부</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">"열 셀 동안 <b>빨간 것만</b> 바구니에!" 다음은 "동그란 것만!" 색·모양으로 나눠 10초씩. 마지막은 엄마랑 하이파이브. 정리까지가 놀이예요.</div></div></details>
+  <details class="item"><summary><span class="no">29</span><span class="st"><b class="h">아랫집 소리가 걱정될 때</b><div class="x">저녁에 뛰는 놀이, 그리고 "뛰지 마!" 소리</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">뛰는 놀이(1·3·4·6)는 <b>낮 시간에 놀이매트 위</b>에서 하고, 저녁엔 손 놀이·차분 놀이로 바꿔요. 실내화를 신기거나 "곰 걸음(살금살금)"으로 바꾸면 소리가 줄어요.</div></div></details>
+  <details class="item"><summary><span class="no">30</span><span class="st"><b class="h">이럴 땐 놀이를 멈춰요</b><div class="x">"괜찮아, 계속 놀자" 하고 넘어가기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">놀다가 머리를 부딪친 뒤 <b>토하거나, 평소와 달리 처지고 졸려하거나, 계속 아파하면</b> 놀이를 멈추고 진료를 받아요. 어디를 어떻게 부딪쳤는지 기억해 두면 설명이 쉬워요.</div><div class="sos">🔴 작은 물건을 삼켜 숨쉬기 힘들어하거나, 의식이 흐리거나, 경련이 있으면 바로 119.</div></div></details>
+
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>저녁엔 <b>말 놀이</b>(스무고개 · 마트 놀이 · 이야기 잇기), 자기 전엔 <b>차분 놀이</b>(숨 놀이 · 담요 텐트), 끝은 <b>10초 정리 놀이</b>. 오늘 자기 전 배 위에 인형을 올리고 "인형 태워 주기" 다섯 번만 해 보세요.</p>
+  </div>
+</section>
+
+<section id="appx" class="pb">
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_play_shelf" data-hit="shop-play" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1khujr_QcLpmU5U5WRTFPRVUWpIJ_r-Nm/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="chk nobreak">
+    <div class="ct">10분 놀이 뽑기판</div>
+    <div class="cs">냉장고에 붙이고 · 아이가 번호를 골라요 · 한 놀이 = 타이머 10분</div>
+    <table class="memo">
+      <tr><td class="lbl">🔴 몸 놀이</td><td colspan="3">1 신문지 눈싸움 · 2 테이프 길 · 3 쿠션 징검다리 · 4 동물 걷기 · 5 풍선 톡톡 · 6 음악 얼음 · 7 이불 김밥 · 8 거실 볼링</td></tr>
+      <tr><td class="lbl">🟡 손 놀이</td><td colspan="3">9 양말 짝 찾기 · 10 종이컵 탑 · 11 휴지심 쌍안경 · 12 지퍼백 그림 · 13 얼음 구출 · 14 그림자 놀이 · 15 상자 집</td></tr>
+      <tr><td class="lbl">💬 함께 놀이</td><td colspan="3">16 동물 스무고개 · 17 그림 쪽지 보물찾기 · 18 마트 놀이 · 19 거꾸로 하루 · 20 숟가락 인터뷰 · 21 이야기 잇기 · 22 형제 역할 놀이</td></tr>
+      <tr><td class="lbl">🟢 차분 놀이</td><td colspan="3">23 인형 숨 놀이 · 24 담요 텐트 · 25 촉감 주머니 · 26 느리게 도착 · 27 내일 옷 고르기</td></tr>
+      <tr><td class="lbl">🧺 끝</td><td colspan="3">28 10초 정리 놀이 → 하이파이브!</td></tr>
+      <tr><td class="lbl">놀이 바구니</td><td colspan="3"><label class="ck"><input type="checkbox">신문지 </label><label class="ck"><input type="checkbox">마스킹테이프 </label><label class="ck"><input type="checkbox">양말 </label><label class="ck"><input type="checkbox">종이컵 </label><label class="ck"><input type="checkbox">휴지심 </label><label class="ck"><input type="checkbox">손전등(LED) </label><label class="ck"><input type="checkbox">담요 </label><label class="ck"><input type="checkbox">지퍼백</label></td></tr>
+      <tr><td class="lbl">우리 집 약속</td><td colspan="3">뛰는 놀이는 낮에 매트 위 · 풍선은 어른과 · "그만" 하면 바로 멈추기</td></tr>
+      <tr><td class="lbl">화면 시간</td><td>오늘 <span class="blank"></span> 분까지</td><td class="lbl">10분 놀이</td><td>오늘 <span class="blank"></span> 번 했어요</td></tr>
+    </table>
+  </div>
+</section>
+
+<section class="pb">
+  <div class="chk">
+    <div class="ct">일주일 놀이 기록표</div>
+    <div class="cs">매일 저녁 한 칸씩 · 아이가 고른 놀이와 웃은 순간을 적어요</div>
+    <table class="log">
+      <tr><th style="width:11%">요일</th><th style="width:22%">오늘 한 놀이 (번호)</th><th style="width:18%">몇 번?</th><th style="width:20%">아이 표정</th><th>한 줄 메모 (제일 웃긴 순간)</th></tr>
+      <tr><td>월</td><td></td><td><label class="ck"><input type="checkbox"></label><label class="ck"><input type="checkbox"></label><label class="ck"><input type="checkbox"></label></td><td>😆 🙂 😐</td><td></td></tr>
+      <tr><td>화</td><td></td><td><label class="ck"><input type="checkbox"></label><label class="ck"><input type="checkbox"></label><label class="ck"><input type="checkbox"></label></td><td>😆 🙂 😐</td><td></td></tr>
+      <tr><td>수</td><td></td><td><label class="ck"><input type="checkbox"></label><label class="ck"><input type="checkbox"></label><label class="ck"><input type="checkbox"></label></td><td>😆 🙂 😐</td><td></td></tr>
+      <tr><td>목</td><td></td><td><label class="ck"><input type="checkbox"></label><label class="ck"><input type="checkbox"></label><label class="ck"><input type="checkbox"></label></td><td>😆 🙂 😐</td><td></td></tr>
+      <tr><td>금</td><td></td><td><label class="ck"><input type="checkbox"></label><label class="ck"><input type="checkbox"></label><label class="ck"><input type="checkbox"></label></td><td>😆 🙂 😐</td><td></td></tr>
+      <tr><td>토</td><td></td><td><label class="ck"><input type="checkbox"></label><label class="ck"><input type="checkbox"></label><label class="ck"><input type="checkbox"></label></td><td>😆 🙂 😐</td><td></td></tr>
+      <tr><td>일</td><td></td><td><label class="ck"><input type="checkbox"></label><label class="ck"><input type="checkbox"></label><label class="ck"><input type="checkbox"></label></td><td>😆 🙂 😐</td><td></td></tr>
+    </table>
+    <table class="memo" style="margin-top:4mm">
+      <tr><td class="lbl">이번 주 1등 놀이</td><td colspan="3"><div class="lines"></div></td></tr>
+      <tr><td class="lbl">다음 주 새로 해 볼 놀이</td><td colspan="3"><div class="lines"></div></td></tr>
+      <tr><td class="lbl">아이가 지어낸 새 규칙</td><td colspan="3"><div class="lines"></div></td></tr>
+    </table>
+    <p class="small">※ 아이가 "또 하자!" 한 놀이에 별표를 쳐 두면, 다음 추운 날 바로 꺼내 쓸 수 있어요.</p>
+  </div>
+</section>
+
+<section class="pb">
+  <div class="card">
+    <div class="ct">추운 날 집콕 놀이 핵심 20</div>
+    <div class="cs">맘들의 정보터 · 냉장고에 붙여 두세요</div>
+    <div class="cols">
+      <div>
+        <div class="cg"><span class="gh">시작</span><ol>
+          <li><span class="i">1</span>한 놀이 10분 타이머.</li>
+          <li><span class="i">2</span>놀이 바구니 하나.</li>
+          <li><span class="i">3</span>오늘 대장은 아이.</li>
+          <li><span class="i">4</span>에너지 신호등 보고 고르기.</li>
+          <li><span class="i">5</span>화면 시간은 먼저 정하기.</li></ol></div>
+        <div class="cg"><span class="gh">놀이</span><ol>
+          <li><span class="i">6</span>빨강 = 몸 놀이 먼저.</li>
+          <li><span class="i">7</span>노랑 = 손·함께 놀이.</li>
+          <li><span class="i">8</span>초록 = 차분 놀이.</li>
+          <li><span class="i">9</span>형제는 역할 나누기.</li>
+          <li><span class="i">10</span>엄마는 일부러 져 주기.</li></ol></div>
+      </div>
+      <div>
+        <div class="cg"><span class="gh">끝내기</span><ol>
+          <li><span class="i">11</span>알람 = 마지막 한 번.</li>
+          <li><span class="i">12</span>10초 정리 놀이.</li>
+          <li><span class="i">13</span>하이파이브로 끝.</li>
+          <li><span class="i">14</span>저녁엔 조용한 놀이.</li>
+          <li><span class="i">15</span>기록표에 1등 놀이.</li></ol></div>
+        <div class="cg"><span class="gh">🔴 안전</span><ol>
+          <li><span class="i">16</span>뛰는 놀이는 매트 위.</li>
+          <li><span class="i">17</span>풍선은 어른과 함께.</li>
+          <li><span class="i">18</span>작은 물건·동전 X.</li>
+          <li><span class="i">19</span>얼굴은 이불 밖.</li>
+          <li><span class="i">20</span>"그만" 하면 바로 멈춤.</li></ol></div>
+        <div class="call">
+          <b>🩺 머리 부딪친 뒤 토함·처짐 → 진료</b><br>
+          (계속 아파할 때도)<br>
+          <b>🚨 삼켜서 숨쉬기 힘들면 119</b>
+        </div>
+      </div>
+    </div>
+  </div>
+  <p class="small" style="margin-top:3mm">※ 이 카드는 일반 정보를 요약한 것으로 진료나 전문가 상담을 대신하지 않습니다.</p>
+
+  <h2 class="pt" style="margin-top:9mm">에필로그 · "심심해"의 날에서, "또 하자!"의 날로</h2>
+  <p>창밖엔 여전히 찬 바람이 불어요. 그런데 거실에서는 신문지 눈뭉치가 날아다니고, 아이가 숨이 차게 웃어요. 타이머가 울리자 "마지막 한 번!"을 외치고, 열을 세는 동안 빨간 눈뭉치만 바구니에 쏙쏙. 하이파이브를 하고 나니 10분이 지났어요.</p>
+  <p>매일 이렇게 되지는 않을 거예요. 엄마가 너무 지친 날엔 영상이 길어지기도 하고, 놀이가 싸움으로 끝나는 날도 있죠. 괜찮아요. 추운 날 아이에게 필요한 건 완벽한 놀이 계획이 아니라, <b>엄마와 웃은 10분</b>이에요.</p>
+  <div class="mentor">
+    <div class="lb">멘토의 마지막 한마디</div>
+    <p>아이는 놀이를 기억하기보다 <b>그때 엄마 얼굴</b>을 기억해요. 오늘 하나만 골라 같이 웃어 보세요. 그걸로 충분해요.</p>
+  </div>
+</section>
+
+<section class="pb">
+  <h2 class="pt">자주 묻는 질문</h2>
+  <div class="faq">
+    <div class="q">Q. 하루에 몇 번 놀아 줘야 하나요?</div>
+    <p class="a">A. 정해진 횟수는 없어요. 세계보건기구는 3~4세가 하루 동안 여러 가지 신체활동을 180분 이상 하도록 권하는데, 이는 놀이·산책·집안일 돕기처럼 <b>하루에 나눠서 움직이는 시간 전체</b>예요. 10분 놀이 몇 번과 평소 움직임을 합친다고 생각하면 돼요.</p>
+    <div class="q">Q. 영상을 아예 안 보여 줘야 하나요?</div>
+    <p class="a">A. 세계보건기구는 3~4세가 앉아서 화면을 보는 시간을 하루 1시간 이하(적을수록 좋음)로 권해요. 아예 끊기보다 <b>보는 시간을 먼저 정하고</b>, 끄는 순간에 바로 할 10분 놀이를 준비해 두면 실랑이가 줄어요.</p>
+    <div class="q">Q. 아이가 혼자 놀았으면 좋겠어요.</div>
+    <p class="a">A. 처음 몇 번은 엄마와 함께 하다가, 아이가 규칙을 익힌 놀이(양말 짝 찾기 · 종이컵 탑 · 테이프 길)부터 혼자 해 보게 해요. 엄마는 옆에서 집안일을 하며 "와, 몇 개 쌓았어?" 말만 걸어 줘도 충분해요.</p>
+    <div class="q">Q. 둘째가 어려서 같이 못 놀아요.</div>
+    <p class="a">A. 첫째에게 "동생 선생님" 역할을 맡겨 보세요. 단, 풍선·작은 물건 놀이는 어린 동생이 입에 넣을 수 있어 동생이 잠든 시간에 하거나 다른 놀이로 바꿔요.</p>
+    <div class="q">Q. 놀이가 끝날 때마다 울어요.</div>
+    <p class="a">A. 시작할 때 "알람 울리면 마지막 한 번"을 미리 말하고, 끝을 <b>정리 놀이</b>와 하이파이브로 정해 두세요(놀이 28). 끝나는 순서가 매번 같으면 아이가 덜 아쉬워해요.</p>
+  </div>
+
+  <h2 class="pt" style="margin-top:8mm">이용 안내</h2>
+  <ol class="guide">
+    <li>이 책은 2026년 11월 기준으로 공개된 세계보건기구(WHO)의 「5세 미만 아동의 신체활동·좌식행동·수면 지침」(2019), 「신체활동·좌식행동 지침」(2020)과 미국 소비자제품안전위원회(CPSC)의 풍선 안전 안내를 참고해, 추운 날 집에서 아이와 놀려는 부모가 쓸 수 있도록 정리한 <b>생활 참고 자료</b>입니다.</li>
+    <li>"10분 놀이", "에너지 신호등", "놀이 바구니" 등은 집에서 쓰기 쉽게 정리한 생활 방법이며, 아이의 발달·성장에 대한 특정 효과를 약속하지 않습니다.</li>
+    <li>모든 놀이는 아이 나이와 집 환경에 맞게 바꿔서 하고, 어른이 곁에서 지켜봐 주십시오. 특히 어린 동생이 있는 집에서는 작은 물건·풍선 놀이에 주의하십시오.</li>
+    <li>아이의 발달이나 행동이 걱정되면 소아청소년과 등 전문가와 상담하십시오.</li>
+  </ol>
+  <div class="disc">
+    <div class="dh">[면책조항 및 안내 고지]</div>
+    <p>본 전자책은 2026년 11월 기준 공개된 국제기구·공공기관의 공개 정보를 참고하여 부모의 이해를 돕기 위해 작성된 <b>일반 교육용 참고 자료</b>이며, 의료·발달 상담이나 진료를 대신하지 않습니다.</p>
+    <p>본서의 놀이는 모든 아이와 집 환경에 맞지 않을 수 있습니다. 놀이 중 아이가 다치거나 머리를 부딪친 뒤 평소와 다른 모습을 보이면 <b>본서를 참고하기에 앞서 의료기관</b>에 문의하십시오. 숨쉬기 힘들거나 의식이 흐린 등 응급 상황에는 <b>119</b>에 연락하십시오.</p>
+    <p>국제기구·공공기관의 안내는 이후 바뀔 수 있습니다. 이 책은 세계보건기구·미국 소비자제품안전위원회와 관련이 없습니다.</p>
+  </div>
+</section>
+
+<section class="pb">
+  <h2 class="pt">책임 및 저작권 안내</h2>
+  <ol class="guide">
+    <li>저자와 펴낸곳은 정보의 정확성을 위해 노력하였으나, 이 책의 내용을 근거로 한 개인의 판단과 그로 인해 발생한 결과에 대해 법적 책임을 지지 않습니다.</li>
+    <li>전자책 안에 닥터코어런 제품 안내가 들어 있어요. 책 속의 🎁 배너는 닥터코어런 스토어로 연결되며, 링크 이동 후의 상품 정보·가격·구매 조건은 각 판매 페이지의 안내가 우선합니다. 이 책의 본문은 특정 상품의 효능이나 효과를 보증하지 않습니다.</li>
+    <li>이 책의 저작권은 건강마컨에게 있으며, 개인적 이용(가정 내 인쇄 및 뽑기판·기록표 인쇄 포함)을 제외한 무단 복제·배포·재판매·공중송신·2차 가공을 금합니다.</li>
+    <li>내용 오류나 개선 의견이 있으시면 맘들의 정보터 채널로 알려 주십시오. 확인 후 개정판에 반영하겠습니다.</li>
+  </ol>
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_play_shelf" data-hit="shop-play" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1khujr_QcLpmU5U5WRTFPRVUWpIJ_r-Nm/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="colophon">
+    <div class="bt">《추운 날 집에서 하는 10분 놀이 30가지》</div>
+    몸 놀이 · 손 놀이 · 함께 놀이 · 차분 놀이<br>
+    지은이 건강마컨 · 펴낸곳 맘들의 정보터<br>
+    2026년 11월 기준 초판<br>
+    ⓒ 건강마컨. All rights reserved.
+  </div>
+</section>
+
+<div id="guide"><div class="gbox"></div></div><script>window.SHELF={"ch": "jungbo", "short": "정보터 책장"};</script><script>
+(function(){
+  var C = window.SHELF, NS = /localhost|127\.0\.0\.1|^$/.test(location.hostname) ? 'oxy-books-test' : 'oxy-books';
+  function hit(k){ try { fetch('https://abacus.jasoncameron.dev/hit/' + NS + '/' + C.ch + '-' + k, {mode:'cors', keepalive:true}).catch(function(){}); } catch(e){} }
+  window.shelfHit = hit;
+  var ua = navigator.userAgent;
+  var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  var android = /Android/i.test(ua), ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var kakao = /KAKAOTALK/i.test(ua);
+  var inapp = kakao || /Instagram|FBAN|FBAV|FB_IAB|NAVER\(|NAVER|Line\/|DaumApps|Threads|BAND\//i.test(ua);
+  var samsung = /SamsungBrowser/i.test(ua);
+  if (standalone) document.documentElement.classList.add('standalone');
+  var page = document.body.dataset.page;
+  var first = !sessionStorage.getItem('sh_seen'); sessionStorage.setItem('sh_seen', '1');
+  if (page === 'shelf') { hit('open'); if (first && (standalone || /from=home/.test(location.search))) hit('home'); }
+  else { hit('book-' + document.body.dataset.key); if (first && standalone) hit('home'); }
+
+  var deferred = null;
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred = e; });
+  window.addEventListener('appinstalled', function(){ hit('installed'); });
+
+  var here = location.href.split('#')[0];
+  function chromeIntent(){ return 'intent://' + location.host + location.pathname + location.search + '#Intent;scheme=https;package=com.android.chrome;end'; }
+  function guideHTML(){
+    var s = '<b class="gt">📌 홈 화면에 책장 저장하기</b>';
+    if (inapp) {
+      s += '<p class="gw">지금은 인스타·카톡·네이버 같은 <b>앱 안 화면</b>이라 바로 저장이 안 돼요. 먼저 Chrome이나 Safari로 열어 주세요.</p>';
+      if (kakao) s += '<a class="gbtn" href="kakaotalk://web/openExternal?url=' + encodeURIComponent(here) + '">기본 브라우저로 열기</a>';
+      else if (android) s += '<a class="gbtn" href="' + chromeIntent() + '">Chrome으로 열기</a><p class="gs">안 열리면: 오른쪽 위 <b>⋮</b> → <b>다른 브라우저로 열기</b>(또는 Chrome에서 열기)</p>';
+      else s += '<ol class="gl"><li>오른쪽 위(또는 아래) <b>···</b> 누르기</li><li><b>Safari로 열기</b>(외부 브라우저로 열기) 누르기</li><li>Safari에서 이 버튼을 한 번 더 누르면 저장 방법이 나와요</li></ol>';
+      s += '<button class="gcopy" type="button">주소 복사하기</button><p class="gs">주소를 복사해 Chrome·Safari 주소창에 붙여 넣어도 돼요.</p>';
+    } else if (ios) {
+      s += '<ol class="gl"><li>화면 아래 가운데 <b>공유 버튼(□↑)</b> 누르기<br><span class="gs">버튼이 안 보이면 화면을 살짝 위로 올려 보세요</span></li><li>목록을 올려서 <b>「홈 화면에 추가」</b> 누르기</li><li>오른쪽 위 <b>「추가」</b> 누르면 끝!</li></ol>';
+    } else if (samsung) {
+      s += '<ol class="gl"><li>화면 아래 <b>≡ (메뉴)</b> 누르기</li><li><b>「현재 페이지 추가」</b> → <b>「홈 화면」</b></li><li><b>「추가」</b> 누르면 끝!</li></ol>';
+    } else {
+      s += '<ol class="gl"><li>오른쪽 위 <b>⋮</b> 누르기</li><li><b>「홈 화면에 추가」</b> 또는 <b>「앱 설치」</b> 누르기</li><li><b>「추가」</b>(설치) 누르면 끝!</li></ol>';
+    }
+    s += '<p class="gn">저장하면 홈 화면에 <b>' + C.short + '</b> 아이콘이 생겨요. 새 책이 나오면 책장에 저절로 늘어나요.</p><button class="gclose" type="button">닫기</button>';
+    return s;
+  }
+  function openGuide(){
+    hit('savebtn');
+    if (deferred && !inapp) { var d = deferred; deferred = null; d.prompt(); d.userChoice.then(function(r){ if (r.outcome === 'accepted') hit('installed'); }); return; }
+    var m = document.getElementById('guide');
+    m.querySelector('.gbox').innerHTML = guideHTML(); m.classList.add('on');
+    var cp = m.querySelector('.gcopy');
+    if (cp) cp.onclick = function(){ (navigator.clipboard ? navigator.clipboard.writeText(here) : Promise.reject()).then(function(){ cp.textContent = '복사됐어요 ✓'; }, function(){ prompt('이 주소를 복사하세요', here); }); };
+    m.querySelector('.gclose').onclick = function(){ m.classList.remove('on'); };
+  }
+  document.getElementById('guide').addEventListener('click', function(e){ if (e.target.id === 'guide') this.classList.remove('on'); });
+  document.querySelectorAll('[data-save]').forEach(function(b){ b.addEventListener('click', function(e){ e.preventDefault(); openGuide(); }); });
+  document.querySelectorAll('a[data-hit]').forEach(function(a){ a.addEventListener('click', function(){ hit(a.dataset.hit); }); });
+  if (inapp && !standalone) {
+    var b = document.createElement('div'); b.className = 'inapp';
+    b.innerHTML = '📌 홈 화면에 저장하려면 <b>' + (ios ? 'Safari로' : 'Chrome으로') + ' 열기</b>가 필요해요 <a href="#" data-save>방법</a>';
+    document.body.insertBefore(b, document.body.firstChild);
+    b.querySelector('a').addEventListener('click', function(e){ e.preventDefault(); openGuide(); });
+  }
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function(){});
+
+  // 체크 칸 저장 · 모두 펼치기 (책 쪽)
+  var key = 'ebook_' + (document.body.dataset.key || 'shelf'), saved = {};
+  try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch(e) {}
+  document.querySelectorAll('label.ck input').forEach(function(box, i){
+    box.checked = !!saved[i];
+    box.addEventListener('change', function(){ saved[i] = box.checked; localStorage.setItem(key, JSON.stringify(saved)); });
+  });
+  var all = document.getElementById('openall');
+  if (all) all.addEventListener('click', function(e){ e.preventDefault();
+    var items = document.querySelectorAll('details.item'); var open = !items[0].open;
+    items.forEach(function(d){ d.open = open; }); all.textContent = open ? '모두 접기' : '모두 펼치기'; });
+  // 마지막으로 본 책 기억
+  if (page === 'book') localStorage.setItem('sh_last', JSON.stringify({k: document.body.dataset.key, t: document.title}));
+  var last = document.getElementById('last');
+  if (last) { try { var l = JSON.parse(localStorage.getItem('sh_last')); var a = document.querySelector('.book[data-k="' + l.k + '"]');
+    if (a) { last.innerHTML = '📖 이어 읽기 · <a href="' + a.getAttribute('href') + '">' + a.querySelector('.bt').textContent + '</a>'; last.hidden = false; } } catch(e) {} }
+})();
+</script></body></html>

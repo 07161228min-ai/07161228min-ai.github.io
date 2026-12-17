@@ -1,0 +1,640 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>내 아이가 운전대를 잡는 순간, 부모의 통장이 열린다 _ 맘들의 정보터</title><meta name="theme-color" content="#6a4a9c"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="정보터 책장"><style>
+  @page { size: A4; margin: 20mm 17mm 18mm; }
+  :root {
+    --purple: #6a4a9c; --purple-d: #4e3578; --purple-l: #f1ecf8;
+    --green: #3d8a68; --green-l: #eef7f2; --coral: #e2736c; --red: #d64545;
+    --text: #232323; --gray: #6b6b6b; --line: #e3e0e8;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body { font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; color: var(--text); font-size: 10.6pt; line-height: 1.75; word-break: keep-all; }
+  p { margin: 0 0 9pt; }
+  b, strong { font-weight: 700; }
+  .pb { break-before: page; }
+  .nobreak { break-inside: avoid; }
+
+  /* cover */
+  .cover { height: 257mm; display: flex; flex-direction: column; padding-top: 18mm; }
+  .series { color: var(--green); font-weight: 700; font-size: 11pt; margin-bottom: 14mm; }
+  .keyword { color: var(--purple); font-size: 56pt; font-weight: 900; line-height: 1.1; margin-bottom: 4mm; letter-spacing: -1px; }
+  .title { font-size: 25pt; font-weight: 800; line-height: 1.38; margin-bottom: 7mm; }
+  .hook { color: var(--gray); font-size: 12.5pt; line-height: 1.7; margin-bottom: 6mm; }
+  .tags span { display: inline-block; border: 1px solid #d9d6de; border-radius: 20px; padding: 1px 11px; font-size: 8.8pt; color: #555; margin: 0 5px 5px 0; }
+  .cover-foot { margin-top: auto; font-size: 10pt; line-height: 1.9; border-bottom: 1px solid var(--line); padding-bottom: 5mm; }
+  .cover-foot b { color: var(--purple); }
+  .cover-foot .muted { color: var(--gray); font-size: 9pt; }
+
+  /* toc */
+  h1.sec { font-size: 15pt; font-weight: 800; margin: 0 0 6mm; padding-bottom: 3mm; border-bottom: 2px solid var(--text); }
+  table.toc { width: 100%; border-collapse: collapse; margin-bottom: 7mm; }
+  table.toc td { padding: 7px 4px; border-bottom: 1px solid var(--line); font-size: 10.4pt; vertical-align: top; }
+  table.toc td.k { width: 14mm; color: var(--purple); font-weight: 800; }
+  .notice { background: #f7f6f9; border: 1px solid var(--line); border-radius: 6px; padding: 10px 14px; font-size: 9.4pt; color: #555; line-height: 1.7; }
+  .notice.red { background: #fdf2f1; border-color: #f0c8c4; color: #8a2f2a; }
+
+  /* section titles */
+  h2.pt { font-size: 15pt; font-weight: 800; margin: 0 0 5mm; }
+  h3 { font-size: 12.4pt; color: var(--purple); font-weight: 800; margin: 7mm 0 3mm; }
+  h4 { font-size: 11pt; font-weight: 800; margin: 5mm 0 2mm; }
+  h3, h4 { break-after: avoid; page-break-after: avoid; }
+
+  .mentor { background: var(--purple-l); border-left: 4px solid var(--purple); border-radius: 0 6px 6px 0; padding: 10px 15px; margin: 5mm 0; break-inside: avoid; }
+  .mentor .lb { font-size: 8.8pt; color: var(--purple); font-weight: 800; margin-bottom: 2px; }
+  .mentor p { margin: 0; }
+
+  ol.use, ul.dot { padding-left: 18px; margin: 0 0 9pt; }
+  ol.use li, ul.dot li { margin-bottom: 4px; }
+
+  /* banners */
+  .banners { border: 1.5px solid #e8a9a2; background: #fdf7f5; border-radius: 4px; padding: 14px 26px; margin: 0 0 9mm; break-inside: avoid; }
+  .banners a { display: block; text-align: center; color: #fff; text-decoration: none; font-weight: 700; font-size: 10.4pt; padding: 10px 6px; margin: 9px 0; border-radius: 3px; box-shadow: 3px 3px 0 rgba(0,0,0,.18); }
+  .b1 { background: #e7756f; } .b2 { background: #4fa486; } .b3 { background: #9b7bc6; }
+
+  /* chapter head */
+  .ch-head { border-top: 3px solid var(--purple); padding-top: 4mm; margin-bottom: 6mm; break-inside: avoid; }
+  .ch-head .lab { color: var(--green); font-size: 9.4pt; font-weight: 700; }
+  .ch-head .big { color: var(--purple); font-size: 27pt; font-weight: 900; line-height: 1.25; margin: 1mm 0 1mm; }
+  .ch-head .sub { font-size: 14pt; font-weight: 800; line-height: 1.4; margin-bottom: 2mm; }
+  .ch-head .desc { color: var(--gray); font-size: 10pt; }
+  .ch-head.compact .big { font-size: 21pt; }
+  .ch-head.compact { margin-bottom: 3mm; }
+
+  /* tables */
+  table.t { width: 100%; border-collapse: collapse; margin: 2mm 0 6mm; font-size: 9.4pt; line-height: 1.55; break-inside: avoid; }
+  table.t th { background: var(--purple-l); color: var(--purple-d); text-align: left; padding: 5px 8px; font-weight: 800; border-bottom: 1.5px solid #cfc2e4; }
+  table.t td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.t td:first-child { font-weight: 700; }
+  .tl td.g { background: #e6f5ea; font-weight: 800; color: #1d6b37; }
+  .tl td.y { background: #fff6d9; font-weight: 800; color: #8a6200; }
+  .tl td.r { background: #fde7e5; font-weight: 800; color: #a12a22; }
+
+  /* summary */
+  .sum { background: var(--green-l); border: 1.5px solid #b9dcc9; border-radius: 6px; padding: 11px 16px; margin: 6mm 0 8mm; break-inside: avoid; }
+  .sum .lb { color: var(--green); font-weight: 800; font-size: 9.4pt; margin-bottom: 3px; }
+  .sum p { margin: 0; font-size: 10.6pt; }
+
+  /* steps */
+  .step { border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; margin: 0 0 3mm; break-inside: avoid; }
+  .step .n { display: inline-block; background: var(--purple); color: #fff; font-weight: 800; font-size: 9pt; padding: 1px 9px; border-radius: 10px; margin-right: 6px; }
+  .step .h { font-weight: 800; font-size: 11pt; }
+  .step p { margin: 4px 0 0; font-size: 10pt; }
+  .step .say { color: var(--purple-d); font-weight: 700; }
+
+  /* items */
+  .grp { display: block; width: fit-content; background: var(--purple); color: #fff; font-weight: 800; font-size: 10pt; padding: 3px 12px; border-radius: 4px; margin: 3mm 0 3mm; break-after: avoid; page-break-after: avoid; }
+  .item { border: 1px solid var(--line); border-radius: 8px; padding: 5px 12px 4px; margin: 0 0 2mm; break-inside: avoid; }
+  .item .hd { font-weight: 800; font-size: 10.4pt; margin-bottom: 2px; }
+  .item .hd .no { color: #9a9a9a; margin-right: 6px; }
+  .item .x { color: #444; font-size: 9.2pt; margin-bottom: 2px; }
+  .item .x::before { content: "✕"; color: var(--red); font-weight: 900; margin-right: 6px; }
+  .item .o { background: var(--purple-l); border-left: 4px solid var(--purple); padding: 3px 9px; font-weight: 700; font-size: 9.4pt; line-height: 1.5; margin-bottom: 3px; }
+  .item .o::before { content: "✓"; display: inline-block; background: var(--green); color: #fff; width: 15px; height: 15px; line-height: 15px; text-align: center; border-radius: 3px; font-size: 9pt; margin-right: 6px; }
+  .item .tip { color: var(--gray); font-size: 8.6pt; line-height: 1.45; }
+  .item .tip::before { content: "💡 "; }
+  .item .sos { color: var(--red); font-size: 8.6pt; font-weight: 700; line-height: 1.45; margin-top: 2px; }
+  .item .sos::before { content: "🚨 "; }
+
+  /* card */
+  .card { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; break-inside: avoid; }
+  .card .ct { text-align: center; font-size: 14pt; font-weight: 900; color: var(--purple-d); }
+  .card .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 9px; }
+  .cols { display: flex; gap: 14px; }
+  .cols > div { flex: 1; }
+  .cg { margin-bottom: 8px; }
+  .cg .gh { display: inline-block; background: var(--green); color: #fff; font-size: 8.6pt; font-weight: 800; padding: 1px 9px; border-radius: 3px; margin-bottom: 3px; }
+  .cg ol { margin: 0; padding-left: 0; list-style: none; font-size: 8.9pt; line-height: 1.6; }
+  .cg ol li { display: flex; gap: 6px; }
+  .cg ol li .i { color: var(--purple); font-weight: 800; min-width: 15px; }
+  .call { background: #fdf2f1; border: 1.5px dashed #e39a93; border-radius: 8px; padding: 8px 12px; font-size: 9pt; line-height: 1.65; margin-top: 4px; }
+  .call b { color: var(--red); }
+
+  /* flow chart */
+  .flow { display: flex; flex-direction: column; gap: 0; }
+  .flow .fs { display: flex; align-items: center; gap: 10px; border: 1.5px solid #cfc2e4; border-radius: 8px; padding: 6px 12px; background: #fff; }
+  .flow .fs .tm { flex: 0 0 22mm; color: var(--purple); font-weight: 900; font-size: 9.6pt; }
+  .flow .fs .qq { flex: 1; font-weight: 700; font-size: 9.8pt; }
+  .flow .fs .aa { flex: 0 0 52mm; font-size: 9pt; color: var(--green); font-weight: 700; }
+  .flow .ar { text-align: center; color: #b3a3d1; font-size: 9pt; line-height: 1.2; }
+  .flow .fs.red { border-color: #e9a29c; background: #fdf2f1; }
+  .flow .fs.red .tm, .flow .fs.red .aa { color: var(--red); }
+
+  /* checklist */
+  .chk { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; }
+  .chk .ct { text-align: center; font-size: 13pt; font-weight: 900; color: var(--purple-d); }
+  .chk .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 8px; }
+  .chk ul { list-style: none; padding: 0; margin: 2px 0 8px; font-size: 9.4pt; line-height: 1.55; }
+  .chk ul li { padding: 3px 0; border-bottom: 1px dotted #ddd; }
+  .chk ul li::before { content: "☐"; margin-right: 7px; color: var(--purple); }
+  .fill { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; table-layout: fixed; }
+  .fill td { border: 1px solid #ddd; padding: 6px 8px; }
+  .fill td:nth-child(odd) { background: var(--purple-l); font-weight: 700; width: 20%; }
+  .fill td:nth-child(even) { width: 30%; }
+  .small { font-size: 8.6pt; color: var(--gray); line-height: 1.6; }
+
+  table.q { width: 100%; border-collapse: collapse; font-size: 9.6pt; margin: 2mm 0 4mm; }
+  table.q td { border-bottom: 1px solid var(--line); padding: 3.5px 6px; vertical-align: middle; }
+  table.q td.n { width: 8mm; color: var(--purple); font-weight: 800; }
+  table.q td.b { width: 16mm; text-align: center; color: var(--purple); font-weight: 700; white-space: nowrap; }
+  table.q tr.hot td.n::after { content: "★"; color: #e85d4a; margin-left: 1px; }
+
+  table.log { width: 100%; border-collapse: collapse; font-size: 9pt; margin: 2mm 0 4mm; }
+  table.log th { background: var(--purple-l); color: var(--purple-d); padding: 5px 4px; border: 1px solid #d8cdea; font-weight: 800; }
+  table.log td { border: 1px solid #e0d8ec; padding: 9px 5px; text-align: center; }
+  table.log td:first-child { font-weight: 700; background: #faf8fd; }
+
+  table.memo { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; }
+  table.memo td { border: 1px solid #ddd3ea; padding: 7px 8px; vertical-align: top; }
+  table.memo td.lbl { background: var(--purple-l); font-weight: 700; width: 24%; }
+  .lines { height: 9mm; border-bottom: 1px dotted #aaa; }
+
+  .faq .q { font-weight: 800; margin-top: 4mm; }
+  .faq .a { margin: 1mm 0 0; }
+
+  ol.guide { padding-left: 18px; font-size: 9.2pt; line-height: 1.6; }
+  ol.guide li { margin-bottom: 3px; }
+  .disc { border: 2px solid #333; border-radius: 4px; padding: 10px 14px; margin: 4mm 0; font-size: 9.3pt; line-height: 1.65; break-inside: avoid; }
+  .disc .dh { font-weight: 900; font-size: 11pt; margin-bottom: 4px; }
+  .disc p { margin: 0 0 6px; }
+  .colophon { margin-top: 5mm; padding-top: 4mm; border-top: 1px solid var(--line); text-align: center; font-size: 9.6pt; line-height: 1.7; color: #444; }
+  .colophon .bt { font-size: 12pt; font-weight: 900; color: var(--text); }
+
+.item{margin-bottom:1.5mm;padding:4px 11px 3px}.item .o{line-height:1.42;font-size:9.1pt}.ch-head.compact{margin-bottom:2mm}.item .x{font-size:8.9pt;margin-bottom:1px}.item .hd{font-size:10.2pt;margin-bottom:1px}.item .tip,.item .sos{font-size:8.4pt}.grp{margin:2mm 0 2mm}
+
+@page { size: auto; }
+html { background: #efedf3; }
+body { max-width: 640px; margin: 0 auto; background: #fff; font-size: 17px; line-height: 1.75; padding: 0 0 90px; }
+section { padding: 26px 20px 10px; scroll-margin-top: 56px; }
+.pb { break-before: auto; border-top: 10px solid #efedf3; }
+p { margin: 0 0 12px; }
+.cover { height: auto; min-height: 78vh; padding-top: 40px; }
+.series { font-size: 15px; margin-bottom: 28px; }
+.keyword { font-size: 40px; }
+.title { font-size: 24px; }
+.hook { font-size: 16px; }
+.tags span { font-size: 13px; }
+.cover-foot { font-size: 15px; margin-top: 30px; }
+.cover-foot .muted { font-size: 13px; }
+h1.sec, h2.pt { font-size: 22px; }
+h3 { font-size: 19px; margin: 26px 0 10px; }
+h4 { font-size: 17px; }
+table.toc td { font-size: 16px; padding: 13px 4px; }
+table.toc td.k { width: 52px; }
+table.toc a { color: inherit; text-decoration: none; display: block; }
+table.toc a::after { content: " ›"; color: var(--purple); font-weight: 800; }
+table.t { display: block; overflow-x: auto; }
+table.t th, table.t td { font-size: 15px; padding: 7px 8px; line-height: 1.55; }
+.notice { font-size: 15px; }
+.small, .muted { font-size: 14px; }
+.ch-head .big { font-size: 34px !important; }
+.ch-head .lab, .ch-head .sub, .ch-head .desc { font-size: 15px !important; }
+.mentor p, .sum p { font-size: 16px; }
+.grp { font-size: 16px; margin: 18px 0 8px !important; }
+.cols { display: block !important; }
+.chk .ct, .card .ct { font-size: 19px; }
+.chk .cs, .card .cs { font-size: 14px; }
+.chk td, .card li, .card td { font-size: 15px; }
+.faq .q { font-size: 17px; } .faq .a { font-size: 16px; }
+.guide li, .disc p { font-size: 14px; }
+.colophon { font-size: 14px; }
+/* 누르면 펼치는 항목 */
+details.item { border: 1px solid var(--line); border-radius: 12px; margin: 0 0 10px !important; padding: 0 !important; background: #fff; }
+details.item summary { list-style: none; cursor: pointer; padding: 12px 14px; display: flex; gap: 10px; align-items: flex-start; }
+details.item summary::-webkit-details-marker { display: none; }
+details.item .no { min-width: 30px; height: 26px; border-radius: 13px; background: var(--purple); color: #fff !important;
+  font-size: 13px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin: 1px 0 0 !important; }
+details.item .st { flex: 1; }
+details.item .st b.h { display: block; font-size: 17px; font-weight: 800; line-height: 1.45; }
+details.item .st .x { font-size: 14.5px !important; color: #555; margin: 3px 0 0 !important; font-weight: 400; }
+details.item .ar { color: var(--purple); font-size: 18px; transition: transform .2s; margin-top: 1px; }
+details.item[open] .ar { transform: rotate(90deg); }
+details.item[open] summary { background: var(--purple-l); border-radius: 12px 12px 0 0; }
+details.item .bd { padding: 10px 14px 12px 14px; }
+.blank { display: inline-block; width: 64px; border-bottom: 1.5px solid #999; margin: 0 3px; }
+table.memo, table.memo tbody { display: block; width: 100%; } table.memo tr { display: flex; } table.memo td { font-size: 15px; } table.memo td.lbl { flex: 0 0 74px; }
+* { overflow-wrap: anywhere; }
+details.item .o { font-size: 16px !important; line-height: 1.6 !important; }
+details.item .tip, details.item .sos { font-size: 14.5px !important; margin-top: 6px; }
+.hint { font-size: 14px; color: var(--gray); text-align: center; margin: 0 0 12px; }
+/* 체크 칸 */
+label.ck { display: inline-flex; align-items: center; gap: 3px; cursor: pointer; margin: 2px 10px 2px 0; }
+label.ck input { width: 19px; height: 19px; accent-color: var(--purple); margin: 0 2px 0 0; }
+/* 위쪽 막대·버튼 */
+.bar { position: sticky; top: 0; z-index: 9; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line);
+  display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; font-size: 14px; font-weight: 800; color: var(--purple-d); }
+.bar a { background: var(--purple); color: #fff; text-decoration: none; border-radius: 18px; padding: 6px 14px; font-size: 14px; }
+.cta { margin: 22px 0; }
+.cta .ch { text-align: center; font-weight: 800; font-size: 17px; margin-bottom: 10px; }
+.cta a { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); border: 2px solid var(--purple);
+  border-radius: 14px; padding: 12px 14px; margin-bottom: 10px; background: #fff; }
+.cta a .ic { font-size: 26px; }
+.cta a b { display: block; font-size: 17px; color: var(--purple-d); }
+.cta a small { display: block; font-size: 13.5px; color: var(--gray); }
+.cta a .ar { margin-left: auto; color: var(--purple); font-weight: 900; font-size: 22px; }
+.navtop { display: none; }
+
+
+.bar { gap: 8px; }
+.bar > span:nth-child(2) { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar > span:last-child { display: flex; gap: 6px; flex: 0 0 auto; }
+.bar a { white-space: nowrap; flex: 0 0 auto; }
+.bar .back { background: #fff !important; color: var(--purple) !important; border: 1.5px solid var(--purple); }
+.cta .ch { font-size: 17px; }
+.more { text-align: center; font-size: 13.5px; color: #888; margin: 4px 0 18px; line-height: 1.9; }
+.more a { color: #666; }
+
+
+:root { --purple: #6a4a9c; --purple-d: #4e3578; --purple-l: #f1ecf8; }
+.inapp { background: #fff7d6; color: #5a4600; font-size: 14px; padding: 10px 14px; line-height: 1.5; border-bottom: 1px solid #ecd98f; }
+.inapp a { color: var(--purple-d); font-weight: 800; margin-left: 6px; }
+#guide { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: none; align-items: flex-end; justify-content: center; z-index: 99; }
+#guide.on { display: flex; }
+.gbox { background: #fff; width: 100%; max-width: 520px; border-radius: 20px 20px 0 0; padding: 22px 22px 28px; font-size: 16px; line-height: 1.65; color: #222; }
+.gt { display: block; font-size: 20px; margin-bottom: 10px; color: var(--purple-d); }
+.gl { padding-left: 22px; margin: 8px 0; } .gl li { margin: 8px 0; }
+.gw { background: var(--purple-l); border-radius: 10px; padding: 10px 12px; font-size: 15px; }
+.gs { color: #777; font-size: 13.5px; }
+.gn { font-size: 14.5px; color: #555; border-top: 1px dashed #ddd; padding-top: 10px; margin-top: 12px; }
+.gbtn, .gclose, .gcopy { display: block; width: 100%; text-align: center; border-radius: 12px; padding: 13px; font-size: 16px; font-weight: 800; margin-top: 10px; border: 0; text-decoration: none; font-family: inherit; }
+.gbtn { background: var(--purple); color: #fff; }
+.gcopy { background: #fff; color: var(--purple-d); border: 1.5px solid var(--purple); }
+.gclose { background: #eee; color: #444; }
+.standalone [data-save] { display: none !important; }
+</style></head><body data-page="book" data-key="drive"><div class="bar"><a class="back" href="./">‹ 책장</a><span>내 아이가 운전대를 잡는 순간</span><span><a href="#toc">목차</a> <a href="#" id="openall" style="background:#fff;color:var(--purple);border:1.5px solid var(--purple)">펼치기</a></span></div>
+
+<section class="cover">
+  <div class="series">맘들의 정보터 사고예방 가이드</div>
+  <div class="keyword">킥보드도 '차'입니다</div>
+  <div class="title">내 아이가 운전대를 잡는 순간,<br>부모의 통장이 열린다</div>
+  <div class="hook">"우리 애는 그럴 애가 아니에요." 이 말은 사고 뒤엔 과거형이 돼요.<br>무면허 전동킥보드·렌터카 사고의 형사·민사·보험 구조<br>아이를 멈추게 하는 5단계 대화 · 보험 점검표 · 가족 안전 서약서</div>
+  <div class="tags"><span>육아</span><span>14-18세</span><span>사고예방</span><span>전동킥보드</span><span>무면허</span><span>보험</span></div>
+  <div class="cover-foot">
+    지은이 <b>건강마컨</b><br>
+    펴낸곳 <b>맘들의 정보터</b><br>
+    <span class="muted">2026년 10월 기준</span>
+  </div>
+</section>
+
+<section id="toc" class="pb">
+  <h1 class="sec">목차</h1>
+  <table class="toc">
+    <tr><td class="k"><a href="#start">시작</a></td><td><a href="#start">프롤로그 · 믿는 것과 방치하는 것은 달라요</a></td></tr>
+    <tr><td class="k"><a href="#ch1">1장</a></td><td><a href="#ch1">법의 눈으로 보기 · 킥보드는 '차' · 나이별 형사 절차 · 두 개의 문</a></td></tr>
+    <tr><td class="k"><a href="#ch2">2장</a></td><td><a href="#ch2">돈의 구조 · 3대 착각 vs 민사 책임 · 구상권 · 파산으로도 안 지워지는 빚</a></td></tr>
+    <tr><td class="k"><a href="#ch3">3장</a></td><td><a href="#ch3">실전 1 아이를 멈추게 하는 대화 (상황 1~15)</a></td></tr>
+    <tr><td class="k"><a href="#ch4">4장</a></td><td><a href="#ch4">실전 2 우리 집 지키기 · 보험·사고 대응 (상황 16~30)</a></td></tr>
+    <tr><td class="k"><a href="#appx">5장</a></td><td><a href="#appx">부록 · 보험 점검표 · 사고 초동 대응 매뉴얼 · 우리 가족 모빌리티 안전 서약서 · 30일 플랜</a></td></tr>
+    <tr><td class="k"><a href="#end">끝</a></td><td><a href="#end">에필로그 · 자주 묻는 질문 · 이용 안내 · 면책조항 · 판권</a></td></tr>
+  </table>
+  <div class="notice red">
+    <b>이 책은 법률 자문이 아니에요.</b> 이미 사고가 났거나 피해자가 있다면 이 책보다 전문가가 먼저예요. 사람부터 <b>119</b>, 신고 <b>112</b>, 그리고 24시간 안에 변호사 상담을 받으세요. 대한법률구조공단 <b>132</b>(무료·저비용 상담). 가해 청소년도 심리적 위기에 놓일 수 있으니 혼자 두지 마세요(<b>1388</b>·<b>109</b>).
+  </div>
+  <p></p>
+  <div class="notice">
+    법령·판례·보험 약관은 바뀔 수 있어요. 이 책은 2026년 10월 기준 공개 자료를 정리했어요. 실제 사안에는 국가법령정보센터(law.go.kr)의 최신 조문과 가입 보험사 약관을 꼭 확인하세요.
+  </div>
+</section>
+
+<section id="start" class="pb">
+  <h2 class="pt">프롤로그 · 믿는 것과 방치하는 것은 달라요</h2>
+  <p>"우리 애는 공부는 좀 못해도 사고 칠 애는 아니에요." 대부분의 부모가 하는 말이에요. 문제는 이 문장이 사고 뒤엔 예외 없이 과거형으로 바뀐다는 거예요. "그럴 애가 아니었는데요."</p>
+  <p>불편한 이야기부터 할게요. <b>당신의 아이는 이미 '차'를 운전하고 있을 수 있어요.</b> 도로교통법은 전동킥보드를 '개인형 이동장치', 즉 원동기장치자전거의 한 종류로 봐요. 중학생이 친구와 둘이 타고 단지를 빠져나가는 그 킥보드는 법의 눈엔 면허 없이 오토바이를 모는 것과 같아요. 실제로 2025년 무면허 개인형 이동장치 적발 2만 8천여 건 중 <b>10대가 57.1%</b>였어요.</p>
+  <p>이 책은 겁만 주려는 게 아니에요. 다 읽고 나면 <b>법의 구조, 돈의 구조, 아이를 멈추게 하는 말, 오늘 밤 쓰는 서약서</b>가 손에 남아요.</p>
+  <div class="mentor">
+    <div class="lb">멘토의 따뜻한 조언</div>
+    <p>진짜 믿음은 <b>"규칙을 정해 두고, 확인하고, 다시 믿는 것"</b>이에요. 확인 없는 믿음은 방치예요. 그리고 공포만 전하면 아이는 '안 하기'가 아니라 '안 걸리기'를 배워요. 그래서 이 책은 법보다 대화에 더 많은 쪽을 썼어요.</p>
+  </div>
+  <h4>이 책 사용법</h4>
+  <ol class="use">
+    <li>1~2장은 딱 한 번만 정독하세요. 구조를 알면 아이에게 하는 말이 달라져요.</li>
+    <li>3~4장은 ✕ 흔한 반응, ✓ 이렇게, 💡 팁, 🚨 바로 전문가가 필요한 신호로 구성돼요.</li>
+    <li>오늘 밤 딱 하나만 한다면 부록의 <b>가족 안전 서약서</b>예요. 15분이면 돼요.</li>
+  </ol>
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_drive_shelf" data-hit="shop-drive" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1xjcfuAeZuQlNCeHgoRtomzzL_WDJqFPs/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+</section>
+
+<section id="ch1" class="pb">
+  <div class="ch-head compact">
+    <div class="lab">제1장 · 법의 눈으로 보기</div>
+    <div class="big">킥보드 = 차</div>
+    <div class="sub">개인형 이동장치 규칙 · 나이별 형사 절차 · 두 개의 문</div>
+    <div class="desc">만 16세 미만은 어떤 방법으로도 전동킥보드를 합법적으로 탈 수 없어요.</div>
+  </div>
+  <h3>전동킥보드(개인형 이동장치) 현행 기준</h3>
+  <table class="t">
+    <tr><th style="width:26%">구분</th><th>현행 기준 (도로교통법)</th></tr>
+    <tr><td>법적 지위</td><td>개인형 이동장치 = 원동기장치자전거의 일종 = '차'</td></tr>
+    <tr><td>필요 면허</td><td>원동기장치자전거면허 이상. 원동기면허는 <b>만 16세부터</b> 취득 가능</td></tr>
+    <tr><td>무면허 운전</td><td>범칙금 10만 원 (적발 시 면허시험 응시 제한이 따를 수 있어요)</td></tr>
+    <tr><td>안전모·승차 정원</td><td>안전모 미착용·2인 이상 탑승은 단속 대상</td></tr>
+    <tr><td>사고가 나면</td><td>무면허는 교통사고처리 특례법상 <b>12대 중과실</b> → 보험·합의와 별개로 형사 처리 대상</td></tr>
+  </table>
+  <h3>나이별 형사 절차 (형법 제9조·소년법 제4조)</h3>
+  <table class="t">
+    <tr><th style="width:20%">나이</th><th style="width:18%">구분</th><th>어떻게 되나</th></tr>
+    <tr><td>만 10세 미만</td><td>—</td><td>형사처벌 ✕, 보호처분 ✕ (부모의 민사 책임은 그대로)</td></tr>
+    <tr><td>만 10~13세</td><td>촉법소년</td><td>형사처벌 ✕ → 가정법원 소년부, 보호처분 1~10호(최장 2년 소년원 포함)</td></tr>
+    <tr><td>만 14~18세</td><td>범죄소년</td><td>형사재판 가능, 또는 소년부 송치 → 보호처분</td></tr>
+  </table>
+  <p class="small">※ 촉법소년 상한을 강력·중대 범죄에 한해 만 13세로 낮추는 방안이 2026년 7월 정부에 보고됐지만 재논의 중이며, <b>2026년 10월 현재 법은 바뀌지 않았어요.</b> 어느 쪽이든 아래 '민사의 문'은 그대로예요.</p>
+  <h3>가장 중요한 개념 · 두 개의 문</h3>
+  <table class="t">
+    <tr><th style="width:20%"></th><th style="width:40%">① 형사의 문</th><th>② 민사의 문</th></tr>
+    <tr><td>묻는 것</td><td>국가가 이 사람을 벌해야 하나?</td><td>피해자의 손해를 누가 갚아야 하나?</td></tr>
+    <tr><td>대상</td><td>사고를 낸 아이</td><td>아이 + 부모 + 관련자</td></tr>
+    <tr><td>나이 제한</td><td>있음 (14세 미만 벌하지 않음)</td><td>사실상 없음</td></tr>
+  </table>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>촉법소년 제도는 <b>①번 문만 닫아요. ②번 문은 한 번도 닫힌 적이 없어요.</b> 오늘 종이에 적어 보세요. "우리 아이는 만 ○세, 원동기면허 취득까지 ○년 ○개월."</p>
+  </div>
+</section>
+
+<section id="ch2" class="pb">
+  <div class="ch-head compact">
+    <div class="lab">제2장 · 돈의 구조</div>
+    <div class="big">처벌 ≠ 배상</div>
+    <div class="sub">3대 착각 vs 부모의 지갑이 열리는 정확한 원리</div>
+    <div class="desc">겁먹는 대신 정확하게. 잘못된 정보로 겁먹으면 엉뚱하게 대응하게 돼요.</div>
+  </div>
+  <h3>부모가 가장 많이 하는 3대 착각</h3>
+  <table class="t">
+    <tr><th style="width:30%">✕ 착각</th><th>실제로는</th></tr>
+    <tr><td>"미성년자니까 처벌 안 받겠지"</td><td>만 14세부터 형사재판이 가능하고, 14세 미만도 소년원 송치까지 가능해요</td></tr>
+    <tr><td>"처벌 안 받으면 돈도 안 물겠지"</td><td>형사와 민사는 완전히 별개예요. 처벌을 면해도 배상 청구는 그대로 와요</td></tr>
+    <tr><td>"보험 들어 놨으니 괜찮겠지"</td><td>무면허는 대부분의 보험에서 대표적인 면책·구상 사유예요</td></tr>
+  </table>
+  <h3>민법 세 조문과 부모 책임</h3>
+  <table class="t">
+    <tr><th style="width:24%"></th><th style="width:38%">책임능력이 없는 경우 (대체로 어린 나이)</th><th>책임능력이 있는 경우 (대체로 중·고등학생)</th></tr>
+    <tr><td>적용 조문</td><td>민법 제755조 (감독자 책임)</td><td>민법 제750조 (일반 불법행위)</td></tr>
+    <tr><td>부모 책임</td><td>원칙적으로 부모가 배상. 감독을 게을리하지 않았음을 <b>부모가 입증</b>해야 면책</td><td>부모의 감독 소홀과 사고 사이 상당인과관계가 인정되면 <b>부모도 배상</b></td></tr>
+  </table>
+  <p class="small">※ 책임능력은 사안별로 판단하지만 대체로 만 13~14세 무렵부터 인정되는 경향이에요. 부모 계정·카드로 대여됐거나 이전에 탄 걸 알고도 묵인했다면 인과관계가 인정되기 쉬워요.</p>
+  <h3>가장 늦게 오는 청구서 · 구상권</h3>
+  <table class="t">
+    <tr><th style="width:24%">구분</th><th>내용</th></tr>
+    <tr><td>구상권</td><td>보험사가 피해자에게 먼저 지급한 뒤, 원래 부담해야 할 사람에게 돌려 달라고 청구해요. 몇 달~몇 년 뒤에 와요</td></tr>
+    <tr><td>사고부담금</td><td>2026년 2월 보도된 대법원 판단에서 무면허 사고 시 대인배상Ⅰ 300만 원, 대인배상Ⅱ <b>1억 원</b> 사고부담금을 정한 약관이 유효하다고 봤어요 (계약마다 다르니 약관 확인)</td></tr>
+    <tr><td>파산해도 남는 빚</td><td>채무자회생법은 '중대한 과실로 타인의 생명·신체를 침해한 불법행위' 손해배상 등을 면책되지 않는 채권으로 정해요. 무면허 인명 사고가 해당하는지 다툼의 소지가 커요</td></tr>
+  </table>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>차 키 위치를 오늘 바꾸세요(현관 고리 → 안방 서랍). 그리고 배우자와 5분만 계산해 보세요. <b>"우리 집에 5,000만 원이 청구되면 어떻게 되나?"</b> 이 계산이 부부의 온도를 맞춰 줘요.</p>
+  </div>
+</section>
+
+<section id="ch3" class="pb">
+  <div class="ch-head compact">
+    <div class="lab">제3장 · 실전 1</div>
+    <div class="big">상황 01 → 15</div>
+    <div class="sub">아이를 멈추게 하는 대화</div>
+    <div class="desc">목표는 아이를 이기는 게 아니라 아이가 스스로 안 타게 만드는 거예요.</div>
+  </div>
+
+  <p class="hint">✕ 흔한 모습을 누르면 ✓ 바꾸는 방법이 펼쳐져요</p><div class="grp">[5단계 대화] 상황 1~7 · 밥 먹은 뒤 15~20분, 휴대폰은 잠깐 내려놓고</div>
+  <details class="item"><summary><span class="no">01</span><span class="st"><b class="h">이 책을 읽고 심장이 뛸 때</b><div class="x">당장 방문을 열고 "너 킥보드 탔어 안 탔어?"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">최소 두 시간은 기다리고, <b>부부가 먼저 합의</b>하세요. 기준이 다르면 아이는 느슨한 쪽으로 우회해요. 허용 범위, 위반 시 조치, 대안 교통수단 세 가지만 맞추면 충분해요.</div></div></details>
+  <details class="item"><summary><span class="no">02</span><span class="st"><b class="h">① 문 열기 — 판단하지 않는 질문</b><div class="x">"너" 를 주어로 추궁하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">"혼내려는 거 아니고, 엄마가 오늘 좀 무서운 걸 읽어서. <b>요즘 학교에서 킥보드 타는 애들 많아?</b>" '학교 애들'을 주어로 두면 방어를 풀어요. "○○이는 맨날 타요"엔 "그래? 어디서 주로 타?"로.</div></div></details>
+  <details class="item"><summary><span class="no">03</span><span class="st"><b class="h">② 사실 전달 — 감정 없이</b><div class="x">"위험하니까 타지 마!"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">"킥보드가 법적으로 '차'래. 원동기면허가 필요하고 만 16세부터 딸 수 있대. 지금 타면 <b>매번 무면허 운전</b>이야." 사춘기에게 '위험'은 매력적이지만 '무면허'는 매력적이지 않아요.</div></div></details>
+  <details class="item"><summary><span class="no">04</span><span class="st"><b class="h">③ 결과 전달 — 아이의 미래 언어로</b><div class="x">"엄마가 돈 물어줘야 해!"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">"사고로 사람이 다치면 합의해도 형사 절차를 피하기 어렵고, 처벌을 안 받아도 배상할 돈은 남아. 그건 <b>네 이름으로 된 빚</b>이 될 수 있어. 엄마 돈이 문제가 아니라 <b>네 스무 살이 저당 잡히는 게</b> 문제야."</div></div></details>
+  <details class="item"><summary><span class="no">05</span><span class="st"><b class="h">④ 동승자 규칙 — 가장 자주 빠뜨리는 부분</b><div class="x">"너만 안 타면 돼"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">"면허 없는 친구가 모는 차나 킥보드에 같이 타면 '방조'로 조사받을 수 있어. <b>무면허가 모는 건 어떤 것도 타지 않기.</b>" 함께 빌리는 데 돈을 보탰다면 책임이 더 무거워져요.</div></div></details>
+  <details class="item"><summary><span class="no">06</span><span class="st"><b class="h">'면책 전화' 규칙 만들기</b><div class="x">"그런 데 있으면 가만 안 둬"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">"그 자리에서 빠져나오기 어려우면 엄마한테 전화해. 그 전화는 <b>무슨 상황이든 데리러 가고, 그날은 아무것도 묻지 않을게.</b>" 아이가 위험에서 나올 유일한 출구예요.</div></div></details>
+  <details class="item"><summary><span class="no">07</span><span class="st"><b class="h">⑤ 합의와 서명 — 말이 아니라 종이로</b><div class="x">말로만 약속하고 끝내기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">"같이 정하고 둘 다 사인하자. 말로만 하면 다음 주에 기억이 달라지거든. 네가 지키면 <b>16세 되는 해에 면허 학원비는 엄마가</b> 낼게." 부록 서약서를 쓰세요.</div></div></details>
+
+  <div class="grp">[아이의 반박] 상황 8~15</div>
+  <details class="item"><summary><span class="no">08</span><span class="st"><b class="h">"애들 다 타요."</b><div class="x">"남들이 뛰어내리면 너도 뛰어내릴래?"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">"맞아, 많이들 타. 근데 다 타는 거랑 합법인 건 달라. 사고 나면 '다들 탔는데요'라고 말할 수 없어."</div></div></details>
+  <details class="item"><summary><span class="no">09</span><span class="st"><b class="h">"딱 3분 거리인데요."</b><div class="x">"그래, 가까우면 괜찮겠지."</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">"가까운 길은 긴장이 풀려. 3분이 제일 방심하는 거리야. 헬멧 씌우기엔 가깝고 안 태우기엔 조르는 그 거리에서 사고가 나."</div></div></details>
+  <details class="item"><summary><span class="no">10</span><span class="st"><b class="h">"저 운전 잘해요."</b><div class="x">"네가 뭘 잘해!"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">"실력은 안 의심해. 근데 사고는 네가 잘 타느냐가 아니라 <b>옆에서 누가 갑자기 튀어나오느냐</b>로 나. 그건 실력으로 못 막아."</div></div></details>
+  <details class="item"><summary><span class="no">11</span><span class="st"><b class="h">"엄마는 나 못 믿어요?"</b><div class="x">"응, 못 믿어."</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">"믿어. 근데 믿음이랑 규칙은 달라. 엄마도 운전할 때 안전벨트 매. 엄마가 엄마를 못 믿어서가 아니야."</div></div></details>
+  <details class="item"><summary><span class="no">12</span><span class="st"><b class="h">"헬멧 쓰면 되잖아요."</b><div class="x">"그래, 헬멧만 꼭 써."</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">"헬멧은 네가 다치는 걸 줄여 줘. 근데 <b>네가 남을 다치게 하는 건 못 막아.</b> 우리가 걱정하는 건 두 번째야."</div></div></details>
+  <details class="item"><summary><span class="no">13</span><span class="st"><b class="h">"친구가 태워 준다는데 어떻게 거절해요."</b><div class="x">"그냥 싫다고 해."</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">거절 대사를 같이 만들어요. "우리 엄마가 앱 알림 다 봐서 안 돼." <b>엄마 핑계를 대도 괜찮아.</b> 엄마가 욕먹는 건 괜찮아요.</div></div></details>
+  <details class="item"><summary><span class="no">14</span><span class="st"><b class="h">"그럼 뭐 타고 다녀요."</b><div class="x">"걸어 다녀!"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">"같이 풀자. 버스비 더 줄까? 일반 자전거 살까? 비 오는 날은 데리러 갈까?" <b>대안 없는 금지는 무너져요.</b> 아이가 타는 이유(늦어서, 다리 아파서, 친구와 어울리려고)를 없애 줘야 해요.</div></div></details>
+  <details class="item"><summary><span class="no">15</span><span class="st"><b class="h">"사실 몇 번 탔어요"라고 고백할 때</b><div class="x">"뭐? 언제부터! 몇 번이나! 폰 내놔!"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">① "말해 줘서 고마워. 쉽지 않았을 텐데." ② "다친 적은? 누구 계정으로 탔어?" 차분히 사실만. ③ "지난 건 넘어갈게. 오늘부터 규칙을 정하자." 이 반응이 앞으로 몇 년의 대화 채널을 살려요.</div><div class="sos">이미 사고를 냈거나 피해자가 있다면 넘어갈 일이 아니에요. 즉시 변호사 상담을 받으세요.</div></div></details>
+
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>문 열기 → 사실 → 결과 → 동승자 규칙 → 서명. 오늘 밤 '면책 전화' 문장을 아이에게 <b>문자로 먼저</b> 보내 보세요. 대면이 어색하면 문자가 훨씬 잘 통해요.</p>
+  </div>
+</section>
+
+<section id="ch4" class="pb">
+  <div class="ch-head compact">
+    <div class="lab">제4장 · 실전 2</div>
+    <div class="big">상황 16 → 30</div>
+    <div class="sub">우리 집 지키기 · 보험·사고 대응</div>
+    <div class="desc">사고 전엔 5분이면 막을 수 있는 일이, 사고 뒤엔 되돌릴 수 없는 일이 돼요.</div>
+  </div>
+
+  <div class="grp">[계정·결제·키 관리] 상황 16~21</div>
+  <details class="item"><summary><span class="no">16</span><span class="st"><b class="h">내 휴대폰에 카셰어링·킥보드 앱이 있을 때</b><div class="x">자동 로그인, 카드 등록 그대로</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">어른의 계정·명의·휴대폰이 사고의 출발점이 되는 경우가 많아요. <b>앱 잠금·생체인증</b>을 걸고, 쓰지 않는 앱은 결제수단을 삭제해요. 친구 손에 5분만 들어가도 대여가 돼요.</div></div></details>
+  <details class="item"><summary><span class="no">17</span><span class="st"><b class="h">비밀번호가 생일·전화번호일 때</b><div class="x">"설마 애가 알겠어"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">아이는 이미 알아요. 공유 킥보드·카셰어링·간편결제 비밀번호를 <b>아이가 모르는 것으로</b> 오늘 바꿔요.</div></div></details>
+  <details class="item"><summary><span class="no">18</span><span class="st"><b class="h">아이가 몰래 내 카드로 킥보드를 빌린 걸 알았을 때</b><div class="x">결제만 취소하고 넘어가기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">중요한 건 "부모가 언제부터 알았느냐"예요. 결제 내역이 쌓였는데 조치가 없으면 묵인으로 해석될 수 있어요. <b>즉시 결제수단 삭제 + 날짜 기록</b>. 그 기록이 우리 편이 돼요.</div></div></details>
+  <details class="item"><summary><span class="no">19</span><span class="st"><b class="h">차 키를 현관 고리에 걸어 둘 때</b><div class="x">"애가 몰래 가져가면 어쩔 수 없지"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">"몰래 가져갔다"가 항상 통하진 않아요. 키 관리 상태, 과거에 몰게 한 적, 묵인 여부가 함께 평가돼요. <b>키는 아이가 모르는 곳에.</b></div></div></details>
+  <details class="item"><summary><span class="no">20</span><span class="st"><b class="h">"공유 킥보드는 면허 인증해야 빌린다던데?"</b><div class="x">인증 절차만 믿고 안심</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">업체별 인증 수준이 제각각이고, 어른 계정으로 잠금을 풀어 주면 막을 방법이 사실상 없어요. 미성년자에게 면허 확인 없이 빌려준 업체가 재판에 넘겨진 사례도 있지만, <b>업체 책임이 인정돼도 아이 책임이 사라지진 않아요.</b> 비율이 나뉠 뿐이에요.</div></div></details>
+  <details class="item"><summary><span class="no">21</span><span class="st"><b class="h">전기자전거라 괜찮다고 할 때</b><div class="x">"자전거니까 괜찮겠지"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">페달을 밟아야 모터가 돕는 <b>PAS 방식</b>은 요건을 갖추면 자전거로 보지만, 페달 없이 스로틀로 나가는 방식은 원동기장치자전거라 면허가 필요해요. 제품 사양을 확인하고, 헷갈리면 '면허 필요'로 가정해요.</div></div></details>
+
+  <div class="grp">[보험의 진실] 상황 22~25</div>
+  <details class="item"><summary><span class="no">22</span><span class="st"><b class="h">"일상생활배상책임보험(일배책) 있으니 괜찮아"</b><div class="x">약관 확인 없이 안심</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">전동킥보드 등 <b>전동 이동장치 사용 중 배상책임은 면책</b>인 경우가 많아요. 무동력 자전거 사고는 보상되는 경우가 많은 것과 대비돼요. 보험사에 "전동킥보드로 보행자를 다치게 하면 보상되나요? 면책이면 약관 몇 조인가요?"를 꼭 물어요.</div></div></details>
+  <details class="item"><summary><span class="no">23</span><span class="st"><b class="h">렌터카 '자차 면책 서비스'에 가입돼 있을 때</b><div class="x">"보험 들었는데요?"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">무면허, 계약자 아닌 사람의 운전, 음주는 대표적인 면책 배제 사유예요. 차량 수리비·휴차료(영업손실)·시세 하락분·시설물 복구비가 <b>사람이 안 다쳐도</b> 청구될 수 있어요.</div></div></details>
+  <details class="item"><summary><span class="no">24</span><span class="st"><b class="h">자동차보험·운전자보험으로 될 거라 생각할 때</b><div class="x">운전자 범위·특약 확인 안 함</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">미성년 자녀는 애초에 무면허라 보호받는다는 기대가 성립하지 않아요. 운전자보험도 면허 있는 운전자 본인을 위한 상품이라 무면허 사고는 대개 면책이에요. 보험은 보조 장치일 뿐, <b>진짜 안전장치는 대화와 서약서</b>예요.</div></div></details>
+  <details class="item"><summary><span class="no">25</span><span class="st"><b class="h">우리 집 보험이 뭐가 있는지 모를 때</b><div class="x">증권 찾다가 포기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">'내보험 찾아줌(cont.insure.or.kr)'에서 가족 전체 계약을 조회해요. 일배책은 실손·자녀보험에 특약으로 붙어 있는 경우가 많아요. 부록 점검표로 확인하고 답변은 <b>날짜와 함께 메모</b>해요.</div></div></details>
+
+  <div class="grp">[사고가 났다면] 상황 26~30</div>
+  <details class="item"><summary><span class="no">26</span><span class="st"><b class="h">사고 직후 30분</b><div class="x">아이를 데리고 일단 현장을 떠나기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">사람부터 <b>119</b>. 현장 이탈은 도주가 되어 처벌이 극도로 무거워져요. <b>112</b> 신고, 사진·목격자 연락처 확보, 보험사 접수. 아이에게 "어떤 경우에도 현장을 떠나지 않기"를 미리 가르쳐 두세요.</div></div></details>
+  <details class="item"><summary><span class="no">27</span><span class="st"><b class="h">경찰 조사 전</b><div class="x">당황한 채 아이 혼자 진술하게 두기 / 거짓말 시키기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">24시간 안에 변호사 상담을 예약해요(대한법률구조공단 132). 사실이 아닌 진술은 상황을 훨씬 악화시켜요. <b>사실대로, 다만 준비하고.</b></div></div></details>
+  <details class="item"><summary><span class="no">28</span><span class="st"><b class="h">피해자 측과 연락할 때</b><div class="x">양가 부모가 각자 연락하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">연락 창구를 <b>한 사람으로 단일화</b>하고, 지출·연락 내역을 날짜별로 기록해요. 합의는 서두르지도 미루지도 말고 전문가 조언에 따라. 지급 능력을 넘는 합의는 분할 지급 등 구조를 설계해야 해요.</div></div></details>
+  <details class="item"><summary><span class="no">29</span><span class="st"><b class="h">사고 낸 아이가 무너져 있을 때</b><div class="x">"너 때문에 우리 집 망했어!"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">가해 청소년의 극단적 선택 위험이 실제로 있어요. <b>혼자 두지 말고</b> 곁에 있어 주세요. 필요하면 1388·109에 연결하고, 부모님도 상담을 받으세요. 지금 필요한 건 무너진 부모가 아니라 버텨 주는 부모예요.</div></div></details>
+  <details class="item"><summary><span class="no">30</span><span class="st"><b class="h">생활기록부·입시가 걱정될 때</b><div class="x">학교에 숨기거나 무작정 알리기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">소년보호처분은 형벌이 아니라 전과로 기록되지 않지만, 학교 자체 선도·징계는 별도로 진행될 수 있어요. 학교에 알릴지는 <b>변호사와 상의한 뒤</b> 결정해요. 사안별로 달라요.</div></div></details>
+
+</section>
+
+<section id="appx" class="pb">
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_drive_shelf" data-hit="shop-drive" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1xjcfuAeZuQlNCeHgoRtomzzL_WDJqFPs/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="chk nobreak">
+    <div class="ct">보험 점검표</div>
+    <div class="cs">보장 여부를 확정하는 자료가 아니라 '무엇을 물을지' 알려 주는 질문지예요 · 답변은 날짜와 함께 메모</div>
+    <table class="log">
+      <tr><th style="width:7%">✓</th><th style="text-align:left">확인할 것</th><th style="text-align:left;width:40%">메모 (보험사 · 날짜 · 답변)</th></tr>
+      <tr><td><label class="ck"><input type="checkbox"></label></td><td style="text-align:left">일배책 특약 가입 여부 (내보험 찾아줌 조회)</td><td>&nbsp;</td></tr>
+      <tr><td><label class="ck"><input type="checkbox"></label></td><td style="text-align:left">피보험자에 미성년 자녀가 포함되나 (가족형인지)</td><td>&nbsp;</td></tr>
+      <tr><td><label class="ck"><input type="checkbox"></label></td><td style="text-align:left">보상 한도·자기부담금은 얼마인가</td><td>&nbsp;</td></tr>
+      <tr><td><label class="ck"><input type="checkbox"></label></td><td style="text-align:left">⭐ 전동킥보드로 남을 다치게 하면 보상되나 (면책이면 약관 조항)</td><td>&nbsp;</td></tr>
+      <tr><td><label class="ck"><input type="checkbox"></label></td><td style="text-align:left">중복 가입은 없나 (실손해 비례 보상)</td><td>&nbsp;</td></tr>
+      <tr><td><label class="ck"><input type="checkbox"></label></td><td style="text-align:left">주소가 최신인가</td><td>&nbsp;</td></tr>
+      <tr><td><label class="ck"><input type="checkbox"></label></td><td style="text-align:left">자동차보험 운전자 범위 특약 (가족·연령 한정)</td><td>&nbsp;</td></tr>
+      <tr><td><label class="ck"><input type="checkbox"></label></td><td style="text-align:left">거주 지자체 시민안전보험 보장 항목 (주민센터 문의)</td><td>&nbsp;</td></tr>
+    </table>
+  </div>
+  <div class="card" style="margin-top:5mm">
+    <div class="ct">사고 초동 대응 매뉴얼</div>
+    <div class="cs">지갑·냉장고에 · 사고 당일 부모는 판단력을 잃어요</div>
+    <div class="cols">
+      <div>
+        <div class="cg"><span class="gh">30분 안에</span><ol>
+          <li><span class="i">1</span>사람부터. 무조건 119. 현장 떠나지 않기</li>
+          <li><span class="i">2</span>112 신고. 사진·CCTV 위치·목격자 연락처</li>
+          <li><span class="i">3</span>아이에게 "말하지 말고 기다려" (거짓말 ✕)</li>
+          <li><span class="i">4</span>보험사 사고 접수 (보상 여부와 별개)</li>
+          <li><span class="i">5</span>24시간 안 변호사 상담 예약 · 법률구조공단 132</li></ol></div>
+      </div>
+      <div>
+        <div class="cg"><span class="gh">1주일 안에</span><ol>
+          <li><span class="i">✓</span>피해자 측 연락 창구 한 사람으로</li>
+          <li><span class="i">✓</span>지출·연락 내역 날짜별 기록</li>
+          <li><span class="i">✓</span>아이 심리 상태 확인, 혼자 두지 않기</li>
+          <li><span class="i">✓</span>학교에 알릴지는 변호사와 상의 후</li>
+          <li><span class="i">✓</span>합의는 전문가 조언에 따라</li></ol></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="pb">
+  <div class="chk nobreak">
+    <div class="ct">우리 가족 모빌리티 안전 서약서</div>
+    <div class="cs">손글씨로 쓰고 · 냉장고에 붙이고 · 방학 시작일마다 다시 읽고 날짜를 새로 적어요 &nbsp; 작성일: <span class="blank"></span>년 <span class="blank"></span>월 <span class="blank"></span>일</div>
+    <table class="memo">
+      <tr><td class="lbl">자녀의 약속</td><td>1. 면허를 따기 전까지 전동킥보드·전동자전거·오토바이·자동차 등 면허가 필요한 이동수단을 운전하지 않겠습니다.<br>2. 면허 없는 사람이 운전하는 어떤 이동수단에도 타지 않겠습니다. 친한 친구여도 예외는 없습니다.<br>3. 부모님이나 다른 사람의 계정·신분증·휴대전화·결제수단으로 차나 킥보드를 빌리지 않겠습니다.<br>4. 자전거를 탈 때 헬멧을 쓰고, 인도에서는 내려서 끌겠습니다.<br>5. 위험한 상황에 놓이면 숨기지 않고 바로 부모님께 연락하겠습니다.</td></tr>
+      <tr><td class="lbl">부모의 약속</td><td>1. 위험 상황에서 걸려 온 전화에는 그날 화내거나 벌하지 않고 먼저 데리러 가겠습니다.<br>2. 대안을 함께 마련하겠습니다. (버스비 / 일반 자전거 / 우천 시 픽업 / 늦은 시간 마중)<br>3. 아이의 휴대전화를 몰래 검사하지 않고, 확인이 필요하면 미리 말하겠습니다.<br>4. 만 16세가 되는 해에 원동기면허와 안전 교육을 함께 준비하겠습니다.<br>5. 우리도 운전할 때 규칙을 지키겠습니다.</td></tr>
+      <tr><td class="lbl">우리 집 규칙</td><td>허용 이동수단 <span class="blank"></span> · 귀가 시간 평일 <span class="blank"></span>시 / 주말 <span class="blank"></span>시 · 위험 시 연락할 번호 <span class="blank"></span><br>지켰을 때 보상 <span class="blank"></span> · 어겼을 때 조치 <span class="blank"></span></td></tr>
+      <tr><td class="lbl">서명</td><td>자녀 <span class="blank"></span> &nbsp; 보호자 <span class="blank"></span> &nbsp; 보호자 <span class="blank"></span></td></tr>
+    </table>
+  </div>
+  <div class="chk nobreak" style="margin-top:5mm">
+    <div class="ct">30일 실행 플랜</div>
+    <table class="log">
+      <tr><th style="width:14%">주차</th><th style="width:14%">주제</th><th style="text-align:left">할 일</th><th style="width:10%">✓</th></tr>
+      <tr><td>1주</td><td>차단</td><td style="text-align:left">차 키 위치 변경 · 앱 비밀번호 변경·결제수단 삭제 · 카드 결제 알림 · 부부 사전 합의</td><td>&nbsp;</td></tr>
+      <tr><td>2주</td><td>대화</td><td style="text-align:left">5단계 대화 · 서약서 서명 · 면책 전화 규칙 · 대안 교통수단 결정</td><td>&nbsp;</td></tr>
+      <tr><td>3주</td><td>보험</td><td style="text-align:left">보험 점검표로 전 계약 확인 · 보험사 통화 · 보완 여부 결정</td><td>&nbsp;</td></tr>
+      <tr><td>4주</td><td>점검</td><td style="text-align:left">결제 내역 1차 점검 · 아이와 5분 리뷰 · 잘 지켰다면 약속한 보상</td><td>&nbsp;</td></tr>
+      <tr><td>이후</td><td>유지</td><td style="text-align:left">매월 1일 결제 내역 3분 점검 · 방학 전 서약서 재확인</td><td>&nbsp;</td></tr>
+    </table>
+    <p class="small">※ 특별 경보 기간: 여름·겨울 방학, 시험 끝난 주말, 생일·기념일 밤, 졸업식 전후. 이때는 서약서를 다시 한 번 함께 읽어요.</p>
+  </div>
+</section>
+
+<section id="end" class="pb">
+  <h2 class="pt">에필로그 · 선은 좁고 명확할수록 잘 지켜져요</h2>
+  <p>부모를 겁주는 글은 쉬워요. 통계 몇 개, 무서운 사례 몇 개면 되거든요. 하지만 그런 글은 부모를 불안하게 할 뿐 아이를 안전하게 만들지 못해요. 그래서 이 책은 정확하게 쓰려 했고, "미성년자 사고는 무조건 부모가 다 문다"는 말이 법적으로 정확하지 않다는 것도 함께 썼어요. 그리고 그럼에도 안심하면 안 되는 이유를요.</p>
+  <div class="mentor">
+    <div class="lb">멘토의 마지막 한마디</div>
+    <p>아이를 가두지 마세요. 통금, 외출 금지, 친구 통제로 넓히면 아이는 반발하고 숨겨요. <b>"무면허 운전과 무면허 동승"</b> 딱 두 가지에만 단호하게 선을 긋고 나머지는 평소처럼 대하세요. 그리고 오늘 밤 딱 하나, 서약서부터.</p>
+  </div>
+  <h2 class="pt" style="margin-top:6mm">자주 묻는 질문</h2>
+  <div class="faq">
+    <div class="q">Q. 만 13세라 촉법소년이에요. 사고가 나도 괜찮은 거 아닌가요?</div>
+    <p class="a">A. 형사처벌은 안 받지만 보호처분(최장 2년 소년원 포함)을 받을 수 있고, 민사 배상은 그대로예요. 나이가 어릴수록 민법 제755조에 따라 부모가 직접 배상할 가능성이 커져요.</p>
+    <div class="q">Q. 부모가 이혼해 따로 살아요. 그래도 책임이 있나요?</div>
+    <p class="a">A. 친권과 실제 양육 상황을 함께 봐요. 따로 산다는 사실만으로 자동 면책되진 않고, 개별 사정에 따라 크게 달라지니 변호사 상담이 필요해요.</p>
+    <div class="q">Q. 이미 무면허로 단속됐어요.</div>
+    <p class="a">A. 사고 없이 단속만 됐다면 범칙금 등이 주된 결과예요. 지금 몰아세우기보다 다시는 반복되지 않을 구조(서약서·대안·결제 차단)를 만드는 게 훨씬 중요해요.</p>
+    <div class="q">Q. 우리 애는 일반 자전거만 타요.</div>
+    <p class="a">A. 면허는 필요 없고 일배책으로 보상되는 경우가 많아요. 다만 자전거도 '차'라서 인도 주행·신호 위반은 금지이고, 사고 시 배상 책임은 똑같이 생겨요. 헬멧은 습관으로.</p>
+  </div>
+</section>
+
+<section class="pb">
+  <h2 class="pt">이용 안내</h2>
+  <ol class="guide">
+    <li>이 책은 청소년의 무면허 운전과 개인형 이동장치 사고에 관해 보호자가 알아 두면 좋은 일반 정보를 2026년 10월 기준 공개 자료(도로교통법, 형법, 소년법, 민법, 교통사고처리 특례법, 자동차손해배상 보장법, 관련 보도)를 바탕으로 정리한 <b>교양·참고 자료</b>입니다.</li>
+    <li>본 자료는 법률 자문이 아니며 변호사·손해사정사·보험 전문가의 개별 상담을 대체할 수 없습니다. 법령·판례·정책(촉법소년 연령, 개인형 이동장치 관련 입법 등)은 바뀔 수 있으니 실제 사안에는 국가법령정보센터(law.go.kr) 등에서 최신 내용을 확인하십시오.</li>
+    <li>보험의 보장 범위·면책 사유·사고부담금은 보험사·상품·가입 시점·특약마다 다릅니다. 내 계약은 반드시 가입 보험사 약관과 담당자를 통해 확인하십시오. 이 책은 특정 보험 상품의 가입을 권유하거나 중개하지 않습니다.</li>
+  </ol>
+  <div class="disc">
+    <div class="dh">[면책조항 및 안내 고지]</div>
+    <p>본 전자책은 어떠한 법적 결과, 소송 결과, 보험금 지급도 <b>보장하지 않습니다.</b> 본문을 참고한 판단과 행동(보험 가입·변경, 합의, 소송, 자녀 지도 등)과 그 결과에 대한 최종 책임은 독자에게 있으며, 저자와 펴낸곳의 법적 책임은 제한됩니다.</p>
+  </div>
+  <h2 class="pt" style="margin-top:5mm">책임 및 저작권 안내</h2>
+  <ol class="guide">
+    <li>책 속의 배너와 링크는 저자가 운영하는 채널 및 판매처로 연결되며, 링크 이동 후의 상품 정보·가격·구매 조건은 각 판매 페이지의 안내가 우선합니다. 이 책의 본문은 특정 상품의 효능이나 효과를 보증하지 않습니다.</li>
+    <li>이 책의 저작권은 건강마컨에게 있으며, 개인적 이용(가정 내 인쇄 및 서약서·점검표 인쇄 포함)을 제외한 무단 복제·배포·재판매·공중송신·2차 가공을 금합니다.</li>
+    <li>내용 오류나 개선 의견이 있으시면 맘들의 정보터 채널로 알려 주십시오. 확인 후 개정판에 반영하겠습니다.</li>
+  </ol>
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_drive_shelf" data-hit="shop-drive" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1xjcfuAeZuQlNCeHgoRtomzzL_WDJqFPs/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="colophon" style="margin-top:3mm;padding-top:3mm">
+    <div class="bt">《내 아이가 운전대를 잡는 순간, 부모의 통장이 열린다》</div>
+    지은이 건강마컨 · 펴낸곳 맘들의 정보터<br>
+    2026년 10월 기준 개정판<br>
+    ⓒ 건강마컨. All rights reserved.
+  </div>
+</section>
+
+<div id="guide"><div class="gbox"></div></div><script>window.SHELF={"ch": "jungbo", "short": "정보터 책장"};</script><script>
+(function(){
+  var C = window.SHELF, NS = /localhost|127\.0\.0\.1|^$/.test(location.hostname) ? 'oxy-books-test' : 'oxy-books';
+  function hit(k){ try { fetch('https://abacus.jasoncameron.dev/hit/' + NS + '/' + C.ch + '-' + k, {mode:'cors', keepalive:true}).catch(function(){}); } catch(e){} }
+  window.shelfHit = hit;
+  var ua = navigator.userAgent;
+  var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  var android = /Android/i.test(ua), ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var kakao = /KAKAOTALK/i.test(ua);
+  var inapp = kakao || /Instagram|FBAN|FBAV|FB_IAB|NAVER\(|NAVER|Line\/|DaumApps|Threads|BAND\//i.test(ua);
+  var samsung = /SamsungBrowser/i.test(ua);
+  if (standalone) document.documentElement.classList.add('standalone');
+  var page = document.body.dataset.page;
+  var first = !sessionStorage.getItem('sh_seen'); sessionStorage.setItem('sh_seen', '1');
+  if (page === 'shelf') { hit('open'); if (first && (standalone || /from=home/.test(location.search))) hit('home'); }
+  else { hit('book-' + document.body.dataset.key); if (first && standalone) hit('home'); }
+
+  var deferred = null;
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred = e; });
+  window.addEventListener('appinstalled', function(){ hit('installed'); });
+
+  var here = location.href.split('#')[0];
+  function chromeIntent(){ return 'intent://' + location.host + location.pathname + location.search + '#Intent;scheme=https;package=com.android.chrome;end'; }
+  function guideHTML(){
+    var s = '<b class="gt">📌 홈 화면에 책장 저장하기</b>';
+    if (inapp) {
+      s += '<p class="gw">지금은 인스타·카톡·네이버 같은 <b>앱 안 화면</b>이라 바로 저장이 안 돼요. 먼저 Chrome이나 Safari로 열어 주세요.</p>';
+      if (kakao) s += '<a class="gbtn" href="kakaotalk://web/openExternal?url=' + encodeURIComponent(here) + '">기본 브라우저로 열기</a>';
+      else if (android) s += '<a class="gbtn" href="' + chromeIntent() + '">Chrome으로 열기</a><p class="gs">안 열리면: 오른쪽 위 <b>⋮</b> → <b>다른 브라우저로 열기</b>(또는 Chrome에서 열기)</p>';
+      else s += '<ol class="gl"><li>오른쪽 위(또는 아래) <b>···</b> 누르기</li><li><b>Safari로 열기</b>(외부 브라우저로 열기) 누르기</li><li>Safari에서 이 버튼을 한 번 더 누르면 저장 방법이 나와요</li></ol>';
+      s += '<button class="gcopy" type="button">주소 복사하기</button><p class="gs">주소를 복사해 Chrome·Safari 주소창에 붙여 넣어도 돼요.</p>';
+    } else if (ios) {
+      s += '<ol class="gl"><li>화면 아래 가운데 <b>공유 버튼(□↑)</b> 누르기<br><span class="gs">버튼이 안 보이면 화면을 살짝 위로 올려 보세요</span></li><li>목록을 올려서 <b>「홈 화면에 추가」</b> 누르기</li><li>오른쪽 위 <b>「추가」</b> 누르면 끝!</li></ol>';
+    } else if (samsung) {
+      s += '<ol class="gl"><li>화면 아래 <b>≡ (메뉴)</b> 누르기</li><li><b>「현재 페이지 추가」</b> → <b>「홈 화면」</b></li><li><b>「추가」</b> 누르면 끝!</li></ol>';
+    } else {
+      s += '<ol class="gl"><li>오른쪽 위 <b>⋮</b> 누르기</li><li><b>「홈 화면에 추가」</b> 또는 <b>「앱 설치」</b> 누르기</li><li><b>「추가」</b>(설치) 누르면 끝!</li></ol>';
+    }
+    s += '<p class="gn">저장하면 홈 화면에 <b>' + C.short + '</b> 아이콘이 생겨요. 새 책이 나오면 책장에 저절로 늘어나요.</p><button class="gclose" type="button">닫기</button>';
+    return s;
+  }
+  function openGuide(){
+    hit('savebtn');
+    if (deferred && !inapp) { var d = deferred; deferred = null; d.prompt(); d.userChoice.then(function(r){ if (r.outcome === 'accepted') hit('installed'); }); return; }
+    var m = document.getElementById('guide');
+    m.querySelector('.gbox').innerHTML = guideHTML(); m.classList.add('on');
+    var cp = m.querySelector('.gcopy');
+    if (cp) cp.onclick = function(){ (navigator.clipboard ? navigator.clipboard.writeText(here) : Promise.reject()).then(function(){ cp.textContent = '복사됐어요 ✓'; }, function(){ prompt('이 주소를 복사하세요', here); }); };
+    m.querySelector('.gclose').onclick = function(){ m.classList.remove('on'); };
+  }
+  document.getElementById('guide').addEventListener('click', function(e){ if (e.target.id === 'guide') this.classList.remove('on'); });
+  document.querySelectorAll('[data-save]').forEach(function(b){ b.addEventListener('click', function(e){ e.preventDefault(); openGuide(); }); });
+  document.querySelectorAll('a[data-hit]').forEach(function(a){ a.addEventListener('click', function(){ hit(a.dataset.hit); }); });
+  if (inapp && !standalone) {
+    var b = document.createElement('div'); b.className = 'inapp';
+    b.innerHTML = '📌 홈 화면에 저장하려면 <b>' + (ios ? 'Safari로' : 'Chrome으로') + ' 열기</b>가 필요해요 <a href="#" data-save>방법</a>';
+    document.body.insertBefore(b, document.body.firstChild);
+    b.querySelector('a').addEventListener('click', function(e){ e.preventDefault(); openGuide(); });
+  }
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function(){});
+
+  // 체크 칸 저장 · 모두 펼치기 (책 쪽)
+  var key = 'ebook_' + (document.body.dataset.key || 'shelf'), saved = {};
+  try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch(e) {}
+  document.querySelectorAll('label.ck input').forEach(function(box, i){
+    box.checked = !!saved[i];
+    box.addEventListener('change', function(){ saved[i] = box.checked; localStorage.setItem(key, JSON.stringify(saved)); });
+  });
+  var all = document.getElementById('openall');
+  if (all) all.addEventListener('click', function(e){ e.preventDefault();
+    var items = document.querySelectorAll('details.item'); var open = !items[0].open;
+    items.forEach(function(d){ d.open = open; }); all.textContent = open ? '모두 접기' : '모두 펼치기'; });
+  // 마지막으로 본 책 기억
+  if (page === 'book') localStorage.setItem('sh_last', JSON.stringify({k: document.body.dataset.key, t: document.title}));
+  var last = document.getElementById('last');
+  if (last) { try { var l = JSON.parse(localStorage.getItem('sh_last')); var a = document.querySelector('.book[data-k="' + l.k + '"]');
+    if (a) { last.innerHTML = '📖 이어 읽기 · <a href="' + a.getAttribute('href') + '">' + a.querySelector('.bt').textContent + '</a>'; last.hidden = false; } } catch(e) {} }
+})();
+</script></body></html>

@@ -1,0 +1,718 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>킥보드·자전거 타는 우리 아이 안전 30가지 _ 맘들의 정보터</title><meta name="theme-color" content="#6a4a9c"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="정보터 책장"><style>
+  @page { size: A4; margin: 20mm 17mm 18mm; }
+  :root {
+    --purple: #6a4a9c; --purple-d: #4e3578; --purple-l: #f1ecf8;
+    --green: #3d8a68; --green-l: #eef7f2; --coral: #e2736c; --red: #d64545;
+    --text: #232323; --gray: #6b6b6b; --line: #e3e0e8;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body { font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; color: var(--text); font-size: 10.6pt; line-height: 1.75; word-break: keep-all; }
+  p { margin: 0 0 9pt; }
+  b, strong { font-weight: 700; }
+  .pb { break-before: page; }
+  .nobreak { break-inside: avoid; }
+
+  /* cover */
+  .cover { height: 257mm; display: flex; flex-direction: column; padding-top: 18mm; }
+  .series { color: var(--green); font-weight: 700; font-size: 11pt; margin-bottom: 14mm; }
+  .keyword { color: var(--purple); font-size: 56pt; font-weight: 900; line-height: 1.1; margin-bottom: 4mm; letter-spacing: -1px; }
+  .title { font-size: 25pt; font-weight: 800; line-height: 1.38; margin-bottom: 7mm; }
+  .hook { color: var(--gray); font-size: 12.5pt; line-height: 1.7; margin-bottom: 6mm; }
+  .tags span { display: inline-block; border: 1px solid #d9d6de; border-radius: 20px; padding: 1px 11px; font-size: 8.8pt; color: #555; margin: 0 5px 5px 0; }
+  .cover-foot { margin-top: auto; font-size: 10pt; line-height: 1.9; border-bottom: 1px solid var(--line); padding-bottom: 5mm; }
+  .cover-foot b { color: var(--purple); }
+  .cover-foot .muted { color: var(--gray); font-size: 9pt; }
+
+  /* toc */
+  h1.sec { font-size: 15pt; font-weight: 800; margin: 0 0 6mm; padding-bottom: 3mm; border-bottom: 2px solid var(--text); }
+  table.toc { width: 100%; border-collapse: collapse; margin-bottom: 7mm; }
+  table.toc td { padding: 7px 4px; border-bottom: 1px solid var(--line); font-size: 10.4pt; vertical-align: top; }
+  table.toc td.k { width: 14mm; color: var(--purple); font-weight: 800; }
+  .notice { background: #f7f6f9; border: 1px solid var(--line); border-radius: 6px; padding: 10px 14px; font-size: 9.4pt; color: #555; line-height: 1.7; }
+  .notice.red { background: #fdf2f1; border-color: #f0c8c4; color: #8a2f2a; }
+
+  /* section titles */
+  h2.pt { font-size: 15pt; font-weight: 800; margin: 0 0 5mm; }
+  h3 { font-size: 12.4pt; color: var(--purple); font-weight: 800; margin: 7mm 0 3mm; }
+  h4 { font-size: 11pt; font-weight: 800; margin: 5mm 0 2mm; }
+  h3, h4 { break-after: avoid; page-break-after: avoid; }
+
+  .mentor { background: var(--purple-l); border-left: 4px solid var(--purple); border-radius: 0 6px 6px 0; padding: 10px 15px; margin: 5mm 0; break-inside: avoid; }
+  .mentor .lb { font-size: 8.8pt; color: var(--purple); font-weight: 800; margin-bottom: 2px; }
+  .mentor p { margin: 0; }
+
+  ol.use, ul.dot { padding-left: 18px; margin: 0 0 9pt; }
+  ol.use li, ul.dot li { margin-bottom: 4px; }
+
+  /* banners */
+  .banners { border: 1.5px solid #e8a9a2; background: #fdf7f5; border-radius: 4px; padding: 14px 26px; margin: 0 0 9mm; break-inside: avoid; }
+  .banners a { display: block; text-align: center; color: #fff; text-decoration: none; font-weight: 700; font-size: 10.4pt; padding: 10px 6px; margin: 9px 0; border-radius: 3px; box-shadow: 3px 3px 0 rgba(0,0,0,.18); }
+  .b1 { background: #e7756f; } .b2 { background: #4fa486; } .b3 { background: #9b7bc6; }
+
+  /* chapter head */
+  .ch-head { border-top: 3px solid var(--purple); padding-top: 4mm; margin-bottom: 6mm; break-inside: avoid; }
+  .ch-head .lab { color: var(--green); font-size: 9.4pt; font-weight: 700; }
+  .ch-head .big { color: var(--purple); font-size: 27pt; font-weight: 900; line-height: 1.25; margin: 1mm 0 1mm; }
+  .ch-head .sub { font-size: 14pt; font-weight: 800; line-height: 1.4; margin-bottom: 2mm; }
+  .ch-head .desc { color: var(--gray); font-size: 10pt; }
+  .ch-head.compact .big { font-size: 21pt; }
+  .ch-head.compact { margin-bottom: 3mm; }
+
+  /* tables */
+  table.t { width: 100%; border-collapse: collapse; margin: 2mm 0 6mm; font-size: 9.4pt; line-height: 1.55; break-inside: avoid; }
+  table.t th { background: var(--purple-l); color: var(--purple-d); text-align: left; padding: 5px 8px; font-weight: 800; border-bottom: 1.5px solid #cfc2e4; }
+  table.t td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.t td:first-child { font-weight: 700; }
+  .tl td.g { background: #e6f5ea; font-weight: 800; color: #1d6b37; }
+  .tl td.y { background: #fff6d9; font-weight: 800; color: #8a6200; }
+  .tl td.r { background: #fde7e5; font-weight: 800; color: #a12a22; }
+
+  /* summary */
+  .sum { background: var(--green-l); border: 1.5px solid #b9dcc9; border-radius: 6px; padding: 11px 16px; margin: 6mm 0 8mm; break-inside: avoid; }
+  .sum .lb { color: var(--green); font-weight: 800; font-size: 9.4pt; margin-bottom: 3px; }
+  .sum p { margin: 0; font-size: 10.6pt; }
+
+  /* steps */
+  .step { border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; margin: 0 0 3mm; break-inside: avoid; }
+  .step .n { display: inline-block; background: var(--purple); color: #fff; font-weight: 800; font-size: 9pt; padding: 1px 9px; border-radius: 10px; margin-right: 6px; }
+  .step .h { font-weight: 800; font-size: 11pt; }
+  .step p { margin: 4px 0 0; font-size: 10pt; }
+  .step .say { color: var(--purple-d); font-weight: 700; }
+
+  /* items */
+  .grp { display: block; width: fit-content; background: var(--purple); color: #fff; font-weight: 800; font-size: 10pt; padding: 3px 12px; border-radius: 4px; margin: 3mm 0 3mm; break-after: avoid; page-break-after: avoid; }
+  .item { border: 1px solid var(--line); border-radius: 8px; padding: 5px 12px 4px; margin: 0 0 2mm; break-inside: avoid; }
+  .item .hd { font-weight: 800; font-size: 10.4pt; margin-bottom: 2px; }
+  .item .hd .no { color: #9a9a9a; margin-right: 6px; }
+  .item .x { color: #444; font-size: 9.2pt; margin-bottom: 2px; }
+  .item .x::before { content: "✕"; color: var(--red); font-weight: 900; margin-right: 6px; }
+  .item .o { background: var(--purple-l); border-left: 4px solid var(--purple); padding: 3px 9px; font-weight: 700; font-size: 9.4pt; line-height: 1.5; margin-bottom: 3px; }
+  .item .o::before { content: "✓"; display: inline-block; background: var(--green); color: #fff; width: 15px; height: 15px; line-height: 15px; text-align: center; border-radius: 3px; font-size: 9pt; margin-right: 6px; }
+  .item .tip { color: var(--gray); font-size: 8.6pt; line-height: 1.45; }
+  .item .tip::before { content: "💡 "; }
+  .item .sos { color: var(--red); font-size: 8.6pt; font-weight: 700; line-height: 1.45; margin-top: 2px; }
+  .item .sos::before { content: "🚨 "; }
+
+  /* card */
+  .card { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; break-inside: avoid; }
+  .card .ct { text-align: center; font-size: 14pt; font-weight: 900; color: var(--purple-d); }
+  .card .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 9px; }
+  .cols { display: flex; gap: 14px; }
+  .cols > div { flex: 1; }
+  .cg { margin-bottom: 8px; }
+  .cg .gh { display: inline-block; background: var(--green); color: #fff; font-size: 8.6pt; font-weight: 800; padding: 1px 9px; border-radius: 3px; margin-bottom: 3px; }
+  .cg ol { margin: 0; padding-left: 0; list-style: none; font-size: 8.9pt; line-height: 1.6; }
+  .cg ol li { display: flex; gap: 6px; }
+  .cg ol li .i { color: var(--purple); font-weight: 800; min-width: 15px; }
+  .call { background: #fdf2f1; border: 1.5px dashed #e39a93; border-radius: 8px; padding: 8px 12px; font-size: 9pt; line-height: 1.65; margin-top: 4px; }
+  .call b { color: var(--red); }
+
+  /* flow chart */
+  .flow { display: flex; flex-direction: column; gap: 0; }
+  .flow .fs { display: flex; align-items: center; gap: 10px; border: 1.5px solid #cfc2e4; border-radius: 8px; padding: 6px 12px; background: #fff; }
+  .flow .fs .tm { flex: 0 0 22mm; color: var(--purple); font-weight: 900; font-size: 9.6pt; }
+  .flow .fs .qq { flex: 1; font-weight: 700; font-size: 9.8pt; }
+  .flow .fs .aa { flex: 0 0 52mm; font-size: 9pt; color: var(--green); font-weight: 700; }
+  .flow .ar { text-align: center; color: #b3a3d1; font-size: 9pt; line-height: 1.2; }
+  .flow .fs.red { border-color: #e9a29c; background: #fdf2f1; }
+  .flow .fs.red .tm, .flow .fs.red .aa { color: var(--red); }
+
+  /* checklist */
+  .chk { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; }
+  .chk .ct { text-align: center; font-size: 13pt; font-weight: 900; color: var(--purple-d); }
+  .chk .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 8px; }
+  .chk ul { list-style: none; padding: 0; margin: 2px 0 8px; font-size: 9.4pt; line-height: 1.55; }
+  .chk ul li { padding: 3px 0; border-bottom: 1px dotted #ddd; }
+  .chk ul li::before { content: "☐"; margin-right: 7px; color: var(--purple); }
+  .fill { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; table-layout: fixed; }
+  .fill td { border: 1px solid #ddd; padding: 6px 8px; }
+  .fill td:nth-child(odd) { background: var(--purple-l); font-weight: 700; width: 20%; }
+  .fill td:nth-child(even) { width: 30%; }
+  .small { font-size: 8.6pt; color: var(--gray); line-height: 1.6; }
+
+  table.q { width: 100%; border-collapse: collapse; font-size: 9.6pt; margin: 2mm 0 4mm; }
+  table.q td { border-bottom: 1px solid var(--line); padding: 3.5px 6px; vertical-align: middle; }
+  table.q td.n { width: 8mm; color: var(--purple); font-weight: 800; }
+  table.q td.b { width: 16mm; text-align: center; color: var(--purple); font-weight: 700; white-space: nowrap; }
+  table.q tr.hot td.n::after { content: "★"; color: #e85d4a; margin-left: 1px; }
+
+  table.log { width: 100%; border-collapse: collapse; font-size: 9pt; margin: 2mm 0 4mm; }
+  table.log th { background: var(--purple-l); color: var(--purple-d); padding: 5px 4px; border: 1px solid #d8cdea; font-weight: 800; }
+  table.log td { border: 1px solid #e0d8ec; padding: 9px 5px; text-align: center; }
+  table.log td:first-child { font-weight: 700; background: #faf8fd; }
+
+  table.memo { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; }
+  table.memo td { border: 1px solid #ddd3ea; padding: 7px 8px; vertical-align: top; }
+  table.memo td.lbl { background: var(--purple-l); font-weight: 700; width: 24%; }
+  .lines { height: 9mm; border-bottom: 1px dotted #aaa; }
+
+  .faq .q { font-weight: 800; margin-top: 4mm; }
+  .faq .a { margin: 1mm 0 0; }
+
+  ol.guide { padding-left: 18px; font-size: 9.2pt; line-height: 1.6; }
+  ol.guide li { margin-bottom: 3px; }
+  .disc { border: 2px solid #333; border-radius: 4px; padding: 10px 14px; margin: 4mm 0; font-size: 9.3pt; line-height: 1.65; break-inside: avoid; }
+  .disc .dh { font-weight: 900; font-size: 11pt; margin-bottom: 4px; }
+  .disc p { margin: 0 0 6px; }
+  .colophon { margin-top: 5mm; padding-top: 4mm; border-top: 1px solid var(--line); text-align: center; font-size: 9.6pt; line-height: 1.7; color: #444; }
+  .colophon .bt { font-size: 12pt; font-weight: 900; color: var(--text); }
+
+
+
+@page { size: auto; }
+html { background: #efedf3; }
+body { max-width: 640px; margin: 0 auto; background: #fff; font-size: 17px; line-height: 1.75; padding: 0 0 90px; }
+section { padding: 26px 20px 10px; scroll-margin-top: 56px; }
+.pb { break-before: auto; border-top: 10px solid #efedf3; }
+p { margin: 0 0 12px; }
+.cover { height: auto; min-height: 78vh; padding-top: 40px; }
+.series { font-size: 15px; margin-bottom: 28px; }
+.keyword { font-size: 40px; }
+.title { font-size: 24px; }
+.hook { font-size: 16px; }
+.tags span { font-size: 13px; }
+.cover-foot { font-size: 15px; margin-top: 30px; }
+.cover-foot .muted { font-size: 13px; }
+h1.sec, h2.pt { font-size: 22px; }
+h3 { font-size: 19px; margin: 26px 0 10px; }
+h4 { font-size: 17px; }
+table.toc td { font-size: 16px; padding: 13px 4px; }
+table.toc td.k { width: 52px; }
+table.toc a { color: inherit; text-decoration: none; display: block; }
+table.toc a::after { content: " ›"; color: var(--purple); font-weight: 800; }
+table.t { display: block; overflow-x: auto; }
+table.t th, table.t td { font-size: 15px; padding: 7px 8px; line-height: 1.55; }
+.notice { font-size: 15px; }
+.small, .muted { font-size: 14px; }
+.ch-head .big { font-size: 34px !important; }
+.ch-head .lab, .ch-head .sub, .ch-head .desc { font-size: 15px !important; }
+.mentor p, .sum p { font-size: 16px; }
+.grp { font-size: 16px; margin: 18px 0 8px !important; }
+.cols { display: block !important; }
+.chk .ct, .card .ct { font-size: 19px; }
+.chk .cs, .card .cs { font-size: 14px; }
+.chk td, .card li, .card td { font-size: 15px; }
+.faq .q { font-size: 17px; } .faq .a { font-size: 16px; }
+.guide li, .disc p { font-size: 14px; }
+.colophon { font-size: 14px; }
+/* 누르면 펼치는 항목 */
+details.item { border: 1px solid var(--line); border-radius: 12px; margin: 0 0 10px !important; padding: 0 !important; background: #fff; }
+details.item summary { list-style: none; cursor: pointer; padding: 12px 14px; display: flex; gap: 10px; align-items: flex-start; }
+details.item summary::-webkit-details-marker { display: none; }
+details.item .no { min-width: 30px; height: 26px; border-radius: 13px; background: var(--purple); color: #fff !important;
+  font-size: 13px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin: 1px 0 0 !important; }
+details.item .st { flex: 1; }
+details.item .st b.h { display: block; font-size: 17px; font-weight: 800; line-height: 1.45; }
+details.item .st .x { font-size: 14.5px !important; color: #555; margin: 3px 0 0 !important; font-weight: 400; }
+details.item .ar { color: var(--purple); font-size: 18px; transition: transform .2s; margin-top: 1px; }
+details.item[open] .ar { transform: rotate(90deg); }
+details.item[open] summary { background: var(--purple-l); border-radius: 12px 12px 0 0; }
+details.item .bd { padding: 10px 14px 12px 14px; }
+.blank { display: inline-block; width: 64px; border-bottom: 1.5px solid #999; margin: 0 3px; }
+table.memo, table.memo tbody { display: block; width: 100%; } table.memo tr { display: flex; } table.memo td { font-size: 15px; } table.memo td.lbl { flex: 0 0 74px; }
+* { overflow-wrap: anywhere; }
+details.item .o { font-size: 16px !important; line-height: 1.6 !important; }
+details.item .tip, details.item .sos { font-size: 14.5px !important; margin-top: 6px; }
+.hint { font-size: 14px; color: var(--gray); text-align: center; margin: 0 0 12px; }
+/* 체크 칸 */
+label.ck { display: inline-flex; align-items: center; gap: 3px; cursor: pointer; margin: 2px 10px 2px 0; }
+label.ck input { width: 19px; height: 19px; accent-color: var(--purple); margin: 0 2px 0 0; }
+/* 위쪽 막대·버튼 */
+.bar { position: sticky; top: 0; z-index: 9; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line);
+  display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; font-size: 14px; font-weight: 800; color: var(--purple-d); }
+.bar a { background: var(--purple); color: #fff; text-decoration: none; border-radius: 18px; padding: 6px 14px; font-size: 14px; }
+.cta { margin: 22px 0; }
+.cta .ch { text-align: center; font-weight: 800; font-size: 17px; margin-bottom: 10px; }
+.cta a { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); border: 2px solid var(--purple);
+  border-radius: 14px; padding: 12px 14px; margin-bottom: 10px; background: #fff; }
+.cta a .ic { font-size: 26px; }
+.cta a b { display: block; font-size: 17px; color: var(--purple-d); }
+.cta a small { display: block; font-size: 13.5px; color: var(--gray); }
+.cta a .ar { margin-left: auto; color: var(--purple); font-weight: 900; font-size: 22px; }
+.navtop { display: none; }
+
+
+.bar { gap: 8px; }
+.bar > span:nth-child(2) { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar > span:last-child { display: flex; gap: 6px; flex: 0 0 auto; }
+.bar a { white-space: nowrap; flex: 0 0 auto; }
+.bar .back { background: #fff !important; color: var(--purple) !important; border: 1.5px solid var(--purple); }
+.cta .ch { font-size: 17px; }
+.more { text-align: center; font-size: 13.5px; color: #888; margin: 4px 0 18px; line-height: 1.9; }
+.more a { color: #666; }
+
+
+:root { --purple: #6a4a9c; --purple-d: #4e3578; --purple-l: #f1ecf8; }
+.inapp { background: #fff7d6; color: #5a4600; font-size: 14px; padding: 10px 14px; line-height: 1.5; border-bottom: 1px solid #ecd98f; }
+.inapp a { color: var(--purple-d); font-weight: 800; margin-left: 6px; }
+#guide { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: none; align-items: flex-end; justify-content: center; z-index: 99; }
+#guide.on { display: flex; }
+.gbox { background: #fff; width: 100%; max-width: 520px; border-radius: 20px 20px 0 0; padding: 22px 22px 28px; font-size: 16px; line-height: 1.65; color: #222; }
+.gt { display: block; font-size: 20px; margin-bottom: 10px; color: var(--purple-d); }
+.gl { padding-left: 22px; margin: 8px 0; } .gl li { margin: 8px 0; }
+.gw { background: var(--purple-l); border-radius: 10px; padding: 10px 12px; font-size: 15px; }
+.gs { color: #777; font-size: 13.5px; }
+.gn { font-size: 14.5px; color: #555; border-top: 1px dashed #ddd; padding-top: 10px; margin-top: 12px; }
+.gbtn, .gclose, .gcopy { display: block; width: 100%; text-align: center; border-radius: 12px; padding: 13px; font-size: 16px; font-weight: 800; margin-top: 10px; border: 0; text-decoration: none; font-family: inherit; }
+.gbtn { background: var(--purple); color: #fff; }
+.gcopy { background: #fff; color: var(--purple-d); border: 1.5px solid var(--purple); }
+.gclose { background: #eee; color: #444; }
+.standalone [data-save] { display: none !important; }
+</style></head><body data-page="book" data-key="kick"><div class="bar"><a class="back" href="./">‹ 책장</a><span>킥보드</span><span><a href="#toc">목차</a> <a href="#" id="openall" style="background:#fff;color:var(--purple);border:1.5px solid var(--purple)">펼치기</a></span></div>
+
+<section class="cover">
+  <div class="series">맘들의 정보터 우리 아이 안전 가이드</div>
+  <div class="keyword">헬멧 먼저!</div>
+  <div class="title">킥보드·자전거 타는 우리 아이 안전 30가지<br>안전모 쓰는 법·보호대·길 위의 약속까지<br>출발 전 30초 점검으로 지키기</div>
+  <div class="hook">"공원 한 바퀴만 탈 건데, 헬멧까지 써야 해?"<br>안전모 고르기와 바르게 쓰는 법 · 보호대와 옷차림<br>횡단보도·골목·내리막 약속 · 넘어졌을 때 병원에 갈 신호까지</div>
+  <div class="tags"><span>육아</span><span>사고예방</span><span>킥보드</span><span>자전거</span><span>안전모</span><span>4~12세</span></div>
+  <div class="cover-foot">
+    지은이 <b>건강마컨</b><br>
+    펴낸곳 <b>맘들의 정보터</b><br>
+    <span class="muted">2026년 10월 기준</span>
+  </div>
+</section>
+
+<section id="toc" class="pb">
+  <h1 class="sec">목차</h1>
+  <table class="toc">
+    <tr><td class="k"><a href="#start">시작</a></td><td><a href="#start">프롤로그 · "한 바퀴만"이 제일 위험한 이유</a></td></tr>
+    <tr><td class="k">1장</td><td>왜 다칠까 · 아이 몸과 눈의 특징 · 위험한 장소 5곳 · 법이 정한 것</td></tr>
+    <tr><td class="k"><a href="#ch2">2장</a></td><td><a href="#ch2">원칙 · 3대 착각 vs 출발 전 30초 점검 공식</a></td></tr>
+    <tr><td class="k"><a href="#ch3">3장</a></td><td><a href="#ch3">실전 1 안전모 · 보호대와 옷차림 · 장비 점검 (상황 1~15)</a></td></tr>
+    <tr><td class="k"><a href="#ch4">4장</a></td><td><a href="#ch4">실전 2 길 위의 약속 · 전동킥보드 · 넘어졌을 때 · 부모의 말 (상황 16~30)</a></td></tr>
+    <tr><td class="k"><a href="#appx">5장</a></td><td><a href="#appx">부록 · 현관용 30초 체크카드 · 우리 집 라이딩 약속표 · 월 1회 장비 점검표 · 핵심 20 카드</a></td></tr>
+    <tr><td class="k">끝</td><td>에필로그 · 자주 묻는 질문 · 이용 안내 · 면책조항 · 판권</td></tr>
+  </table>
+  <div class="notice red">
+    <b>이런 때는 이 책을 덮고 바로 119에 연락하세요.</b> 넘어지거나 부딪친 뒤 아이가 잠깐이라도 의식을 잃었을 때, 여러 번 토할 때, 경련을 할 때, 말이 어눌하거나 비틀거릴 때, 귀나 코에서 피나 맑은 액체가 나올 때, 팔다리가 눈에 띄게 휘었거나 전혀 움직이지 못할 때는 아이를 억지로 일으키지 말고 119의 안내를 따르세요.
+  </div>
+  <p></p>
+  <div class="notice">
+    이 책은 킥보드·자전거·인라인 같은 <b>바퀴 달린 놀이기구를 타는 어린이의 일반적인 안전 습관</b>을 정리한 참고 자료입니다. 법 조문은 2026년 10월 국가법령정보센터에 공개된 현행 도로교통법·같은 법 시행규칙을 기준으로 옮겼고, 이후 바뀔 수 있습니다. 진료나 법률 상담을 대신하지 않으며, 자세한 이용 안내와 면책조항은 책 마지막에 있습니다.
+  </div>
+</section>
+
+<section id="start" class="pb">
+  <h2 class="pt">프롤로그 · "한 바퀴만"이 제일 위험한 이유</h2>
+  <p>토요일 오후, 아이가 현관에서 킥보드를 꺼내 와요. "공원 한 바퀴만!" 헬멧은 신발장 위에 있지만, 꺼내서 씌우고 턱끈까지 맞추려면 실랑이가 한 번 더 시작될 것 같아요. 그래서 많은 부모님이 이렇게 생각해요. <b>"잠깐인데 뭐, 천천히만 타."</b></p>
+  <p>그런데 아이들이 넘어지는 순간은 대부분 아주 평범해요. 공원 입구의 작은 턱, 내리막 끝의 모래, 주차장에서 갑자기 나오는 차, 친구를 부르며 돌아보는 1초. 길게 탈 때보다 <b>"금방 끝날 줄 알았던" 짧은 외출</b>에서 준비가 가장 쉽게 빠져요.</p>
+  <p>이 책은 겁을 주려고 만든 책이 아니에요. 아이가 바퀴 위에서 느끼는 자유를 지켜 주면서, 부모가 <b>매번 고민하지 않아도 되도록 순서와 약속을 미리 정해 두는 책</b>이에요. 헬멧을 쓰는 데 걸리는 시간은 30초면 충분해요.</p>
+  <div class="mentor">
+    <div class="lb">멘토의 따뜻한 조언</div>
+    <p>안전은 "오늘 하루 조심하기"가 아니라 <b>"매번 똑같이 하기"</b>에서 나와요. 현관에서 헬멧을 쓰는 게 신발 신기처럼 당연해지면, 아이와 싸울 일도 함께 줄어들어요.</p>
+  </div>
+  <h4>이 책 사용법 · 현관 앞에서 바로 쓰는 안전 체크북</h4>
+  <ol class="use">
+    <li>1~2장을 먼저 읽고 <b>출발 전 30초 점검(머리 → 몸 → 바퀴 → 길)</b>을 익혀 두세요.</li>
+    <li>3~4장은 지금 필요한 번호만 골라 읽어도 됩니다. ✕는 흔한 실수, ✓는 이렇게 해 보기, 💡는 팁, 🚨는 진료나 신고가 필요한 신호예요.</li>
+    <li>부록의 <b>30초 체크카드</b>는 인쇄해서 현관이나 킥보드 보관 자리에 붙여 두세요.</li>
+    <li><b>우리 집 라이딩 약속표</b>는 아이와 함께 쓰고 서명하세요. 조부모·돌봄 선생님과도 공유하면 누가 데리고 나가든 같은 규칙이 지켜져요.</li>
+  </ol>
+  <div class="notice" style="margin-top:4mm">
+    안전모 착용법은 미국 도로교통안전국(NHTSA)의 자전거 헬멧 착용 안내를 참고한 <b>일반적인 기준</b>이에요. 제품마다 구조가 다르니 <b>제품 설명서의 착용법과 권장 나이·체중</b>을 먼저 따르세요.
+  </div>
+</section>
+
+<section class="pb">
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://mkt.shopping.naver.com/link/6ad0369d3fe94f788d43a8c4?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_kick_shelf" data-hit="shop-kick" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>킥보드·스키 탈 때, 무릎·발목 보호대</b><small>닥터코어런 핑크키즈랩 보러 가기</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1NlzfmvFhm3yLg-BgH6KS9Z-k4exbhlqg/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="ch-head">
+    <div class="lab">제1장 · 왜 다칠까</div>
+    <div class="big">아이 눈높이</div>
+    <div class="sub">아이 몸과 눈의 특징 · 위험한 장소 5곳 · 법이 정한 것</div>
+    <div class="desc">아이가 서툴러서가 아니라, 아직 그렇게 자라는 중이라서 생기는 일이에요.</div>
+  </div>
+  <h3>바퀴 위의 아이가 어른과 다른 5가지</h3>
+  <table class="t">
+    <tr><th style="width:26%">아이의 특징</th><th style="width:42%">길 위에서는 이렇게 나타나요</th><th>그래서 필요한 것</th></tr>
+    <tr><td>① 멈추는 게 늦어요</td><td>"멈춰!"를 듣고 브레이크를 잡거나 발을 내리기까지 어른보다 시간이 더 걸려요</td><td>속도를 미리 줄이는 장소 약속 (상황 17·18)</td></tr>
+    <tr><td>② 옆이 잘 안 보여요</td><td>앞만 보고 달리느라 옆에서 나오는 차·자전거를 늦게 알아채요</td><td>골목·출입구에서 "멈춰서 보기" (상황 17)</td></tr>
+    <tr><td>③ 속도를 가늠하기 어려워요</td><td>다가오는 차가 얼마나 빠른지, 얼마나 멀리 있는지 판단이 서툴러요</td><td>횡단보도는 내려서 끌기 (상황 16)</td></tr>
+    <tr><td>④ 넘어질 때 손과 머리가 먼저</td><td>균형을 잃으면 손을 짚거나 앞으로 고꾸라지기 쉬워요</td><td>안전모 + 손목·무릎·팔꿈치 보호대 (상황 1~10)</td></tr>
+    <tr><td>⑤ 신나면 약속을 잊어요</td><td>친구와 경주하거나 누군가 부르면 규칙보다 놀이가 먼저예요</td><td>짧고 같은 말로 반복하는 약속 (상황 21·29)</td></tr>
+  </table>
+  <p class="small">※ 나이·경험·성격에 따라 차이가 커요. 우리 아이가 어떤 부분에서 서툰지 한두 번 함께 타며 관찰해 보세요.</p>
+
+  <h3>아이들이 자주 넘어지거나 부딪히는 장소 5곳</h3>
+  <table class="t">
+    <tr><th style="width:24%">장소</th><th style="width:44%">이런 일이 생겨요</th><th>약속</th></tr>
+    <tr><td>① 아파트 주차장 출입구</td><td>나오는 차의 운전자가 키 작은 아이와 킥보드를 늦게 봐요</td><td>"출입구 앞에서는 내려서 걷기"</td></tr>
+    <tr><td>② 골목 · 건물 모퉁이</td><td>모퉁이 너머가 안 보여 사람·자전거와 정면으로 만나요</td><td>"모퉁이 전에 멈추고 고개 내밀기"</td></tr>
+    <tr><td>③ 내리막길</td><td>속도가 붙으면 아이 힘으로는 멈추기 어려워요</td><td>"내리막은 내려서 끌고 가기"</td></tr>
+    <tr><td>④ 횡단보도</td><td>신호가 바뀌는 순간 달려 나가거나, 차가 아이를 늦게 봐요</td><td>"횡단보도는 내려서 끌고 건너기"</td></tr>
+    <tr><td>⑤ 턱 · 맨홀 · 젖은 낙엽 · 모래</td><td>작은 바퀴가 걸리거나 미끄러져 앞으로 넘어져요</td><td>"바닥이 바뀌면 속도 줄이기"</td></tr>
+  </table>
+
+  <h3>법이 정한 것 (2026년 10월 기준 · 도로교통법)</h3>
+  <table class="t">
+    <tr><th style="width:28%">내용</th><th style="width:46%">조문 요약</th><th>근거</th></tr>
+    <tr><td>안전모 씌우기</td><td>어린이의 보호자는 도로에서 어린이가 <b>자전거</b>를 타거나 <b>킥보드·롤러스케이트·인라인스케이트·스케이트보드</b> 등을 탈 때 안전모를 착용하도록 해야 해요</td><td>법 제11조 제3항 · 시행규칙 제13조</td></tr>
+    <tr><td>전동킥보드 금지</td><td>어린이의 보호자는 도로에서 어린이가 <b>개인형 이동장치(전동킥보드 등)</b>를 운전하게 해서는 안 되며, 위반하면 보호자가 과태료 대상이에요</td><td>법 제11조 제4항 · 제160조</td></tr>
+    <tr><td>어린이는 보도 통행 가능</td><td>어린이가 자전거를 탈 때는 보도로 다닐 수 있지만, <b>보도 중앙에서 차도 쪽으로 서행</b>하고 보행자에게 방해가 되면 일시정지해야 해요</td><td>법 제13조의2 제4항</td></tr>
+    <tr><td>횡단보도는 끌고</td><td>자전거 등을 탄 사람이 횡단보도로 길을 건널 때는 <b>내려서 끌거나 들고</b> 걸어야 해요</td><td>법 제13조의2 제6항</td></tr>
+    <tr><td>밤에는 불빛</td><td>자전거 등은 밤에 도로를 다닐 때 전조등·미등을 켜거나 <b>야광띠 등 발광장치</b>를 착용해야 해요</td><td>법 제50조 제9항</td></tr>
+  </table>
+  <p class="small">※ 법에서 "어린이"는 13세 미만이에요(도로교통법 제2조). 위 표는 조문을 쉽게 풀어 쓴 것이며, 정확한 문장과 최신 개정 여부는 국가법령정보센터(law.go.kr)에서 확인하세요.</p>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>아이가 넘어지는 건 서툴러서가 아니라 아직 자라는 중이라서예요. 오늘 아이와 자주 타는 길을 한 번 걸으며 <b>주차장 출입구·모퉁이·내리막</b>을 함께 찾아보고, "여기서는 내려서 걷기"를 정해 보세요.</p>
+  </div>
+</section>
+
+<section id="ch2" class="pb">
+  <div class="ch-head">
+    <div class="lab">제2장 · 원칙</div>
+    <div class="big">착각 → 습관</div>
+    <div class="sub">3대 착각 vs 출발 전 30초 점검 공식</div>
+    <div class="desc">"우리 동네는 괜찮아"가 가장 흔한 착각이에요.</div>
+  </div>
+  <h3>바퀴 달린 놀이기구에 대한 3대 착각</h3>
+  <table class="t">
+    <tr><th style="width:31%">✕ 흔한 오해</th><th style="width:37%">실제로는</th><th>✓ 이렇게 바꿔요</th></tr>
+    <tr><td>"잠깐 타는 거라 헬멧은 괜찮아"</td><td>넘어지는 순간은 거리나 시간과 상관없이 찾아와요</td><td>"바퀴에 발을 올리면 헬멧" 한 가지 규칙</td></tr>
+    <tr><td>"킥보드는 자전거보다 안전해"</td><td>바퀴가 작아 턱·틈에 걸리면 앞으로 넘어지기 쉬워요</td><td>"킥보드도 자전거와 똑같이 준비"</td></tr>
+    <tr><td>"보도에서 타면 다칠 일 없어"</td><td>보도에도 출입구·모퉁이·보행자·턱이 있어요</td><td>"보도에서는 걷는 사람이 먼저, 천천히"</td></tr>
+  </table>
+
+  <h3>현관에서 그대로 따라 하는 출발 전 30초 점검</h3>
+  <div class="step"><span class="n">0~10초</span><span class="h">머리 — 헬멧 쓰고 턱끈 "딸깍"</span>
+    <p>눈썹 위 손가락 두 개, 귀 밑 V자, 턱 밑 손가락 두 개. 익숙해지면 아이 혼자 거울을 보며 확인해요.</p></div>
+  <div class="step"><span class="n">10~20초</span><span class="h">몸 — 보호대, 운동화 끈, 늘어지는 끈</span>
+    <p>무릎·팔꿈치·손목 보호대를 조이고, 신발 끈과 바지 밑단·목도리·가방끈이 바퀴에 닿지 않는지 봐요.</p></div>
+  <div class="step"><span class="n">20~25초</span><span class="h">바퀴 — 브레이크 꾹, 바퀴 빙글</span>
+    <p>브레이크를 잡아 보고, 바퀴를 손으로 돌려 덜컹거리거나 걸리는 곳이 없는지 확인해요.</p></div>
+  <div class="step"><span class="n">25~30초</span><span class="h">길 — 오늘 어디까지, 어디서 내리기</span>
+    <p>"오늘은 공원 큰 나무까지, 주차장 앞에서는 내려서 걷기." 갈 곳과 멈출 곳을 말로 정하고 출발해요.</p>
+    <p class="say">"머리 → 몸 → 바퀴 → 길, 그다음에 출발!"</p></div>
+  <p class="small">처음 며칠은 30초보다 오래 걸려도 괜찮아요. 같은 순서로 반복하면 일주일 뒤에는 아이가 먼저 "머리, 몸, 바퀴, 길!"을 외치게 돼요.</p>
+
+  <h3>나이별로 보는 '어디까지 혼자' (권장 예시)</h3>
+  <table class="t">
+    <tr><th style="width:18%">나이</th><th style="width:42%">어디서</th><th>보호자는</th></tr>
+    <tr><td>4~5세</td><td>차가 다니지 않는 공원 · 놀이터 안 넓은 평지</td><td>손이 닿는 거리에서 함께 걷거나 달려요</td></tr>
+    <tr><td>6~7세</td><td>공원 산책로 · 단지 안 차 없는 길</td><td>눈으로 계속 보이는 거리, 출입구·내리막은 함께</td></tr>
+    <tr><td>8~10세</td><td>약속한 구간의 보도 · 자전거도로</td><td>길과 시간을 함께 정하고, 처음 가는 길은 동행</td></tr>
+    <tr><td>11~12세</td><td>익숙한 동네 길 (차도는 피하기)</td><td>약속표로 규칙을 정하고 가끔 함께 타며 점검</td></tr>
+  </table>
+  <p class="small">※ 법이 정한 나이 기준이 아니라, 아이의 경험과 동네 환경에 맞춰 조정하는 <b>참고 예시</b>예요. 나이보다 "약속을 지키는지"를 기준으로 넓혀 주세요.</p>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>"오늘은 괜찮겠지"를 없애는 가장 쉬운 방법은 <b>규칙을 하나로 줄이는 것</b>이에요. "바퀴에 발을 올리면 헬멧." 오늘 이 한 문장을 아이와 함께 소리 내어 정해 보세요.</p>
+  </div>
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://mkt.shopping.naver.com/link/6ad0369d3fe94f788d43a8c4?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_kick_shelf" data-hit="shop-kick" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>킥보드·스키 탈 때, 무릎·발목 보호대</b><small>닥터코어런 핑크키즈랩 보러 가기</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1NlzfmvFhm3yLg-BgH6KS9Z-k4exbhlqg/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+</section>
+
+<section id="ch3" class="pb">
+  <div class="ch-head compact">
+    <div class="lab">제3장 · 실전 1</div>
+    <div class="big">상황 01 → 15</div>
+    <div class="sub">안전모 · 보호대와 옷차림 · 장비 점검</div>
+    <div class="desc">출발 전, 현관에서 확인하는 것들이에요.</div>
+  </div>
+
+  <p class="hint">✕ 흔한 모습을 누르면 ✓ 바꾸는 방법이 펼쳐져요</p><div class="grp">[안전모 고르고 바르게 쓰기] 상황 1~8</div>
+  <details class="item"><summary><span class="no">01</span><span class="st"><b class="h">헬멧을 새로 사려고 할 때</b><div class="x">나이만 보고 "○살용"을 고르기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">줄자로 <b>눈썹 바로 위 이마에서 뒤통수의 가장 튀어나온 곳</b>을 지나게 머리둘레를 재고, 제품의 사이즈 범위 안에 드는지 확인해요. 가능하면 아이가 직접 써 보고 골라요.</div><div class="tip">아이가 직접 고른 색과 디자인이면 쓰는 데 덜 버텨요.</div></div></details>
+  <details class="item"><summary><span class="no">02</span><span class="st"><b class="h">어떤 헬멧이 믿을 만한지 모르겠을 때</b><div class="x">예쁘고 가벼운 것, 값싼 것만 보고 고르기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">제품과 포장에 <b>KC 마크</b>와 사용 연령·사이즈·제조 정보가 있는지 확인해요. 자전거·킥보드용인지, 어린이용인지 표시도 함께 봐요.</div><div class="tip">도로교통법 시행규칙은 안전모가 시야를 가리지 않고, 충격을 흡수하고, 쉽게 벗겨지지 않도록 고정되는 구조일 것 등을 기준으로 정하고 있어요.</div></div></details>
+  <details class="item"><summary><span class="no">03</span><span class="st"><b class="h">"금방 크니까" 큰 사이즈를 사고 싶을 때</b><div class="x">헐렁한 헬멧을 패드로 대충 채워 쓰기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">헬멧은 <b>지금 머리에 맞을 때</b> 제 역할을 해요. 헐렁하면 넘어질 때 벗겨지거나 돌아가요. 다이얼이나 패드로 조절되는 범위 안에서 지금 맞는 것을 골라요.</div></div></details>
+  <details class="item"><summary><span class="no">04</span><span class="st"><b class="h">헬멧을 썼는데 이마가 훤히 드러날 때</b><div class="x">뒤로 젖혀 쓴 채로 출발하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">헬멧 앞부분이 <b>눈썹 위 손가락 두 개</b> 높이에 오도록 수평으로 써요. 이마가 드러나면 앞으로 넘어질 때 이마를 지켜 주지 못해요.</div><div class="tip">아이와 "손가락 두 개!" 놀이처럼 거울 앞에서 같이 확인해 보세요.</div></div></details>
+  <details class="item"><summary><span class="no">05</span><span class="st"><b class="h">옆끈이 귀를 덮거나 꼬여 있을 때</b><div class="x">턱끈만 채우고 옆끈은 그냥 두기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">양쪽 옆끈이 <b>귓불 바로 아래에서 V자</b>로 만나게 조절해요. 끈이 꼬이지 않았는지, 귀를 누르지 않는지 봐요.</div></div></details>
+  <details class="item"><summary><span class="no">06</span><span class="st"><b class="h">턱끈이 너무 헐렁하거나 너무 조일 때</b><div class="x">"답답하대서" 턱끈을 풀어 둔 채 타기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">턱끈을 채운 뒤 끈과 턱 사이에 <b>손가락 두 개 정도</b>만 들어가게 맞춰요. 입을 크게 벌렸을 때 헬멧이 머리를 살짝 누르는 느낌이면 알맞아요.</div><div class="tip">버클에 턱 살이 끼지 않게, 채울 때 손가락을 턱과 버클 사이에 대 주세요.</div><div class="sos">턱끈을 풀면 넘어질 때 헬멧이 벗겨질 수 있어요. 탈 때는 늘 채워요.</div></div></details>
+  <details class="item"><summary><span class="no">07</span><span class="st"><b class="h">겨울 모자나 머리핀 위에 헬멧을 쓸 때</b><div class="x">두꺼운 털모자 위에 헬멧을 얹기 · 높은 똥머리 그대로 쓰기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">모자·큰 머리핀·높게 묶은 머리는 헬멧이 뜨게 만들어요. <b>얇은 비니나 헬멧용 내피</b> 정도만 쓰고, 머리는 낮게 묶어요.</div></div></details>
+  <details class="item"><summary><span class="no">08</span><span class="st"><b class="h">넘어지면서 헬멧을 세게 부딪쳤을 때</b><div class="x">겉에 금이 안 갔으니 계속 쓰기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">헬멧은 크게 부딪치면 안쪽 충격 흡수재가 눌려 <b>겉이 멀쩡해도 제 역할을 못 할 수</b> 있어요. 제품 설명서의 교체 기준을 확인하고, 큰 충격이 있었다면 바꿔 주세요.</div><div class="tip">햇빛 드는 차 안이나 베란다에 오래 두지 말고, 그늘진 곳에 보관해요.</div></div></details>
+
+  <div class="grp">[보호대 · 옷차림 · 신발] 상황 9~13</div>
+  <details class="item"><summary><span class="no">09</span><span class="st"><b class="h">보호대를 어디에 해야 할지 모를 때</b><div class="x">무릎 하나만 하고 나머지는 생략하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">넘어질 때 바닥에 먼저 닿는 곳은 보통 <b>손바닥·손목, 무릎, 팔꿈치</b>예요. 인라인·킥보드처럼 넘어지기 쉬운 놀이기구라면 세 곳을 함께 챙겨요.</div><div class="tip">보호대는 안전모를 대신하지 않아요. 헬멧이 먼저, 보호대는 그다음이에요.</div></div></details>
+  <details class="item"><summary><span class="no">10</span><span class="st"><b class="h">보호대가 자꾸 흘러내릴 때</b><div class="x">헐렁한 채로 타거나, 반대로 꽉 조여 피가 안 통하게 하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">제품의 사이즈 기준에 맞는 것을 고르고, 벨크로를 <b>손가락 하나 들어갈 정도</b>로 조여요. 타고 나서 자국이 너무 깊거나 저려 하면 느슨하게 다시 맞춰요.</div><div class="sos">상처 난 부위 위에 바로 착용하지 말고, 상처는 먼저 처치해요.</div></div></details>
+  <details class="item"><summary><span class="no">11</span><span class="st"><b class="h">슬리퍼나 샌들을 신고 나가려 할 때</b><div class="x">"공원 앞이니까" 하고 그냥 출발하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o"><b>발을 감싸는 운동화</b>를 신어요. 킥보드는 발로 땅을 차고 발로 멈추기 때문에 신발이 벗겨지면 균형을 잃기 쉬워요. 신발 끈은 묶고 남는 끈은 안으로 넣어요.</div></div></details>
+  <details class="item"><summary><span class="no">12</span><span class="st"><b class="h">긴 목도리, 넓은 바지, 늘어진 가방끈일 때</b><div class="x">펄럭이는 옷을 그대로 두기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">긴 끈과 넓은 바지 밑단은 <b>바퀴나 체인에 감길 수</b> 있어요. 목도리 대신 넥워머, 바지 밑단은 접거나 밴드로 묶고, 가방은 등에 붙게 메요.</div></div></details>
+  <details class="item"><summary><span class="no">13</span><span class="st"><b class="h">해가 빨리 지는 계절에 탈 때</b><div class="x">검은 패딩 차림으로 해 질 녘까지 타기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o"><b>밝은색 옷, 반사 스티커, 반사 밴드</b>로 눈에 띄게 해요. 법도 밤에 도로를 다닐 때는 불빛이나 야광띠 같은 발광장치를 갖추게 하고 있어요.</div><div class="tip">가장 좋은 방법은 어두워지기 전에 돌아오는 시간을 약속하는 거예요.</div></div></details>
+
+  <div class="grp">[장비 점검] 상황 14~15</div>
+  <details class="item"><summary><span class="no">14</span><span class="st"><b class="h">오랜만에 킥보드·자전거를 꺼냈을 때</b><div class="x">먼지만 털고 바로 타기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">브레이크가 잘 잡히는지, 바퀴가 흔들리거나 걸리지 않는지, 핸들과 접이 부분이 단단히 잠기는지, 자전거라면 바퀴 바람이 충분한지 확인해요. 부록의 <b>월 1회 점검표</b>를 쓰면 빠뜨리지 않아요.</div><div class="sos">접이식 킥보드는 잠금 레버가 덜 잠기면 타는 중에 접힐 수 있어요. "딸깍" 소리를 꼭 확인해요.</div></div></details>
+  <details class="item"><summary><span class="no">15</span><span class="st"><b class="h">아이 키가 훌쩍 컸을 때</b><div class="x">작년 높이 그대로 타게 두기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">킥보드 핸들은 보통 <b>허리 높이</b> 정도, 자전거는 안장에 앉아 <b>발끝이 땅에 닿는</b> 정도가 처음 타는 아이에게 무난해요. 제품 설명서의 권장 키·체중도 확인해요.</div><div class="tip">키를 잴 때 킥보드·자전거 높이도 같이 확인하는 날로 정해 두면 잊지 않아요.</div></div></details>
+
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>헬멧은 <b>손가락 두 개 · V자 · 손가락 두 개</b>, 보호대는 손목·무릎·팔꿈치, 끈은 짧게. 오늘 현관에서 아이 헬멧을 직접 씌워 보고 세 가지를 확인해 보세요.</p>
+  </div>
+</section>
+
+<section id="ch4" class="pb">
+  <div class="ch-head compact">
+    <div class="lab">제4장 · 실전 2</div>
+    <div class="big">상황 16 → 30</div>
+    <div class="sub">길 위의 약속 · 전동킥보드 · 넘어졌을 때 · 부모의 말</div>
+    <div class="desc">길 위에서 지킬 약속, 다쳤을 때의 대처, 그리고 부모의 말까지.</div>
+  </div>
+
+  <div class="grp">[길 위의 약속] 상황 16~22</div>
+  <details class="item"><summary><span class="no">16</span><span class="st"><b class="h">횡단보도를 건널 때</b><div class="x">탄 채로 신호에 맞춰 쌩 건너가기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">횡단보도 앞에서는 <b>내려서 끌고</b> 건너요. 도로교통법도 자전거 등을 탄 사람은 횡단보도에서 내려서 끌거나 들고 걷도록 정하고 있어요.</div><div class="tip">"초록불이 켜지면 왼쪽 → 오른쪽 → 왼쪽 보고, 끌고 걷기." 같은 말로 매번 반복해요.</div></div></details>
+  <details class="item"><summary><span class="no">17</span><span class="st"><b class="h">주차장 출입구 · 골목 · 모퉁이를 지날 때</b><div class="x">"차 안 오네" 하고 그대로 지나가기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">이 세 곳은 <b>멈추는 곳</b>으로 정해요. 멈춰서 양쪽을 보고, 출입구는 내려서 걸어서 지나가요. 차에 탄 운전자는 키 작은 아이를 늦게 볼 수 있어요.</div><div class="tip">처음엔 부모가 먼저 "멈춤!" 하고 외쳐 주고, 익숙해지면 아이가 먼저 외치게 해요.</div></div></details>
+  <details class="item"><summary><span class="no">18</span><span class="st"><b class="h">내리막길이 나왔을 때</b><div class="x">"브레이크 잡으면 돼" 하고 타고 내려가게 하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">속도가 붙으면 아이 힘으로는 멈추기 어려워요. <b>내리막은 내려서 끌고</b> 가는 것으로 약속해요. 특히 내리막 끝이 차도나 출입구로 이어지는 길은 꼭 내려요.</div></div></details>
+  <details class="item"><summary><span class="no">19</span><span class="st"><b class="h">사람이 많은 보도에서 탈 때</b><div class="x">사람 사이를 요리조리 빠져나가기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">보도에서는 <b>걷는 사람이 먼저</b>예요. 천천히 가고, 사람이 많으면 멈추거나 내려서 걸어요. 법도 어린이가 자전거로 보도를 다닐 때는 서행하고, 보행자에게 방해가 되면 일시정지하도록 정하고 있어요.</div><div class="tip">어르신이나 유모차를 지날 때는 "지나갈게요" 한마디를 함께 연습해요.</div></div></details>
+  <details class="item"><summary><span class="no">20</span><span class="st"><b class="h">이어폰을 끼거나 휴대폰을 보며 타려 할 때</b><div class="x">음악 들으며 한 손으로 타기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">탈 때는 <b>귀와 손을 비워 두기</b>로 정해요. 뒤에서 오는 자전거 벨이나 차 소리를 들어야 하고, 두 손으로 핸들을 잡아야 급할 때 멈출 수 있어요.</div></div></details>
+  <details class="item"><summary><span class="no">21</span><span class="st"><b class="h">친구들과 경주하자고 할 때</b><div class="x">"조심해!" 한마디로 끝내기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">경주는 <b>정해진 넓은 공터 안에서만</b>, 길에서는 한 줄로 앞뒤 간격을 두고 타요. 여러 명이 나란히 길을 막지 않게 해요.</div><div class="tip">"길에서는 기차처럼 한 줄!" 아이들이 따라 하기 쉬운 이름을 붙여 주세요.</div></div></details>
+  <details class="item"><summary><span class="no">22</span><span class="st"><b class="h">비 온 뒤, 낙엽 많은 날, 해 질 녘</b><div class="x">평소처럼 같은 속도로 타기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">젖은 바닥, 젖은 낙엽, 맨홀 뚜껑, 페인트 칠한 노면은 미끄러워요. 이런 날은 <b>속도를 절반으로 줄이거나</b> 타지 않는 날로 정해요. 어두워지면 바로 돌아와요.</div></div></details>
+
+  <div class="grp">[전동킥보드 · 공유 이동장치] 상황 23~25</div>
+  <details class="item"><summary><span class="no">23</span><span class="st"><b class="h">아이가 전동킥보드를 타 보고 싶다고 할 때</b><div class="x">"잠깐 공원에서만" 하고 태워 주기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">도로교통법은 어린이의 보호자가 도로에서 어린이가 <b>개인형 이동장치(전동킥보드 등)를 운전하게 해서는 안 된다</b>고 정하고 있고, 위반하면 보호자가 과태료 대상이에요. "법으로 어린이는 못 타게 되어 있어"라고 분명하게 말해 주세요.</div><div class="tip">청소년이 되면 운전면허 등 조건이 따로 있어요. 자세한 내용은 맘들의 정보터 전자책 「내 아이가 운전대를 잡는 순간, 부모의 통장이 열린다」를 참고하세요.</div></div></details>
+  <details class="item"><summary><span class="no">24</span><span class="st"><b class="h">길에 세워진 공유 킥보드를 보고 궁금해할 때</b><div class="x">그냥 지나치거나, 사진 찍으라고 올라서게 하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">공유 전동킥보드도 개인형 이동장치예요. 올라서거나 장난으로 밀지 않게 하고, <b>"이건 어른도 면허가 있어야 타는 거야"</b>라고 알려 줘요. 시행규칙은 전동킥보드의 승차정원을 <b>1명</b>으로 정하고 있어요.</div></div></details>
+  <details class="item"><summary><span class="no">25</span><span class="st"><b class="h">"형이 뒤에 태워 준대"라고 할 때</b><div class="x">아는 아이니까 괜찮겠지 하고 넘기기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">전동킥보드 둘이 타기는 정원 초과예요. <b>"누가 태워 준다고 해도 안 타기, 집에 와서 말하기"</b>를 약속해 두세요. 아이가 말해 줬을 때 혼내지 말고 "말해 줘서 고마워"로 받아 주면 다음에도 말해요.</div></div></details>
+
+  <div class="grp" style="background:#c0392b">[🔴 넘어졌을 때] 상황 26~28</div>
+  <details class="item"><summary><span class="no">26</span><span class="st"><b class="h">넘어지면서 머리를 부딪쳤을 때</b><div class="x">울음이 그쳤으니 괜찮다고 보고 다시 태우기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">그날은 더 타지 말고 쉬게 하면서 아이를 지켜봐요. <b>의식을 잃음, 반복되는 구토, 경련, 점점 심해지는 두통, 말이 어눌함·비틀거림, 귀·코에서 피나 맑은 액체, 평소와 다르게 계속 처지고 졸려 함</b>이 보이면 바로 119 또는 응급실이에요.</div><div class="tip">당장 괜찮아 보여도 그날 밤까지는 평소와 다른 점이 없는지 살펴보고, 걱정되면 진료를 받으세요.</div><div class="sos">목이나 등을 다친 것 같으면 아이를 억지로 일으키거나 헬멧을 억지로 벗기지 말고 119의 안내를 따르세요.</div></div></details>
+  <details class="item"><summary><span class="no">27</span><span class="st"><b class="h">무릎·손바닥이 까졌을 때</b><div class="x">흙이 묻은 채로 밴드부터 붙이기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">먼저 <b>흐르는 깨끗한 물로 흙과 모래를 씻어 내고</b>, 피가 나면 깨끗한 거즈로 눌러 멈춘 뒤 덮어 줘요.</div><div class="sos">상처가 깊거나 벌어졌을 때, 눌러도 피가 멈추지 않을 때, 박힌 이물질이 빠지지 않을 때, 점점 붓고 열이 나며 고름이 생길 때는 진료를 받으세요.</div></div></details>
+  <details class="item"><summary><span class="no">28</span><span class="st"><b class="h">손목·팔·발목을 짚고 넘어진 뒤 아파할 때</b><div class="x">"삐었나 보다" 하고 주무르기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">다친 곳을 함부로 주무르거나 펴지 말고, 움직이지 않게 받쳐 준 채 <b>천에 싼 얼음찜질</b>로 쉬게 해요.</div><div class="sos">눈에 띄게 휘었거나 많이 부을 때, 만지면 심하게 아파하거나 움직이지 못할 때, 손발 끝이 창백하거나 저리다고 할 때는 바로 진료를 받으세요.</div></div></details>
+
+  <div class="grp">[부모의 말] 상황 29~30</div>
+  <details class="item"><summary><span class="no">29</span><span class="st"><b class="h">헬멧 쓰라는 말에 매번 싸움이 날 때</b><div class="x">"너 다치면 엄마는 몰라!" 겁주기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">규칙을 <b>"잔소리"가 아니라 "약속"</b>으로 바꿔요. 부록의 라이딩 약속표를 아이와 함께 쓰고 서명한 뒤 현관에 붙여요. 지켰을 때는 "오늘 머리·몸·바퀴·길 다 했네!" 하고 바로 알아줘요.</div><div class="tip">"헬멧 안 쓰면 오늘은 걸어서 가는 날" — 벌이 아니라 정해진 순서로 담담하게 말해요.</div></div></details>
+  <details class="item"><summary><span class="no">30</span><span class="st"><b class="h">"엄마·아빠는 왜 안 써?"라고 물을 때</b><div class="x">"어른은 괜찮아" 하고 넘기기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">아이는 말보다 <b>모습을 보고 배워요.</b> 함께 자전거를 탈 때는 부모도 헬멧을 써요. 도로교통법은 자전거 등을 운전하는 사람 모두에게 안전모 착용을 정하고 있어요(제50조 제4항).</div><div class="tip">가족 모두 헬멧을 쓰고 찍은 사진 한 장을 현관에 붙여 두는 것도 좋은 약속이 돼요.</div></div></details>
+
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>횡단보도·출입구·내리막은 "내려서 끌기", 전동킥보드는 "어린이는 안 타기", 머리를 부딪치면 "그날은 쉬며 지켜보기". 오늘 휴대폰에 <b>가까운 소아청소년과와 응급실</b>을 저장하고, 아이와 "멈추는 곳 3곳"을 다시 말해 보세요.</p>
+  </div>
+</section>
+
+<section id="appx" class="pb">
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://mkt.shopping.naver.com/link/6ad0369d3fe94f788d43a8c4?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_kick_shelf" data-hit="shop-kick" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>킥보드·스키 탈 때, 무릎·발목 보호대</b><small>닥터코어런 핑크키즈랩 보러 가기</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1NlzfmvFhm3yLg-BgH6KS9Z-k4exbhlqg/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="chk nobreak">
+    <div class="ct">현관에 붙이는 출발 전 30초 체크카드</div>
+    <div class="cs">인쇄해서 킥보드·자전거 보관 자리에 붙여 두세요 · 위에서 아래로 순서대로</div>
+    <div class="flow">
+      <div class="fs"><span class="tm">머리</span><span class="qq">헬멧 썼나? 눈썹 위 손가락 두 개?</span><span class="aa">→ 수평으로 고쳐 쓰기</span></div>
+      <div class="ar">▼</div>
+      <div class="fs"><span class="tm">머리</span><span class="qq">옆끈 귀 밑 V자? 턱끈 "딸깍", 손가락 두 개?</span><span class="aa">→ 끈 길이 맞추기</span></div>
+      <div class="ar">▼</div>
+      <div class="fs"><span class="tm">몸</span><span class="qq">손목 · 무릎 · 팔꿈치 보호대?</span><span class="aa">→ 벨크로 조이기</span></div>
+      <div class="ar">▼</div>
+      <div class="fs"><span class="tm">몸</span><span class="qq">운동화 끈 · 바지 밑단 · 목도리 · 가방끈?</span><span class="aa">→ 묶고 접고 짧게</span></div>
+      <div class="ar">▼</div>
+      <div class="fs"><span class="tm">바퀴</span><span class="qq">브레이크 꾹 · 바퀴 빙글 · 접이 레버 딸깍?</span><span class="aa">→ 이상하면 오늘은 걷기</span></div>
+      <div class="ar">▼</div>
+      <div class="fs"><span class="tm">길</span><span class="qq">오늘 어디까지? 돌아올 시간은?</span><span class="aa">→ 말로 정하고 출발</span></div>
+      <div class="ar">▼</div>
+      <div class="fs"><span class="tm">길</span><span class="qq">횡단보도 · 출입구 · 내리막에서는?</span><span class="aa">→ 내려서 끌기</span></div>
+      <div class="ar">▼</div>
+      <div class="fs red"><span class="tm">🔴 확인</span><span class="qq">머리를 부딪친 뒤 구토 · 처짐 · 경련 · 의식 저하?</span><span class="aa">→ 바로 119</span></div>
+    </div>
+    <p class="small" style="margin-top:3mm">※ 이 카드는 일반적인 안전 습관을 정리한 참고용이에요. 안전모·보호대·놀이기구는 각 제품 설명서의 사용법과 권장 연령을 먼저 따르세요.</p>
+  </div>
+</section>
+
+<section class="pb">
+  <div class="chk">
+    <div class="ct">우리 집 라이딩 약속표</div>
+    <div class="cs">아이와 함께 읽고, 빈칸을 채우고, 서명해서 현관에 붙여 두세요</div>
+    <table class="memo">
+      <tr><td class="lbl">우리 집 1번 규칙</td><td colspan="3"><b>바퀴에 발을 올리면 헬멧!</b> (킥보드 · 자전거 · 인라인 모두)</td></tr>
+      <tr><td class="lbl">출발 전에</td><td colspan="3">머리 → 몸 → 바퀴 → 길, 30초 점검을 하고 출발해요.</td></tr>
+      <tr><td class="lbl">내려서 끄는 곳</td><td colspan="3"><label class="ck"><input type="checkbox">횡단보도 &nbsp; </label><label class="ck"><input type="checkbox">주차장 출입구 &nbsp; </label><label class="ck"><input type="checkbox">내리막길 &nbsp; </label><label class="ck"><input type="checkbox">사람이 많은 곳 &nbsp; </label><label class="ck"><input type="checkbox"></label><span class="blank"></span></td></tr>
+      <tr><td class="lbl">탈 수 있는 곳</td><td colspan="3"><div class="lines"></div></td></tr>
+      <tr><td class="lbl">타지 않는 곳</td><td colspan="3">차도 · 주차장 안 · <span class="blank"></span></td></tr>
+      <tr><td class="lbl">돌아오는 시간</td><td><span class="blank"></span> 시 <span class="blank"></span> 분</td><td class="lbl">어두워지면</td><td>바로 집으로</td></tr>
+      <tr><td class="lbl">하지 않기</td><td colspan="3">이어폰 · 휴대폰 보며 타기 · 길에서 경주 · 전동킥보드 타기 · 누가 태워 준다는 것 타기</td></tr>
+      <tr><td class="lbl">넘어지면</td><td colspan="3">바로 어른에게 말하기 · 머리를 부딪치면 그날은 쉬기</td></tr>
+      <tr><td class="lbl">약속을 지키면</td><td colspan="3"><div class="lines"></div></td></tr>
+      <tr><td class="lbl">서명</td><td>아이 <span class="blank"></span></td><td class="lbl">엄마 · 아빠</td><td><span class="blank"></span></td></tr>
+    </table>
+    <p class="small">※ 아이가 크면 탈 수 있는 곳과 돌아오는 시간을 함께 다시 정하세요. 약속을 넓혀 주는 날은 아이에게 작은 축하의 날이 돼요.</p>
+  </div>
+
+  <div class="chk nobreak" style="margin-top:6mm">
+    <div class="ct">월 1회 장비 점검표</div>
+    <div class="cs">매달 첫 주말 · 아이와 함께 점검하면 아이도 장비를 아끼게 돼요</div>
+    <table class="log">
+      <tr><th style="width:28%">점검 항목</th><th>__월</th><th>__월</th><th>__월</th><th>__월</th></tr>
+      <tr><td>헬멧 금 · 찌그러짐 · 끈 · 버클</td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td></tr>
+      <tr><td>헬멧 크기 (손가락 두 개 기준)</td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td></tr>
+      <tr><td>보호대 벨크로 · 크기</td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td></tr>
+      <tr><td>브레이크 잡힘</td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td></tr>
+      <tr><td>바퀴 흔들림 · 바람 · 걸림</td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td></tr>
+      <tr><td>핸들 · 접이 레버 잠김</td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td></tr>
+      <tr><td>핸들 · 안장 높이 (키 확인)</td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td></tr>
+      <tr><td>반사 스티커 · 불빛</td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td></tr>
+    </table>
+    <p class="small">※ 브레이크·바퀴에 이상이 있으면 고칠 때까지 타지 않아요. 자전거는 가까운 자전거 매장에서 점검을 받을 수 있어요.</p>
+  </div>
+</section>
+
+<section class="pb">
+  <div class="card">
+    <div class="ct">바퀴 위의 우리 아이 안전 핵심 20</div>
+    <div class="cs">맘들의 정보터 · 조부모·돌봄 선생님과 함께 보세요</div>
+    <div class="cols">
+      <div>
+        <div class="cg"><span class="gh">안전모</span><ol>
+          <li><span class="i">1</span>바퀴에 발을 올리면 헬멧.</li>
+          <li><span class="i">2</span>나이 말고 머리둘레로 고르기.</li>
+          <li><span class="i">3</span>눈썹 위 손가락 두 개.</li>
+          <li><span class="i">4</span>옆끈은 귀 밑 V자.</li>
+          <li><span class="i">5</span>턱끈은 딸깍, 손가락 두 개.</li></ol></div>
+        <div class="cg"><span class="gh">몸과 장비</span><ol>
+          <li><span class="i">6</span>보호대는 손목·무릎·팔꿈치.</li>
+          <li><span class="i">7</span>슬리퍼 말고 운동화.</li>
+          <li><span class="i">8</span>긴 끈과 밑단은 짧게.</li>
+          <li><span class="i">9</span>브레이크 꾹, 바퀴 빙글.</li>
+          <li><span class="i">10</span>크게 부딪친 헬멧은 교체 확인.</li></ol></div>
+      </div>
+      <div>
+        <div class="cg"><span class="gh">길 위의 약속</span><ol>
+          <li><span class="i">11</span>횡단보도는 내려서 끌기.</li>
+          <li><span class="i">12</span>출입구·모퉁이는 멈춰서 보기.</li>
+          <li><span class="i">13</span>내리막은 내려서 걷기.</li>
+          <li><span class="i">14</span>보도에서는 걷는 사람이 먼저.</li>
+          <li><span class="i">15</span>귀와 손은 비워 두기.</li></ol></div>
+        <div class="cg"><span class="gh">🔴 지킬 것 · 💗 부모</span><ol>
+          <li><span class="i">16</span>어린이는 전동킥보드 안 타기.</li>
+          <li><span class="i">17</span>누가 태워 준다고 해도 안 타기.</li>
+          <li><span class="i">18</span>머리 부딪치면 그날은 쉬며 관찰.</li>
+          <li><span class="i">19</span>구토·처짐·경련은 바로 119.</li>
+          <li><span class="i">20</span>부모도 헬멧, 말보다 모습.</li></ol></div>
+        <div class="call">
+          <b>🏥 우리 소아과</b> <span class="blank"></span><br>
+          <b>🏥 가까운 응급실</b> <span class="blank"></span><br>
+          <b>🚑 응급 119</b>
+        </div>
+      </div>
+    </div>
+  </div>
+  <p class="small" style="margin-top:3mm">※ 이 카드는 일반 정보를 요약한 것으로 진단이나 치료, 법률 상담을 대신하지 않습니다.</p>
+
+  <h2 class="pt" style="margin-top:9mm">에필로그 · 헬멧 쓰는 30초가 아이에게 남기는 것</h2>
+  <p>다시 토요일 오후예요. 아이가 킥보드를 꺼내 오면 이번에는 현관에서 이렇게 말할 거예요. "머리, 몸, 바퀴, 길!" 아이는 헬멧을 쓰고 턱끈을 딸깍 채우고, 오늘은 공원 큰 나무까지 가기로 정해요.</p>
+  <p>그 30초는 단지 오늘의 안전만 지키는 게 아니에요. 아이는 <b>"신나는 일 앞에서도 준비는 내가 먼저 챙긴다"</b>는 습관을 몸으로 배워요. 그 습관은 나중에 아이가 혼자 길을 나설 때, 그리고 더 커서 다른 바퀴 앞에 설 때도 아이 곁에 남아요.</p>
+  <div class="mentor">
+    <div class="lb">멘토의 마지막 한마디</div>
+    <p>넘어지지 않는 아이는 없어요. 우리가 할 수 있는 건 <b>넘어져도 크게 다치지 않게 준비하는 것</b>, 그리고 넘어졌을 때 무엇을 봐야 하는지 아는 것이에요. 오늘 아이와 정한 약속 하나가 그 준비의 시작이에요.</p>
+  </div>
+</section>
+
+<section class="pb">
+  <h2 class="pt">자주 묻는 질문</h2>
+  <div class="faq">
+    <div class="q">Q. 아이가 자전거로 보도를 다녀도 되나요?</div>
+    <p class="a">A. 도로교통법은 어린이(13세 미만)가 자전거를 탈 때 보도로 다닐 수 있게 하고 있어요. 다만 보도 중앙에서 차도 쪽으로 천천히 가고, 걷는 사람에게 방해가 되면 멈춰야 해요(제13조의2 제4항). 자전거도로가 따로 있으면 그쪽을 이용해요.</p>
+    <div class="q">Q. 전동이 아닌 일반 킥보드도 헬멧을 써야 하나요?</div>
+    <p class="a">A. 도로교통법 시행규칙은 킥보드·롤러스케이트·인라인스케이트·스케이트보드를 "위험성이 큰 움직이는 놀이기구"로 정하고, 어린이가 도로에서 이런 놀이기구를 탈 때 보호자가 안전모를 착용하게 하도록 정하고 있어요(법 제11조 제3항, 시행규칙 제13조). 일반 킥보드도 똑같이 헬멧을 챙겨 주세요.</p>
+    <div class="q">Q. 헬멧은 몇 년 쓰면 바꿔야 하나요?</div>
+    <p class="a">A. 제품마다 권장 교체 시기가 달라서 설명서나 제조사 안내를 확인하는 게 가장 정확해요. 크게 부딪쳤을 때, 금이 가거나 찌그러졌을 때, 끈·버클이 망가졌을 때, 아이 머리에 더 이상 맞지 않을 때는 바꿔 주세요.</p>
+    <div class="q">Q. 중고 헬멧을 물려받아도 될까요?</div>
+    <p class="a">A. 이전에 크게 부딪친 적이 있는지 알 수 없다면 권하지 않아요. 겉으로 멀쩡해도 안쪽 충격 흡수재가 눌려 있을 수 있어요. 물려받는다면 사용 이력과 상태, 사이즈를 꼭 확인하세요.</p>
+    <div class="q">Q. 보호대를 하면 헬멧은 안 써도 되지 않나요?</div>
+    <p class="a">A. 아니에요. 보호대는 손목·무릎·팔꿈치를, 헬멧은 머리를 지켜요. 서로 대신할 수 없어요. 둘 중 하나만 고른다면 늘 헬멧이 먼저예요.</p>
+  </div>
+
+  <h2 class="pt" style="margin-top:8mm">이용 안내</h2>
+  <ol class="guide">
+    <li>이 책은 2026년 10월 기준으로 공개된 도로교통법·같은 법 시행규칙과 일반적인 어린이 안전 정보를 바탕으로, 킥보드·자전거 등을 타는 아이의 부모가 참고할 수 있도록 정리한 <b>교육 참고 자료</b>입니다.</li>
+    <li>법 조문은 쉽게 풀어 쓴 요약이며 법률 해석이나 법률 상담이 아닙니다. 정확한 문장과 최신 개정 여부, 과태료 등 세부 사항은 국가법령정보센터(law.go.kr)와 관할 기관에서 확인하십시오.</li>
+    <li>안전모 착용법, 보호대 착용법, 나이별 예시 등은 일반적인 참고 기준입니다. 각 제품의 설명서와 권장 연령·키·체중을 우선하십시오. 이 책은 특정 제품의 안전성이나 효과를 보증하지 않습니다.</li>
+    <li>다친 뒤의 대처는 응급처치의 기본 원칙을 정리한 것이며 진단·치료를 대신하지 않습니다. 🔴로 표시한 신호나 상태 변화가 있으면 즉시 의료기관을 방문하거나 119에 연락하십시오.</li>
+  </ol>
+  <div class="disc">
+    <div class="dh">[면책조항 및 안내 고지]</div>
+    <p>본 전자책은 2026년 10월 기준 국가법령정보센터에 공개된 도로교통법 및 같은 법 시행규칙, 미국 도로교통안전국(NHTSA)의 자전거 헬멧 착용 안내 등 공개 정보를 참고하여 부모의 이해를 돕기 위해 작성된 <b>일반 교육용 참고 자료</b>이며, 의료 행위나 법률 자문이 아닙니다.</p>
+    <p>본서의 내용을 따랐을 때 사고나 부상이 예방된다고 <b>보장하지 않으며</b>, 의료 전문가의 진찰·진단·치료 및 법률 전문가의 상담을 <b>대신할 수 없습니다.</b> 본서를 근거로 진료나 신고를 미루어서는 안 됩니다.</p>
+    <p>머리를 부딪친 뒤 의식 저하, 반복 구토, 경련 등이 나타나면 <b>본서를 참고하기에 앞서 즉시 119에 신고</b>하십시오. 법령과 제도는 이후 변경될 수 있습니다.</p>
+  </div>
+</section>
+
+<section class="pb">
+  <h2 class="pt">책임 및 저작권 안내</h2>
+  <ol class="guide">
+    <li>저자와 펴낸곳은 정보의 정확성을 위해 노력하였으나, 이 책의 내용을 근거로 한 개인의 판단, 제품 사용, 그로 인해 발생한 결과에 대해 법적 책임을 지지 않습니다.</li>
+    <li>맘들의 정보터는 어린이·산후 보호대 브랜드 닥터코어런((주)옥시젠인터렉티브)이 운영하는 육아 정보 채널입니다. 책 속의 배너와 링크는 운영사의 채널 및 판매처로 연결되며, 링크 이동 후의 상품 정보·가격·구매 조건은 각 판매 페이지의 안내가 우선합니다. 이 책의 본문은 특정 상품의 효능이나 효과를 보증하지 않습니다.</li>
+    <li>이 책의 저작권은 건강마컨에게 있으며, 개인적 이용(가정 내 인쇄 및 체크카드·약속표·점검표 인쇄 포함)을 제외한 무단 복제·배포·재판매·공중송신·2차 가공을 금합니다.</li>
+    <li>내용 오류나 개선 의견이 있으시면 맘들의 정보터 채널로 알려 주십시오. 확인 후 개정판에 반영하겠습니다.</li>
+  </ol>
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://mkt.shopping.naver.com/link/6ad0369d3fe94f788d43a8c4?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_kick_shelf" data-hit="shop-kick" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>킥보드·스키 탈 때, 무릎·발목 보호대</b><small>닥터코어런 핑크키즈랩 보러 가기</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1NlzfmvFhm3yLg-BgH6KS9Z-k4exbhlqg/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="colophon">
+    <div class="bt">《킥보드·자전거 타는 우리 아이 안전 30가지》</div>
+    안전모 쓰는 법·보호대·길 위의 약속까지, 출발 전 30초 점검으로 지키기<br>
+    지은이 건강마컨 · 펴낸곳 맘들의 정보터<br>
+    2026년 10월 기준 초판<br>
+    ⓒ 건강마컨. All rights reserved.
+  </div>
+</section>
+
+<div id="guide"><div class="gbox"></div></div><script>window.SHELF={"ch": "jungbo", "short": "정보터 책장"};</script><script>
+(function(){
+  var C = window.SHELF, NS = /localhost|127\.0\.0\.1|^$/.test(location.hostname) ? 'oxy-books-test' : 'oxy-books';
+  function hit(k){ try { fetch('https://abacus.jasoncameron.dev/hit/' + NS + '/' + C.ch + '-' + k, {mode:'cors', keepalive:true}).catch(function(){}); } catch(e){} }
+  window.shelfHit = hit;
+  var ua = navigator.userAgent;
+  var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  var android = /Android/i.test(ua), ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var kakao = /KAKAOTALK/i.test(ua);
+  var inapp = kakao || /Instagram|FBAN|FBAV|FB_IAB|NAVER\(|NAVER|Line\/|DaumApps|Threads|BAND\//i.test(ua);
+  var samsung = /SamsungBrowser/i.test(ua);
+  if (standalone) document.documentElement.classList.add('standalone');
+  var page = document.body.dataset.page;
+  var first = !sessionStorage.getItem('sh_seen'); sessionStorage.setItem('sh_seen', '1');
+  if (page === 'shelf') { hit('open'); if (first && (standalone || /from=home/.test(location.search))) hit('home'); }
+  else { hit('book-' + document.body.dataset.key); if (first && standalone) hit('home'); }
+
+  var deferred = null;
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred = e; });
+  window.addEventListener('appinstalled', function(){ hit('installed'); });
+
+  var here = location.href.split('#')[0];
+  function chromeIntent(){ return 'intent://' + location.host + location.pathname + location.search + '#Intent;scheme=https;package=com.android.chrome;end'; }
+  function guideHTML(){
+    var s = '<b class="gt">📌 홈 화면에 책장 저장하기</b>';
+    if (inapp) {
+      s += '<p class="gw">지금은 인스타·카톡·네이버 같은 <b>앱 안 화면</b>이라 바로 저장이 안 돼요. 먼저 Chrome이나 Safari로 열어 주세요.</p>';
+      if (kakao) s += '<a class="gbtn" href="kakaotalk://web/openExternal?url=' + encodeURIComponent(here) + '">기본 브라우저로 열기</a>';
+      else if (android) s += '<a class="gbtn" href="' + chromeIntent() + '">Chrome으로 열기</a><p class="gs">안 열리면: 오른쪽 위 <b>⋮</b> → <b>다른 브라우저로 열기</b>(또는 Chrome에서 열기)</p>';
+      else s += '<ol class="gl"><li>오른쪽 위(또는 아래) <b>···</b> 누르기</li><li><b>Safari로 열기</b>(외부 브라우저로 열기) 누르기</li><li>Safari에서 이 버튼을 한 번 더 누르면 저장 방법이 나와요</li></ol>';
+      s += '<button class="gcopy" type="button">주소 복사하기</button><p class="gs">주소를 복사해 Chrome·Safari 주소창에 붙여 넣어도 돼요.</p>';
+    } else if (ios) {
+      s += '<ol class="gl"><li>화면 아래 가운데 <b>공유 버튼(□↑)</b> 누르기<br><span class="gs">버튼이 안 보이면 화면을 살짝 위로 올려 보세요</span></li><li>목록을 올려서 <b>「홈 화면에 추가」</b> 누르기</li><li>오른쪽 위 <b>「추가」</b> 누르면 끝!</li></ol>';
+    } else if (samsung) {
+      s += '<ol class="gl"><li>화면 아래 <b>≡ (메뉴)</b> 누르기</li><li><b>「현재 페이지 추가」</b> → <b>「홈 화면」</b></li><li><b>「추가」</b> 누르면 끝!</li></ol>';
+    } else {
+      s += '<ol class="gl"><li>오른쪽 위 <b>⋮</b> 누르기</li><li><b>「홈 화면에 추가」</b> 또는 <b>「앱 설치」</b> 누르기</li><li><b>「추가」</b>(설치) 누르면 끝!</li></ol>';
+    }
+    s += '<p class="gn">저장하면 홈 화면에 <b>' + C.short + '</b> 아이콘이 생겨요. 새 책이 나오면 책장에 저절로 늘어나요.</p><button class="gclose" type="button">닫기</button>';
+    return s;
+  }
+  function openGuide(){
+    hit('savebtn');
+    if (deferred && !inapp) { var d = deferred; deferred = null; d.prompt(); d.userChoice.then(function(r){ if (r.outcome === 'accepted') hit('installed'); }); return; }
+    var m = document.getElementById('guide');
+    m.querySelector('.gbox').innerHTML = guideHTML(); m.classList.add('on');
+    var cp = m.querySelector('.gcopy');
+    if (cp) cp.onclick = function(){ (navigator.clipboard ? navigator.clipboard.writeText(here) : Promise.reject()).then(function(){ cp.textContent = '복사됐어요 ✓'; }, function(){ prompt('이 주소를 복사하세요', here); }); };
+    m.querySelector('.gclose').onclick = function(){ m.classList.remove('on'); };
+  }
+  document.getElementById('guide').addEventListener('click', function(e){ if (e.target.id === 'guide') this.classList.remove('on'); });
+  document.querySelectorAll('[data-save]').forEach(function(b){ b.addEventListener('click', function(e){ e.preventDefault(); openGuide(); }); });
+  document.querySelectorAll('a[data-hit]').forEach(function(a){ a.addEventListener('click', function(){ hit(a.dataset.hit); }); });
+  if (inapp && !standalone) {
+    var b = document.createElement('div'); b.className = 'inapp';
+    b.innerHTML = '📌 홈 화면에 저장하려면 <b>' + (ios ? 'Safari로' : 'Chrome으로') + ' 열기</b>가 필요해요 <a href="#" data-save>방법</a>';
+    document.body.insertBefore(b, document.body.firstChild);
+    b.querySelector('a').addEventListener('click', function(e){ e.preventDefault(); openGuide(); });
+  }
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function(){});
+
+  // 체크 칸 저장 · 모두 펼치기 (책 쪽)
+  var key = 'ebook_' + (document.body.dataset.key || 'shelf'), saved = {};
+  try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch(e) {}
+  document.querySelectorAll('label.ck input').forEach(function(box, i){
+    box.checked = !!saved[i];
+    box.addEventListener('change', function(){ saved[i] = box.checked; localStorage.setItem(key, JSON.stringify(saved)); });
+  });
+  var all = document.getElementById('openall');
+  if (all) all.addEventListener('click', function(e){ e.preventDefault();
+    var items = document.querySelectorAll('details.item'); var open = !items[0].open;
+    items.forEach(function(d){ d.open = open; }); all.textContent = open ? '모두 접기' : '모두 펼치기'; });
+  // 마지막으로 본 책 기억
+  if (page === 'book') localStorage.setItem('sh_last', JSON.stringify({k: document.body.dataset.key, t: document.title}));
+  var last = document.getElementById('last');
+  if (last) { try { var l = JSON.parse(localStorage.getItem('sh_last')); var a = document.querySelector('.book[data-k="' + l.k + '"]');
+    if (a) { last.innerHTML = '📖 이어 읽기 · <a href="' + a.getAttribute('href') + '">' + a.querySelector('.bt').textContent + '</a>'; last.hidden = false; } } catch(e) {} }
+})();
+</script></body></html>
