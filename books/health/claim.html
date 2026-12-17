@@ -1,0 +1,623 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>부모님 병원비 실손보험 청구 30 · 자녀가 대신 챙기는 순서 _ 건강마컨 건강백서</title><meta name="theme-color" content="#0f766e"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="건강마컨 책장"><style>
+  @page { size: A4; margin: 20mm 17mm 18mm; }
+  :root {
+    --purple: #0f766e; --purple-d: #0b5752; --purple-l: #e7f4f1;
+    --green: #c2571f; --green-l: #fdf3ec; --coral: #e2736c; --red: #d64545;
+    --text: #232323; --gray: #6b6b6b; --line: #e3e0e8;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body { font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; color: var(--text); font-size: 10.6pt; line-height: 1.75; word-break: keep-all; }
+  p { margin: 0 0 9pt; }
+  b, strong { font-weight: 700; }
+  .pb { break-before: page; }
+  .nobreak { break-inside: avoid; }
+
+  /* cover */
+  .cover { height: 257mm; display: flex; flex-direction: column; padding-top: 18mm; }
+  .series { color: var(--green); font-weight: 700; font-size: 11pt; margin-bottom: 14mm; }
+  .keyword { color: var(--purple); font-size: 56pt; font-weight: 900; line-height: 1.1; margin-bottom: 4mm; letter-spacing: -1px; }
+  .title { font-size: 25pt; font-weight: 800; line-height: 1.38; margin-bottom: 7mm; }
+  .hook { color: var(--gray); font-size: 12.5pt; line-height: 1.7; margin-bottom: 6mm; }
+  .tags span { display: inline-block; border: 1px solid #d9d6de; border-radius: 20px; padding: 1px 11px; font-size: 8.8pt; color: #555; margin: 0 5px 5px 0; }
+  .cover-foot { margin-top: auto; font-size: 10pt; line-height: 1.9; border-bottom: 1px solid var(--line); padding-bottom: 5mm; }
+  .cover-foot b { color: var(--purple); }
+  .cover-foot .muted { color: var(--gray); font-size: 9pt; }
+
+  /* toc */
+  h1.sec { font-size: 15pt; font-weight: 800; margin: 0 0 6mm; padding-bottom: 3mm; border-bottom: 2px solid var(--text); }
+  table.toc { width: 100%; border-collapse: collapse; margin-bottom: 7mm; }
+  table.toc td { padding: 7px 4px; border-bottom: 1px solid var(--line); font-size: 10.4pt; vertical-align: top; }
+  table.toc td.k { width: 14mm; color: var(--purple); font-weight: 800; }
+  .notice { background: #f7f6f9; border: 1px solid var(--line); border-radius: 6px; padding: 10px 14px; font-size: 9.4pt; color: #555; line-height: 1.7; }
+  .notice.red { background: #fdf2f1; border-color: #f0c8c4; color: #8a2f2a; }
+
+  /* section titles */
+  h2.pt { font-size: 15pt; font-weight: 800; margin: 0 0 5mm; }
+  h3 { font-size: 12.4pt; color: var(--purple); font-weight: 800; margin: 7mm 0 3mm; }
+  h4 { font-size: 11pt; font-weight: 800; margin: 5mm 0 2mm; }
+  h3, h4 { break-after: avoid; page-break-after: avoid; }
+
+  .mentor { background: var(--purple-l); border-left: 4px solid var(--purple); border-radius: 0 6px 6px 0; padding: 10px 15px; margin: 5mm 0; break-inside: avoid; }
+  .mentor .lb { font-size: 8.8pt; color: var(--purple); font-weight: 800; margin-bottom: 2px; }
+  .mentor p { margin: 0; }
+
+  ol.use, ul.dot { padding-left: 18px; margin: 0 0 9pt; }
+  ol.use li, ul.dot li { margin-bottom: 4px; }
+
+  /* banners */
+  .banners { border: 1.5px solid #9fd3c9; background: #f3faf8; border-radius: 4px; padding: 14px 26px; margin: 0 0 9mm; break-inside: avoid; }
+  .banners a { display: block; text-align: center; color: #fff; text-decoration: none; font-weight: 700; font-size: 10.4pt; padding: 10px 6px; margin: 9px 0; border-radius: 3px; box-shadow: 3px 3px 0 rgba(0,0,0,.18); }
+  .b1 { background: #0f8f84; } .b2 { background: #8a68c4; } .b3 { background: #e0a92b; } .b4 { background: #e0694f; } .b5 { background: #3f6fb5; }
+
+  /* chapter head */
+  .ch-head { border-top: 3px solid var(--purple); padding-top: 4mm; margin-bottom: 6mm; break-inside: avoid; }
+  .ch-head .lab { color: var(--green); font-size: 9.4pt; font-weight: 700; }
+  .ch-head .big { color: var(--purple); font-size: 27pt; font-weight: 900; line-height: 1.25; margin: 1mm 0 1mm; }
+  .ch-head .sub { font-size: 14pt; font-weight: 800; line-height: 1.4; margin-bottom: 2mm; }
+  .ch-head .desc { color: var(--gray); font-size: 10pt; }
+  .ch-head.compact .big { font-size: 21pt; }
+  .ch-head.compact { margin-bottom: 3mm; }
+
+  /* tables */
+  table.t { width: 100%; border-collapse: collapse; margin: 2mm 0 6mm; font-size: 9.4pt; line-height: 1.55; break-inside: avoid; }
+  table.t th { background: var(--purple-l); color: var(--purple-d); text-align: left; padding: 5px 8px; font-weight: 800; border-bottom: 1.5px solid #a9d6cf; }
+  table.t td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.t td:first-child { font-weight: 700; }
+  .tl td.g { background: #e6f5ea; font-weight: 800; color: #1d6b37; }
+  .tl td.y { background: #fff6d9; font-weight: 800; color: #8a6200; }
+  .tl td.r { background: #fde7e5; font-weight: 800; color: #a12a22; }
+
+  /* summary */
+  .sum { background: var(--green-l); border: 1.5px solid #f0c7a8; border-radius: 6px; padding: 11px 16px; margin: 6mm 0 8mm; break-inside: avoid; }
+  .sum .lb { color: var(--green); font-weight: 800; font-size: 9.4pt; margin-bottom: 3px; }
+  .sum p { margin: 0; font-size: 10.6pt; }
+
+  /* steps */
+  .step { border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; margin: 0 0 3mm; break-inside: avoid; }
+  .step .n { display: inline-block; background: var(--purple); color: #fff; font-weight: 800; font-size: 9pt; padding: 1px 9px; border-radius: 10px; margin-right: 6px; }
+  .step .h { font-weight: 800; font-size: 11pt; }
+  .step p { margin: 4px 0 0; font-size: 10pt; }
+  .step .say { color: var(--purple-d); font-weight: 700; }
+
+  /* items */
+  .grp { display: block; width: fit-content; background: var(--purple); color: #fff; font-weight: 800; font-size: 10pt; padding: 3px 12px; border-radius: 4px; margin: 3mm 0 3mm; break-after: avoid; page-break-after: avoid; }
+  .item { border: 1px solid var(--line); border-radius: 8px; padding: 5px 12px 4px; margin: 0 0 2mm; break-inside: avoid; }
+  .item .hd { font-weight: 800; font-size: 10.4pt; margin-bottom: 2px; }
+  .item .hd .no { color: #9a9a9a; margin-right: 6px; }
+  .item .x { color: #444; font-size: 9.2pt; margin-bottom: 2px; }
+  .item .x::before { content: "✕"; color: var(--red); font-weight: 900; margin-right: 6px; }
+  .item .o { background: var(--purple-l); border-left: 4px solid var(--purple); padding: 3px 9px; font-weight: 700; font-size: 9.4pt; line-height: 1.5; margin-bottom: 3px; }
+  .item .o::before { content: "✓"; display: inline-block; background: var(--green); color: #fff; width: 15px; height: 15px; line-height: 15px; text-align: center; border-radius: 3px; font-size: 9pt; margin-right: 6px; }
+  .item .tip { color: var(--gray); font-size: 8.6pt; line-height: 1.45; }
+  .item .tip::before { content: "💡 "; }
+  .item .sos { color: var(--red); font-size: 8.6pt; font-weight: 700; line-height: 1.45; margin-top: 2px; }
+  .item .sos::before { content: "🚨 "; }
+
+  /* card */
+  .card { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; break-inside: avoid; }
+  .card .ct { text-align: center; font-size: 14pt; font-weight: 900; color: var(--purple-d); }
+  .card .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 9px; }
+  .cols { display: flex; gap: 14px; }
+  .cols > div { flex: 1; }
+  .cg { margin-bottom: 8px; }
+  .cg .gh { display: inline-block; background: var(--green); color: #fff; font-size: 8.6pt; font-weight: 800; padding: 1px 9px; border-radius: 3px; margin-bottom: 3px; }
+  .cg ol { margin: 0; padding-left: 0; list-style: none; font-size: 8.9pt; line-height: 1.6; }
+  .cg ol li { display: flex; gap: 6px; }
+  .cg ol li .i { color: var(--purple); font-weight: 800; min-width: 15px; }
+  .call { background: #fdf2f1; border: 1.5px dashed #e39a93; border-radius: 8px; padding: 8px 12px; font-size: 9pt; line-height: 1.65; margin-top: 4px; }
+  .call b { color: var(--red); }
+
+  /* flow chart */
+  .flow { display: flex; flex-direction: column; gap: 0; }
+  .flow .fs { display: flex; align-items: center; gap: 10px; border: 1.5px solid #a9d6cf; border-radius: 8px; padding: 6px 12px; background: #fff; }
+  .flow .fs .tm { flex: 0 0 22mm; color: var(--purple); font-weight: 900; font-size: 9.6pt; }
+  .flow .fs .qq { flex: 1; font-weight: 700; font-size: 9.8pt; }
+  .flow .fs .aa { flex: 0 0 52mm; font-size: 9pt; color: var(--green); font-weight: 700; }
+  .flow .ar { text-align: center; color: #8cc5bc; font-size: 9pt; line-height: 1.2; }
+  .flow .fs.red { border-color: #e9a29c; background: #fdf2f1; }
+  .flow .fs.red .tm, .flow .fs.red .aa { color: var(--red); }
+
+  /* checklist */
+  .chk { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; }
+  .chk .ct { text-align: center; font-size: 13pt; font-weight: 900; color: var(--purple-d); }
+  .chk .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 8px; }
+  .chk ul { list-style: none; padding: 0; margin: 2px 0 8px; font-size: 9.4pt; line-height: 1.55; }
+  .chk ul li { padding: 3px 0; border-bottom: 1px dotted #ddd; }
+  .chk ul li::before { content: "☐"; margin-right: 7px; color: var(--purple); }
+  .fill { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; table-layout: fixed; }
+  .fill td { border: 1px solid #ddd; padding: 6px 8px; }
+  .fill td:nth-child(odd) { background: var(--purple-l); font-weight: 700; width: 20%; }
+  .fill td:nth-child(even) { width: 30%; }
+  .small { font-size: 8.6pt; color: var(--gray); line-height: 1.6; }
+
+  table.q { width: 100%; border-collapse: collapse; font-size: 9.6pt; margin: 2mm 0 4mm; }
+  table.q td { border-bottom: 1px solid var(--line); padding: 3.5px 6px; vertical-align: middle; }
+  table.q td.n { width: 8mm; color: var(--purple); font-weight: 800; }
+  table.q td.b { width: 16mm; text-align: center; color: var(--purple); font-weight: 700; white-space: nowrap; }
+  table.q tr.hot td.n::after { content: "★"; color: #e85d4a; margin-left: 1px; }
+
+  table.log { width: 100%; border-collapse: collapse; font-size: 9pt; margin: 2mm 0 4mm; }
+  table.log th { background: var(--purple-l); color: var(--purple-d); padding: 5px 4px; border: 1px solid #bfe0da; font-weight: 800; }
+  table.log td { border: 1px solid #cfe7e2; padding: 9px 5px; text-align: center; }
+  table.log td:first-child { font-weight: 700; background: #f5fbfa; }
+
+  table.memo { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; }
+  table.memo td { border: 1px solid #cfe7e2; padding: 7px 8px; vertical-align: top; }
+  table.memo td.lbl { background: var(--purple-l); font-weight: 700; width: 24%; }
+  .lines { height: 9mm; border-bottom: 1px dotted #aaa; }
+
+  .faq .q { font-weight: 800; margin-top: 4mm; }
+  .faq .a { margin: 1mm 0 0; }
+
+  ol.guide { padding-left: 18px; font-size: 9.2pt; line-height: 1.6; }
+  ol.guide li { margin-bottom: 3px; }
+  .disc { border: 2px solid #333; border-radius: 4px; padding: 10px 14px; margin: 4mm 0; font-size: 9.3pt; line-height: 1.65; break-inside: avoid; }
+  .disc .dh { font-weight: 900; font-size: 11pt; margin-bottom: 4px; }
+  .disc p { margin: 0 0 6px; }
+  .colophon { margin-top: 5mm; padding-top: 4mm; border-top: 1px solid var(--line); text-align: center; font-size: 9.6pt; line-height: 1.7; color: #444; }
+  .colophon .bt { font-size: 12pt; font-weight: 900; color: var(--text); }
+
+  .slogan { color: var(--purple); font-weight: 800; font-size: 10.4pt; margin-bottom: 3mm; }
+  .slogan span { display:block; color: var(--gray); font-weight: 500; font-size: 9.6pt; }
+
+.item{margin-bottom:1.5mm;padding:4px 11px 3px}.item .o{line-height:1.42;font-size:9.1pt}.item .x{font-size:8.9pt;margin-bottom:1px}.item .hd{font-size:10.2pt;margin-bottom:1px}.item .tip,.item .sos{font-size:8.4pt}.grp{margin:2mm 0 2mm}.tight .item{padding:3px 11px 2px;margin-bottom:1.2mm}.tight .item .o{line-height:1.36}.tight .sum{margin:3mm 0 0;padding:8px 14px}
+
+@page { size: auto; }
+html { background: #efedf3; }
+body { max-width: 640px; margin: 0 auto; background: #fff; font-size: 17px; line-height: 1.75; padding: 0 0 90px; }
+section { padding: 26px 20px 10px; scroll-margin-top: 56px; }
+.pb { break-before: auto; border-top: 10px solid #efedf3; }
+p { margin: 0 0 12px; }
+.cover { height: auto; min-height: 78vh; padding-top: 40px; }
+.series { font-size: 15px; margin-bottom: 28px; }
+.keyword { font-size: 40px; }
+.title { font-size: 24px; }
+.hook { font-size: 16px; }
+.tags span { font-size: 13px; }
+.cover-foot { font-size: 15px; margin-top: 30px; }
+.cover-foot .muted { font-size: 13px; }
+h1.sec, h2.pt { font-size: 22px; }
+h3 { font-size: 19px; margin: 26px 0 10px; }
+h4 { font-size: 17px; }
+table.toc td { font-size: 16px; padding: 13px 4px; }
+table.toc td.k { width: 52px; }
+table.toc a { color: inherit; text-decoration: none; display: block; }
+table.toc a::after { content: " ›"; color: var(--purple); font-weight: 800; }
+table.t { display: block; overflow-x: auto; }
+table.t th, table.t td { font-size: 15px; padding: 7px 8px; line-height: 1.55; }
+.notice { font-size: 15px; }
+.small, .muted { font-size: 14px; }
+.ch-head .big { font-size: 34px !important; }
+.ch-head .lab, .ch-head .sub, .ch-head .desc { font-size: 15px !important; }
+.mentor p, .sum p { font-size: 16px; }
+.grp { font-size: 16px; margin: 18px 0 8px !important; }
+.cols { display: block !important; }
+.chk .ct, .card .ct { font-size: 19px; }
+.chk .cs, .card .cs { font-size: 14px; }
+.chk td, .card li, .card td { font-size: 15px; }
+.faq .q { font-size: 17px; } .faq .a { font-size: 16px; }
+.guide li, .disc p { font-size: 14px; }
+.colophon { font-size: 14px; }
+/* 누르면 펼치는 항목 */
+details.item { border: 1px solid var(--line); border-radius: 12px; margin: 0 0 10px !important; padding: 0 !important; background: #fff; }
+details.item summary { list-style: none; cursor: pointer; padding: 12px 14px; display: flex; gap: 10px; align-items: flex-start; }
+details.item summary::-webkit-details-marker { display: none; }
+details.item .no { min-width: 30px; height: 26px; border-radius: 13px; background: var(--purple); color: #fff !important;
+  font-size: 13px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin: 1px 0 0 !important; }
+details.item .st { flex: 1; }
+details.item .st b.h { display: block; font-size: 17px; font-weight: 800; line-height: 1.45; }
+details.item .st .x { font-size: 14.5px !important; color: #555; margin: 3px 0 0 !important; font-weight: 400; }
+details.item .ar { color: var(--purple); font-size: 18px; transition: transform .2s; margin-top: 1px; }
+details.item[open] .ar { transform: rotate(90deg); }
+details.item[open] summary { background: var(--purple-l); border-radius: 12px 12px 0 0; }
+details.item .bd { padding: 10px 14px 12px 14px; }
+.blank { display: inline-block; width: 64px; border-bottom: 1.5px solid #999; margin: 0 3px; }
+table.memo, table.memo tbody { display: block; width: 100%; } table.memo tr { display: flex; } table.memo td { font-size: 15px; } table.memo td.lbl { flex: 0 0 74px; }
+* { overflow-wrap: anywhere; }
+details.item .o { font-size: 16px !important; line-height: 1.6 !important; }
+details.item .tip, details.item .sos { font-size: 14.5px !important; margin-top: 6px; }
+.hint { font-size: 14px; color: var(--gray); text-align: center; margin: 0 0 12px; }
+/* 체크 칸 */
+label.ck { display: inline-flex; align-items: center; gap: 3px; cursor: pointer; margin: 2px 10px 2px 0; }
+label.ck input { width: 19px; height: 19px; accent-color: var(--purple); margin: 0 2px 0 0; }
+/* 위쪽 막대·버튼 */
+.bar { position: sticky; top: 0; z-index: 9; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line);
+  display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; font-size: 14px; font-weight: 800; color: var(--purple-d); }
+.bar a { background: var(--purple); color: #fff; text-decoration: none; border-radius: 18px; padding: 6px 14px; font-size: 14px; }
+.cta { margin: 22px 0; }
+.cta .ch { text-align: center; font-weight: 800; font-size: 17px; margin-bottom: 10px; }
+.cta a { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); border: 2px solid var(--purple);
+  border-radius: 14px; padding: 12px 14px; margin-bottom: 10px; background: #fff; }
+.cta a .ic { font-size: 26px; }
+.cta a b { display: block; font-size: 17px; color: var(--purple-d); }
+.cta a small { display: block; font-size: 13.5px; color: var(--gray); }
+.cta a .ar { margin-left: auto; color: var(--purple); font-weight: 900; font-size: 22px; }
+.navtop { display: none; }
+
+
+.bar { gap: 8px; }
+.bar > span:nth-child(2) { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar > span:last-child { display: flex; gap: 6px; flex: 0 0 auto; }
+.bar a { white-space: nowrap; flex: 0 0 auto; }
+.bar .back { background: #fff !important; color: var(--purple) !important; border: 1.5px solid var(--purple); }
+.cta .ch { font-size: 17px; }
+.more { text-align: center; font-size: 13.5px; color: #888; margin: 4px 0 18px; line-height: 1.9; }
+.more a { color: #666; }
+
+
+:root { --purple: #0f766e; --purple-d: #0b5752; --purple-l: #e7f4f2; }
+.inapp { background: #fff7d6; color: #5a4600; font-size: 14px; padding: 10px 14px; line-height: 1.5; border-bottom: 1px solid #ecd98f; }
+.inapp a { color: var(--purple-d); font-weight: 800; margin-left: 6px; }
+#guide { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: none; align-items: flex-end; justify-content: center; z-index: 99; }
+#guide.on { display: flex; }
+.gbox { background: #fff; width: 100%; max-width: 520px; border-radius: 20px 20px 0 0; padding: 22px 22px 28px; font-size: 16px; line-height: 1.65; color: #222; }
+.gt { display: block; font-size: 20px; margin-bottom: 10px; color: var(--purple-d); }
+.gl { padding-left: 22px; margin: 8px 0; } .gl li { margin: 8px 0; }
+.gw { background: var(--purple-l); border-radius: 10px; padding: 10px 12px; font-size: 15px; }
+.gs { color: #777; font-size: 13.5px; }
+.gn { font-size: 14.5px; color: #555; border-top: 1px dashed #ddd; padding-top: 10px; margin-top: 12px; }
+.gbtn, .gclose, .gcopy { display: block; width: 100%; text-align: center; border-radius: 12px; padding: 13px; font-size: 16px; font-weight: 800; margin-top: 10px; border: 0; text-decoration: none; font-family: inherit; }
+.gbtn { background: var(--purple); color: #fff; }
+.gcopy { background: #fff; color: var(--purple-d); border: 1.5px solid var(--purple); }
+.gclose { background: #eee; color: #444; }
+.standalone [data-save] { display: none !important; }
+</style></head><body data-page="book" data-key="claim"><div class="bar"><a class="back" href="./">‹ 책장</a><span>부모님 병원비 실손보험 청구 30</span><span><a href="#toc">목차</a> <a href="#" id="openall" style="background:#fff;color:var(--purple);border:1.5px solid var(--purple)">펼치기</a></span></div>
+
+<section class="cover">
+  <div class="series">건강마컨 건강백서 · 부모님 돌봄</div>
+  <div class="keyword">실손보험 청구</div>
+  <div class="title">부모님 병원비 실손보험 청구 30<br>자녀가 대신 챙기는 순서</div>
+  <div class="hook">"영수증? 귀찮아서 그냥 버렸지." "그 보험 아직 있나 몰라."<br>부모님 실손보험, 자녀가 옆에서 같이 챙기는 30가지<br>청구 서류 체크표 · 실손24 순서 · 보험 한 장 정리표</div>
+  <div class="tags"><span>부모님건강</span><span>실손보험 청구</span><span>실손24</span><span>대리 청구</span><span>병원비</span><span>30~40대 자녀</span></div>
+  <div class="cover-foot">
+    <div class="slogan">건강하고 단단한 마인드컨트롤<span>몸도 마음도 단단한 엄마는 무엇이든 해낼 수 있어요</span></div>
+    지은이 <b>건강마컨</b><br>
+    펴낸곳 <b>건강마컨 건강백서</b><br>
+    <span class="muted">2026년 10월 기준</span>
+  </div>
+</section>
+
+<section id="toc" class="pb">
+  <h1 class="sec">목차</h1>
+  <table class="toc">
+    <tr><td class="k"><a href="#start">시작</a></td><td><a href="#start">프롤로그 · 서랍 속 영수증이 그냥 종이가 아닌 이유</a></td></tr>
+    <tr><td class="k"><a href="#ch1">1장</a></td><td><a href="#ch1">왜 부모님은 청구를 안 하실까 · 다섯 가지 벽</a></td></tr>
+    <tr><td class="k"><a href="#ch2">2장</a></td><td><a href="#ch2">청구 원칙 · 3대 착각 vs 찾기·모으기·보내기·확인하기</a></td></tr>
+    <tr><td class="k"><a href="#ch3">3장</a></td><td><a href="#ch3">체크 1 보험 찾기와 서류 모으기 (상황 1~15)</a></td></tr>
+    <tr><td class="k"><a href="#ch4">4장</a></td><td><a href="#ch4">체크 2 청구 보내기 · 대신 청구할 때 · 받은 뒤 (상황 16~30)</a></td></tr>
+    <tr><td class="k"><a href="#appx">5장</a></td><td><a href="#appx">부록 · 보험 한 장 정리표 · 청구 서류 체크표 · 청구 기록장</a></td></tr>
+    <tr><td class="k"><a href="#end">끝</a></td><td><a href="#end">에필로그 · 자주 묻는 질문 · 이용 안내 · 면책조항 · 판권</a></td></tr>
+  </table>
+  <div class="notice red">
+    <b>보험 청구 때문에 진료를 미루지 마세요.</b> 갑자기 한쪽 팔다리에 힘이 빠지거나 말이 어눌해질 때, 얼굴 한쪽이 처질 때, 가슴을 누르는 통증이나 심하게 숨이 찰 때, 의식이 흐려지거나 경련이 있을 때는 서류보다 먼저 119에 연락하세요. 청구는 진료가 끝난 뒤에 천천히 해도 돼요.
+  </div>
+  <p></p>
+  <div class="notice">
+    이 책은 부모님 실손의료보험 청구를 자녀가 도울 때 알아 두면 좋은 <b>일반 정보와 순서</b>를 담은 참고 자료예요. 특정 보험사나 상품을 추천하지 않으며, 보장 범위·필요 서류·지급 여부는 가입한 상품의 약관과 보험사 안내가 기준이에요. 보험 가입·해지 같은 판단은 보험사와 충분히 상의하세요.
+  </div>
+</section>
+
+<section id="start" class="pb">
+  <h2 class="pt">프롤로그 · 서랍 속 영수증이 그냥 종이가 아닌 이유</h2>
+  <p>친정에 가면 TV 옆 서랍에 병원 영수증이 수북할 때가 있어요. "이거 보험 청구는 하셨어요?" 여쭤보면 "몇 푼 된다고, 귀찮아." 하시죠. 무슨 보험을 들었는지도 정확히 모르시는 경우가 많고요.</p>
+  <p>부모님 잘못이 아니에요. 서류 이름은 낯설고, 보험사 앱은 글씨가 작고, 콜센터는 오래 기다려야 해요. 병원에 다녀오신 날은 몸도 지쳐 계시고요.</p>
+  <p>이 책은 자녀가 <b>옆에서 같이 할 때도, 멀리서 대신 챙길 때도</b> 쓸 수 있게 정리했어요. 핵심은 네 단계예요. <b>보험 찾기 → 서류 모으기 → 청구 보내기 → 받은 금액 확인하기.</b></p>
+  <div class="mentor">
+    <div class="lb">멘토의 따뜻한 조언</div>
+    <p>보험금은 부모님이 오랫동안 보험료를 내며 준비해 두신 몫이에요. 자녀가 챙겨 드리는 건 돈 문제가 아니라 <b>부모님의 수고를 끝까지 지켜 드리는 일</b>이에요.</p>
+  </div>
+  <h4>이 책 사용법</h4>
+  <ol class="use">
+    <li>1~2장으로 <b>어디서 막히는지, 어떤 순서로 할지</b> 알아 둬요.</li>
+    <li>부모님 댁에 가는 날, 부록 <b>보험 한 장 정리표</b>를 함께 채워요.</li>
+    <li>병원에 다녀오실 때마다 <b>청구 서류 체크표</b>대로 모아 두고, 청구 기록장에 적어요.</li>
+  </ol>
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/corerun_1?nt_source=geongang&amp;nt_medium=shelf&amp;nt_detail=eb_claim_shelf" data-hit="shop-claim" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>코어런보조기 스토어</b><small>부모님 생활 보호대·보조기 모음</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>건강마컨 책장 무료 전자책 45권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/gcmind_7/" target="_blank" rel="noopener">인스타 @gcmind_7</a> · <a href="https://drive.google.com/file/d/16sAE_GW63bHvx02FJKGi4QTlK9DaKvq8/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/koko7" target="_blank" rel="noopener">링크 모음</a></div>
+</section>
+
+<section id="ch1" class="pb">
+  <div class="ch-head">
+    <div class="lab">제1장 · 왜 청구를 안 하실까</div>
+    <div class="big">모름 · 귀찮음 · 서류 · 앱 · 거리</div>
+    <div class="sub">부모님 실손 청구가 멈추는 다섯 가지</div>
+    <div class="desc">어디서 막히는지 알면 자녀가 도울 곳이 보여요.</div>
+  </div>
+  <h3>청구 앞의 다섯 가지 벽</h3>
+  <table class="t">
+    <tr><th style="width:18%">벽</th><th style="width:44%">이런 일이 생겨요</th><th>자녀가 할 수 있는 것</th></tr>
+    <tr><td>모름</td><td>무슨 보험이 있는지, 실손이 있는지 기억이 안 나세요</td><td>생명·손해보험협회 <b>'내보험찾아줌'</b>으로 가입 내역 확인 돕기</td></tr>
+    <tr><td>귀찮음</td><td>"몇 푼 된다고" 하며 영수증을 버리세요</td><td>영수증 <b>모으는 봉투 하나</b>를 정해 드리기</td></tr>
+    <tr><td>서류</td><td>영수증·세부내역서·처방전, 무엇이 필요한지 헷갈려요</td><td>부록 <b>청구 서류 체크표</b>를 냉장고에 붙여 두기</td></tr>
+    <tr><td>앱</td><td>보험사 앱·실손24 앱 화면이 낯설고 글씨가 작아요</td><td>처음 한 번은 <b>옆에서 같이</b> 해 보고, 그다음엔 대신 청구 방법 정하기</td></tr>
+    <tr><td>거리</td><td>자녀가 멀리 살아서 서류를 받기 어려워요</td><td>영수증 <b>사진 받기</b> + 위임 방법 미리 정해 두기</td></tr>
+  </table>
+  <h3>먼저 알아 둘 세 단어</h3>
+  <p><b>계약자</b>는 보험료를 내는 사람, <b>피보험자</b>는 보험의 대상이 되는 사람(아픈 사람), <b>수익자</b>는 보험금을 받는 사람이에요. 부모님 실손보험은 보통 부모님이 피보험자이고, 보험금을 청구하고 받을 권리는 수익자에게 있어요. 그래서 자녀가 청구할 때는 <b>부모님의 동의(위임)</b>가 필요해요.</p>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>부모님께 전화로 <b>"병원 영수증, 버리지 말고 봉투 하나에 모아 두세요"</b> 한 가지만 부탁드려 보세요.</p>
+  </div>
+</section>
+
+<section id="ch2" class="pb">
+  <div class="ch-head">
+    <div class="lab">제2장 · 청구 원칙</div>
+    <div class="big">착각 → 원칙</div>
+    <div class="sub">3대 착각 vs 찾기·모으기·보내기·확인하기</div>
+    <div class="desc">한 번 순서를 잡으면 다음부터는 10분이면 돼요.</div>
+  </div>
+  <h3>부모님 실손 청구에 대한 3대 착각</h3>
+  <table class="t">
+    <tr><th style="width:31%">✕ 흔한 오해</th><th style="width:37%">실제로는</th><th>✓ 이렇게 바꿔요</th></tr>
+    <tr><td>"소액은 청구해 봐야 소용없다"</td><td>자기부담금을 뺀 금액이 나오는 구조라 작은 진료도 모이면 금액이 돼요. 상품마다 자기부담금이 달라요</td><td>"모아서 한 번에"</td></tr>
+    <tr><td>"시간 지나면 못 받는다, 이미 늦었다"</td><td>보험금 청구권은 보통 <b>3년</b>이 지나면 소멸해요(상법 제662조). 3년 안이면 지금도 청구할 수 있어요</td><td>"3년 안 영수증부터"</td></tr>
+    <tr><td>"실손 두 개면 두 번 받는다"</td><td>실손보험은 실제로 낸 의료비를 보장해서, 여러 개 있어도 낸 돈보다 더 받지 않고 <b>나눠서</b> 받아요</td><td>"중복이면 같이 청구"</td></tr>
+  </table>
+  <h3>찾기 · 모으기 · 보내기 · 확인하기, 이 순서로</h3>
+  <table class="t">
+    <tr><th style="width:18%">단계</th><th style="width:26%">할 일</th><th>자세히</th></tr>
+    <tr><td>1 찾기 (한 번)</td><td>어떤 보험이 있나</td><td>내보험찾아줌·보험증권 확인 → 부록 보험 한 장 정리표에 보험사·상품·콜센터 적기</td></tr>
+    <tr><td>2 모으기 (병원 갈 때마다)</td><td>서류 챙기기</td><td>진료비 영수증 · 진료비 세부내역서 · 약제비 영수증(처방전) → 봉투 하나에</td></tr>
+    <tr><td>3 보내기</td><td>청구하기</td><td>연계 병원이면 실손24 앱·홈페이지 / 아니면 보험사 앱 사진 청구·팩스·우편·방문</td></tr>
+    <tr><td>4 확인하기</td><td>받은 금액 보기</td><td>지급 안내 문자 확인 → 청구 기록장에 날짜·금액 적기 → 궁금하면 보험사에 문의</td></tr>
+  </table>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>부모님 댁 서랍에서 <b>최근 3년 안</b> 병원·약국 영수증을 찾아 날짜순으로 클립 하나에 묶어 두세요.</p>
+  </div>
+</section>
+
+<section id="ch3" class="pb tight">
+  <div class="ch-head compact">
+    <div class="lab">제3장 · 체크 1</div>
+    <div class="big">상황 01 → 15</div>
+    <div class="sub">보험 찾기와 서류 모으기</div>
+    <div class="desc">✕ 흔한 모습 → ✓ 이렇게 바꿔요</div>
+  </div>
+  <p class="hint">✕ 흔한 모습을 누르면 ✓ 바꾸는 방법이 펼쳐져요</p><div class="grp">[보험 찾기] 상황 1~5</div>
+  <details class="item"><summary><span class="no">01</span><span class="st"><b class="h">무슨 보험이 있는지 모르실 때</b><div class="x">"옛날에 하나 든 것 같은데"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">생명보험협회·손해보험협회가 함께 운영하는 <b>'내보험찾아줌'</b>(cont.insure.or.kr)에서 가입한 보험과 아직 안 찾아간 보험금을 조회할 수 있어요. 본인 인증으로 조회하는 게 기본이라 <b>부모님 휴대폰으로 같이</b> 해요.</div></div></details>
+  <details class="item"><summary><span class="no">02</span><span class="st"><b class="h">보험증권이 어디 있는지 모를 때</b><div class="x">서랍을 다 뒤지기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">보험사 콜센터에 부모님이 직접 전화하시면 가입 상품과 실손 특약이 있는지 알려 줘요. 받은 내용은 부록 <b>보험 한 장 정리표</b>에 적어요.</div></div></details>
+  <details class="item"><summary><span class="no">03</span><span class="st"><b class="h">실손이 여러 개인 것 같을 때</b><div class="x">한 곳에만 청구하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">개인 실손과 회사 단체 실손처럼 두 개가 있으면, 낸 의료비 안에서 <b>나눠서</b> 받아요. 한 곳에만 청구하면 덜 받을 수 있으니 <b>두 곳 모두</b> 청구해요.</div></div></details>
+  <details class="item"><summary><span class="no">04</span><span class="st"><b class="h">가입 시기를 모를 때</b><div class="x">"실손은 다 똑같지"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">실손보험은 가입한 시기에 따라 자기부담금·보장 범위가 달라요. 정리표에 <b>가입 연도</b>를 적어 두면 보험사에 물어볼 때 빨라요.</div></div></details>
+  <details class="item"><summary><span class="no">05</span><span class="st"><b class="h">콜센터 번호를 매번 찾을 때</b><div class="x">검색하다 광고에 걸리기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">보험사 <b>공식 콜센터 번호</b>를 정리표와 자녀 휴대폰 연락처에 저장해요. 문자로 온 낯선 링크는 누르지 말고 공식 번호로 확인해요.</div></div></details>
+  <div class="grp">[서류 알기] 상황 6~10</div>
+  <details class="item"><summary><span class="no">06</span><span class="st"><b class="h">어떤 서류가 필요한지 모를 때</b><div class="x">영수증만 찍어 보내기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">기본은 <b>진료비 영수증(계산서) · 진료비 세부내역서 · 약제비 영수증</b>이에요. 금액이 크거나 입원했다면 진단서·입퇴원확인서 등을 더 요청하기도 해요. 상품·보험사마다 달라 <b>콜센터에 먼저</b> 물어봐요.</div></div></details>
+  <details class="item"><summary><span class="no">07</span><span class="st"><b class="h">세부내역서를 안 받아 오셨을 때</b><div class="x">다시 병원 가기 귀찮아 포기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">진료비 세부내역서는 <b>수납 창구에서 요청</b>하면 받을 수 있어요. 다음부터는 "영수증이랑 세부내역서 같이 주세요" 한 문장을 부모님 메모에 적어 드려요.</div></div></details>
+  <details class="item"><summary><span class="no">08</span><span class="st"><b class="h">약국 영수증을 버리셨을 때</b><div class="x">"약값은 얼마 안 되니까"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">약값도 실손 대상이 될 수 있어요. 약국에서 <b>약제비 영수증</b>을 받고, 필요하면 처방전 사본도 함께 챙겨요.</div></div></details>
+  <details class="item"><summary><span class="no">09</span><span class="st"><b class="h">질병 코드가 필요하다고 할 때</b><div class="x">무슨 말인지 몰라 멈추기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">보험사가 질병분류기호(질병 코드)를 요청하면, 처방전이나 진단서에 적혀 있는지 확인해요. 없으면 병원에 "보험 청구용으로 코드가 들어간 서류가 필요해요"라고 말해요.</div></div></details>
+  <details class="item"><summary><span class="no">10</span><span class="st"><b class="h">서류 발급비가 아까울 때</b><div class="x">진단서부터 떼기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">진단서는 발급 비용이 들 수 있어요. 소액 청구는 영수증·세부내역서만으로 되는 경우가 있으니 <b>떼기 전에 보험사에 필요한지</b> 먼저 물어봐요.</div></div></details>
+  <div class="grp">[모아 두기] 상황 11~15</div>
+  <details class="item"><summary><span class="no">11</span><span class="st"><b class="h">영수증이 여기저기 흩어질 때</b><div class="x">지갑·가방·서랍에 따로따로</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">현관 가까운 곳에 <b>'병원 봉투'</b> 하나를 정해요. 병원·약국에 다녀오시면 그날 받은 종이를 전부 넣으시게 해요.</div></div></details>
+  <details class="item"><summary><span class="no">12</span><span class="st"><b class="h">영수증 글씨가 바래 갈 때</b><div class="x">몇 달 뒤 꺼냈더니 안 보임</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">받은 날 <b>사진</b>을 찍어 가족 단톡이나 자녀 휴대폰 앨범에 모아요. 종이는 청구가 끝날 때까지 봉투에 그대로 둬요.</div></div></details>
+  <details class="item"><summary><span class="no">13</span><span class="st"><b class="h">3년이 넘은 영수증이 섞여 있을 때</b><div class="x">전부 다 청구하려다 지침</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">보험금 청구권은 보통 <b>사고(진료) 날부터 3년</b>이에요. 날짜순으로 정리하고 <b>오래된 것부터</b> 먼저 청구해요.</div></div></details>
+  <details class="item"><summary><span class="no">14</span><span class="st"><b class="h">여러 병원을 다니실 때</b><div class="x">어느 병원 영수증인지 헷갈림</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">봉투 겉면에 <b>병원 이름 · 진료 날짜 · 금액</b>을 한 줄씩 적어 두면 청구 때 빠진 게 바로 보여요.</div></div></details>
+  <details class="item"><summary><span class="no">15</span><span class="st"><b class="h">입원 예정이 있을 때</b><div class="x">퇴원하고 나서 서류 찾기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">입원 전 보험사에 <b>퇴원할 때 받아야 할 서류</b>를 미리 물어 적어 둬요. 퇴원 수납 때 한 번에 받으면 다시 갈 일이 없어요.</div></div></details>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>부모님과 함께 <b>내보험찾아줌</b>을 한 번 조회하고, 나온 보험사와 콜센터 번호를 정리표 첫 줄에 적어 두세요.</p>
+  </div>
+</section>
+
+<section id="ch4" class="pb tight">
+  <div class="ch-head compact">
+    <div class="lab">제4장 · 체크 2</div>
+    <div class="big">상황 16 → 30</div>
+    <div class="sub">청구 보내기 · 대신 청구할 때 · 받은 뒤</div>
+    <div class="desc">서류를 모았다면, 이제 보내고 확인할 차례예요.</div>
+  </div>
+  <div class="grp">[청구 보내기] 상황 16~21</div>
+  <details class="item"><summary><span class="no">16</span><span class="st"><b class="h">서류 없이 청구하고 싶을 때</b><div class="x">"그런 게 있어?"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">보험개발원이 운영하는 <b>'실손24'</b>(앱·silson24.or.kr, 콜센터 1811-3000)는 연계된 병원·약국의 영수증·세부내역서·처방전을 보험사로 바로 보내 줘요. 2025년 10월 25일부터 의원·약국까지 대상이 넓어졌어요.</div></div></details>
+  <details class="item"><summary><span class="no">17</span><span class="st"><b class="h">다닌 병원이 실손24에 되는지 모를 때</b><div class="x">무작정 앱에서 찾다 포기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">아직 모든 곳이 연계된 건 아니에요. 금융위원회 발표(2026년 4월 1일 기준)로 연계를 마친 곳은 병원·보건소 56.1%, 의원·약국 26.2%예요. 앱에서 병원이 안 나오면 <b>보험사 앱 사진 청구</b>로 바꿔요.</div></div></details>
+  <details class="item"><summary><span class="no">18</span><span class="st"><b class="h">병원 이름이 기억 안 날 때</b><div class="x">"그 동네 정형외과였는데"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">실손24 앱에는 진료내역 조회(앱 안내 기준 최대 3년)와 다녀온 병원 찾기 기능이 있어요. 부모님 인증으로 함께 열어 봐요.</div></div></details>
+  <details class="item"><summary><span class="no">19</span><span class="st"><b class="h">연계 안 된 병원일 때</b><div class="x">청구를 미루다 잊기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">보험사 앱이나 홈페이지에서 <b>서류 사진을 올려</b> 청구하거나, 팩스·우편·방문으로 낼 수 있어요. 방법은 보험사마다 달라 콜센터에 물어봐요.</div></div></details>
+  <details class="item"><summary><span class="no">20</span><span class="st"><b class="h">사진이 흐릿하게 찍힐 때</b><div class="x">다시 보내 달라는 연락</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">밝은 곳에서 종이를 <b>평평하게 펴고</b> 네 귀퉁이가 다 나오게 위에서 찍어요. 금액·날짜·병원 이름이 또렷한지 확인 후 보내요.</div></div></details>
+  <details class="item"><summary><span class="no">21</span><span class="st"><b class="h">보험금 받을 계좌가 헷갈릴 때</b><div class="x">자녀 계좌 적기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">보험금은 보통 <b>수익자(부모님) 명의 계좌</b>로 받아요. 부모님 계좌 번호를 정리표에 적어 두면 매번 묻지 않아도 돼요.</div></div></details>
+  <div class="grp">[자녀가 대신 청구할 때] 상황 22~26</div>
+  <details class="item"><summary><span class="no">22</span><span class="st"><b class="h">부모님이 앱을 못 쓰실 때</b><div class="x">자녀 휴대폰으로 그냥 진행</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">실손24 앱에는 <b>'나의부모/제3자 청구'</b> 기능이 있어 자녀가 청구서를 대신 쓸 수 있고, 부모님의 위임 동의는 <b>카카오톡 알림톡</b>으로 받는다고 안내돼요(앱 안내 기준). 부모님께 "카톡 오면 동의 눌러 주세요"라고 미리 말씀드려요.</div></div></details>
+  <details class="item"><summary><span class="no">23</span><span class="st"><b class="h">보험사에 서류로 대신 청구할 때</b><div class="x">자녀 신분증만 들고 가기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">보험사마다 다르지만 보통 <b>위임장 · 부모님 인감증명서(또는 본인서명사실확인서) · 대리인 신분증 · 가족관계증명서</b> 등을 요구해요. 가기 전에 콜센터에 <b>"자녀 대리 청구 서류"</b>를 꼭 물어봐요.</div></div></details>
+  <details class="item"><summary><span class="no">24</span><span class="st"><b class="h">위임장 서식을 모를 때</b><div class="x">인터넷 아무 양식이나 쓰기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">보험사 홈페이지 서식 자료실에 <b>그 회사 위임장</b>이 있는 경우가 많아요. 그 양식을 받아 부모님이 직접 서명하시게 해요.</div></div></details>
+  <details class="item"><summary><span class="no">25</span><span class="st"><b class="h">부모님이 앞으로 직접 청구하기 어려워질까 걱정될 때</b><div class="x">그때 가서 생각하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">상품에 따라 <b>지정대리청구인</b>을 미리 정해 두는 제도가 있어요. 부모님이 건강하실 때 보험사에 "지정대리청구인 지정이 되나요?"라고 함께 물어봐요.</div></div></details>
+  <details class="item"><summary><span class="no">26</span><span class="st"><b class="h">형제자매가 각자 챙길 때</b><div class="x">같은 영수증을 두 번 보내기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">청구 담당은 <b>한 사람</b>으로 정하고, 부록 청구 기록장을 사진으로 가족 단톡에 올려요. 중복 청구·빠뜨림이 줄어요.</div></div></details>
+  <div class="grp">[받은 뒤] 상황 27~30</div>
+  <details class="item"><summary><span class="no">27</span><span class="st"><b class="h">생각보다 적게 나왔을 때</b><div class="x">"원래 이런가 보다" 하고 넘기기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">지급 안내에 적힌 <b>자기부담금·보장 제외 항목</b>을 확인하고, 이해가 안 되면 보험사에 <b>"지급 내역을 설명해 주세요"</b>라고 요청해요.</div></div></details>
+  <details class="item"><summary><span class="no">28</span><span class="st"><b class="h">지급이 안 된다는 연락을 받았을 때</b><div class="x">바로 포기하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">거절 사유를 <b>문서로</b> 받아 두고, 보험사에 다시 문의해요. 설명이 납득되지 않으면 금융감독원(국번 없이 1332)에 상담·민원을 넣을 수 있어요.</div></div></details>
+  <details class="item"><summary><span class="no">29</span><span class="st"><b class="h">병원비가 한 해에 많이 쌓였을 때</b><div class="x">실손만 생각하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">건강보험의 <b>본인부담상한제</b>로 돌려받을 돈이 있는지도 함께 확인해요. 건강마컨 「부모님 병원비 많이 냈다면」 책에 정리해 두었어요.</div></div></details>
+  <details class="item"><summary><span class="no">30</span><span class="st"><b class="h">"보험금 찾아 드려요" 문자가 올 때</b><div class="x">링크 눌러 개인정보 입력</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">출처가 불분명한 문자·전화의 링크는 누르지 말고, <b>보험사 공식 앱이나 공식 콜센터</b>로만 확인해요. 부모님께도 "보험금 문자는 나한테 먼저 보여 줘요"라고 말씀드려요.</div><div class="sos">이미 개인정보를 입력했다면 바로 보험사·은행에 알리고 경찰(112)에 상담하세요.</div></div></details>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>부모님 보험사 콜센터에 <b>"자녀가 대신 청구하려면 무엇이 필요한가요?"</b> 한 가지만 물어 정리표에 적어 두세요.</p>
+  </div>
+</section>
+
+<section id="appx" class="pb">
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/corerun_1?nt_source=geongang&amp;nt_medium=shelf&amp;nt_detail=eb_claim_shelf" data-hit="shop-claim" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>코어런보조기 스토어</b><small>부모님 생활 보호대·보조기 모음</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>건강마컨 책장 무료 전자책 45권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/gcmind_7/" target="_blank" rel="noopener">인스타 @gcmind_7</a> · <a href="https://drive.google.com/file/d/16sAE_GW63bHvx02FJKGi4QTlK9DaKvq8/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/koko7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="chk nobreak">
+    <div class="ct">보험 한 장 정리표</div>
+    <div class="cs">부모님 댁에 가는 날 함께 채워요 · 사진으로 형제자매와 나눠요</div>
+    <table class="memo">
+      <tr><td class="lbl">보험 1</td><td>보험사 <span class="blank"></span> · 상품 <span class="blank"></span> · 가입 <span class="blank"></span>년 · <label class="ck"><input type="checkbox">실손 있음</label></td></tr>
+      <tr><td class="lbl">보험 2</td><td>보험사 <span class="blank"></span> · 상품 <span class="blank"></span> · 가입 <span class="blank"></span>년 · <label class="ck"><input type="checkbox">실손 있음</label></td></tr>
+      <tr><td class="lbl">보험 3</td><td>보험사 <span class="blank"></span> · 상품 <span class="blank"></span> · 가입 <span class="blank"></span>년 · <label class="ck"><input type="checkbox">단체보험</label></td></tr>
+      <tr><td class="lbl">콜센터</td><td>1. ☎ <span class="blank"></span> 2. ☎ <span class="blank"></span> 3. ☎ <span class="blank"></span></td></tr>
+      <tr><td class="lbl">받는 계좌</td><td>부모님 명의 · <span class="blank"></span> 은행 · <span class="blank"></span></td></tr>
+      <tr><td class="lbl">대리 청구</td><td><label class="ck"><input type="checkbox">실손24 나의부모 청구 </label><label class="ck"><input type="checkbox">보험사 위임장 </label><label class="ck"><input type="checkbox">지정대리청구인 </label><span class="blank"></span></td></tr>
+      <tr><td class="lbl">청구 담당</td><td>이름 <span class="blank"></span> · 관계 <span class="blank"></span> · ☎ <span class="blank"></span></td></tr>
+      <tr><td class="lbl">확인한 날</td><td><span class="blank"></span>년 <span class="blank"></span>월 <span class="blank"></span>일</td></tr>
+    </table>
+  </div>
+  <div class="card nobreak" style="margin-top:6mm">
+    <div class="ct">청구 서류 체크표 · 냉장고에 붙여요</div>
+    <div class="cs">병원·약국에서 "보험 청구할 거예요"라고 말하고 받아요</div>
+    <div class="cols">
+      <div>
+        <div class="cg"><span class="gh">통원 (기본)</span><ol>
+          <li><span class="i">1</span>진료비 영수증</li>
+          <li><span class="i">2</span>진료비 세부내역서</li>
+          <li><span class="i">3</span>약제비 영수증</li>
+          <li><span class="i">4</span>처방전 사본 (요청 시)</li>
+          <li><span class="i">5</span>받은 날 사진 찍기</li></ol></div>
+      </div>
+      <div>
+        <div class="cg"><span class="gh">입원·큰 금액</span><ol>
+          <li><span class="i">6</span>입퇴원확인서</li>
+          <li><span class="i">7</span>진단서 (필요한지 먼저 묻기)</li>
+          <li><span class="i">8</span>수술확인서 (수술 시)</li>
+          <li><span class="i">9</span>대리 청구면 위임 서류</li>
+          <li><span class="i">10</span>보험사에 빠진 서류 확인</li></ol></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="pb">
+  <div class="chk nobreak">
+    <div class="ct">청구 기록장 · 가족 단톡에 사진으로</div>
+    <div class="cs">보낸 날과 받은 날을 적어 두면 빠뜨림·중복이 없어요</div>
+    <table class="memo">
+      <tr><td class="lbl">진료 1</td><td><span class="blank"></span>월 <span class="blank"></span>일 · 병원 <span class="blank"></span> · 낸 돈 <span class="blank"></span>원 · 보낸 날 <span class="blank"></span> · 받은 돈 <span class="blank"></span>원</td></tr>
+      <tr><td class="lbl">진료 2</td><td><span class="blank"></span>월 <span class="blank"></span>일 · 병원 <span class="blank"></span> · 낸 돈 <span class="blank"></span>원 · 보낸 날 <span class="blank"></span> · 받은 돈 <span class="blank"></span>원</td></tr>
+      <tr><td class="lbl">진료 3</td><td><span class="blank"></span>월 <span class="blank"></span>일 · 병원 <span class="blank"></span> · 낸 돈 <span class="blank"></span>원 · 보낸 날 <span class="blank"></span> · 받은 돈 <span class="blank"></span>원</td></tr>
+      <tr><td class="lbl">진료 4</td><td><span class="blank"></span>월 <span class="blank"></span>일 · 병원 <span class="blank"></span> · 낸 돈 <span class="blank"></span>원 · 보낸 날 <span class="blank"></span> · 받은 돈 <span class="blank"></span>원</td></tr>
+      <tr><td class="lbl">진료 5</td><td><span class="blank"></span>월 <span class="blank"></span>일 · 병원 <span class="blank"></span> · 낸 돈 <span class="blank"></span>원 · 보낸 날 <span class="blank"></span> · 받은 돈 <span class="blank"></span>원</td></tr>
+      <tr><td class="lbl">보험사에 물을 것</td><td></td></tr>
+    </table>
+  </div>
+  <div class="chk nobreak" style="margin-top:6mm">
+    <div class="ct">콜센터에 물어볼 다섯 문장</div>
+    <div class="cs">전화 전에 부모님 이름·생년월일·증권번호(있으면)를 옆에 두세요</div>
+    <table class="memo">
+      <tr><td class="lbl">1</td><td>"실손 특약이 있나요? 가입 연도와 자기부담금이 어떻게 되나요?"</td></tr>
+      <tr><td class="lbl">2</td><td>"이번 진료 금액이면 어떤 서류가 필요한가요? 진단서도 필요한가요?"</td></tr>
+      <tr><td class="lbl">3</td><td>"자녀가 대신 청구하려면 어떤 서류가 필요한가요?"</td></tr>
+      <tr><td class="lbl">4</td><td>"지정대리청구인을 정할 수 있나요?"</td></tr>
+      <tr><td class="lbl">5</td><td>"지급 내역을 쉽게 설명해 주실 수 있나요?"</td></tr>
+    </table>
+  </div>
+</section>
+
+<section id="end" class="pb">
+  <h2 class="pt">에필로그 · 봉투 하나가 지키는 것</h2>
+  <p>부모님 보험을 챙기다 보면 처음엔 어색해요. "그런 걸 뭘 해" 하시고, 자녀도 서류 이름부터 낯설죠. 그래도 봉투 하나, 정리표 한 장이 생기면 달라져요. 병원에 다녀오신 날 영수증이 봉투로 들어가고, 한 달에 한 번 자녀가 사진을 받아 청구하면 끝이에요.</p>
+  <p>매번 옆에 있지 못해도 괜찮아요. 카톡으로 영수증 사진을 받고, 위임 동의를 한 번 눌러 주시는 것만으로도 부모님은 <b>혼자 챙기지 않아도 된다고</b> 느끼세요.</p>
+  <div class="mentor">
+    <div class="lb">멘토의 마지막 한마디</div>
+    <p>보험금 청구는 돈을 받는 일이기도 하지만, <b>"엄마 아빠 병원 다녀온 거 내가 다 알고 있어요"</b>라고 말해 드리는 일이기도 해요.</p>
+  </div>
+  <h2 class="pt" style="margin-top:7mm">자주 묻는 질문</h2>
+  <div class="faq">
+    <div class="q">Q. 자녀가 부모님 보험을 마음대로 조회할 수 있나요?</div>
+    <p class="a">A. 보험 정보는 부모님 개인정보라 본인 인증이나 위임이 필요해요. 부모님 휴대폰으로 함께 조회하거나, 보험사에 위임 서류를 물어보세요.</p>
+    <div class="q">Q. 몇 년 전 영수증도 청구할 수 있나요?</div>
+    <p class="a">A. 보험금 청구권은 보통 사고(진료) 날부터 3년이 지나면 소멸해요(상법 제662조). 3년 안의 것부터 날짜순으로 정리해 청구해 보세요. 정확한 판단은 보험사에 확인하세요.</p>
+    <div class="q">Q. 어느 보험사 실손이 좋은지 알려 주세요.</div>
+    <p class="a">A. 이 책은 특정 보험사나 상품을 추천하지 않아요. 가입·전환·해지는 부모님 건강 상태와 상품 조건에 따라 달라지니 보험사와 충분히 상의하세요.</p>
+  </div>
+</section>
+
+<section class="pb">
+  <h2 class="pt">이용 안내</h2>
+  <ol class="guide">
+    <li>이 책은 2026년 10월 기준으로 금융위원회 보도자료(2026년 4월 15일, 실손24 연계 현황 2026년 4월 1일 기준), 실손24(보험개발원) 앱 공개 안내, 상법 제662조(소멸시효), 생명·손해보험협회 '내보험찾아줌' 안내 등을 바탕으로 정리한 <b>교육 참고 자료</b>입니다.</li>
+    <li>필요 서류·대리 청구 방법·지급 여부·자기부담금은 보험사와 상품, 가입 시기에 따라 다르며, 가입한 상품의 약관과 보험사 안내가 우선합니다.</li>
+    <li>실손24 연계 병원·약국과 앱 기능은 계속 바뀔 수 있으므로 이용 전 실손24 누리집(silson24.or.kr)이나 콜센터(1811-3000)에서 최신 내용을 확인하십시오.</li>
+    <li>이 책은 특정 보험사·보험 상품을 추천하거나 가입·해지를 권유하지 않습니다.</li>
+  </ol>
+  <div class="disc">
+    <div class="dh">[면책조항 및 안내 고지]</div>
+    <p>본 전자책은 일반 정보 제공 목적의 <b>참고 자료</b>이며 법률·보험 상담이나 의료 판단을 대신하지 않습니다. 갑작스러운 한쪽 팔다리 힘 빠짐·말 어눌함·얼굴 처짐, 가슴 통증, 심한 호흡곤란, 의식 변화·경련 등이 있는 경우 <b>본서를 참고하기에 앞서</b> 즉시 119에 연락하거나 진료를 받으십시오.</p>
+  </div>
+  <h2 class="pt" style="margin-top:5mm">책임 및 저작권 안내</h2>
+  <ol class="guide">
+    <li>저자와 펴낸곳은 정보의 정확성을 위해 노력하였으나, 이 책의 내용을 근거로 한 개인의 판단과 그 결과에 대해 법적 책임을 지지 않습니다.</li>
+    <li>건강마컨은 닥터코어런을 운영하는 (주)옥시젠인터렉티브가 만드는 건강 정보 채널입니다. 책 속 배너와 링크는 저자가 운영하는 채널 및 판매처로 연결되며, 이 책의 본문은 특정 상품의 효능이나 효과를 보증하지 않습니다.</li>
+    <li>이 책의 저작권은 건강마컨에게 있으며, 개인적 이용(가정 내 인쇄 및 정리표·기록장 인쇄 포함)을 제외한 무단 복제·배포·재판매·공중송신·2차 가공을 금합니다.</li>
+  </ol>
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/corerun_1?nt_source=geongang&amp;nt_medium=shelf&amp;nt_detail=eb_claim_shelf" data-hit="shop-claim" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>코어런보조기 스토어</b><small>부모님 생활 보호대·보조기 모음</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>건강마컨 책장 무료 전자책 45권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/gcmind_7/" target="_blank" rel="noopener">인스타 @gcmind_7</a> · <a href="https://drive.google.com/file/d/16sAE_GW63bHvx02FJKGi4QTlK9DaKvq8/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/koko7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="colophon" style="margin-top:3mm;padding-top:3mm">
+    <div class="bt">《부모님 병원비 실손보험 청구 30》</div>
+    지은이 건강마컨 · 펴낸곳 건강마컨 건강백서<br>
+    2026년 10월 기준 초판<br>
+    ⓒ 건강마컨. All rights reserved.
+  </div>
+</section>
+
+<div id="guide"><div class="gbox"></div></div><script>window.SHELF={"ch": "health", "short": "건강마컨 책장"};</script><script>
+(function(){
+  var C = window.SHELF, NS = /localhost|127\.0\.0\.1|^$/.test(location.hostname) ? 'oxy-books-test' : 'oxy-books';
+  function hit(k){ try { fetch('https://abacus.jasoncameron.dev/hit/' + NS + '/' + C.ch + '-' + k, {mode:'cors', keepalive:true}).catch(function(){}); } catch(e){} }
+  window.shelfHit = hit;
+  var ua = navigator.userAgent;
+  var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  var android = /Android/i.test(ua), ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var kakao = /KAKAOTALK/i.test(ua);
+  var inapp = kakao || /Instagram|FBAN|FBAV|FB_IAB|NAVER\(|NAVER|Line\/|DaumApps|Threads|BAND\//i.test(ua);
+  var samsung = /SamsungBrowser/i.test(ua);
+  if (standalone) document.documentElement.classList.add('standalone');
+  var page = document.body.dataset.page;
+  var first = !sessionStorage.getItem('sh_seen'); sessionStorage.setItem('sh_seen', '1');
+  if (page === 'shelf') { hit('open'); if (first && (standalone || /from=home/.test(location.search))) hit('home'); }
+  else { hit('book-' + document.body.dataset.key); if (first && standalone) hit('home'); }
+
+  var deferred = null;
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred = e; });
+  window.addEventListener('appinstalled', function(){ hit('installed'); });
+
+  var here = location.href.split('#')[0];
+  function chromeIntent(){ return 'intent://' + location.host + location.pathname + location.search + '#Intent;scheme=https;package=com.android.chrome;end'; }
+  function guideHTML(){
+    var s = '<b class="gt">📌 홈 화면에 책장 저장하기</b>';
+    if (inapp) {
+      s += '<p class="gw">지금은 인스타·카톡·네이버 같은 <b>앱 안 화면</b>이라 바로 저장이 안 돼요. 먼저 Chrome이나 Safari로 열어 주세요.</p>';
+      if (kakao) s += '<a class="gbtn" href="kakaotalk://web/openExternal?url=' + encodeURIComponent(here) + '">기본 브라우저로 열기</a>';
+      else if (android) s += '<a class="gbtn" href="' + chromeIntent() + '">Chrome으로 열기</a><p class="gs">안 열리면: 오른쪽 위 <b>⋮</b> → <b>다른 브라우저로 열기</b>(또는 Chrome에서 열기)</p>';
+      else s += '<ol class="gl"><li>오른쪽 위(또는 아래) <b>···</b> 누르기</li><li><b>Safari로 열기</b>(외부 브라우저로 열기) 누르기</li><li>Safari에서 이 버튼을 한 번 더 누르면 저장 방법이 나와요</li></ol>';
+      s += '<button class="gcopy" type="button">주소 복사하기</button><p class="gs">주소를 복사해 Chrome·Safari 주소창에 붙여 넣어도 돼요.</p>';
+    } else if (ios) {
+      s += '<ol class="gl"><li>화면 아래 가운데 <b>공유 버튼(□↑)</b> 누르기<br><span class="gs">버튼이 안 보이면 화면을 살짝 위로 올려 보세요</span></li><li>목록을 올려서 <b>「홈 화면에 추가」</b> 누르기</li><li>오른쪽 위 <b>「추가」</b> 누르면 끝!</li></ol>';
+    } else if (samsung) {
+      s += '<ol class="gl"><li>화면 아래 <b>≡ (메뉴)</b> 누르기</li><li><b>「현재 페이지 추가」</b> → <b>「홈 화면」</b></li><li><b>「추가」</b> 누르면 끝!</li></ol>';
+    } else {
+      s += '<ol class="gl"><li>오른쪽 위 <b>⋮</b> 누르기</li><li><b>「홈 화면에 추가」</b> 또는 <b>「앱 설치」</b> 누르기</li><li><b>「추가」</b>(설치) 누르면 끝!</li></ol>';
+    }
+    s += '<p class="gn">저장하면 홈 화면에 <b>' + C.short + '</b> 아이콘이 생겨요. 새 책이 나오면 책장에 저절로 늘어나요.</p><button class="gclose" type="button">닫기</button>';
+    return s;
+  }
+  function openGuide(){
+    hit('savebtn');
+    if (deferred && !inapp) { var d = deferred; deferred = null; d.prompt(); d.userChoice.then(function(r){ if (r.outcome === 'accepted') hit('installed'); }); return; }
+    var m = document.getElementById('guide');
+    m.querySelector('.gbox').innerHTML = guideHTML(); m.classList.add('on');
+    var cp = m.querySelector('.gcopy');
+    if (cp) cp.onclick = function(){ (navigator.clipboard ? navigator.clipboard.writeText(here) : Promise.reject()).then(function(){ cp.textContent = '복사됐어요 ✓'; }, function(){ prompt('이 주소를 복사하세요', here); }); };
+    m.querySelector('.gclose').onclick = function(){ m.classList.remove('on'); };
+  }
+  document.getElementById('guide').addEventListener('click', function(e){ if (e.target.id === 'guide') this.classList.remove('on'); });
+  document.querySelectorAll('[data-save]').forEach(function(b){ b.addEventListener('click', function(e){ e.preventDefault(); openGuide(); }); });
+  document.querySelectorAll('a[data-hit]').forEach(function(a){ a.addEventListener('click', function(){ hit(a.dataset.hit); }); });
+  if (inapp && !standalone) {
+    var b = document.createElement('div'); b.className = 'inapp';
+    b.innerHTML = '📌 홈 화면에 저장하려면 <b>' + (ios ? 'Safari로' : 'Chrome으로') + ' 열기</b>가 필요해요 <a href="#" data-save>방법</a>';
+    document.body.insertBefore(b, document.body.firstChild);
+    b.querySelector('a').addEventListener('click', function(e){ e.preventDefault(); openGuide(); });
+  }
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function(){});
+
+  // 체크 칸 저장 · 모두 펼치기 (책 쪽)
+  var key = 'ebook_' + (document.body.dataset.key || 'shelf'), saved = {};
+  try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch(e) {}
+  document.querySelectorAll('label.ck input').forEach(function(box, i){
+    box.checked = !!saved[i];
+    box.addEventListener('change', function(){ saved[i] = box.checked; localStorage.setItem(key, JSON.stringify(saved)); });
+  });
+  var all = document.getElementById('openall');
+  if (all) all.addEventListener('click', function(e){ e.preventDefault();
+    var items = document.querySelectorAll('details.item'); var open = !items[0].open;
+    items.forEach(function(d){ d.open = open; }); all.textContent = open ? '모두 접기' : '모두 펼치기'; });
+  // 마지막으로 본 책 기억
+  if (page === 'book') localStorage.setItem('sh_last', JSON.stringify({k: document.body.dataset.key, t: document.title}));
+  var last = document.getElementById('last');
+  if (last) { try { var l = JSON.parse(localStorage.getItem('sh_last')); var a = document.querySelector('.book[data-k="' + l.k + '"]');
+    if (a) { last.innerHTML = '📖 이어 읽기 · <a href="' + a.getAttribute('href') + '">' + a.querySelector('.bt').textContent + '</a>'; last.hidden = false; } } catch(e) {} }
+})();
+</script></body></html>

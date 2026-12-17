@@ -1,5 +1,5 @@
-const V='health-v1';
-const PRE=["./", "index.html", "icon-192.png", "icon-512.png", "apple-touch-icon.png", "floorknee.html", "floorknee.jpg"];
+const V='health-v2';
+const PRE=["./", "index.html", "icon-192.png", "icon-512.png", "apple-touch-icon.png"];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(V).then(c=>c.addAll(PRE)).catch(()=>{}));});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('health-')&&k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin)return;

@@ -1,0 +1,637 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>육아 번아웃일까, 우울일까 _ 건강마컨 건강백서</title><meta name="theme-color" content="#0f766e"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="건강마컨 책장"><style>
+  @page { size: A4; margin: 20mm 17mm 18mm; }
+  :root {
+    --purple: #0f766e; --purple-d: #0b5752; --purple-l: #e7f4f1;
+    --green: #c2571f; --green-l: #fdf3ec; --coral: #e2736c; --red: #d64545;
+    --text: #232323; --gray: #6b6b6b; --line: #e3e0e8;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body { font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; color: var(--text); font-size: 10.6pt; line-height: 1.75; word-break: keep-all; }
+  p { margin: 0 0 9pt; }
+  b, strong { font-weight: 700; }
+  .pb { break-before: page; }
+  .nobreak { break-inside: avoid; }
+
+  /* cover */
+  .cover { height: 257mm; display: flex; flex-direction: column; padding-top: 18mm; }
+  .series { color: var(--green); font-weight: 700; font-size: 11pt; margin-bottom: 14mm; }
+  .keyword { color: var(--purple); font-size: 56pt; font-weight: 900; line-height: 1.1; margin-bottom: 4mm; letter-spacing: -1px; }
+  .title { font-size: 25pt; font-weight: 800; line-height: 1.38; margin-bottom: 7mm; }
+  .hook { color: var(--gray); font-size: 12.5pt; line-height: 1.7; margin-bottom: 6mm; }
+  .tags span { display: inline-block; border: 1px solid #d9d6de; border-radius: 20px; padding: 1px 11px; font-size: 8.8pt; color: #555; margin: 0 5px 5px 0; }
+  .cover-foot { margin-top: auto; font-size: 10pt; line-height: 1.9; border-bottom: 1px solid var(--line); padding-bottom: 5mm; }
+  .cover-foot b { color: var(--purple); }
+  .cover-foot .muted { color: var(--gray); font-size: 9pt; }
+
+  /* toc */
+  h1.sec { font-size: 15pt; font-weight: 800; margin: 0 0 6mm; padding-bottom: 3mm; border-bottom: 2px solid var(--text); }
+  table.toc { width: 100%; border-collapse: collapse; margin-bottom: 7mm; }
+  table.toc td { padding: 7px 4px; border-bottom: 1px solid var(--line); font-size: 10.4pt; vertical-align: top; }
+  table.toc td.k { width: 14mm; color: var(--purple); font-weight: 800; }
+  .notice { background: #f7f6f9; border: 1px solid var(--line); border-radius: 6px; padding: 10px 14px; font-size: 9.4pt; color: #555; line-height: 1.7; }
+  .notice.red { background: #fdf2f1; border-color: #f0c8c4; color: #8a2f2a; }
+
+  /* section titles */
+  h2.pt { font-size: 15pt; font-weight: 800; margin: 0 0 5mm; }
+  h3 { font-size: 12.4pt; color: var(--purple); font-weight: 800; margin: 7mm 0 3mm; }
+  h4 { font-size: 11pt; font-weight: 800; margin: 5mm 0 2mm; }
+  h3, h4 { break-after: avoid; page-break-after: avoid; }
+
+  .mentor { background: var(--purple-l); border-left: 4px solid var(--purple); border-radius: 0 6px 6px 0; padding: 10px 15px; margin: 5mm 0; break-inside: avoid; }
+  .mentor .lb { font-size: 8.8pt; color: var(--purple); font-weight: 800; margin-bottom: 2px; }
+  .mentor p { margin: 0; }
+
+  ol.use, ul.dot { padding-left: 18px; margin: 0 0 9pt; }
+  ol.use li, ul.dot li { margin-bottom: 4px; }
+
+  /* banners */
+  .banners { border: 1.5px solid #9fd3c9; background: #f3faf8; border-radius: 4px; padding: 14px 26px; margin: 0 0 9mm; break-inside: avoid; }
+  .banners a { display: block; text-align: center; color: #fff; text-decoration: none; font-weight: 700; font-size: 10.4pt; padding: 10px 6px; margin: 9px 0; border-radius: 3px; box-shadow: 3px 3px 0 rgba(0,0,0,.18); }
+  .b1 { background: #0f8f84; } .b2 { background: #8a68c4; } .b3 { background: #e0a92b; } .b4 { background: #e0694f; } .b5 { background: #3f6fb5; }
+
+  /* chapter head */
+  .ch-head { border-top: 3px solid var(--purple); padding-top: 4mm; margin-bottom: 6mm; break-inside: avoid; }
+  .ch-head .lab { color: var(--green); font-size: 9.4pt; font-weight: 700; }
+  .ch-head .big { color: var(--purple); font-size: 27pt; font-weight: 900; line-height: 1.25; margin: 1mm 0 1mm; }
+  .ch-head .sub { font-size: 14pt; font-weight: 800; line-height: 1.4; margin-bottom: 2mm; }
+  .ch-head .desc { color: var(--gray); font-size: 10pt; }
+  .ch-head.compact .big { font-size: 21pt; }
+  .ch-head.compact { margin-bottom: 3mm; }
+
+  /* tables */
+  table.t { width: 100%; border-collapse: collapse; margin: 2mm 0 6mm; font-size: 9.4pt; line-height: 1.55; break-inside: avoid; }
+  table.t th { background: var(--purple-l); color: var(--purple-d); text-align: left; padding: 5px 8px; font-weight: 800; border-bottom: 1.5px solid #a9d6cf; }
+  table.t td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.t td:first-child { font-weight: 700; }
+  .tl td.g { background: #e6f5ea; font-weight: 800; color: #1d6b37; }
+  .tl td.y { background: #fff6d9; font-weight: 800; color: #8a6200; }
+  .tl td.r { background: #fde7e5; font-weight: 800; color: #a12a22; }
+
+  /* summary */
+  .sum { background: var(--green-l); border: 1.5px solid #f0c7a8; border-radius: 6px; padding: 11px 16px; margin: 6mm 0 8mm; break-inside: avoid; }
+  .sum .lb { color: var(--green); font-weight: 800; font-size: 9.4pt; margin-bottom: 3px; }
+  .sum p { margin: 0; font-size: 10.6pt; }
+
+  /* steps */
+  .step { border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; margin: 0 0 3mm; break-inside: avoid; }
+  .step .n { display: inline-block; background: var(--purple); color: #fff; font-weight: 800; font-size: 9pt; padding: 1px 9px; border-radius: 10px; margin-right: 6px; }
+  .step .h { font-weight: 800; font-size: 11pt; }
+  .step p { margin: 4px 0 0; font-size: 10pt; }
+  .step .say { color: var(--purple-d); font-weight: 700; }
+
+  /* items */
+  .grp { display: block; width: fit-content; background: var(--purple); color: #fff; font-weight: 800; font-size: 10pt; padding: 3px 12px; border-radius: 4px; margin: 3mm 0 3mm; break-after: avoid; page-break-after: avoid; }
+  .item { border: 1px solid var(--line); border-radius: 8px; padding: 5px 12px 4px; margin: 0 0 2mm; break-inside: avoid; }
+  .item .hd { font-weight: 800; font-size: 10.4pt; margin-bottom: 2px; }
+  .item .hd .no { color: #9a9a9a; margin-right: 6px; }
+  .item .x { color: #444; font-size: 9.2pt; margin-bottom: 2px; }
+  .item .x::before { content: "✕"; color: var(--red); font-weight: 900; margin-right: 6px; }
+  .item .o { background: var(--purple-l); border-left: 4px solid var(--purple); padding: 3px 9px; font-weight: 700; font-size: 9.4pt; line-height: 1.5; margin-bottom: 3px; }
+  .item .o::before { content: "✓"; display: inline-block; background: var(--green); color: #fff; width: 15px; height: 15px; line-height: 15px; text-align: center; border-radius: 3px; font-size: 9pt; margin-right: 6px; }
+  .item .tip { color: var(--gray); font-size: 8.6pt; line-height: 1.45; }
+  .item .tip::before { content: "💡 "; }
+  .item .sos { color: var(--red); font-size: 8.6pt; font-weight: 700; line-height: 1.45; margin-top: 2px; }
+  .item .sos::before { content: "🚨 "; }
+
+  /* card */
+  .card { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; break-inside: avoid; }
+  .card .ct { text-align: center; font-size: 14pt; font-weight: 900; color: var(--purple-d); }
+  .card .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 9px; }
+  .cols { display: flex; gap: 14px; }
+  .cols > div { flex: 1; }
+  .cg { margin-bottom: 8px; }
+  .cg .gh { display: inline-block; background: var(--green); color: #fff; font-size: 8.6pt; font-weight: 800; padding: 1px 9px; border-radius: 3px; margin-bottom: 3px; }
+  .cg ol { margin: 0; padding-left: 0; list-style: none; font-size: 8.9pt; line-height: 1.6; }
+  .cg ol li { display: flex; gap: 6px; }
+  .cg ol li .i { color: var(--purple); font-weight: 800; min-width: 15px; }
+  .call { background: #fdf2f1; border: 1.5px dashed #e39a93; border-radius: 8px; padding: 8px 12px; font-size: 9pt; line-height: 1.65; margin-top: 4px; }
+  .call b { color: var(--red); }
+
+  /* flow chart */
+  .flow { display: flex; flex-direction: column; gap: 0; }
+  .flow .fs { display: flex; align-items: center; gap: 10px; border: 1.5px solid #a9d6cf; border-radius: 8px; padding: 6px 12px; background: #fff; }
+  .flow .fs .tm { flex: 0 0 22mm; color: var(--purple); font-weight: 900; font-size: 9.6pt; }
+  .flow .fs .qq { flex: 1; font-weight: 700; font-size: 9.8pt; }
+  .flow .fs .aa { flex: 0 0 52mm; font-size: 9pt; color: var(--green); font-weight: 700; }
+  .flow .ar { text-align: center; color: #8cc5bc; font-size: 9pt; line-height: 1.2; }
+  .flow .fs.red { border-color: #e9a29c; background: #fdf2f1; }
+  .flow .fs.red .tm, .flow .fs.red .aa { color: var(--red); }
+
+  /* checklist */
+  .chk { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; }
+  .chk .ct { text-align: center; font-size: 13pt; font-weight: 900; color: var(--purple-d); }
+  .chk .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 8px; }
+  .chk ul { list-style: none; padding: 0; margin: 2px 0 8px; font-size: 9.4pt; line-height: 1.55; }
+  .chk ul li { padding: 3px 0; border-bottom: 1px dotted #ddd; }
+  .chk ul li::before { content: "☐"; margin-right: 7px; color: var(--purple); }
+  .fill { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; table-layout: fixed; }
+  .fill td { border: 1px solid #ddd; padding: 6px 8px; }
+  .fill td:nth-child(odd) { background: var(--purple-l); font-weight: 700; width: 20%; }
+  .fill td:nth-child(even) { width: 30%; }
+  .small { font-size: 8.6pt; color: var(--gray); line-height: 1.6; }
+
+  table.q { width: 100%; border-collapse: collapse; font-size: 9.6pt; margin: 2mm 0 4mm; }
+  table.q td { border-bottom: 1px solid var(--line); padding: 3.5px 6px; vertical-align: middle; }
+  table.q td.n { width: 8mm; color: var(--purple); font-weight: 800; }
+  table.q td.b { width: 16mm; text-align: center; color: var(--purple); font-weight: 700; white-space: nowrap; }
+  table.q tr.hot td.n::after { content: "★"; color: #e85d4a; margin-left: 1px; }
+
+  table.log { width: 100%; border-collapse: collapse; font-size: 9pt; margin: 2mm 0 4mm; }
+  table.log th { background: var(--purple-l); color: var(--purple-d); padding: 5px 4px; border: 1px solid #bfe0da; font-weight: 800; }
+  table.log td { border: 1px solid #cfe7e2; padding: 9px 5px; text-align: center; }
+  table.log td:first-child { font-weight: 700; background: #f5fbfa; }
+
+  table.memo { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; }
+  table.memo td { border: 1px solid #cfe7e2; padding: 7px 8px; vertical-align: top; }
+  table.memo td.lbl { background: var(--purple-l); font-weight: 700; width: 24%; }
+  .lines { height: 9mm; border-bottom: 1px dotted #aaa; }
+
+  .faq .q { font-weight: 800; margin-top: 4mm; }
+  .faq .a { margin: 1mm 0 0; }
+
+  ol.guide { padding-left: 18px; font-size: 9.2pt; line-height: 1.6; }
+  ol.guide li { margin-bottom: 3px; }
+  .disc { border: 2px solid #333; border-radius: 4px; padding: 10px 14px; margin: 4mm 0; font-size: 9.3pt; line-height: 1.65; break-inside: avoid; }
+  .disc .dh { font-weight: 900; font-size: 11pt; margin-bottom: 4px; }
+  .disc p { margin: 0 0 6px; }
+  .colophon { margin-top: 5mm; padding-top: 4mm; border-top: 1px solid var(--line); text-align: center; font-size: 9.6pt; line-height: 1.7; color: #444; }
+  .colophon .bt { font-size: 12pt; font-weight: 900; color: var(--text); }
+
+  .slogan { color: var(--purple); font-weight: 800; font-size: 10.4pt; margin-bottom: 3mm; }
+  .slogan span { display:block; color: var(--gray); font-weight: 500; font-size: 9.6pt; }
+
+.item{margin-bottom:1.5mm;padding:4px 11px 3px}.item .o{line-height:1.42;font-size:9.1pt}.item .x{font-size:8.9pt;margin-bottom:1px}.item .hd{font-size:10.2pt;margin-bottom:1px}.item .tip,.item .sos{font-size:8.4pt}.grp{margin:2mm 0 2mm}.tight .item{padding:3px 11px 2px;margin-bottom:1.2mm}.tight .item .o{line-height:1.36}.tight .sum{margin:3mm 0 0;padding:8px 14px}
+
+@page { size: auto; }
+html { background: #efedf3; }
+body { max-width: 640px; margin: 0 auto; background: #fff; font-size: 17px; line-height: 1.75; padding: 0 0 90px; }
+section { padding: 26px 20px 10px; scroll-margin-top: 56px; }
+.pb { break-before: auto; border-top: 10px solid #efedf3; }
+p { margin: 0 0 12px; }
+.cover { height: auto; min-height: 78vh; padding-top: 40px; }
+.series { font-size: 15px; margin-bottom: 28px; }
+.keyword { font-size: 40px; }
+.title { font-size: 24px; }
+.hook { font-size: 16px; }
+.tags span { font-size: 13px; }
+.cover-foot { font-size: 15px; margin-top: 30px; }
+.cover-foot .muted { font-size: 13px; }
+h1.sec, h2.pt { font-size: 22px; }
+h3 { font-size: 19px; margin: 26px 0 10px; }
+h4 { font-size: 17px; }
+table.toc td { font-size: 16px; padding: 13px 4px; }
+table.toc td.k { width: 52px; }
+table.toc a { color: inherit; text-decoration: none; display: block; }
+table.toc a::after { content: " ›"; color: var(--purple); font-weight: 800; }
+table.t { display: block; overflow-x: auto; }
+table.t th, table.t td { font-size: 15px; padding: 7px 8px; line-height: 1.55; }
+.notice { font-size: 15px; }
+.small, .muted { font-size: 14px; }
+.ch-head .big { font-size: 34px !important; }
+.ch-head .lab, .ch-head .sub, .ch-head .desc { font-size: 15px !important; }
+.mentor p, .sum p { font-size: 16px; }
+.grp { font-size: 16px; margin: 18px 0 8px !important; }
+.cols { display: block !important; }
+.chk .ct, .card .ct { font-size: 19px; }
+.chk .cs, .card .cs { font-size: 14px; }
+.chk td, .card li, .card td { font-size: 15px; }
+.faq .q { font-size: 17px; } .faq .a { font-size: 16px; }
+.guide li, .disc p { font-size: 14px; }
+.colophon { font-size: 14px; }
+/* 누르면 펼치는 항목 */
+details.item { border: 1px solid var(--line); border-radius: 12px; margin: 0 0 10px !important; padding: 0 !important; background: #fff; }
+details.item summary { list-style: none; cursor: pointer; padding: 12px 14px; display: flex; gap: 10px; align-items: flex-start; }
+details.item summary::-webkit-details-marker { display: none; }
+details.item .no { min-width: 30px; height: 26px; border-radius: 13px; background: var(--purple); color: #fff !important;
+  font-size: 13px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin: 1px 0 0 !important; }
+details.item .st { flex: 1; }
+details.item .st b.h { display: block; font-size: 17px; font-weight: 800; line-height: 1.45; }
+details.item .st .x { font-size: 14.5px !important; color: #555; margin: 3px 0 0 !important; font-weight: 400; }
+details.item .ar { color: var(--purple); font-size: 18px; transition: transform .2s; margin-top: 1px; }
+details.item[open] .ar { transform: rotate(90deg); }
+details.item[open] summary { background: var(--purple-l); border-radius: 12px 12px 0 0; }
+details.item .bd { padding: 10px 14px 12px 14px; }
+.blank { display: inline-block; width: 64px; border-bottom: 1.5px solid #999; margin: 0 3px; }
+table.memo, table.memo tbody { display: block; width: 100%; } table.memo tr { display: flex; } table.memo td { font-size: 15px; } table.memo td.lbl { flex: 0 0 74px; }
+* { overflow-wrap: anywhere; }
+details.item .o { font-size: 16px !important; line-height: 1.6 !important; }
+details.item .tip, details.item .sos { font-size: 14.5px !important; margin-top: 6px; }
+.hint { font-size: 14px; color: var(--gray); text-align: center; margin: 0 0 12px; }
+/* 체크 칸 */
+label.ck { display: inline-flex; align-items: center; gap: 3px; cursor: pointer; margin: 2px 10px 2px 0; }
+label.ck input { width: 19px; height: 19px; accent-color: var(--purple); margin: 0 2px 0 0; }
+/* 위쪽 막대·버튼 */
+.bar { position: sticky; top: 0; z-index: 9; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line);
+  display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; font-size: 14px; font-weight: 800; color: var(--purple-d); }
+.bar a { background: var(--purple); color: #fff; text-decoration: none; border-radius: 18px; padding: 6px 14px; font-size: 14px; }
+.cta { margin: 22px 0; }
+.cta .ch { text-align: center; font-weight: 800; font-size: 17px; margin-bottom: 10px; }
+.cta a { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); border: 2px solid var(--purple);
+  border-radius: 14px; padding: 12px 14px; margin-bottom: 10px; background: #fff; }
+.cta a .ic { font-size: 26px; }
+.cta a b { display: block; font-size: 17px; color: var(--purple-d); }
+.cta a small { display: block; font-size: 13.5px; color: var(--gray); }
+.cta a .ar { margin-left: auto; color: var(--purple); font-weight: 900; font-size: 22px; }
+.navtop { display: none; }
+
+
+.bar { gap: 8px; }
+.bar > span:nth-child(2) { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar > span:last-child { display: flex; gap: 6px; flex: 0 0 auto; }
+.bar a { white-space: nowrap; flex: 0 0 auto; }
+.bar .back { background: #fff !important; color: var(--purple) !important; border: 1.5px solid var(--purple); }
+.cta .ch { font-size: 17px; }
+.more { text-align: center; font-size: 13.5px; color: #888; margin: 4px 0 18px; line-height: 1.9; }
+.more a { color: #666; }
+
+
+:root { --purple: #0f766e; --purple-d: #0b5752; --purple-l: #e7f4f2; }
+.inapp { background: #fff7d6; color: #5a4600; font-size: 14px; padding: 10px 14px; line-height: 1.5; border-bottom: 1px solid #ecd98f; }
+.inapp a { color: var(--purple-d); font-weight: 800; margin-left: 6px; }
+#guide { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: none; align-items: flex-end; justify-content: center; z-index: 99; }
+#guide.on { display: flex; }
+.gbox { background: #fff; width: 100%; max-width: 520px; border-radius: 20px 20px 0 0; padding: 22px 22px 28px; font-size: 16px; line-height: 1.65; color: #222; }
+.gt { display: block; font-size: 20px; margin-bottom: 10px; color: var(--purple-d); }
+.gl { padding-left: 22px; margin: 8px 0; } .gl li { margin: 8px 0; }
+.gw { background: var(--purple-l); border-radius: 10px; padding: 10px 12px; font-size: 15px; }
+.gs { color: #777; font-size: 13.5px; }
+.gn { font-size: 14.5px; color: #555; border-top: 1px dashed #ddd; padding-top: 10px; margin-top: 12px; }
+.gbtn, .gclose, .gcopy { display: block; width: 100%; text-align: center; border-radius: 12px; padding: 13px; font-size: 16px; font-weight: 800; margin-top: 10px; border: 0; text-decoration: none; font-family: inherit; }
+.gbtn { background: var(--purple); color: #fff; }
+.gcopy { background: #fff; color: var(--purple-d); border: 1.5px solid var(--purple); }
+.gclose { background: #eee; color: #444; }
+.standalone [data-save] { display: none !important; }
+</style></head><body data-page="book" data-key="burnout"><div class="bar"><a class="back" href="./">‹ 책장</a><span>육아 번아웃일까</span><span><a href="#toc">목차</a> <a href="#" id="openall" style="background:#fff;color:var(--purple);border:1.5px solid var(--purple)">펼치기</a></span></div>
+
+<section class="cover">
+  <div class="series">건강마컨 건강백서 · 엄마 마음 건강</div>
+  <div class="keyword">그냥 지친 걸까?</div>
+  <div class="title">육아 번아웃일까, 우울일까<br>엄마 마음이 보내는 신호 30가지와<br>회복 순서</div>
+  <div class="hook">"아이가 잠들면 그제야 눈물이 나요. 그런데 이유를 모르겠어요."<br>쉬면 돌아오는 피로와 도움이 필요한 마음을 구별하는 법<br>1분 신호등 점검 · 7일 회복 기록표 · 무료 상담 경로</div>
+  <div class="tags"><span>엄마 마음</span><span>육아 번아웃</span><span>우울 신호</span><span>마인드컨트롤</span><span>무료 상담</span><span>30~40대 엄마</span></div>
+  <div class="cover-foot">
+    <div class="slogan">건강하고 단단한 마인드컨트롤<span>몸도 마음도 단단한 엄마는 무엇이든 해낼 수 있어요</span></div>
+    지은이 <b>건강마컨</b><br>
+    펴낸곳 <b>건강마컨 건강백서</b><br>
+    <span class="muted">2026년 10월 기준</span>
+  </div>
+</section>
+
+<section id="toc" class="pb">
+  <h1 class="sec">목차</h1>
+  <table class="toc">
+    <tr><td class="k"><a href="#start">시작</a></td><td><a href="#start">프롤로그 · 아이가 잠든 밤, 이유 없이 무너지는 당신에게</a></td></tr>
+    <tr><td class="k"><a href="#ch1">1장</a></td><td><a href="#ch1">구별하기 · 쉬면 돌아오는 번아웃, 어디서도 회색인 우울</a></td></tr>
+    <tr><td class="k"><a href="#ch2">2장</a></td><td><a href="#ch2">회복 원칙 · 3대 착각 vs 잠 · 덜어내기 · 말하기</a></td></tr>
+    <tr><td class="k"><a href="#ch3">3장</a></td><td><a href="#ch3">체크 1 몸과 마음에 오는 신호 (상황 1~15)</a></td></tr>
+    <tr><td class="k"><a href="#ch4">4장</a></td><td><a href="#ch4">체크 2 오늘부터 하는 회복 · 도움받는 곳 (상황 16~30)</a></td></tr>
+    <tr><td class="k"><a href="#appx">5장</a></td><td><a href="#appx">부록 · 1분 신호등 점검표 · 7일 회복 기록표 · 연락처 카드</a></td></tr>
+    <tr><td class="k"><a href="#end">끝</a></td><td><a href="#end">에필로그 · 자주 묻는 질문 · 이용 안내 · 면책조항 · 판권</a></td></tr>
+  </table>
+  <div class="notice red">
+    <b>지금 이런 마음이라면 이 책을 덮고 먼저 연락하세요.</b> 죽음이나 자해에 대한 생각이 들 때, 아이를 해칠까 봐 두려울 만큼 충동이 들 때, 며칠째 거의 못 자고 생각이 멈추지 않을 때는 자살예방상담전화 <b>109</b>(24시간), 정신건강 위기상담 <b>1577-0199</b>, <b>119</b> 또는 가까운 응급실로 연락하세요.
+  </div>
+  <p></p>
+  <div class="notice">
+    이 책은 엄마의 마음 건강에 관한 일반 정보를 담은 <b>참고 자료</b>예요. 진단이나 치료를 대신하지 않아요. 번아웃과 우울은 칼로 자르듯 나뉘지 않고 함께 있을 수도 있어요. 책 속 점검표는 진단 도구가 아니라 <b>지금 내 상태를 살펴보는 관찰표</b>예요. 출산 후 1년 이내라면 맘들의 정보터 《산후 100일 엄마 마음 설명서》도 함께 보세요.
+  </div>
+</section>
+
+<section id="start" class="pb">
+  <h2 class="pt">프롤로그 · 아이가 잠든 밤, 이유 없이 무너지는 당신에게</h2>
+  <p>저녁을 먹이고, 씻기고, 숙제를 봐 주고, 겨우 재웠어요. 이제 내 시간인데 아무것도 하고 싶지 않아요. 휴대폰만 멍하니 넘기다 새벽 1시. 내일 아침이 벌써 무서워요. 낮에는 별것 아닌 일로 아이에게 소리를 질렀고, 그 얼굴이 자꾸 떠올라요.</p>
+  <p>"다들 이렇게 키우는데 나만 유난인가." 많은 엄마가 이 문장 앞에서 멈춰요. 그리고 아무에게도 말하지 않아요.</p>
+  <p>먼저 알려 드릴게요. 육아는 <b>퇴근이 없는 돌봄 노동</b>이에요. 수면은 자주 끊기고, 결정은 하루 수백 번이고, 실수는 바로 아이 얼굴에 드러나요. 여기에 일이나 살림, 양가 부모님까지 겹치면 누구라도 바닥이 드러나요. <b>지친 건 약해서가 아니라 오래 버텼기 때문이에요.</b></p>
+  <div class="mentor">
+    <div class="lb">멘토의 따뜻한 조언</div>
+    <p>이 책은 "힘내"라는 말 대신 <b>지금 내 상태가 어느 쪽에 가까운지</b>, <b>오늘 덜어낼 수 있는 것</b>, <b>돈 들이지 않고 도움받는 곳</b>을 알려 드려요. 마인드컨트롤은 참는 힘이 아니라 <b>내 상태를 알아차리고 먼저 챙기는 힘</b>이에요.</p>
+  </div>
+  <h4>이 책 사용법</h4>
+  <ol class="use">
+    <li>먼저 부록의 <b>1분 신호등 점검표</b>를 해 보고 날짜와 색을 적어요.</li>
+    <li>1장 구별표로 번아웃 쪽인지, 우울 쪽인지, 둘 다인지 방향을 잡아요.</li>
+    <li>4장에서 <b>오늘 할 것 하나</b>만 골라요. 다 하려고 하면 그게 또 숙제가 돼요.</li>
+  </ol>
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=geongang&amp;nt_medium=shelf&amp;nt_detail=eb_burnout_shelf" data-hit="shop-burnout" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>닥터코어런 스토어</b><small>엄마·가족 생활 건강 용품 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>건강마컨 책장 무료 전자책 45권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/gcmind_7/" target="_blank" rel="noopener">인스타 @gcmind_7</a> · <a href="https://drive.google.com/file/d/1zKNlAmGxjnDx_71_L7Y1ARgD7LqQy_sz/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/koko7" target="_blank" rel="noopener">링크 모음</a></div>
+</section>
+
+<section id="ch1" class="pb">
+  <div class="ch-head">
+    <div class="lab">제1장 · 구별하기</div>
+    <div class="big">번아웃 ≠ 우울</div>
+    <div class="sub">쉬면 돌아오는 번아웃, 어디서도 회색인 우울</div>
+    <div class="desc">어느 쪽이냐에 따라 필요한 처방이 달라요.</div>
+  </div>
+  <h3>엄마에게 번아웃이 오는 이유</h3>
+  <table class="t">
+    <tr><th style="width:26%">원인</th><th>육아에서 일어나는 일</th></tr>
+    <tr><td>끝이 없는 돌봄</td><td>출근과 퇴근이 없어요. 아이가 잠들어도 머리는 내일 준비물과 일정을 돌려요</td></tr>
+    <tr><td>끊기는 잠</td><td>밤에 깨는 아이, 새벽 기상, 늦은 내 시간. 잠 부족은 짜증과 무기력을 키워요</td></tr>
+    <tr><td>보이지 않는 일</td><td>예방접종, 학원, 준비물, 식단, 양가 연락. 계획하고 기억하는 일은 티가 나지 않아요</td></tr>
+    <tr><td>평가받는 느낌</td><td>아이의 행동, 성적, 체중이 곧 엄마 성적표처럼 느껴져요</td></tr>
+    <tr><td>나를 잃은 느낌</td><td>"○○ 엄마"로만 불리고, 내 이름으로 하는 일이 사라져요</td></tr>
+    <tr><td>겹치는 돌봄</td><td>아이에 더해 부모님 병원, 일, 살림까지. 30~40대는 돌봄이 겹치는 시기예요</td></tr>
+  </table>
+  <h3>번아웃 · 우울 구별표 · 쉬면 돌아오는가</h3>
+  <table class="t tl">
+    <tr><th style="width:16%">구분</th><th style="width:28%">🟢 육아 번아웃 쪽</th><th style="width:30%">🟡 우울 쪽</th><th>🔴 즉시 도움</th></tr>
+    <tr><td>범위</td><td style="font-weight:400">육아·돌봄과 관련된 일에서 특히 지침</td><td style="font-weight:400">삶 전반, 좋아하던 것까지 흥미가 사라짐</td><td style="font-weight:400">죽음·자해에 대한 생각</td></tr>
+    <tr><td>쉬면</td><td style="font-weight:400">하루 이틀 맡기고 쉬면 숨통이 트임</td><td style="font-weight:400">쉬어도, 여행을 가도 기쁨이 없음</td><td style="font-weight:400">일상 유지가 안 됨</td></tr>
+    <tr><td>기간</td><td style="font-weight:400">바쁜 시기에 따라 오르내림</td><td style="font-weight:400">2주 이상, 거의 매일 이어짐</td><td style="font-weight:400">급격히 나빠짐</td></tr>
+    <tr><td>나에 대한 생각</td><td style="font-weight:400">"너무 지쳤다"</td><td style="font-weight:400">"나는 엄마 자격이 없다", 심한 죄책감</td><td style="font-weight:400">"내가 없어야 다들 편하다"</td></tr>
+    <tr><td>대응</td><td class="g">덜어내기 · 잠 · 분담</td><td class="y">상담·진료로 좋아져요</td><td class="r">109 · 1577-0199 · 119</td></tr>
+  </table>
+  <p class="small">※ 이해를 돕기 위한 정리이며 진단 기준이 아니에요. 번아웃을 오래 두면 우울로 이어질 수 있어요. 판단이 어려우면 한 단계 높게 보고 상담하세요.</p>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>스스로에게 물어보세요. <b>"아이를 하루 맡기고 쉬면, 다시 조금은 웃을 수 있을까?"</b> "그렇다"면 번아웃 쪽, "어디서도 마찬가지"라면 우울 쪽이에요. 극심한 피로가 계속되면 빈혈·갑상선 같은 몸 문제도 있을 수 있으니 내과 기본 검사도 함께 받아요.</p>
+  </div>
+</section>
+
+<section id="ch2" class="pb">
+  <div class="ch-head">
+    <div class="lab">제2장 · 회복 원칙</div>
+    <div class="big">착각 → 원칙</div>
+    <div class="sub">3대 착각 vs 잠 · 덜어내기 · 말하기</div>
+    <div class="desc">버티는 것이 엄마의 일이 아니에요. 회복도 엄마의 일이에요.</div>
+  </div>
+  <h3>엄마 마음에 대한 3대 착각</h3>
+  <table class="t">
+    <tr><th style="width:31%">✕ 흔한 오해</th><th style="width:37%">실제로는</th><th>✓ 이렇게 바꿔요</th></tr>
+    <tr><td>"아이 크면 괜찮아지겠지"</td><td>아이가 커도 일은 바뀔 뿐 줄지 않아요. 기다리는 동안 마음은 더 깎여요</td><td>"지금 덜어낼 것 하나"</td></tr>
+    <tr><td>"내가 참으면 집안이 평화로워"</td><td>참다가 터지는 순간 아이와 배우자가 더 크게 다쳐요</td><td>"터지기 전에 말하기"</td></tr>
+    <tr><td>"상담은 심한 사람만 받는 거야"</td><td>보건소·정신건강복지센터 상담은 무료이고 병원 진료 기록이 아니에요</td><td>"가볍게 먼저 묻기"</td></tr>
+  </table>
+  <h3>회복의 3원칙</h3>
+  <div class="step"><span class="n">원칙 1</span><span class="h">잠 — 일주일에 두 번은 연속 6시간</span>
+    <p>매일은 어려워도 "화요일·토요일 밤은 당신이 아이 담당"처럼 요일을 정하면 지킬 수 있어요.</p></div>
+  <div class="step"><span class="n">원칙 2</span><span class="h">덜어내기 — 해야 할 일 목록에서 30%를 지우기</span>
+    <p>반찬은 사 먹어도, 빨래는 하루 미뤄도, 학원 하나는 쉬어도 괜찮아요. 완벽한 하루보다 <b>버틸 수 있는 일주일</b>이 목표예요.</p></div>
+  <div class="step"><span class="n">원칙 3</span><span class="h">말하기 — 설명할 힘이 없으면 색깔로</span>
+    <p class="say">"나 오늘 노란불이야." (부록 신호등 점검 결과를 색으로만 알려 줘도 돼요)</p></div>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>휴대폰 연락처에 <b>109 · 1577-0199 · 우리 동네 정신건강복지센터</b>를 지금 저장하세요. 그리고 오늘 할 일 중 <b>하나를 지우세요.</b> 그게 오늘의 마인드컨트롤이에요.</p>
+  </div>
+</section>
+
+<section id="ch3" class="pb tight">
+  <div class="ch-head compact">
+    <div class="lab">제3장 · 체크 1</div>
+    <div class="big">상황 01 → 15</div>
+    <div class="sub">몸과 마음에 오는 신호</div>
+    <div class="desc">"나만 이런 게 아니구나" 하고 읽어 주세요.</div>
+  </div>
+
+  <p class="hint">✕ 흔한 모습을 누르면 ✓ 바꾸는 방법이 펼쳐져요</p><div class="grp">[번아웃에 가까운 신호] 상황 1~8</div>
+  <details class="item"><summary><span class="no">01</span><span class="st"><b class="h">아침에 눈 뜨는 순간부터 지쳐 있을 때</b><div class="x">"내가 게을러서 그래" 하고 더 몰아붙이기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">에너지 탱크가 비었다는 신호예요. 하루를 늘리는 게 아니라 <b>줄이는 것</b>부터 시작해요. 오늘 할 일 세 가지만 남기고 지워요.</div></div></details>
+  <details class="item"><summary><span class="no">02</span><span class="st"><b class="h">"엄마!" 소리만 들어도 숨이 막힐 때</b><div class="x">아이가 미워진 건가 싶어 자책하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">아이가 싫은 게 아니라 <b>쉴 틈 없이 불리는 상태</b>가 버거운 거예요. 하루 20분, 문 닫고 혼자 있는 시간을 가족과 약속해요.</div></div></details>
+  <details class="item"><summary><span class="no">03</span><span class="st"><b class="h">사소한 일에 아이에게 소리를 지르고 후회할 때</b><div class="x">"나는 나쁜 엄마야" 하고 밤새 곱씹기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">화는 마음 그릇이 꽉 찼다는 경고등이에요. 터진 뒤엔 "엄마가 너무 피곤해서 크게 말했어. 미안해"로 <b>짧게 사과하고 끝내기</b>. 그리고 그릇을 비울 방법을 찾아요.</div><div class="tip">화가 올라올 때 10초 마인드컨트롤: 물 한 모금 → 숨 길게 세 번 내쉬기 → "지금 내가 지쳤구나" 속으로 말하기.</div></div></details>
+  <details class="item"><summary><span class="no">04</span><span class="st"><b class="h">아이가 잠든 뒤 휴대폰만 보다 새벽이 될 때</b><div class="x">"이 시간마저 없으면 못 살아"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">하루 중 유일한 내 시간이라 놓기 어려워요. 끊기보다 <b>끝나는 시간을 정해요</b>. 알람이 울리면 화면을 엎어 두고 불을 꺼요.</div></div></details>
+  <details class="item"><summary><span class="no">05</span><span class="st"><b class="h">배우자에게 냉소적인 말만 나올 때</b><div class="x">"말해 봤자 소용없어" 하고 입 닫기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">냉소는 번아웃의 대표 신호예요. 불만 대신 <b>요청 하나</b>로 바꿔요. "목요일 저녁은 당신이 아이 씻기고 재워 줘."</div></div></details>
+  <details class="item"><summary><span class="no">06</span><span class="st"><b class="h">육아도 일도 제대로 하는 게 없다고 느낄 때</b><div class="x">더 잘하려고 잠을 줄이기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">효능감이 떨어진 거예요. 저녁에 <b>오늘 해낸 것 세 가지</b>를 적어요. "아이 밥 먹였다"도 해낸 일이에요.</div></div></details>
+  <details class="item"><summary><span class="no">07</span><span class="st"><b class="h">머리가 멍하고 깜빡깜빡할 때</b><div class="x">"치매인가?" 하고 혼자 겁먹기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">잠 부족과 과부하는 집중력과 기억력을 떨어뜨려요. 머리에 담지 말고 <b>메모와 알림에 넘기기</b>. 계속되면 진료 때 함께 이야기해요.</div></div></details>
+  <details class="item"><summary><span class="no">08</span><span class="st"><b class="h">두통, 뒷목, 소화불량이 계속될 때</b><div class="x">진통제나 커피로 버티기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">스트레스는 몸으로도 나타나요. 다만 몸 증상은 <b>몸의 원인부터 확인</b>하는 게 순서예요. 내과 진료를 받고, 이상이 없다면 마음 쪽도 살펴요.</div><div class="sos">갑자기 생긴 심한 두통, 가슴 통증, 숨이 찬 증상은 바로 진료를 받으세요.</div></div></details>
+
+  <div class="grp">[우울에 가까운 신호] 상황 9~15</div>
+  <details class="item"><summary><span class="no">09</span><span class="st"><b class="h">좋아하던 것이 하나도 즐겁지 않을 때</b><div class="x">"원래 엄마는 이런 거지"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">즐거움이 사라지는 것은 우울의 중요한 신호예요. 쉬어도 돌아오지 않고 <b>2주 넘게</b> 이어지면 상담을 받아요.</div></div></details>
+  <details class="item"><summary><span class="no">10</span><span class="st"><b class="h">아이와 놀아 줘도 마음이 텅 빈 것 같을 때</b><div class="x">아이에게 미안해서 더 무리하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">감정이 무뎌지는 것도 신호예요. 무리해서 더 놀아 주기보다 <b>나를 먼저 돌보는 것</b>이 결국 아이를 위한 일이에요.</div></div></details>
+  <details class="item"><summary><span class="no">11</span><span class="st"><b class="h">"엄마 자격이 없다"는 생각이 반복될 때</b><div class="x">그 생각을 사실로 믿기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">우울은 생각을 한쪽으로 기울여요. 그 문장은 사실이 아니라 <b>증상</b>이에요. 노트에 적고 옆에 "지금 나는 지쳐 있다"라고 써 봐요.</div></div></details>
+  <details class="item"><summary><span class="no">12</span><span class="st"><b class="h">잠이 너무 안 오거나, 자도 자도 졸릴 때</b><div class="x">"원래 엄마는 잠이 부족해"로 넘기기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">수면이 크게 바뀌는 것도 우울과 함께 나타날 수 있어요. 2주 넘게 이어지면 <b>잠 문제로라도</b> 진료를 받아요.</div></div></details>
+  <details class="item"><summary><span class="no">13</span><span class="st"><b class="h">밥을 거르거나 밤마다 폭식할 때</b><div class="x">"다이어트 겸 잘됐다" / 자책하며 더 먹기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">식욕 변화도 마음 신호예요. 규칙적으로 <b>작게라도 세 번</b> 먹는 것부터 시작해요. 아이 남은 음식으로 때우지 않기.</div></div></details>
+  <details class="item"><summary><span class="no">14</span><span class="st"><b class="h">사람을 만나기 싫고 연락을 피할 때</b><div class="x">"괜히 걱정 끼치기 싫어" 하고 숨기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">고립은 우울을 키워요. 길게 만나지 않아도 돼요. 믿는 사람 한 명에게 <b>"나 요즘 좀 힘들어"</b> 한 줄만 보내요.</div></div></details>
+  <details class="item"><summary><span class="no">15</span><span class="st"><b class="h">"내가 없으면 다들 편할 텐데" 생각이 들 때</b><div class="x">"잠깐 든 생각이니까" 하고 혼자 넘기기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">이 생각은 <b>바로 도움을 받아야 하는 신호</b>예요. 과민 반응이 아니라 정확한 대응이에요.</div><div class="sos">지금 109 또는 1577-0199에 전화하세요(24시간). 혼자 있지 말고 가족이나 친구를 곁에 부르세요.</div></div></details>
+
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>1~8번이 많다면 <b>덜어내기와 잠</b>이 먼저예요. 9~15번이 2주 넘게 이어진다면 <b>이번 주 안에 상담</b>을 받아요. 15번은 기간과 관계없이 오늘 바로예요.</p>
+  </div>
+</section>
+
+<section id="ch4" class="pb tight">
+  <div class="ch-head compact">
+    <div class="lab">제4장 · 체크 2</div>
+    <div class="big">상황 16 → 30</div>
+    <div class="sub">오늘부터 하는 회복 · 도움받는 곳</div>
+    <div class="desc">다 하지 마세요. 오늘 하나만 골라요.</div>
+  </div>
+
+  <div class="grp">[오늘부터 하는 회복] 상황 16~25</div>
+  <details class="item"><summary><span class="no">16</span><span class="st"><b class="h">쉬는 날에도 누워서 휴대폰만 볼 때</b><div class="x">하루 종일 누워 있다 "또 날렸다" 자책하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">진짜 휴식은 가만히 있기가 아니라 <b>나를 채우는 것 조금 하기</b>예요. 15분 산책, 따뜻한 샤워, 좋아하는 음악 한 곡부터.</div></div></details>
+  <details class="item"><summary><span class="no">17</span><span class="st"><b class="h">배우자에게 도와 달라고 해도 안 바뀔 때</b><div class="x">"알아서 좀 해" 하고 기대하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">"알아서"는 통하지 않아요. <b>요일과 담당을 종이에 적어</b> 냉장고에 붙여요. 아이 목욕, 쓰레기, 학원 픽업처럼 이름을 붙여야 지켜져요.</div></div></details>
+  <details class="item"><summary><span class="no">18</span><span class="st"><b class="h">보이지 않는 일까지 혼자 기억할 때</b><div class="x">머릿속에 다 넣어 두고 혼자 챙기기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">준비물, 예방접종, 학원비 같은 일을 <b>가족 공유 캘린더</b>에 올려요. 기억하는 일도 일이에요. 나눌 수 있어요.</div></div></details>
+  <details class="item"><summary><span class="no">19</span><span class="st"><b class="h">일주일 내내 내 시간이 0분일 때</b><div class="x">"애들 크면 그때 하지"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">일주일에 <b>한 번 2시간, 혼자 외출</b>을 일정에 먼저 적어요. 카페, 목욕탕, 미용실 어디든 좋아요. 남는 시간에 하려면 영원히 안 와요.</div></div></details>
+  <details class="item"><summary><span class="no">20</span><span class="st"><b class="h">저녁마다 감정이 폭발할 때</b><div class="x">하루 종일 참다가 밤에 터뜨리기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">하루 중 가장 힘든 시간이 저녁 6~9시라면 그 시간을 <b>가볍게</b> 만들어요. 반찬은 사 오고, 목욕은 하루 건너뛰어도 괜찮아요.</div></div></details>
+  <details class="item"><summary><span class="no">21</span><span class="st"><b class="h">몸이 무거워 아무것도 하기 싫을 때</b><div class="x">기운이 날 때까지 기다리기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">기운은 움직인 다음에 따라와요. 아이 등원 뒤 <b>10분만 빠르게 걷기</b>. 햇볕과 가벼운 움직임은 기분과 잠에 도움이 돼요.</div></div></details>
+  <details class="item"><summary><span class="no">22</span><span class="st"><b class="h">"좋은 엄마" 기준이 너무 높을 때</b><div class="x">SNS 속 엄마와 나를 비교하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">완벽한 엄마가 아니라 <b>충분히 괜찮은 엄마</b>면 돼요. 힘든 시기엔 육아 피드를 잠시 숨기는 것도 회복이에요.</div></div></details>
+  <details class="item"><summary><span class="no">23</span><span class="st"><b class="h">커피와 당으로 하루를 버틸 때</b><div class="x">오후 늦게까지 커피 리필하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">카페인은 잠을 얕게 만들어 다음 날 피로를 키워요. <b>오후 2시 이후엔 디카페인</b>이나 따뜻한 차로 바꿔요.</div></div></details>
+  <details class="item"><summary><span class="no">24</span><span class="st"><b class="h">아이 앞에서 울어 버렸을 때</b><div class="x">"애 앞에서 이러면 안 돼" 하고 더 자책하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">"엄마가 오늘 많이 피곤해서 눈물이 났어. 너 때문이 아니야. 금방 괜찮아질 거야." <b>짧고 안심되게</b> 말해 주면 충분해요.</div></div></details>
+  <details class="item"><summary><span class="no">25</span><span class="st"><b class="h">양가 부모님 일까지 겹쳐 숨이 찰 때</b><div class="x">"내가 다 챙겨야지" 혼자 떠안기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">부모님 병원 동행, 연락은 <b>형제·배우자와 순번</b>을 정해요. 내 부모 일은 내가, 배우자 부모 일은 배우자가 먼저.</div></div></details>
+
+  <div class="grp">[도움받는 곳 · 무료부터] 상황 26~30</div>
+  <details class="item"><summary><span class="no">26</span><span class="st"><b class="h">어디서부터 시작할지 모를 때 · 정신건강복지센터</b><div class="x">인터넷 자가진단만 반복하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">시·군·구마다 있고 상담은 <b>무료</b>예요. "○○구 정신건강복지센터"로 검색해 "요즘 너무 지쳐서 상담받고 싶어요"라고 말하면 돼요.</div></div></details>
+  <details class="item"><summary><span class="no">27</span><span class="st"><b class="h">밤에 갑자기 무너질 때 · 24시간 전화</b><div class="x">아침까지 혼자 버티기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">자살예방상담 <b>109</b>, 정신건강 위기상담 <b>1577-0199</b>는 24시간이에요. 죽고 싶은 마음이 아니어도, 너무 힘들 때 걸어도 돼요.</div></div></details>
+  <details class="item"><summary><span class="no">28</span><span class="st"><b class="h">전문 상담을 몇 번 받고 싶을 때 · 심리상담 바우처</b><div class="x">상담비가 부담돼서 포기하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">2026년 <b>정신건강 심리상담 바우처</b>는 전문 심리상담 8회를 지원해요. 정신건강복지센터 의뢰서나 진단서 등으로 복지로·행정복지센터에서 신청하고, 본인부담은 소득에 따라 달라요.</div><div class="tip">예산이 소진되면 일찍 마감될 수 있어요. 세부 기준은 복지로에서 확인하세요.</div></div></details>
+  <details class="item"><summary><span class="no">29</span><span class="st"><b class="h">병원 진료가 필요할까 망설여질 때</b><div class="x">"약 먹으면 평생 먹어야 한대"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">우울은 상담과 치료로 좋아지는 병이에요. 치료 방법과 기간은 <b>의사와 함께</b> 정해요. 인터넷 이야기만 듣고 혼자 결론 내리지 마세요.</div></div></details>
+  <details class="item"><summary><span class="no">30</span><span class="st"><b class="h">아이 돌봄 손이 필요할 때 · 아이돌봄서비스</b><div class="x">"내가 쉬려고 맡기는 건 사치야"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">엄마가 쉬는 시간도 돌봄의 일부예요. 아이돌봄서비스는 소득에 따라 정부 지원이 있고, 지자체 시간제 보육·공동육아나눔터도 있어요. <b>129(보건복지상담센터)</b>나 행정복지센터에 물어보세요.</div></div></details>
+
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>16~25번 중 <b>딱 하나</b>를 골라 오늘 해 보세요. 신호등이 노란불 이상이면 이번 주 안에 정신건강복지센터에 전화하기. 전화가 힘들면 배우자에게 대신 부탁해도 돼요.</p>
+  </div>
+</section>
+
+<section id="appx" class="pb">
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=geongang&amp;nt_medium=shelf&amp;nt_detail=eb_burnout_shelf" data-hit="shop-burnout" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>닥터코어런 스토어</b><small>엄마·가족 생활 건강 용품 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>건강마컨 책장 무료 전자책 45권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/gcmind_7/" target="_blank" rel="noopener">인스타 @gcmind_7</a> · <a href="https://drive.google.com/file/d/1zKNlAmGxjnDx_71_L7Y1ARgD7LqQy_sz/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/koko7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="chk nobreak">
+    <div class="ct">1분 신호등 점검표 · 엄마 마음</div>
+    <div class="cs">지난 2주 기준 · 0 전혀 아니다 · 1 가끔 · 2 자주 · 3 거의 매일 · 2주마다 같은 요일에</div>
+    <table class="log">
+      <tr><th style="width:46%">항목</th><th>1회</th><th>2회</th><th>3회</th><th>4회</th></tr>
+      <tr><td>아침부터 지쳐 있었다</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>아이에게 화를 내고 후회했다</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>배우자·가족에게 냉소적이었다</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>쉬어도 회복되지 않았다</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>좋아하던 것이 즐겁지 않았다</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>잠이 크게 줄거나 늘었다</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>식사를 거르거나 폭식했다</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>"엄마 자격이 없다"고 느꼈다</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>사람을 피하고 연락을 끊었다</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>"내가 없으면 나을 텐데"라고 생각했다</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td><b>합계 (30점)</b></td><td></td><td></td><td></td><td></td></tr>
+    </table>
+    <div style="display:flex;gap:8px">
+      <div style="flex:1;background:#e6f5ea;border-radius:8px;padding:7px 10px;font-size:9pt"><b>🟢 0~7점</b> 지금 리듬을 지켜요.</div>
+      <div style="flex:1;background:#fff6d9;border-radius:8px;padding:7px 10px;font-size:9pt"><b>🟡 8~14점</b> 덜어내기·분담표 다시 짜기. 2주 뒤 재점검.</div>
+      <div style="flex:1;background:#fde7e5;border-radius:8px;padding:7px 10px;font-size:9pt"><b>🔴 15점 이상</b> 이번 주 안에 상담 연락.</div>
+    </div>
+    <p class="small" style="margin-top:2mm">※ 점수보다 <b>방향</b>을 보세요. 두 번 연속 오르면 점수와 관계없이 도움을 요청할 때예요. <b>마지막 항목이 1점 이상이면 점수와 관계없이 바로 상담(109 · 1577-0199)</b>. 이 표는 자기 관찰용이며 공식 검사를 대신하지 않아요.</p>
+  </div>
+</section>
+
+<section class="pb">
+  <div class="chk nobreak">
+    <div class="ct">7일 회복 기록표</div>
+    <div class="cs">잘했는지가 아니라 했는지만 체크 · 하루 하나만 해도 성공</div>
+    <table class="log">
+      <tr><th style="width:38%">회복 메뉴</th><th>월</th><th>화</th><th>수</th><th>목</th><th>금</th><th>토</th><th>일</th></tr>
+      <tr><td>연속 6시간 이상 잤다</td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td></tr>
+      <tr><td>10분 이상 걸었다</td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td></tr>
+      <tr><td>할 일 하나를 지웠다</td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td></tr>
+      <tr><td>혼자만의 시간 20분</td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td></tr>
+      <tr><td>누군가에게 마음을 말했다</td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td></tr>
+      <tr><td>오후 2시 이후 카페인 없음</td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td></tr>
+      <tr><td>오늘 해낸 것 3가지 적기</td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td><td><label class="ck"><input type="checkbox"></label></td></tr>
+    </table>
+  </div>
+  <div class="card" style="margin-top:6mm">
+    <div class="ct">화가 올라올 때 10초 마인드컨트롤 + 꼭 저장할 연락처</div>
+    <div class="cs">휴대폰 사진으로 찍어 두고 필요할 때 꺼내 보세요</div>
+    <div class="cols">
+      <div>
+        <div class="cg"><span class="gh">10초 순서</span><ol>
+          <li><span class="i">1</span>입을 다물고 한 걸음 물러나기</li>
+          <li><span class="i">2</span>숨을 길게 세 번 내쉬기</li>
+          <li><span class="i">3</span>"지금 내가 지쳤구나" 속으로 말하기</li>
+          <li><span class="i">4</span>물 한 모금 마시기</li>
+          <li><span class="i">5</span>목소리를 낮춰 한 문장만 말하기</li></ol></div>
+      </div>
+      <div>
+        <div class="call">
+          <b>☎ 109</b> 자살예방상담 (24시간)<br>
+          <b>☎ 1577-0199</b> 정신건강 위기상담 (24시간)<br>
+          <b>☎ 129</b> 보건복지상담센터<br>
+          <b>☎ 1366</b> 여성긴급전화 · <b>☎ 119</b> 응급<br>
+          정신건강복지센터 <span class="blank"></span><br>
+          믿는 사람 한 명 <span class="blank"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="end" class="pb">
+  <h2 class="pt">에필로그 · 엄마가 회복하는 것이 가족에게 주는 가장 큰 선물이에요</h2>
+  <p>오늘도 아이는 먹었고, 잤고, 학교나 어린이집에 다녀왔어요. 그 뒤에는 누군가의 수백 번의 결정과 손길이 있었어요. <b>당신이에요.</b></p>
+  <p>잠을 자는 것, 할 일을 지우는 것, 혼자 커피를 마시는 것, 상담을 받는 것. 이건 가족의 시간을 뺏는 게 아니라 <b>가족을 오래 지키기 위한 정비 시간</b>이에요. 단단한 마음은 참는 데서가 아니라 챙기는 데서 자라요.</p>
+  <div class="mentor">
+    <div class="lb">멘토의 마지막 한마디</div>
+    <p>오늘 밤 이 문장을 한 번 소리 내어 읽어 보세요. <b>"나는 나쁜 엄마가 아니다. 나는 지금 지쳐 있을 뿐이다. 나는 쉬고 도움받을 자격이 있다."</b></p>
+  </div>
+  <h2 class="pt" style="margin-top:7mm">자주 묻는 질문</h2>
+  <div class="faq">
+    <div class="q">Q. 번아웃인지 우울인지 꼭 구별해야 하나요?</div>
+    <p class="a">A. 정확한 구별은 전문가의 몫이에요. 이 책의 목적은 방향을 잡는 거예요. 쉬어도 돌아오지 않거나 2주 넘게 이어진다면 구별하려고 애쓰기보다 상담부터 받는 게 빨라요.</p>
+    <div class="q">Q. 상담받으면 기록이 남나요?</div>
+    <p class="a">A. 정신건강복지센터 상담은 병원 진료가 아니어서 진료 기록이 생기지 않아요. 병원 진료 기록도 본인 동의 없이 함부로 열람할 수 없는 민감한 의료정보예요.</p>
+    <div class="q">Q. 배우자가 "다들 그렇게 산다"고 해요.</div>
+    <p class="a">A. 설명하기보다 부록 점검표 결과를 보여 주세요. "나 지금 노란불이야. 화요일·토요일 밤만 맡아 줘"처럼 숫자와 요청을 함께 말하면 훨씬 잘 전달돼요.</p>
+  </div>
+</section>
+
+<section class="pb">
+  <h2 class="pt">이용 안내</h2>
+  <ol class="guide">
+    <li>이 책은 2026년 10월 기준으로 공개된 마음 건강 관련 일반 정보와 공공 지원 제도를 정리한 <b>교육 참고 자료</b>이며, 진단·치료·처방을 대신하지 않습니다.</li>
+    <li>책 속 점검표와 점수 기준은 <b>자기 관찰용</b>이며 진단 결과가 아닙니다. 약물 복용과 치료 방법은 반드시 담당 의사와 상의하십시오.</li>
+    <li>소개한 지원 제도(심리상담 바우처, 아이돌봄서비스, 상담기관 운영 등)는 명칭·기준·예산이 바뀌거나 지자체별로 다르게 운영될 수 있습니다. 신청 전 복지로·행정복지센터에서 확인하십시오.</li>
+  </ol>
+  <div class="disc">
+    <div class="dh">[면책조항 및 안내 고지]</div>
+    <p>본 전자책은 일반 정보 제공 목적의 <b>참고 자료</b>입니다. 2주 이상 우울감이 이어지거나 일상 유지가 어렵거나, 자신 또는 타인을 해치고 싶은 생각이 드는 경우 <b>본서를 참고하기에 앞서</b> 즉시 전문 의료기관의 진료를 받거나 109·1577-0199·119에 연락하십시오.</p>
+  </div>
+  <h2 class="pt" style="margin-top:5mm">책임 및 저작권 안내</h2>
+  <ol class="guide">
+    <li>저자와 펴낸곳은 정보의 정확성을 위해 노력하였으나, 이 책의 내용을 근거로 한 개인의 판단과 그 결과에 대해 법적 책임을 지지 않습니다.</li>
+    <li>건강마컨은 닥터코어런을 운영하는 (주)옥시젠인터렉티브가 만드는 건강 정보 채널입니다. 책 속 배너와 링크는 저자가 운영하는 채널 및 판매처로 연결되며, 이 책의 본문은 특정 상품의 효능이나 효과를 보증하지 않습니다.</li>
+    <li>이 책의 저작권은 건강마컨에게 있으며, 개인적 이용(가정 내 인쇄 및 점검표·카드 인쇄 포함)을 제외한 무단 복제·배포·재판매·공중송신·2차 가공을 금합니다.</li>
+  </ol>
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=geongang&amp;nt_medium=shelf&amp;nt_detail=eb_burnout_shelf" data-hit="shop-burnout" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>닥터코어런 스토어</b><small>엄마·가족 생활 건강 용품 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>건강마컨 책장 무료 전자책 45권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/gcmind_7/" target="_blank" rel="noopener">인스타 @gcmind_7</a> · <a href="https://drive.google.com/file/d/1zKNlAmGxjnDx_71_L7Y1ARgD7LqQy_sz/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/koko7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="colophon" style="margin-top:3mm;padding-top:3mm">
+    <div class="bt">《육아 번아웃일까, 우울일까》</div>
+    지은이 건강마컨 · 펴낸곳 건강마컨 건강백서<br>
+    2026년 10월 기준 개정판<br>
+    ⓒ 건강마컨. All rights reserved.
+  </div>
+</section>
+
+<div id="guide"><div class="gbox"></div></div><script>window.SHELF={"ch": "health", "short": "건강마컨 책장"};</script><script>
+(function(){
+  var C = window.SHELF, NS = /localhost|127\.0\.0\.1|^$/.test(location.hostname) ? 'oxy-books-test' : 'oxy-books';
+  function hit(k){ try { fetch('https://abacus.jasoncameron.dev/hit/' + NS + '/' + C.ch + '-' + k, {mode:'cors', keepalive:true}).catch(function(){}); } catch(e){} }
+  window.shelfHit = hit;
+  var ua = navigator.userAgent;
+  var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  var android = /Android/i.test(ua), ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var kakao = /KAKAOTALK/i.test(ua);
+  var inapp = kakao || /Instagram|FBAN|FBAV|FB_IAB|NAVER\(|NAVER|Line\/|DaumApps|Threads|BAND\//i.test(ua);
+  var samsung = /SamsungBrowser/i.test(ua);
+  if (standalone) document.documentElement.classList.add('standalone');
+  var page = document.body.dataset.page;
+  var first = !sessionStorage.getItem('sh_seen'); sessionStorage.setItem('sh_seen', '1');
+  if (page === 'shelf') { hit('open'); if (first && (standalone || /from=home/.test(location.search))) hit('home'); }
+  else { hit('book-' + document.body.dataset.key); if (first && standalone) hit('home'); }
+
+  var deferred = null;
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred = e; });
+  window.addEventListener('appinstalled', function(){ hit('installed'); });
+
+  var here = location.href.split('#')[0];
+  function chromeIntent(){ return 'intent://' + location.host + location.pathname + location.search + '#Intent;scheme=https;package=com.android.chrome;end'; }
+  function guideHTML(){
+    var s = '<b class="gt">📌 홈 화면에 책장 저장하기</b>';
+    if (inapp) {
+      s += '<p class="gw">지금은 인스타·카톡·네이버 같은 <b>앱 안 화면</b>이라 바로 저장이 안 돼요. 먼저 Chrome이나 Safari로 열어 주세요.</p>';
+      if (kakao) s += '<a class="gbtn" href="kakaotalk://web/openExternal?url=' + encodeURIComponent(here) + '">기본 브라우저로 열기</a>';
+      else if (android) s += '<a class="gbtn" href="' + chromeIntent() + '">Chrome으로 열기</a><p class="gs">안 열리면: 오른쪽 위 <b>⋮</b> → <b>다른 브라우저로 열기</b>(또는 Chrome에서 열기)</p>';
+      else s += '<ol class="gl"><li>오른쪽 위(또는 아래) <b>···</b> 누르기</li><li><b>Safari로 열기</b>(외부 브라우저로 열기) 누르기</li><li>Safari에서 이 버튼을 한 번 더 누르면 저장 방법이 나와요</li></ol>';
+      s += '<button class="gcopy" type="button">주소 복사하기</button><p class="gs">주소를 복사해 Chrome·Safari 주소창에 붙여 넣어도 돼요.</p>';
+    } else if (ios) {
+      s += '<ol class="gl"><li>화면 아래 가운데 <b>공유 버튼(□↑)</b> 누르기<br><span class="gs">버튼이 안 보이면 화면을 살짝 위로 올려 보세요</span></li><li>목록을 올려서 <b>「홈 화면에 추가」</b> 누르기</li><li>오른쪽 위 <b>「추가」</b> 누르면 끝!</li></ol>';
+    } else if (samsung) {
+      s += '<ol class="gl"><li>화면 아래 <b>≡ (메뉴)</b> 누르기</li><li><b>「현재 페이지 추가」</b> → <b>「홈 화면」</b></li><li><b>「추가」</b> 누르면 끝!</li></ol>';
+    } else {
+      s += '<ol class="gl"><li>오른쪽 위 <b>⋮</b> 누르기</li><li><b>「홈 화면에 추가」</b> 또는 <b>「앱 설치」</b> 누르기</li><li><b>「추가」</b>(설치) 누르면 끝!</li></ol>';
+    }
+    s += '<p class="gn">저장하면 홈 화면에 <b>' + C.short + '</b> 아이콘이 생겨요. 새 책이 나오면 책장에 저절로 늘어나요.</p><button class="gclose" type="button">닫기</button>';
+    return s;
+  }
+  function openGuide(){
+    hit('savebtn');
+    if (deferred && !inapp) { var d = deferred; deferred = null; d.prompt(); d.userChoice.then(function(r){ if (r.outcome === 'accepted') hit('installed'); }); return; }
+    var m = document.getElementById('guide');
+    m.querySelector('.gbox').innerHTML = guideHTML(); m.classList.add('on');
+    var cp = m.querySelector('.gcopy');
+    if (cp) cp.onclick = function(){ (navigator.clipboard ? navigator.clipboard.writeText(here) : Promise.reject()).then(function(){ cp.textContent = '복사됐어요 ✓'; }, function(){ prompt('이 주소를 복사하세요', here); }); };
+    m.querySelector('.gclose').onclick = function(){ m.classList.remove('on'); };
+  }
+  document.getElementById('guide').addEventListener('click', function(e){ if (e.target.id === 'guide') this.classList.remove('on'); });
+  document.querySelectorAll('[data-save]').forEach(function(b){ b.addEventListener('click', function(e){ e.preventDefault(); openGuide(); }); });
+  document.querySelectorAll('a[data-hit]').forEach(function(a){ a.addEventListener('click', function(){ hit(a.dataset.hit); }); });
+  if (inapp && !standalone) {
+    var b = document.createElement('div'); b.className = 'inapp';
+    b.innerHTML = '📌 홈 화면에 저장하려면 <b>' + (ios ? 'Safari로' : 'Chrome으로') + ' 열기</b>가 필요해요 <a href="#" data-save>방법</a>';
+    document.body.insertBefore(b, document.body.firstChild);
+    b.querySelector('a').addEventListener('click', function(e){ e.preventDefault(); openGuide(); });
+  }
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function(){});
+
+  // 체크 칸 저장 · 모두 펼치기 (책 쪽)
+  var key = 'ebook_' + (document.body.dataset.key || 'shelf'), saved = {};
+  try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch(e) {}
+  document.querySelectorAll('label.ck input').forEach(function(box, i){
+    box.checked = !!saved[i];
+    box.addEventListener('change', function(){ saved[i] = box.checked; localStorage.setItem(key, JSON.stringify(saved)); });
+  });
+  var all = document.getElementById('openall');
+  if (all) all.addEventListener('click', function(e){ e.preventDefault();
+    var items = document.querySelectorAll('details.item'); var open = !items[0].open;
+    items.forEach(function(d){ d.open = open; }); all.textContent = open ? '모두 접기' : '모두 펼치기'; });
+  // 마지막으로 본 책 기억
+  if (page === 'book') localStorage.setItem('sh_last', JSON.stringify({k: document.body.dataset.key, t: document.title}));
+  var last = document.getElementById('last');
+  if (last) { try { var l = JSON.parse(localStorage.getItem('sh_last')); var a = document.querySelector('.book[data-k="' + l.k + '"]');
+    if (a) { last.innerHTML = '📖 이어 읽기 · <a href="' + a.getAttribute('href') + '">' + a.querySelector('.bt').textContent + '</a>'; last.hidden = false; } } catch(e) {} }
+})();
+</script></body></html>

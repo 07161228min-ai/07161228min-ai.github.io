@@ -1,0 +1,617 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>아이 재우고 밀려오는 생각, 7일 마음정리 _ 건강마컨 건강백서</title><meta name="theme-color" content="#0f766e"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="건강마컨 책장"><style>
+  @page { size: A4; margin: 20mm 17mm 18mm; }
+  :root {
+    --purple: #0f766e; --purple-d: #0b5752; --purple-l: #e7f4f1;
+    --green: #c2571f; --green-l: #fdf3ec; --coral: #e2736c; --red: #d64545;
+    --text: #232323; --gray: #6b6b6b; --line: #e3e0e8;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body { font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; color: var(--text); font-size: 10.6pt; line-height: 1.75; word-break: keep-all; }
+  p { margin: 0 0 9pt; }
+  b, strong { font-weight: 700; }
+  .pb { break-before: page; }
+  .nobreak { break-inside: avoid; }
+
+  /* cover */
+  .cover { height: 257mm; display: flex; flex-direction: column; padding-top: 18mm; }
+  .series { color: var(--green); font-weight: 700; font-size: 11pt; margin-bottom: 14mm; }
+  .keyword { color: var(--purple); font-size: 56pt; font-weight: 900; line-height: 1.1; margin-bottom: 4mm; letter-spacing: -1px; }
+  .title { font-size: 25pt; font-weight: 800; line-height: 1.38; margin-bottom: 7mm; }
+  .hook { color: var(--gray); font-size: 12.5pt; line-height: 1.7; margin-bottom: 6mm; }
+  .tags span { display: inline-block; border: 1px solid #d9d6de; border-radius: 20px; padding: 1px 11px; font-size: 8.8pt; color: #555; margin: 0 5px 5px 0; }
+  .cover-foot { margin-top: auto; font-size: 10pt; line-height: 1.9; border-bottom: 1px solid var(--line); padding-bottom: 5mm; }
+  .cover-foot b { color: var(--purple); }
+  .cover-foot .muted { color: var(--gray); font-size: 9pt; }
+
+  /* toc */
+  h1.sec { font-size: 15pt; font-weight: 800; margin: 0 0 6mm; padding-bottom: 3mm; border-bottom: 2px solid var(--text); }
+  table.toc { width: 100%; border-collapse: collapse; margin-bottom: 7mm; }
+  table.toc td { padding: 7px 4px; border-bottom: 1px solid var(--line); font-size: 10.4pt; vertical-align: top; }
+  table.toc td.k { width: 14mm; color: var(--purple); font-weight: 800; }
+  .notice { background: #f7f6f9; border: 1px solid var(--line); border-radius: 6px; padding: 10px 14px; font-size: 9.4pt; color: #555; line-height: 1.7; }
+  .notice.red { background: #fdf2f1; border-color: #f0c8c4; color: #8a2f2a; }
+
+  /* section titles */
+  h2.pt { font-size: 15pt; font-weight: 800; margin: 0 0 5mm; }
+  h3 { font-size: 12.4pt; color: var(--purple); font-weight: 800; margin: 7mm 0 3mm; }
+  h4 { font-size: 11pt; font-weight: 800; margin: 5mm 0 2mm; }
+  h3, h4 { break-after: avoid; page-break-after: avoid; }
+
+  .mentor { background: var(--purple-l); border-left: 4px solid var(--purple); border-radius: 0 6px 6px 0; padding: 10px 15px; margin: 5mm 0; break-inside: avoid; }
+  .mentor .lb { font-size: 8.8pt; color: var(--purple); font-weight: 800; margin-bottom: 2px; }
+  .mentor p { margin: 0; }
+
+  ol.use, ul.dot { padding-left: 18px; margin: 0 0 9pt; }
+  ol.use li, ul.dot li { margin-bottom: 4px; }
+
+  /* banners */
+  .banners { border: 1.5px solid #9fd3c9; background: #f3faf8; border-radius: 4px; padding: 14px 26px; margin: 0 0 9mm; break-inside: avoid; }
+  .banners a { display: block; text-align: center; color: #fff; text-decoration: none; font-weight: 700; font-size: 10.4pt; padding: 10px 6px; margin: 9px 0; border-radius: 3px; box-shadow: 3px 3px 0 rgba(0,0,0,.18); }
+  .b1 { background: #0f8f84; } .b2 { background: #8a68c4; } .b3 { background: #e0a92b; } .b4 { background: #e0694f; } .b5 { background: #3f6fb5; }
+
+  /* chapter head */
+  .ch-head { border-top: 3px solid var(--purple); padding-top: 4mm; margin-bottom: 6mm; break-inside: avoid; }
+  .ch-head .lab { color: var(--green); font-size: 9.4pt; font-weight: 700; }
+  .ch-head .big { color: var(--purple); font-size: 27pt; font-weight: 900; line-height: 1.25; margin: 1mm 0 1mm; }
+  .ch-head .sub { font-size: 14pt; font-weight: 800; line-height: 1.4; margin-bottom: 2mm; }
+  .ch-head .desc { color: var(--gray); font-size: 10pt; }
+  .ch-head.compact .big { font-size: 21pt; }
+  .ch-head.compact { margin-bottom: 3mm; }
+
+  /* tables */
+  table.t { width: 100%; border-collapse: collapse; margin: 2mm 0 6mm; font-size: 9.4pt; line-height: 1.55; break-inside: avoid; }
+  table.t th { background: var(--purple-l); color: var(--purple-d); text-align: left; padding: 5px 8px; font-weight: 800; border-bottom: 1.5px solid #a9d6cf; }
+  table.t td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.t td:first-child { font-weight: 700; }
+  .tl td.g { background: #e6f5ea; font-weight: 800; color: #1d6b37; }
+  .tl td.y { background: #fff6d9; font-weight: 800; color: #8a6200; }
+  .tl td.r { background: #fde7e5; font-weight: 800; color: #a12a22; }
+
+  /* summary */
+  .sum { background: var(--green-l); border: 1.5px solid #f0c7a8; border-radius: 6px; padding: 11px 16px; margin: 6mm 0 8mm; break-inside: avoid; }
+  .sum .lb { color: var(--green); font-weight: 800; font-size: 9.4pt; margin-bottom: 3px; }
+  .sum p { margin: 0; font-size: 10.6pt; }
+
+  /* steps */
+  .step { border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; margin: 0 0 3mm; break-inside: avoid; }
+  .step .n { display: inline-block; background: var(--purple); color: #fff; font-weight: 800; font-size: 9pt; padding: 1px 9px; border-radius: 10px; margin-right: 6px; }
+  .step .h { font-weight: 800; font-size: 11pt; }
+  .step p { margin: 4px 0 0; font-size: 10pt; }
+  .step .say { color: var(--purple-d); font-weight: 700; }
+
+  /* items */
+  .grp { display: block; width: fit-content; background: var(--purple); color: #fff; font-weight: 800; font-size: 10pt; padding: 3px 12px; border-radius: 4px; margin: 3mm 0 3mm; break-after: avoid; page-break-after: avoid; }
+  .item { border: 1px solid var(--line); border-radius: 8px; padding: 5px 12px 4px; margin: 0 0 2mm; break-inside: avoid; }
+  .item .hd { font-weight: 800; font-size: 10.4pt; margin-bottom: 2px; }
+  .item .hd .no { color: #9a9a9a; margin-right: 6px; }
+  .item .x { color: #444; font-size: 9.2pt; margin-bottom: 2px; }
+  .item .x::before { content: "✕"; color: var(--red); font-weight: 900; margin-right: 6px; }
+  .item .o { background: var(--purple-l); border-left: 4px solid var(--purple); padding: 3px 9px; font-weight: 700; font-size: 9.4pt; line-height: 1.5; margin-bottom: 3px; }
+  .item .o::before { content: "✓"; display: inline-block; background: var(--green); color: #fff; width: 15px; height: 15px; line-height: 15px; text-align: center; border-radius: 3px; font-size: 9pt; margin-right: 6px; }
+  .item .tip { color: var(--gray); font-size: 8.6pt; line-height: 1.45; }
+  .item .tip::before { content: "💡 "; }
+  .item .sos { color: var(--red); font-size: 8.6pt; font-weight: 700; line-height: 1.45; margin-top: 2px; }
+  .item .sos::before { content: "🚨 "; }
+
+  /* card */
+  .card { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; break-inside: avoid; }
+  .card .ct { text-align: center; font-size: 14pt; font-weight: 900; color: var(--purple-d); }
+  .card .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 9px; }
+  .cols { display: flex; gap: 14px; }
+  .cols > div { flex: 1; }
+  .cg { margin-bottom: 8px; }
+  .cg .gh { display: inline-block; background: var(--green); color: #fff; font-size: 8.6pt; font-weight: 800; padding: 1px 9px; border-radius: 3px; margin-bottom: 3px; }
+  .cg ol { margin: 0; padding-left: 0; list-style: none; font-size: 8.9pt; line-height: 1.6; }
+  .cg ol li { display: flex; gap: 6px; }
+  .cg ol li .i { color: var(--purple); font-weight: 800; min-width: 15px; }
+  .call { background: #fdf2f1; border: 1.5px dashed #e39a93; border-radius: 8px; padding: 8px 12px; font-size: 9pt; line-height: 1.65; margin-top: 4px; }
+  .call b { color: var(--red); }
+
+  /* flow chart */
+  .flow { display: flex; flex-direction: column; gap: 0; }
+  .flow .fs { display: flex; align-items: center; gap: 10px; border: 1.5px solid #a9d6cf; border-radius: 8px; padding: 6px 12px; background: #fff; }
+  .flow .fs .tm { flex: 0 0 22mm; color: var(--purple); font-weight: 900; font-size: 9.6pt; }
+  .flow .fs .qq { flex: 1; font-weight: 700; font-size: 9.8pt; }
+  .flow .fs .aa { flex: 0 0 52mm; font-size: 9pt; color: var(--green); font-weight: 700; }
+  .flow .ar { text-align: center; color: #8cc5bc; font-size: 9pt; line-height: 1.2; }
+  .flow .fs.red { border-color: #e9a29c; background: #fdf2f1; }
+  .flow .fs.red .tm, .flow .fs.red .aa { color: var(--red); }
+
+  /* checklist */
+  .chk { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; }
+  .chk .ct { text-align: center; font-size: 13pt; font-weight: 900; color: var(--purple-d); }
+  .chk .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 8px; }
+  .chk ul { list-style: none; padding: 0; margin: 2px 0 8px; font-size: 9.4pt; line-height: 1.55; }
+  .chk ul li { padding: 3px 0; border-bottom: 1px dotted #ddd; }
+  .chk ul li::before { content: "☐"; margin-right: 7px; color: var(--purple); }
+  .fill { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; table-layout: fixed; }
+  .fill td { border: 1px solid #ddd; padding: 6px 8px; }
+  .fill td:nth-child(odd) { background: var(--purple-l); font-weight: 700; width: 20%; }
+  .fill td:nth-child(even) { width: 30%; }
+  .small { font-size: 8.6pt; color: var(--gray); line-height: 1.6; }
+
+  table.q { width: 100%; border-collapse: collapse; font-size: 9.6pt; margin: 2mm 0 4mm; }
+  table.q td { border-bottom: 1px solid var(--line); padding: 3.5px 6px; vertical-align: middle; }
+  table.q td.n { width: 8mm; color: var(--purple); font-weight: 800; }
+  table.q td.b { width: 16mm; text-align: center; color: var(--purple); font-weight: 700; white-space: nowrap; }
+  table.q tr.hot td.n::after { content: "★"; color: #e85d4a; margin-left: 1px; }
+
+  table.log { width: 100%; border-collapse: collapse; font-size: 9pt; margin: 2mm 0 4mm; }
+  table.log th { background: var(--purple-l); color: var(--purple-d); padding: 5px 4px; border: 1px solid #bfe0da; font-weight: 800; }
+  table.log td { border: 1px solid #cfe7e2; padding: 9px 5px; text-align: center; }
+  table.log td:first-child { font-weight: 700; background: #f5fbfa; }
+
+  table.memo { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; }
+  table.memo td { border: 1px solid #cfe7e2; padding: 7px 8px; vertical-align: top; }
+  table.memo td.lbl { background: var(--purple-l); font-weight: 700; width: 24%; }
+  .lines { height: 9mm; border-bottom: 1px dotted #aaa; }
+
+  .faq .q { font-weight: 800; margin-top: 4mm; }
+  .faq .a { margin: 1mm 0 0; }
+
+  ol.guide { padding-left: 18px; font-size: 9.2pt; line-height: 1.6; }
+  ol.guide li { margin-bottom: 3px; }
+  .disc { border: 2px solid #333; border-radius: 4px; padding: 10px 14px; margin: 4mm 0; font-size: 9.3pt; line-height: 1.65; break-inside: avoid; }
+  .disc .dh { font-weight: 900; font-size: 11pt; margin-bottom: 4px; }
+  .disc p { margin: 0 0 6px; }
+  .colophon { margin-top: 5mm; padding-top: 4mm; border-top: 1px solid var(--line); text-align: center; font-size: 9.6pt; line-height: 1.7; color: #444; }
+  .colophon .bt { font-size: 12pt; font-weight: 900; color: var(--text); }
+
+  .slogan { color: var(--purple); font-weight: 800; font-size: 10.4pt; margin-bottom: 3mm; }
+  .slogan span { display:block; color: var(--gray); font-weight: 500; font-size: 9.6pt; }
+
+.item{margin-bottom:1.5mm;padding:4px 11px 3px}.item .o{line-height:1.42;font-size:9.1pt}.item .x{font-size:8.9pt;margin-bottom:1px}.item .hd{font-size:10.2pt;margin-bottom:1px}.item .tip,.item .sos{font-size:8.4pt}.grp{margin:2mm 0 2mm}.tight .item{padding:3px 11px 2px;margin-bottom:1.2mm}.tight .item .o{line-height:1.36}.tight .sum{margin:3mm 0 0;padding:8px 14px}
+.day{border:2px solid var(--purple);border-radius:12px;padding:10px 16px;margin:0 0 5mm;break-inside:avoid}
+.day .dn{display:inline-block;background:var(--purple);color:#fff;font-weight:900;font-size:9.4pt;padding:1px 10px;border-radius:10px;margin-right:6px}
+.day .dt{font-weight:900;font-size:12pt;color:var(--purple-d)}
+.day p{font-size:9.6pt;line-height:1.6;margin:4px 0 6px}
+.day .w{border-bottom:1px dotted #aaa;height:8mm;font-size:8.8pt;color:var(--gray);padding-top:1mm}
+.day .chk2{font-size:9pt;color:#444;margin-top:2mm}
+
+@page { size: auto; }
+html { background: #efedf3; }
+body { max-width: 640px; margin: 0 auto; background: #fff; font-size: 17px; line-height: 1.75; padding: 0 0 90px; }
+section { padding: 26px 20px 10px; scroll-margin-top: 56px; }
+.pb { break-before: auto; border-top: 10px solid #efedf3; }
+p { margin: 0 0 12px; }
+.cover { height: auto; min-height: 78vh; padding-top: 40px; }
+.series { font-size: 15px; margin-bottom: 28px; }
+.keyword { font-size: 40px; }
+.title { font-size: 24px; }
+.hook { font-size: 16px; }
+.tags span { font-size: 13px; }
+.cover-foot { font-size: 15px; margin-top: 30px; }
+.cover-foot .muted { font-size: 13px; }
+h1.sec, h2.pt { font-size: 22px; }
+h3 { font-size: 19px; margin: 26px 0 10px; }
+h4 { font-size: 17px; }
+table.toc td { font-size: 16px; padding: 13px 4px; }
+table.toc td.k { width: 52px; }
+table.toc a { color: inherit; text-decoration: none; display: block; }
+table.toc a::after { content: " ›"; color: var(--purple); font-weight: 800; }
+table.t { display: block; overflow-x: auto; }
+table.t th, table.t td { font-size: 15px; padding: 7px 8px; line-height: 1.55; }
+.notice { font-size: 15px; }
+.small, .muted { font-size: 14px; }
+.ch-head .big { font-size: 34px !important; }
+.ch-head .lab, .ch-head .sub, .ch-head .desc { font-size: 15px !important; }
+.mentor p, .sum p { font-size: 16px; }
+.grp { font-size: 16px; margin: 18px 0 8px !important; }
+.cols { display: block !important; }
+.chk .ct, .card .ct { font-size: 19px; }
+.chk .cs, .card .cs { font-size: 14px; }
+.chk td, .card li, .card td { font-size: 15px; }
+.faq .q { font-size: 17px; } .faq .a { font-size: 16px; }
+.guide li, .disc p { font-size: 14px; }
+.colophon { font-size: 14px; }
+/* 누르면 펼치는 항목 */
+details.item { border: 1px solid var(--line); border-radius: 12px; margin: 0 0 10px !important; padding: 0 !important; background: #fff; }
+details.item summary { list-style: none; cursor: pointer; padding: 12px 14px; display: flex; gap: 10px; align-items: flex-start; }
+details.item summary::-webkit-details-marker { display: none; }
+details.item .no { min-width: 30px; height: 26px; border-radius: 13px; background: var(--purple); color: #fff !important;
+  font-size: 13px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin: 1px 0 0 !important; }
+details.item .st { flex: 1; }
+details.item .st b.h { display: block; font-size: 17px; font-weight: 800; line-height: 1.45; }
+details.item .st .x { font-size: 14.5px !important; color: #555; margin: 3px 0 0 !important; font-weight: 400; }
+details.item .ar { color: var(--purple); font-size: 18px; transition: transform .2s; margin-top: 1px; }
+details.item[open] .ar { transform: rotate(90deg); }
+details.item[open] summary { background: var(--purple-l); border-radius: 12px 12px 0 0; }
+details.item .bd { padding: 10px 14px 12px 14px; }
+.blank { display: inline-block; width: 64px; border-bottom: 1.5px solid #999; margin: 0 3px; }
+table.memo, table.memo tbody { display: block; width: 100%; } table.memo tr { display: flex; } table.memo td { font-size: 15px; } table.memo td.lbl { flex: 0 0 74px; }
+* { overflow-wrap: anywhere; }
+details.item .o { font-size: 16px !important; line-height: 1.6 !important; }
+details.item .tip, details.item .sos { font-size: 14.5px !important; margin-top: 6px; }
+.hint { font-size: 14px; color: var(--gray); text-align: center; margin: 0 0 12px; }
+/* 체크 칸 */
+label.ck { display: inline-flex; align-items: center; gap: 3px; cursor: pointer; margin: 2px 10px 2px 0; }
+label.ck input { width: 19px; height: 19px; accent-color: var(--purple); margin: 0 2px 0 0; }
+/* 위쪽 막대·버튼 */
+.bar { position: sticky; top: 0; z-index: 9; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line);
+  display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; font-size: 14px; font-weight: 800; color: var(--purple-d); }
+.bar a { background: var(--purple); color: #fff; text-decoration: none; border-radius: 18px; padding: 6px 14px; font-size: 14px; }
+.cta { margin: 22px 0; }
+.cta .ch { text-align: center; font-weight: 800; font-size: 17px; margin-bottom: 10px; }
+.cta a { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); border: 2px solid var(--purple);
+  border-radius: 14px; padding: 12px 14px; margin-bottom: 10px; background: #fff; }
+.cta a .ic { font-size: 26px; }
+.cta a b { display: block; font-size: 17px; color: var(--purple-d); }
+.cta a small { display: block; font-size: 13.5px; color: var(--gray); }
+.cta a .ar { margin-left: auto; color: var(--purple); font-weight: 900; font-size: 22px; }
+.navtop { display: none; }
+
+
+.bar { gap: 8px; }
+.bar > span:nth-child(2) { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar > span:last-child { display: flex; gap: 6px; flex: 0 0 auto; }
+.bar a { white-space: nowrap; flex: 0 0 auto; }
+.bar .back { background: #fff !important; color: var(--purple) !important; border: 1.5px solid var(--purple); }
+.cta .ch { font-size: 17px; }
+.more { text-align: center; font-size: 13.5px; color: #888; margin: 4px 0 18px; line-height: 1.9; }
+.more a { color: #666; }
+
+
+:root { --purple: #0f766e; --purple-d: #0b5752; --purple-l: #e7f4f2; }
+.inapp { background: #fff7d6; color: #5a4600; font-size: 14px; padding: 10px 14px; line-height: 1.5; border-bottom: 1px solid #ecd98f; }
+.inapp a { color: var(--purple-d); font-weight: 800; margin-left: 6px; }
+#guide { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: none; align-items: flex-end; justify-content: center; z-index: 99; }
+#guide.on { display: flex; }
+.gbox { background: #fff; width: 100%; max-width: 520px; border-radius: 20px 20px 0 0; padding: 22px 22px 28px; font-size: 16px; line-height: 1.65; color: #222; }
+.gt { display: block; font-size: 20px; margin-bottom: 10px; color: var(--purple-d); }
+.gl { padding-left: 22px; margin: 8px 0; } .gl li { margin: 8px 0; }
+.gw { background: var(--purple-l); border-radius: 10px; padding: 10px 12px; font-size: 15px; }
+.gs { color: #777; font-size: 13.5px; }
+.gn { font-size: 14.5px; color: #555; border-top: 1px dashed #ddd; padding-top: 10px; margin-top: 12px; }
+.gbtn, .gclose, .gcopy { display: block; width: 100%; text-align: center; border-radius: 12px; padding: 13px; font-size: 16px; font-weight: 800; margin-top: 10px; border: 0; text-decoration: none; font-family: inherit; }
+.gbtn { background: var(--purple); color: #fff; }
+.gcopy { background: #fff; color: var(--purple-d); border: 1.5px solid var(--purple); }
+.gclose { background: #eee; color: #444; }
+.standalone [data-save] { display: none !important; }
+</style></head><body data-page="book" data-key="mindnote"><div class="bar"><a class="back" href="./">‹ 책장</a><span>아이 재우고 밀려오는 생각</span><span><a href="#toc">목차</a> <a href="#" id="openall" style="background:#fff;color:var(--purple);border:1.5px solid var(--purple)">펼치기</a></span></div>
+
+<section class="cover">
+  <div class="series">건강마컨 건강백서 · 엄마 마음 건강</div>
+  <div class="keyword">생각이 멈추질 않아</div>
+  <div class="title">아이 재우고 밀려오는 생각<br>엄마를 위한 7일 마음정리 워크북</div>
+  <div class="hook">"아이가 잠들면 그날 했던 말, 예전 일, 내일 걱정이 한꺼번에 몰려와요."<br>같은 생각을 곱씹는 밤을 끊는 하루 10분 쓰기 연습<br>생각 붙잡힘 15가지 · 7일 쓰기 · 잠들기 전 내려놓기 카드</div>
+  <div class="tags"><span>엄마 마음</span><span>생각 정리</span><span>반추</span><span>워크북</span><span>마인드컨트롤</span><span>30~40대 엄마</span></div>
+  <div class="cover-foot">
+    <div class="slogan">건강하고 단단한 마인드컨트롤<span>몸도 마음도 단단한 엄마는 무엇이든 해낼 수 있어요</span></div>
+    지은이 <b>건강마컨</b><br>
+    펴낸곳 <b>건강마컨 건강백서</b><br>
+    <span class="muted">2026년 10월 기준</span>
+  </div>
+</section>
+
+<section id="toc" class="pb">
+  <h1 class="sec">목차</h1>
+  <table class="toc">
+    <tr><td class="k"><a href="#start">시작</a></td><td><a href="#start">프롤로그 · 아이가 잠든 뒤에야 시작되는 엄마의 하루</a></td></tr>
+    <tr><td class="k"><a href="#ch1">1장</a></td><td><a href="#ch1">곱씹기 이해하기 · 생각이 멈추지 않는 이유와 마음 신호등</a></td></tr>
+    <tr><td class="k"><a href="#ch2">2장</a></td><td><a href="#ch2">정리 원칙 · 3대 착각 vs 쓰기 · 구분하기 · 내려놓기</a></td></tr>
+    <tr><td class="k"><a href="#ch3">3장</a></td><td><a href="#ch3">체크 · 엄마 생각이 붙잡히는 순간 15가지</a></td></tr>
+    <tr><td class="k"><a href="#ch4">4장</a></td><td><a href="#ch4">7일 마음정리 워크북 · 하루 10분 쓰기</a></td></tr>
+    <tr><td class="k"><a href="#appx">5장</a></td><td><a href="#appx">부록 · 잠들기 전 내려놓기 카드 · 도움받는 곳</a></td></tr>
+    <tr><td class="k"><a href="#end">끝</a></td><td><a href="#end">에필로그 · 자주 묻는 질문 · 이용 안내 · 면책조항 · 판권</a></td></tr>
+  </table>
+  <div class="notice red">
+    <b>지금 이런 마음이라면 쓰기보다 연락이 먼저예요.</b> 죽음이나 자해에 대한 생각이 들 때, 과거의 일이 생생하게 다시 떠올라 일상이 무너질 때는 자살예방상담 <b>109</b>, 정신건강 위기상담 <b>1577-0199</b>(24시간)로 연락하세요.
+  </div>
+  <p></p>
+  <div class="notice">
+    이 책은 생각 정리를 돕는 <b>자기 돌봄 워크북</b>이에요. 상담이나 치료를 대신하지 않아요. 쓰다가 너무 힘들어지면 그날은 멈추고 쉬어도 괜찮아요. 깊은 상처나 트라우마는 혼자 다루기보다 전문가와 함께하는 게 안전해요.
+  </div>
+</section>
+
+<section id="start" class="pb">
+  <h2 class="pt">프롤로그 · 아이가 잠든 뒤에야 시작되는 엄마의 하루</h2>
+  <p>아이가 겨우 잠들었어요. 이제 쉬어야 하는데 머릿속이 시끄러워요. 낮에 아이에게 했던 날카로운 말, 단톡방에서 오간 대화, 몇 년 전 시댁에서 들은 한마디, 내일 해야 할 일. 생각은 꼬리에 꼬리를 물고 새벽까지 이어져요.</p>
+  <p>같은 생각을 계속 되감아 보는 것을 <b>곱씹기(반추)</b>라고 해요. 해결하려고 생각하는 것 같지만, 실제로는 같은 자리를 맴돌며 기분만 더 가라앉게 만들기 쉬워요.</p>
+  <p>엄마에게 곱씹기가 많은 건 이상한 일이 아니에요. 낮에는 생각할 틈이 없다가 <b>밤이 되어서야 처음으로 혼자</b>가 되니까요. 그래서 이 책은 그 밤 시간을 <b>하루 10분 쓰기</b>로 바꾸는 연습을 함께해요.</p>
+  <div class="mentor">
+    <div class="lb">멘토의 따뜻한 조언</div>
+    <p>머릿속 생각은 커 보이지만, 종이에 쓰면 몇 줄로 줄어들어요. 마인드컨트롤은 생각을 이기는 게 아니라 <b>생각을 밖으로 꺼내 크기를 확인하는 것</b>이에요.</p>
+  </div>
+  <h4>이 책 사용법</h4>
+  <ol class="use">
+    <li>3장 15가지 중 <b>나를 자주 붙잡는 생각</b>에 동그라미를 쳐요.</li>
+    <li>4장 워크북을 <b>하루 한 장, 10분</b>만 써요. 잘 쓰려고 하지 않아도 돼요.</li>
+    <li>잠들기 전에는 부록 <b>내려놓기 카드</b>를 소리 내어 읽어요.</li>
+  </ol>
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=geongang&amp;nt_medium=shelf&amp;nt_detail=eb_mindnote_shelf" data-hit="shop-mindnote" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>닥터코어런 스토어</b><small>엄마·가족 생활 건강 용품 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>건강마컨 책장 무료 전자책 45권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/gcmind_7/" target="_blank" rel="noopener">인스타 @gcmind_7</a> · <a href="https://drive.google.com/file/d/10j76dgPWpxEKB4M-jnEf9OaWM9cYF-ve/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/koko7" target="_blank" rel="noopener">링크 모음</a></div>
+</section>
+
+<section id="ch1" class="pb">
+  <div class="ch-head">
+    <div class="lab">제1장 · 곱씹기 이해하기</div>
+    <div class="big">되감기 버튼</div>
+    <div class="sub">생각이 멈추지 않는 이유와 마음 신호등</div>
+    <div class="desc">생각이 많은 게 문제가 아니라, 같은 자리를 맴도는 게 문제예요.</div>
+  </div>
+  <h3>엄마 생각이 밤마다 되감기되는 이유</h3>
+  <table class="t">
+    <tr><th style="width:26%">이유</th><th>엄마의 하루에서 일어나는 일</th></tr>
+    <tr><td>밤에야 혼자</td><td>낮엔 생각할 틈이 없다가 아이가 잠든 뒤에야 처음 혼자가 돼요</td></tr>
+    <tr><td>끝나지 않은 일</td><td>마무리 못 한 대화, 해결 안 된 갈등이 머릿속에 열린 창처럼 남아요</td></tr>
+    <tr><td>자책</td><td>"그때 그렇게 말하지 말걸." 엄마 역할에 대한 높은 기준이 후회를 키워요</td></tr>
+    <tr><td>지친 몸</td><td>피곤할수록 생각은 부정적인 쪽으로 기울기 쉬워요</td></tr>
+    <tr><td>화면</td><td>침대에서 본 SNS와 단톡방이 새로운 생각거리를 계속 던져요</td></tr>
+    <tr><td>오래된 상처</td><td>육아 중 비슷한 상황을 만나면 어릴 때 기억이나 예전 상처가 다시 떠오르기도 해요</td></tr>
+  </table>
+  <h3>마음 신호등 · 생각이 나를 얼마나 붙잡고 있나</h3>
+  <table class="t tl">
+    <tr><th style="width:16%">구분</th><th style="width:28%">🟢 정리하면 가벼워짐</th><th style="width:30%">🟡 상담이 도움 됨</th><th>🔴 바로 도움</th></tr>
+    <tr><td>생각</td><td style="font-weight:400">가끔 곱씹지만 쓰면 정리됨</td><td style="font-weight:400">매일 밤 1시간 넘게 같은 생각</td><td style="font-weight:400">죽음·자해에 대한 생각</td></tr>
+    <tr><td>기분</td><td style="font-weight:400">다음 날이면 회복</td><td style="font-weight:400">2주 넘게 가라앉음</td><td style="font-weight:400">일상 유지가 안 됨</td></tr>
+    <tr><td>기억</td><td style="font-weight:400">떠올라도 견딜 만함</td><td style="font-weight:400">특정 기억이 자주 떠올라 괴로움</td><td style="font-weight:400">장면이 생생히 되살아나 몸이 굳음</td></tr>
+    <tr><td>대응</td><td class="g">7일 워크북</td><td class="y">정신건강복지센터 · 상담</td><td class="r">109 · 1577-0199</td></tr>
+  </table>
+  <p class="small">※ 이해를 돕기 위한 정리이며 진단이 아니에요. 노란불 이상이라면 워크북과 함께 상담을 받는 걸 권해요.</p>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>오늘 밤 생각이 몰려오면 <b>"지금 되감기 중이구나"</b>라고 이름을 붙여 보세요. 이름을 붙이는 것만으로도 생각과 나 사이에 한 걸음 거리가 생겨요.</p>
+  </div>
+</section>
+
+<section id="ch2" class="pb">
+  <div class="ch-head">
+    <div class="lab">제2장 · 정리 원칙</div>
+    <div class="big">착각 → 원칙</div>
+    <div class="sub">3대 착각 vs 쓰기 · 구분하기 · 내려놓기</div>
+    <div class="desc">머릿속에서 맴돌던 것을 종이 위로 옮겨요.</div>
+  </div>
+  <h3>곱씹기에 대한 3대 착각</h3>
+  <table class="t">
+    <tr><th style="width:31%">✕ 흔한 오해</th><th style="width:37%">실제로는</th><th>✓ 이렇게 바꿔요</th></tr>
+    <tr><td>"계속 생각하면 답이 나와"</td><td>같은 생각을 되감는 건 답보다 기분 저하로 이어지기 쉬워요</td><td>"쓰고, 할 일 하나 정하기"</td></tr>
+    <tr><td>"잊으려고 하면 잊혀"</td><td>억누를수록 더 떠오르는 경우가 많아요</td><td>"꺼내서 자리 정해 주기"</td></tr>
+    <tr><td>"내가 잘못해서 그런 거야"</td><td>곱씹기는 자책 쪽으로 기울어 사실보다 나를 더 나쁘게 보여 줘요</td><td>"친구에게 하듯 나에게 말하기"</td></tr>
+  </table>
+  <h3>마음정리 3원칙</h3>
+  <div class="step"><span class="n">원칙 1</span><span class="h">쓰기 — 머리가 아니라 종이에서 생각하기</span>
+    <p>하루 10분, 떠오르는 생각을 <b>문장 그대로</b> 적어요. 맞춤법도 순서도 상관없어요.</p></div>
+  <div class="step"><span class="n">원칙 2</span><span class="h">구분하기 — 바꿀 수 있는 것과 없는 것</span>
+    <p>적은 생각 옆에 <b>○(내가 할 수 있음)</b>, <b>△(일부만)</b>, <b>✕(내 힘 밖)</b>을 표시해요. ○에만 할 일 한 줄을 붙여요.</p></div>
+  <div class="step"><span class="n">원칙 3</span><span class="h">내려놓기 — 잠자리까지 가져가지 않기</span>
+    <p class="say">"오늘 생각은 여기 두고 간다." 노트를 덮고 침실 밖에 둬요.</p></div>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>오늘 밤 쓰기 시간을 정하세요. <b>아이 재운 직후 10분</b>이 가장 좋아요. 휴대폰을 보기 전에 노트를 먼저 펼쳐요.</p>
+  </div>
+</section>
+
+<section id="ch3" class="pb tight">
+  <div class="ch-head compact">
+    <div class="lab">제3장 · 체크</div>
+    <div class="big">상황 01 → 15</div>
+    <div class="sub">엄마 생각이 붙잡히는 순간</div>
+    <div class="desc">자주 붙잡히는 생각에 동그라미를 쳐 보세요. 워크북에서 다룰 거예요.</div>
+  </div>
+  <p class="hint">✕ 흔한 모습을 누르면 ✓ 바꾸는 방법이 펼쳐져요</p><div class="grp">[오늘 일 되감기] 상황 1~8</div>
+  <details class="item"><summary><span class="no">01</span><span class="st"><b class="h">아이에게 소리 지른 장면이 계속 떠오를 때</b><div class="x">"나는 최악의 엄마야" 반복하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">내일 아침 <b>"어제 엄마가 크게 말해서 미안해"</b> 한마디로 정리해요. 사과할 일은 사과로 끝내요.</div></div></details>
+  <details class="item"><summary><span class="no">02</span><span class="st"><b class="h">단톡방 대화를 몇 번이고 다시 읽을 때</b><div class="x">"내 말이 이상했나?" 밤새 해석하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">밤에는 단톡방을 <b>알림 끄기</b>. 다음 날 아침에 다시 보면 대부분 별일 아니에요.</div></div></details>
+  <details class="item"><summary><span class="no">03</span><span class="st"><b class="h">배우자와의 말다툼을 머릿속으로 다시 할 때</b><div class="x">하지 못한 반박을 밤새 연습하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">하고 싶은 말을 <b>노트에 적고</b>, 꼭 전할 말 하나만 골라 다음 날 차분할 때 말해요.</div></div></details>
+  <details class="item"><summary><span class="no">04</span><span class="st"><b class="h">어린이집·학교 선생님 말이 마음에 걸릴 때</b><div class="x">한마디를 백 가지로 해석하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">궁금한 건 <b>직접 짧게 물어보기</b>. "말씀하신 부분, 집에서 어떻게 도와주면 될까요?"</div></div></details>
+  <details class="item"><summary><span class="no">05</span><span class="st"><b class="h">다른 엄마와 나를 비교할 때</b><div class="x">"저 집 엄마는 다 잘하는데"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">비교 대상은 <b>어제의 나</b>예요. 오늘 해낸 것 세 가지를 적어요.</div></div></details>
+  <details class="item"><summary><span class="no">06</span><span class="st"><b class="h">일과 육아 사이에서 놓친 것만 떠오를 때</b><div class="x">"둘 다 제대로 못 해"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">놓친 것 옆에 <b>지켜 낸 것</b>도 적어요. 균형은 매일이 아니라 일주일 단위로 봐요.</div></div></details>
+  <details class="item"><summary><span class="no">07</span><span class="st"><b class="h">아이 발달이나 성적 걱정이 꼬리를 물 때</b><div class="x">밤에 비교 글을 검색하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">걱정은 <b>질문 목록</b>으로 바꿔 소아과·선생님 상담 때 물어봐요.</div></div></details>
+  <details class="item"><summary><span class="no">08</span><span class="st"><b class="h">내일 할 일이 계속 떠오를 때</b><div class="x">누워서 머릿속으로 일정 짜기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">잠들기 전 <b>내일 할 일 3가지</b>만 적어요. 나머지는 적어 두었으니 잊어도 돼요.</div></div></details>
+  <div class="grp">[오래된 생각 되감기] 상황 9~15</div>
+  <details class="item"><summary><span class="no">09</span><span class="st"><b class="h">몇 년 전 시댁·친정에서 들은 말이 떠오를 때</b><div class="x">그 장면을 반복 재생하며 화내기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">그때 하고 싶었던 말을 <b>보내지 않을 편지</b>로 적어요. 화가 꺼내지면 조금 가벼워져요.</div></div></details>
+  <details class="item"><summary><span class="no">10</span><span class="st"><b class="h">출산 과정이 자꾸 떠오를 때</b><div class="x">"지난 일인데" 하고 덮기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">힘들었던 출산 경험은 마음에 흔적을 남길 수 있어요. 자주 떠올라 괴롭다면 <b>상담에서 꼭</b> 이야기해요.</div></div></details>
+  <details class="item"><summary><span class="no">11</span><span class="st"><b class="h">내 어린 시절이 육아에서 겹쳐 보일 때</b><div class="x">"나도 우리 엄마처럼 될까 봐"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">알아차린 것 자체가 다르게 할 수 있다는 뜻이에요. <b>"나는 이렇게 하고 싶다"</b> 한 줄을 적어요.</div></div></details>
+  <details class="item"><summary><span class="no">12</span><span class="st"><b class="h">포기한 일과 경력이 떠오를 때</b><div class="x">"그때 그만두지 말걸"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">후회 옆에 <b>지금 할 수 있는 작은 한 걸음</b>을 적어요. 강의 하나, 자격증 정보 하나.</div></div></details>
+  <details class="item"><summary><span class="no">13</span><span class="st"><b class="h">유산·난임 같은 아픈 기억이 떠오를 때</b><div class="x">혼자 삼키기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">혼자 다루기 어려운 기억이에요. 난임·임산부심리상담센터 <b>02-2276-2276</b>(평일, 무료)에서 상담받을 수 있어요.</div></div></details>
+  <details class="item"><summary><span class="no">14</span><span class="st"><b class="h">부모님 건강 걱정이 밤마다 커질 때</b><div class="x">최악의 상황을 상상하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">걱정을 <b>계획</b>으로 바꿔요. 검진 일정, 병원 동행 순번, 연락 담당을 형제와 정해요.</div></div></details>
+  <details class="item"><summary><span class="no">15</span><span class="st"><b class="h">"내 인생은 어디 갔지" 생각이 들 때</b><div class="x">밤에 혼자 인생 전체를 평가하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">큰 질문은 밤에 답하지 않아요. <b>낮에, 산책하며</b> 생각할 질문으로 노트에 옮겨 둬요.</div></div></details>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>동그라미 친 상황 중 <b>가장 자주 오는 것 하나</b>를 워크북 1일 차에 적으며 시작해요.</p>
+  </div>
+</section>
+
+<section id="ch4" class="pb">
+  <div class="ch-head compact">
+    <div class="lab">제4장 · 7일 마음정리 워크북</div>
+    <div class="big">하루 10분 쓰기</div>
+    <div class="sub">잘 쓰지 않아도 돼요. 쓰는 것 자체가 정리예요.</div>
+  </div>
+  <div class="day"><span class="dn">1일</span><span class="dt">머릿속 비우기</span>
+    <p>지금 머릿속에 있는 생각을 순서 없이 모두 적어요. 문장이 아니어도 돼요.</p>
+    <div class="w"></div><div class="w"></div><div class="w"></div><div class="w"></div>
+    <div class="chk2">적고 나니 생각의 크기는? <label class="ck"><input type="checkbox">그대로 </label><label class="ck"><input type="checkbox">조금 작아짐 </label><label class="ck"><input type="checkbox">많이 작아짐</label></div></div>
+  <div class="day"><span class="dn">2일</span><span class="dt">○ △ ✕ 나누기</span>
+    <p>어제 적은 생각 옆에 ○(내가 할 수 있음) △(일부만) ✕(내 힘 밖)을 표시하고, ○에만 할 일 한 줄을 붙여요.</p>
+    <div class="w">○ 생각 → 할 일:</div><div class="w">○ 생각 → 할 일:</div><div class="w">✕ 내려놓을 생각:</div></div>
+</section>
+
+<section class="pb">
+  <div class="day"><span class="dn">3일</span><span class="dt">친구에게 하듯 나에게 말하기</span>
+    <p>나를 가장 괴롭히는 생각 하나를 적고, 같은 일을 겪은 친구에게 해 줄 말을 써요.</p>
+    <div class="w">나를 괴롭히는 생각:</div><div class="w">친구에게 해 줄 말:</div><div class="w"></div></div>
+  <div class="day"><span class="dn">4일</span><span class="dt">사실과 해석 나누기</span>
+    <p>있었던 일(사실)과 내가 덧붙인 해석을 나눠 적어요. "선생님이 아이가 산만하다고 했다(사실) → 내가 잘못 키웠다(해석)."</p>
+    <div class="w">사실:</div><div class="w">내 해석:</div><div class="w">다른 해석도 가능할까:</div></div>
+  <div class="day"><span class="dn">5일</span><span class="dt">보내지 않을 편지</span>
+    <p>마음에 걸린 사람에게 하고 싶던 말을 편지로 써요. 보내지 않아요. 다 쓰면 접어 두세요.</p>
+    <div class="w"><span class="blank"></span>에게</div><div class="w"></div><div class="w"></div><div class="w"></div></div>
+</section>
+
+<section class="pb">
+  <div class="day"><span class="dn">6일</span><span class="dt">오늘 지켜 낸 것</span>
+    <p>오늘 내가 해낸 일, 지켜 낸 것, 버텨 낸 순간을 세 가지 적어요. 아주 작은 일이어도 돼요.</p>
+    <div class="w">1.</div><div class="w">2.</div><div class="w">3.</div></div>
+  <div class="day"><span class="dn">7일</span><span class="dt">일주일 돌아보기</span>
+    <p>일주일 동안 가장 도움이 된 쓰기는 무엇이었나요? 다음 주에 계속할 것 하나를 정해요.</p>
+    <div class="w">가장 도움이 된 날:</div><div class="w">달라진 점:</div><div class="w">다음 주에 계속할 것:</div>
+    <div class="chk2">일주일 전과 비교한 밤의 생각: <label class="ck"><input type="checkbox">비슷함 </label><label class="ck"><input type="checkbox">조금 줄어듦 </label><label class="ck"><input type="checkbox">많이 줄어듦 → 비슷하다면 상담을 함께 고려해요</label></div></div>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>7일을 마치면 <b>가장 도움이 된 날의 방법</b>을 다음 주에도 이어 가요. 하루 빠져도 괜찮아요. 다음 날 그냥 이어서 쓰면 돼요.</p>
+  </div>
+</section>
+
+<section id="appx" class="pb">
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=geongang&amp;nt_medium=shelf&amp;nt_detail=eb_mindnote_shelf" data-hit="shop-mindnote" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>닥터코어런 스토어</b><small>엄마·가족 생활 건강 용품 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>건강마컨 책장 무료 전자책 45권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/gcmind_7/" target="_blank" rel="noopener">인스타 @gcmind_7</a> · <a href="https://drive.google.com/file/d/10j76dgPWpxEKB4M-jnEf9OaWM9cYF-ve/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/koko7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="card nobreak">
+    <div class="ct">잠들기 전 내려놓기 카드</div>
+    <div class="cs">노트를 덮고 소리 내어 읽어요 · 휴대폰 사진으로 찍어 두세요</div>
+    <div class="cols">
+      <div>
+        <div class="cg"><span class="gh">내려놓는 문장</span><ol>
+          <li><span class="i">1</span>"오늘 생각은 노트에 두고 간다."</li>
+          <li><span class="i">2</span>"내일 할 일은 세 가지면 충분하다."</li>
+          <li><span class="i">3</span>"나는 오늘도 충분히 했다."</li>
+          <li><span class="i">4</span>"바꿀 수 없는 일은 내려놓는다."</li></ol></div>
+      </div>
+      <div>
+        <div class="cg"><span class="gh">몸 내려놓기</span><ol>
+          <li><span class="i">5</span>입으로 6초 길게 내쉬기 · 5회</li>
+          <li><span class="i">6</span>발끝부터 머리까지 힘 빼기</li>
+          <li><span class="i">7</span>노트는 침실 밖에 두기</li></ol></div>
+        <div class="call">
+          <b>☎ 109</b> 자살예방상담 (24시간)<br>
+          <b>☎ 1577-0199</b> 정신건강 위기상담 (24시간)<br>
+          <b>☎ 02-2276-2276</b> 난임·임산부심리상담센터 (평일)<br>
+          정신건강복지센터 <span class="blank"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="chk nobreak" style="margin-top:6mm">
+    <div class="ct">혼자 정리가 어려울 때 · 도움받는 곳</div>
+    <div class="cs">무료부터 시작하면 부담이 가장 적어요</div>
+    <ul>
+      <li><b>정신건강복지센터</b> · 시·군·구마다 있고 상담 무료. 병원 진료 기록이 남지 않아요.</li>
+      <li><b>정신건강 심리상담 바우처</b> · 2026년 전문 심리상담 8회 지원. 의뢰서·진단서 등으로 복지로·행정복지센터 신청. 예산 소진 시 조기 마감될 수 있어요.</li>
+      <li><b>난임·임산부심리상담센터</b> · 임신·출산·유산·난임 관련 마음 상담 (02-2276-2276, 평일).</li>
+      <li><b>정신건강의학과</b> · 2주 넘게 가라앉아 있거나, 특정 기억이 생생히 되살아나 괴로울 때.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="end" class="pb">
+  <h2 class="pt">에필로그 · 오늘 밤은 생각 대신 잠을 선택해요</h2>
+  <p>아이가 잠든 밤은 엄마에게 귀한 시간이에요. 그 시간을 지난 일을 되감는 데 다 쓰기엔 너무 아까워요.</p>
+  <p>쓰고, 나누고, 내려놓는 연습은 처음엔 어색해요. 하지만 일주일이 지나면 생각이 몰려와도 <b>"아, 되감기 중이구나. 노트에 적자"</b> 하고 한 걸음 물러설 수 있게 돼요. 그게 단단한 마인드컨트롤이에요.</p>
+  <div class="mentor">
+    <div class="lb">멘토의 마지막 한마디</div>
+    <p>오늘 밤 노트를 덮으며 이렇게 말해 보세요. <b>"생각은 여기 두고, 나는 쉬러 간다."</b></p>
+  </div>
+  <h2 class="pt" style="margin-top:7mm">자주 묻는 질문</h2>
+  <div class="faq">
+    <div class="q">Q. 쓰다 보면 오히려 더 힘들어져요.</div>
+    <p class="a">A. 아픈 기억을 쓰면 잠깐 더 힘들 수 있어요. 그럴 땐 그날은 멈추고 6일 차 "오늘 지켜 낸 것"처럼 가벼운 쓰기로 바꿔요. 계속 힘들다면 전문가와 함께하는 게 안전해요.</p>
+    <div class="q">Q. 꼭 종이에 써야 하나요?</div>
+    <p class="a">A. 휴대폰 메모도 괜찮지만, 쓰고 나서 바로 SNS로 넘어가기 쉬워요. 가능하면 종이를 추천해요.</p>
+    <div class="q">Q. 7일이 지나도 생각이 그대로예요.</div>
+    <p class="a">A. 그럴 수 있어요. 2주 넘게 가라앉아 있거나 잠과 일상이 흔들린다면 정신건강복지센터 상담을 함께 받아 보세요.</p>
+  </div>
+</section>
+
+<section class="pb">
+  <h2 class="pt">이용 안내</h2>
+  <ol class="guide">
+    <li>이 책은 2026년 10월 기준으로 공개된 마음 건강 관련 일반 정보와 공공 지원 제도를 바탕으로 만든 <b>자기 돌봄 워크북</b>이며, 진단·상담·치료를 대신하지 않습니다.</li>
+    <li>책 속 신호등과 쓰기 활동은 <b>자기 관찰용</b>이며 진단 결과가 아닙니다. 쓰는 중 고통이 커지면 즉시 멈추십시오.</li>
+    <li>지원 제도는 명칭·기준·예산이 바뀌거나 지자체별로 다르게 운영될 수 있으니 신청 전 확인하십시오.</li>
+  </ol>
+  <div class="disc">
+    <div class="dh">[면책조항 및 안내 고지]</div>
+    <p>본 전자책은 일반 정보 제공 목적의 <b>참고 자료</b>입니다. 자해·자살에 대한 생각이 들거나, 과거의 기억이 생생하게 되살아나 일상 유지가 어려운 경우 <b>본서를 참고하기에 앞서</b> 즉시 109·1577-0199에 연락하거나 전문 의료기관의 도움을 받으십시오.</p>
+  </div>
+  <h2 class="pt" style="margin-top:5mm">책임 및 저작권 안내</h2>
+  <ol class="guide">
+    <li>저자와 펴낸곳은 정보의 정확성을 위해 노력하였으나, 이 책의 내용을 근거로 한 개인의 판단과 그 결과에 대해 법적 책임을 지지 않습니다.</li>
+    <li>건강마컨은 닥터코어런을 운영하는 (주)옥시젠인터렉티브가 만드는 건강 정보 채널입니다. 책 속 배너와 링크는 저자가 운영하는 채널 및 판매처로 연결되며, 이 책의 본문은 특정 상품의 효능이나 효과를 보증하지 않습니다.</li>
+    <li>이 책의 저작권은 건강마컨에게 있으며, 개인적 이용(가정 내 인쇄 및 워크북 인쇄 포함)을 제외한 무단 복제·배포·재판매·공중송신·2차 가공을 금합니다.</li>
+  </ol>
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=geongang&amp;nt_medium=shelf&amp;nt_detail=eb_mindnote_shelf" data-hit="shop-mindnote" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>닥터코어런 스토어</b><small>엄마·가족 생활 건강 용품 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>건강마컨 책장 무료 전자책 45권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/gcmind_7/" target="_blank" rel="noopener">인스타 @gcmind_7</a> · <a href="https://drive.google.com/file/d/10j76dgPWpxEKB4M-jnEf9OaWM9cYF-ve/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/koko7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="colophon" style="margin-top:3mm;padding-top:3mm">
+    <div class="bt">《아이 재우고 밀려오는 생각, 7일 마음정리 워크북》</div>
+    지은이 건강마컨 · 펴낸곳 건강마컨 건강백서<br>
+    2026년 10월 기준 개정판<br>
+    ⓒ 건강마컨. All rights reserved.
+  </div>
+</section>
+
+<div id="guide"><div class="gbox"></div></div><script>window.SHELF={"ch": "health", "short": "건강마컨 책장"};</script><script>
+(function(){
+  var C = window.SHELF, NS = /localhost|127\.0\.0\.1|^$/.test(location.hostname) ? 'oxy-books-test' : 'oxy-books';
+  function hit(k){ try { fetch('https://abacus.jasoncameron.dev/hit/' + NS + '/' + C.ch + '-' + k, {mode:'cors', keepalive:true}).catch(function(){}); } catch(e){} }
+  window.shelfHit = hit;
+  var ua = navigator.userAgent;
+  var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  var android = /Android/i.test(ua), ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var kakao = /KAKAOTALK/i.test(ua);
+  var inapp = kakao || /Instagram|FBAN|FBAV|FB_IAB|NAVER\(|NAVER|Line\/|DaumApps|Threads|BAND\//i.test(ua);
+  var samsung = /SamsungBrowser/i.test(ua);
+  if (standalone) document.documentElement.classList.add('standalone');
+  var page = document.body.dataset.page;
+  var first = !sessionStorage.getItem('sh_seen'); sessionStorage.setItem('sh_seen', '1');
+  if (page === 'shelf') { hit('open'); if (first && (standalone || /from=home/.test(location.search))) hit('home'); }
+  else { hit('book-' + document.body.dataset.key); if (first && standalone) hit('home'); }
+
+  var deferred = null;
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred = e; });
+  window.addEventListener('appinstalled', function(){ hit('installed'); });
+
+  var here = location.href.split('#')[0];
+  function chromeIntent(){ return 'intent://' + location.host + location.pathname + location.search + '#Intent;scheme=https;package=com.android.chrome;end'; }
+  function guideHTML(){
+    var s = '<b class="gt">📌 홈 화면에 책장 저장하기</b>';
+    if (inapp) {
+      s += '<p class="gw">지금은 인스타·카톡·네이버 같은 <b>앱 안 화면</b>이라 바로 저장이 안 돼요. 먼저 Chrome이나 Safari로 열어 주세요.</p>';
+      if (kakao) s += '<a class="gbtn" href="kakaotalk://web/openExternal?url=' + encodeURIComponent(here) + '">기본 브라우저로 열기</a>';
+      else if (android) s += '<a class="gbtn" href="' + chromeIntent() + '">Chrome으로 열기</a><p class="gs">안 열리면: 오른쪽 위 <b>⋮</b> → <b>다른 브라우저로 열기</b>(또는 Chrome에서 열기)</p>';
+      else s += '<ol class="gl"><li>오른쪽 위(또는 아래) <b>···</b> 누르기</li><li><b>Safari로 열기</b>(외부 브라우저로 열기) 누르기</li><li>Safari에서 이 버튼을 한 번 더 누르면 저장 방법이 나와요</li></ol>';
+      s += '<button class="gcopy" type="button">주소 복사하기</button><p class="gs">주소를 복사해 Chrome·Safari 주소창에 붙여 넣어도 돼요.</p>';
+    } else if (ios) {
+      s += '<ol class="gl"><li>화면 아래 가운데 <b>공유 버튼(□↑)</b> 누르기<br><span class="gs">버튼이 안 보이면 화면을 살짝 위로 올려 보세요</span></li><li>목록을 올려서 <b>「홈 화면에 추가」</b> 누르기</li><li>오른쪽 위 <b>「추가」</b> 누르면 끝!</li></ol>';
+    } else if (samsung) {
+      s += '<ol class="gl"><li>화면 아래 <b>≡ (메뉴)</b> 누르기</li><li><b>「현재 페이지 추가」</b> → <b>「홈 화면」</b></li><li><b>「추가」</b> 누르면 끝!</li></ol>';
+    } else {
+      s += '<ol class="gl"><li>오른쪽 위 <b>⋮</b> 누르기</li><li><b>「홈 화면에 추가」</b> 또는 <b>「앱 설치」</b> 누르기</li><li><b>「추가」</b>(설치) 누르면 끝!</li></ol>';
+    }
+    s += '<p class="gn">저장하면 홈 화면에 <b>' + C.short + '</b> 아이콘이 생겨요. 새 책이 나오면 책장에 저절로 늘어나요.</p><button class="gclose" type="button">닫기</button>';
+    return s;
+  }
+  function openGuide(){
+    hit('savebtn');
+    if (deferred && !inapp) { var d = deferred; deferred = null; d.prompt(); d.userChoice.then(function(r){ if (r.outcome === 'accepted') hit('installed'); }); return; }
+    var m = document.getElementById('guide');
+    m.querySelector('.gbox').innerHTML = guideHTML(); m.classList.add('on');
+    var cp = m.querySelector('.gcopy');
+    if (cp) cp.onclick = function(){ (navigator.clipboard ? navigator.clipboard.writeText(here) : Promise.reject()).then(function(){ cp.textContent = '복사됐어요 ✓'; }, function(){ prompt('이 주소를 복사하세요', here); }); };
+    m.querySelector('.gclose').onclick = function(){ m.classList.remove('on'); };
+  }
+  document.getElementById('guide').addEventListener('click', function(e){ if (e.target.id === 'guide') this.classList.remove('on'); });
+  document.querySelectorAll('[data-save]').forEach(function(b){ b.addEventListener('click', function(e){ e.preventDefault(); openGuide(); }); });
+  document.querySelectorAll('a[data-hit]').forEach(function(a){ a.addEventListener('click', function(){ hit(a.dataset.hit); }); });
+  if (inapp && !standalone) {
+    var b = document.createElement('div'); b.className = 'inapp';
+    b.innerHTML = '📌 홈 화면에 저장하려면 <b>' + (ios ? 'Safari로' : 'Chrome으로') + ' 열기</b>가 필요해요 <a href="#" data-save>방법</a>';
+    document.body.insertBefore(b, document.body.firstChild);
+    b.querySelector('a').addEventListener('click', function(e){ e.preventDefault(); openGuide(); });
+  }
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function(){});
+
+  // 체크 칸 저장 · 모두 펼치기 (책 쪽)
+  var key = 'ebook_' + (document.body.dataset.key || 'shelf'), saved = {};
+  try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch(e) {}
+  document.querySelectorAll('label.ck input').forEach(function(box, i){
+    box.checked = !!saved[i];
+    box.addEventListener('change', function(){ saved[i] = box.checked; localStorage.setItem(key, JSON.stringify(saved)); });
+  });
+  var all = document.getElementById('openall');
+  if (all) all.addEventListener('click', function(e){ e.preventDefault();
+    var items = document.querySelectorAll('details.item'); var open = !items[0].open;
+    items.forEach(function(d){ d.open = open; }); all.textContent = open ? '모두 접기' : '모두 펼치기'; });
+  // 마지막으로 본 책 기억
+  if (page === 'book') localStorage.setItem('sh_last', JSON.stringify({k: document.body.dataset.key, t: document.title}));
+  var last = document.getElementById('last');
+  if (last) { try { var l = JSON.parse(localStorage.getItem('sh_last')); var a = document.querySelector('.book[data-k="' + l.k + '"]');
+    if (a) { last.innerHTML = '📖 이어 읽기 · <a href="' + a.getAttribute('href') + '">' + a.querySelector('.bt').textContent + '</a>'; last.hidden = false; } } catch(e) {} }
+})();
+</script></body></html>

@@ -1,0 +1,605 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>몰라서 못 받는 부모님 혜택 _ 건강마컨 건강백서</title><meta name="theme-color" content="#0f766e"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="건강마컨 책장"><style>
+  @page { size: A4; margin: 20mm 17mm 18mm; }
+  :root {
+    --purple: #0f766e; --purple-d: #0b5752; --purple-l: #e7f4f1;
+    --green: #c2571f; --green-l: #fdf3ec; --coral: #e2736c; --red: #d64545;
+    --text: #232323; --gray: #6b6b6b; --line: #e3e0e8;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body { font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; color: var(--text); font-size: 10.6pt; line-height: 1.75; word-break: keep-all; }
+  p { margin: 0 0 9pt; }
+  b, strong { font-weight: 700; }
+  .pb { break-before: page; }
+  .nobreak { break-inside: avoid; }
+
+  /* cover */
+  .cover { height: 257mm; display: flex; flex-direction: column; padding-top: 18mm; }
+  .series { color: var(--green); font-weight: 700; font-size: 11pt; margin-bottom: 14mm; }
+  .keyword { color: var(--purple); font-size: 56pt; font-weight: 900; line-height: 1.1; margin-bottom: 4mm; letter-spacing: -1px; }
+  .title { font-size: 25pt; font-weight: 800; line-height: 1.38; margin-bottom: 7mm; }
+  .hook { color: var(--gray); font-size: 12.5pt; line-height: 1.7; margin-bottom: 6mm; }
+  .tags span { display: inline-block; border: 1px solid #d9d6de; border-radius: 20px; padding: 1px 11px; font-size: 8.8pt; color: #555; margin: 0 5px 5px 0; }
+  .cover-foot { margin-top: auto; font-size: 10pt; line-height: 1.9; border-bottom: 1px solid var(--line); padding-bottom: 5mm; }
+  .cover-foot b { color: var(--purple); }
+  .cover-foot .muted { color: var(--gray); font-size: 9pt; }
+
+  /* toc */
+  h1.sec { font-size: 15pt; font-weight: 800; margin: 0 0 6mm; padding-bottom: 3mm; border-bottom: 2px solid var(--text); }
+  table.toc { width: 100%; border-collapse: collapse; margin-bottom: 7mm; }
+  table.toc td { padding: 7px 4px; border-bottom: 1px solid var(--line); font-size: 10.4pt; vertical-align: top; }
+  table.toc td.k { width: 14mm; color: var(--purple); font-weight: 800; }
+  .notice { background: #f7f6f9; border: 1px solid var(--line); border-radius: 6px; padding: 10px 14px; font-size: 9.4pt; color: #555; line-height: 1.7; }
+  .notice.red { background: #fdf2f1; border-color: #f0c8c4; color: #8a2f2a; }
+
+  /* section titles */
+  h2.pt { font-size: 15pt; font-weight: 800; margin: 0 0 5mm; }
+  h3 { font-size: 12.4pt; color: var(--purple); font-weight: 800; margin: 7mm 0 3mm; }
+  h4 { font-size: 11pt; font-weight: 800; margin: 5mm 0 2mm; }
+  h3, h4 { break-after: avoid; page-break-after: avoid; }
+
+  .mentor { background: var(--purple-l); border-left: 4px solid var(--purple); border-radius: 0 6px 6px 0; padding: 10px 15px; margin: 5mm 0; break-inside: avoid; }
+  .mentor .lb { font-size: 8.8pt; color: var(--purple); font-weight: 800; margin-bottom: 2px; }
+  .mentor p { margin: 0; }
+
+  ol.use, ul.dot { padding-left: 18px; margin: 0 0 9pt; }
+  ol.use li, ul.dot li { margin-bottom: 4px; }
+
+  /* banners */
+  .banners { border: 1.5px solid #9fd3c9; background: #f3faf8; border-radius: 4px; padding: 14px 26px; margin: 0 0 9mm; break-inside: avoid; }
+  .banners a { display: block; text-align: center; color: #fff; text-decoration: none; font-weight: 700; font-size: 10.4pt; padding: 10px 6px; margin: 9px 0; border-radius: 3px; box-shadow: 3px 3px 0 rgba(0,0,0,.18); }
+  .b1 { background: #0f8f84; } .b2 { background: #8a68c4; } .b3 { background: #e0a92b; } .b4 { background: #e0694f; } .b5 { background: #3f6fb5; }
+
+  /* chapter head */
+  .ch-head { border-top: 3px solid var(--purple); padding-top: 4mm; margin-bottom: 6mm; break-inside: avoid; }
+  .ch-head .lab { color: var(--green); font-size: 9.4pt; font-weight: 700; }
+  .ch-head .big { color: var(--purple); font-size: 27pt; font-weight: 900; line-height: 1.25; margin: 1mm 0 1mm; }
+  .ch-head .sub { font-size: 14pt; font-weight: 800; line-height: 1.4; margin-bottom: 2mm; }
+  .ch-head .desc { color: var(--gray); font-size: 10pt; }
+  .ch-head.compact .big { font-size: 21pt; }
+  .ch-head.compact { margin-bottom: 3mm; }
+
+  /* tables */
+  table.t { width: 100%; border-collapse: collapse; margin: 2mm 0 6mm; font-size: 9.4pt; line-height: 1.55; break-inside: avoid; }
+  table.t th { background: var(--purple-l); color: var(--purple-d); text-align: left; padding: 5px 8px; font-weight: 800; border-bottom: 1.5px solid #a9d6cf; }
+  table.t td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.t td:first-child { font-weight: 700; }
+  .tl td.g { background: #e6f5ea; font-weight: 800; color: #1d6b37; }
+  .tl td.y { background: #fff6d9; font-weight: 800; color: #8a6200; }
+  .tl td.r { background: #fde7e5; font-weight: 800; color: #a12a22; }
+
+  /* summary */
+  .sum { background: var(--green-l); border: 1.5px solid #f0c7a8; border-radius: 6px; padding: 11px 16px; margin: 6mm 0 8mm; break-inside: avoid; }
+  .sum .lb { color: var(--green); font-weight: 800; font-size: 9.4pt; margin-bottom: 3px; }
+  .sum p { margin: 0; font-size: 10.6pt; }
+
+  /* steps */
+  .step { border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; margin: 0 0 3mm; break-inside: avoid; }
+  .step .n { display: inline-block; background: var(--purple); color: #fff; font-weight: 800; font-size: 9pt; padding: 1px 9px; border-radius: 10px; margin-right: 6px; }
+  .step .h { font-weight: 800; font-size: 11pt; }
+  .step p { margin: 4px 0 0; font-size: 10pt; }
+  .step .say { color: var(--purple-d); font-weight: 700; }
+
+  /* items */
+  .grp { display: block; width: fit-content; background: var(--purple); color: #fff; font-weight: 800; font-size: 10pt; padding: 3px 12px; border-radius: 4px; margin: 3mm 0 3mm; break-after: avoid; page-break-after: avoid; }
+  .item { border: 1px solid var(--line); border-radius: 8px; padding: 5px 12px 4px; margin: 0 0 2mm; break-inside: avoid; }
+  .item .hd { font-weight: 800; font-size: 10.4pt; margin-bottom: 2px; }
+  .item .hd .no { color: #9a9a9a; margin-right: 6px; }
+  .item .x { color: #444; font-size: 9.2pt; margin-bottom: 2px; }
+  .item .x::before { content: "✕"; color: var(--red); font-weight: 900; margin-right: 6px; }
+  .item .o { background: var(--purple-l); border-left: 4px solid var(--purple); padding: 3px 9px; font-weight: 700; font-size: 9.4pt; line-height: 1.5; margin-bottom: 3px; }
+  .item .o::before { content: "✓"; display: inline-block; background: var(--green); color: #fff; width: 15px; height: 15px; line-height: 15px; text-align: center; border-radius: 3px; font-size: 9pt; margin-right: 6px; }
+  .item .tip { color: var(--gray); font-size: 8.6pt; line-height: 1.45; }
+  .item .tip::before { content: "💡 "; }
+  .item .sos { color: var(--red); font-size: 8.6pt; font-weight: 700; line-height: 1.45; margin-top: 2px; }
+  .item .sos::before { content: "🚨 "; }
+
+  /* card */
+  .card { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; break-inside: avoid; }
+  .card .ct { text-align: center; font-size: 14pt; font-weight: 900; color: var(--purple-d); }
+  .card .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 9px; }
+  .cols { display: flex; gap: 14px; }
+  .cols > div { flex: 1; }
+  .cg { margin-bottom: 8px; }
+  .cg .gh { display: inline-block; background: var(--green); color: #fff; font-size: 8.6pt; font-weight: 800; padding: 1px 9px; border-radius: 3px; margin-bottom: 3px; }
+  .cg ol { margin: 0; padding-left: 0; list-style: none; font-size: 8.9pt; line-height: 1.6; }
+  .cg ol li { display: flex; gap: 6px; }
+  .cg ol li .i { color: var(--purple); font-weight: 800; min-width: 15px; }
+  .call { background: #fdf2f1; border: 1.5px dashed #e39a93; border-radius: 8px; padding: 8px 12px; font-size: 9pt; line-height: 1.65; margin-top: 4px; }
+  .call b { color: var(--red); }
+
+  /* flow chart */
+  .flow { display: flex; flex-direction: column; gap: 0; }
+  .flow .fs { display: flex; align-items: center; gap: 10px; border: 1.5px solid #a9d6cf; border-radius: 8px; padding: 6px 12px; background: #fff; }
+  .flow .fs .tm { flex: 0 0 22mm; color: var(--purple); font-weight: 900; font-size: 9.6pt; }
+  .flow .fs .qq { flex: 1; font-weight: 700; font-size: 9.8pt; }
+  .flow .fs .aa { flex: 0 0 52mm; font-size: 9pt; color: var(--green); font-weight: 700; }
+  .flow .ar { text-align: center; color: #8cc5bc; font-size: 9pt; line-height: 1.2; }
+  .flow .fs.red { border-color: #e9a29c; background: #fdf2f1; }
+  .flow .fs.red .tm, .flow .fs.red .aa { color: var(--red); }
+
+  /* checklist */
+  .chk { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; }
+  .chk .ct { text-align: center; font-size: 13pt; font-weight: 900; color: var(--purple-d); }
+  .chk .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 8px; }
+  .chk ul { list-style: none; padding: 0; margin: 2px 0 8px; font-size: 9.4pt; line-height: 1.55; }
+  .chk ul li { padding: 3px 0; border-bottom: 1px dotted #ddd; }
+  .chk ul li::before { content: "☐"; margin-right: 7px; color: var(--purple); }
+  .fill { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; table-layout: fixed; }
+  .fill td { border: 1px solid #ddd; padding: 6px 8px; }
+  .fill td:nth-child(odd) { background: var(--purple-l); font-weight: 700; width: 20%; }
+  .fill td:nth-child(even) { width: 30%; }
+  .small { font-size: 8.6pt; color: var(--gray); line-height: 1.6; }
+
+  table.q { width: 100%; border-collapse: collapse; font-size: 9.6pt; margin: 2mm 0 4mm; }
+  table.q td { border-bottom: 1px solid var(--line); padding: 3.5px 6px; vertical-align: middle; }
+  table.q td.n { width: 8mm; color: var(--purple); font-weight: 800; }
+  table.q td.b { width: 16mm; text-align: center; color: var(--purple); font-weight: 700; white-space: nowrap; }
+  table.q tr.hot td.n::after { content: "★"; color: #e85d4a; margin-left: 1px; }
+
+  table.log { width: 100%; border-collapse: collapse; font-size: 9pt; margin: 2mm 0 4mm; }
+  table.log th { background: var(--purple-l); color: var(--purple-d); padding: 5px 4px; border: 1px solid #bfe0da; font-weight: 800; }
+  table.log td { border: 1px solid #cfe7e2; padding: 9px 5px; text-align: center; }
+  table.log td:first-child { font-weight: 700; background: #f5fbfa; }
+
+  table.memo { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; }
+  table.memo td { border: 1px solid #cfe7e2; padding: 7px 8px; vertical-align: top; }
+  table.memo td.lbl { background: var(--purple-l); font-weight: 700; width: 24%; }
+  .lines { height: 9mm; border-bottom: 1px dotted #aaa; }
+
+  .faq .q { font-weight: 800; margin-top: 4mm; }
+  .faq .a { margin: 1mm 0 0; }
+
+  ol.guide { padding-left: 18px; font-size: 9.2pt; line-height: 1.6; }
+  ol.guide li { margin-bottom: 3px; }
+  .disc { border: 2px solid #333; border-radius: 4px; padding: 10px 14px; margin: 4mm 0; font-size: 9.3pt; line-height: 1.65; break-inside: avoid; }
+  .disc .dh { font-weight: 900; font-size: 11pt; margin-bottom: 4px; }
+  .disc p { margin: 0 0 6px; }
+  .colophon { margin-top: 5mm; padding-top: 4mm; border-top: 1px solid var(--line); text-align: center; font-size: 9.6pt; line-height: 1.7; color: #444; }
+  .colophon .bt { font-size: 12pt; font-weight: 900; color: var(--text); }
+
+  .slogan { color: var(--purple); font-weight: 800; font-size: 10.4pt; margin-bottom: 3mm; }
+  .slogan span { display:block; color: var(--gray); font-weight: 500; font-size: 9.6pt; }
+
+.item{margin-bottom:1.5mm;padding:4px 11px 3px}.item .o{line-height:1.42;font-size:9.1pt}.item .x{font-size:8.9pt;margin-bottom:1px}.item .hd{font-size:10.2pt;margin-bottom:1px}.item .tip,.item .sos{font-size:8.4pt}.grp{margin:2mm 0 2mm}.tight .item{padding:3px 11px 2px;margin-bottom:1.2mm}.tight .item .o{line-height:1.36}.tight .sum{margin:3mm 0 0;padding:8px 14px}
+
+@page { size: auto; }
+html { background: #efedf3; }
+body { max-width: 640px; margin: 0 auto; background: #fff; font-size: 17px; line-height: 1.75; padding: 0 0 90px; }
+section { padding: 26px 20px 10px; scroll-margin-top: 56px; }
+.pb { break-before: auto; border-top: 10px solid #efedf3; }
+p { margin: 0 0 12px; }
+.cover { height: auto; min-height: 78vh; padding-top: 40px; }
+.series { font-size: 15px; margin-bottom: 28px; }
+.keyword { font-size: 40px; }
+.title { font-size: 24px; }
+.hook { font-size: 16px; }
+.tags span { font-size: 13px; }
+.cover-foot { font-size: 15px; margin-top: 30px; }
+.cover-foot .muted { font-size: 13px; }
+h1.sec, h2.pt { font-size: 22px; }
+h3 { font-size: 19px; margin: 26px 0 10px; }
+h4 { font-size: 17px; }
+table.toc td { font-size: 16px; padding: 13px 4px; }
+table.toc td.k { width: 52px; }
+table.toc a { color: inherit; text-decoration: none; display: block; }
+table.toc a::after { content: " ›"; color: var(--purple); font-weight: 800; }
+table.t { display: block; overflow-x: auto; }
+table.t th, table.t td { font-size: 15px; padding: 7px 8px; line-height: 1.55; }
+.notice { font-size: 15px; }
+.small, .muted { font-size: 14px; }
+.ch-head .big { font-size: 34px !important; }
+.ch-head .lab, .ch-head .sub, .ch-head .desc { font-size: 15px !important; }
+.mentor p, .sum p { font-size: 16px; }
+.grp { font-size: 16px; margin: 18px 0 8px !important; }
+.cols { display: block !important; }
+.chk .ct, .card .ct { font-size: 19px; }
+.chk .cs, .card .cs { font-size: 14px; }
+.chk td, .card li, .card td { font-size: 15px; }
+.faq .q { font-size: 17px; } .faq .a { font-size: 16px; }
+.guide li, .disc p { font-size: 14px; }
+.colophon { font-size: 14px; }
+/* 누르면 펼치는 항목 */
+details.item { border: 1px solid var(--line); border-radius: 12px; margin: 0 0 10px !important; padding: 0 !important; background: #fff; }
+details.item summary { list-style: none; cursor: pointer; padding: 12px 14px; display: flex; gap: 10px; align-items: flex-start; }
+details.item summary::-webkit-details-marker { display: none; }
+details.item .no { min-width: 30px; height: 26px; border-radius: 13px; background: var(--purple); color: #fff !important;
+  font-size: 13px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin: 1px 0 0 !important; }
+details.item .st { flex: 1; }
+details.item .st b.h { display: block; font-size: 17px; font-weight: 800; line-height: 1.45; }
+details.item .st .x { font-size: 14.5px !important; color: #555; margin: 3px 0 0 !important; font-weight: 400; }
+details.item .ar { color: var(--purple); font-size: 18px; transition: transform .2s; margin-top: 1px; }
+details.item[open] .ar { transform: rotate(90deg); }
+details.item[open] summary { background: var(--purple-l); border-radius: 12px 12px 0 0; }
+details.item .bd { padding: 10px 14px 12px 14px; }
+.blank { display: inline-block; width: 64px; border-bottom: 1.5px solid #999; margin: 0 3px; }
+table.memo, table.memo tbody { display: block; width: 100%; } table.memo tr { display: flex; } table.memo td { font-size: 15px; } table.memo td.lbl { flex: 0 0 74px; }
+* { overflow-wrap: anywhere; }
+details.item .o { font-size: 16px !important; line-height: 1.6 !important; }
+details.item .tip, details.item .sos { font-size: 14.5px !important; margin-top: 6px; }
+.hint { font-size: 14px; color: var(--gray); text-align: center; margin: 0 0 12px; }
+/* 체크 칸 */
+label.ck { display: inline-flex; align-items: center; gap: 3px; cursor: pointer; margin: 2px 10px 2px 0; }
+label.ck input { width: 19px; height: 19px; accent-color: var(--purple); margin: 0 2px 0 0; }
+/* 위쪽 막대·버튼 */
+.bar { position: sticky; top: 0; z-index: 9; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line);
+  display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; font-size: 14px; font-weight: 800; color: var(--purple-d); }
+.bar a { background: var(--purple); color: #fff; text-decoration: none; border-radius: 18px; padding: 6px 14px; font-size: 14px; }
+.cta { margin: 22px 0; }
+.cta .ch { text-align: center; font-weight: 800; font-size: 17px; margin-bottom: 10px; }
+.cta a { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); border: 2px solid var(--purple);
+  border-radius: 14px; padding: 12px 14px; margin-bottom: 10px; background: #fff; }
+.cta a .ic { font-size: 26px; }
+.cta a b { display: block; font-size: 17px; color: var(--purple-d); }
+.cta a small { display: block; font-size: 13.5px; color: var(--gray); }
+.cta a .ar { margin-left: auto; color: var(--purple); font-weight: 900; font-size: 22px; }
+.navtop { display: none; }
+
+
+.bar { gap: 8px; }
+.bar > span:nth-child(2) { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar > span:last-child { display: flex; gap: 6px; flex: 0 0 auto; }
+.bar a { white-space: nowrap; flex: 0 0 auto; }
+.bar .back { background: #fff !important; color: var(--purple) !important; border: 1.5px solid var(--purple); }
+.cta .ch { font-size: 17px; }
+.more { text-align: center; font-size: 13.5px; color: #888; margin: 4px 0 18px; line-height: 1.9; }
+.more a { color: #666; }
+
+
+:root { --purple: #0f766e; --purple-d: #0b5752; --purple-l: #e7f4f2; }
+.inapp { background: #fff7d6; color: #5a4600; font-size: 14px; padding: 10px 14px; line-height: 1.5; border-bottom: 1px solid #ecd98f; }
+.inapp a { color: var(--purple-d); font-weight: 800; margin-left: 6px; }
+#guide { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: none; align-items: flex-end; justify-content: center; z-index: 99; }
+#guide.on { display: flex; }
+.gbox { background: #fff; width: 100%; max-width: 520px; border-radius: 20px 20px 0 0; padding: 22px 22px 28px; font-size: 16px; line-height: 1.65; color: #222; }
+.gt { display: block; font-size: 20px; margin-bottom: 10px; color: var(--purple-d); }
+.gl { padding-left: 22px; margin: 8px 0; } .gl li { margin: 8px 0; }
+.gw { background: var(--purple-l); border-radius: 10px; padding: 10px 12px; font-size: 15px; }
+.gs { color: #777; font-size: 13.5px; }
+.gn { font-size: 14.5px; color: #555; border-top: 1px dashed #ddd; padding-top: 10px; margin-top: 12px; }
+.gbtn, .gclose, .gcopy { display: block; width: 100%; text-align: center; border-radius: 12px; padding: 13px; font-size: 16px; font-weight: 800; margin-top: 10px; border: 0; text-decoration: none; font-family: inherit; }
+.gbtn { background: var(--purple); color: #fff; }
+.gcopy { background: #fff; color: var(--purple-d); border: 1.5px solid var(--purple); }
+.gclose { background: #eee; color: #444; }
+.standalone [data-save] { display: none !important; }
+</style></head><body data-page="book" data-key="subsidy"><div class="bar"><a class="back" href="./">‹ 책장</a><span>몰라서 못 받는 부모님 혜택</span><span><a href="#toc">목차</a> <a href="#" id="openall" style="background:#fff;color:var(--purple);border:1.5px solid var(--purple)">펼치기</a></span></div>
+
+<section class="cover">
+  <div class="series">건강마컨 건강백서 · 우리 부모님 건강</div>
+  <div class="keyword">몰라서 손해</div>
+  <div class="title">몰라서 못 받는 부모님 혜택<br>자녀가 챙기는 건강·돌봄 지원 30가지</div>
+  <div class="hook">"보청기 200만 원 주고 샀는데, 조건만 맞으면 지원이 됐대요."<br>부모님 상황별로 찾아보는 지원 제도와 신청 순서<br>상황별 혜택 지도 · 신청 전 체크 · 형제 단톡방 공유 카드</div>
+  <div class="tags"><span>부모님건강</span><span>정부지원금</span><span>노인 복지</span><span>건강보험</span><span>장기요양</span><span>30~40대 자녀</span></div>
+  <div class="cover-foot">
+    <div class="slogan">건강하고 단단한 마인드컨트롤<span>몸도 마음도 단단한 엄마는 무엇이든 해낼 수 있어요</span></div>
+    지은이 <b>건강마컨</b><br>
+    펴낸곳 <b>건강마컨 건강백서</b><br>
+    <span class="muted">2026년 10월 기준</span>
+  </div>
+</section>
+
+<section id="toc" class="pb">
+  <h1 class="sec">목차</h1>
+  <table class="toc">
+    <tr><td class="k"><a href="#start">시작</a></td><td><a href="#start">프롤로그 · 영수증을 받고 나서야 알게 된 지원금</a></td></tr>
+    <tr><td class="k"><a href="#ch1">1장</a></td><td><a href="#ch1">지원 이해하기 · 누구나 받는 것, 소득 따라 받는 것</a></td></tr>
+    <tr><td class="k"><a href="#ch2">2장</a></td><td><a href="#ch2">신청 원칙 · 3대 착각 vs 먼저 신청 · 한 곳에 묻기 · 우편물 챙기기</a></td></tr>
+    <tr><td class="k"><a href="#ch3">3장</a></td><td><a href="#ch3">체크 1 병원비 · 의료 지원 (혜택 1~15)</a></td></tr>
+    <tr><td class="k"><a href="#ch4">4장</a></td><td><a href="#ch4">체크 2 돌봄 · 생활 지원 (혜택 16~30)</a></td></tr>
+    <tr><td class="k"><a href="#appx">5장</a></td><td><a href="#appx">부록 · 상황별 혜택 지도 · 신청 전 체크 · 형제 공유 카드</a></td></tr>
+    <tr><td class="k"><a href="#end">끝</a></td><td><a href="#end">에필로그 · 자주 묻는 질문 · 이용 안내 · 면책조항 · 판권</a></td></tr>
+  </table>
+  <div class="notice red">
+    <b>지원금 사기를 조심하세요.</b> 국민건강보험공단 등 공공기관은 문자 링크를 눌러 계좌번호·비밀번호를 입력하라고 하지 않아요. 안내 문자를 받으면 링크를 누르지 말고 <b>1577-1000(공단)</b>이나 <b>129(보건복지상담센터)</b>로 직접 전화해 확인하세요.
+  </div>
+  <p></p>
+  <div class="notice">
+    이 책은 2026년 10월 기준으로 공개된 정보를 정리한 <b>참고 자료</b>예요. 지원 금액과 기준은 해마다, 지역마다 바뀔 수 있어요. 신청 전에는 <b>행정복지센터(주민센터), 보건소, 국민건강보험공단(1577-1000), 보건복지상담센터(129)</b>에서 부모님 상황으로 꼭 확인하세요.
+  </div>
+</section>
+
+<section id="start" class="pb">
+  <h2 class="pt">프롤로그 · 영수증을 받고 나서야 알게 된 지원금</h2>
+  <p>"귀가 잘 안 들려서 보청기를 샀는데 한쪽에 200만 원이래." 친정엄마 말에 깜짝 놀랐어요. 더 속상한 건 그다음이었어요. 조건만 맞으면 나라에서 상당 부분을 지원해 주는데, <b>사고 나서 신청하면 받을 수 없다</b>는 걸 나중에 알았어요.</p>
+  <p>부모님 세대를 위한 지원 제도는 생각보다 많아요. 그런데 이름이 어렵고, 조건이 복잡하고, 부모님은 "우린 해당 안 될 거야" 하고 넘기세요. 그래서 <b>자녀가 한 번만 정리해 드려도</b> 수십만 원, 많게는 수백만 원이 달라질 수 있어요.</p>
+  <p>이 책은 부모님 상황(귀가 안 들림, 무릎 수술, 병원비, 돌봄, 혼자 사심)별로 찾아보는 지원 30가지를 정리했어요.</p>
+  <div class="mentor">
+    <div class="lb">멘토의 따뜻한 조언</div>
+    <p>지원금의 가장 중요한 규칙은 하나예요. <b>"사기 전에, 수술 전에, 먼저 물어보기."</b> 순서가 곧 돈이에요.</p>
+  </div>
+  <h4>이 책 사용법</h4>
+  <ol class="use">
+    <li>부록 <b>상황별 혜택 지도</b>에서 부모님께 해당하는 칸을 찾아요.</li>
+    <li>3·4장에서 그 혜택의 <b>대상과 신청처</b>를 확인해요.</li>
+    <li>부록 <b>형제 공유 카드</b>를 단톡방에 올려 누가 신청할지 나눠요.</li>
+  </ol>
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/corerun_1?nt_source=geongang&amp;nt_medium=shelf&amp;nt_detail=eb_subsidy_shelf" data-hit="shop-subsidy" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>코어런보조기 스토어</b><small>부모님 생활 보호대·보조기 모음</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>건강마컨 책장 무료 전자책 45권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/gcmind_7/" target="_blank" rel="noopener">인스타 @gcmind_7</a> · <a href="https://drive.google.com/file/d/12dgS8SKkV9Rdmw4JXrwdHjZFbkhEVo3j/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/koko7" target="_blank" rel="noopener">링크 모음</a></div>
+</section>
+
+<section id="ch1" class="pb">
+  <div class="ch-head">
+    <div class="lab">제1장 · 지원 이해하기</div>
+    <div class="big">누구나 vs 소득 따라</div>
+    <div class="sub">소득과 관계없는 혜택부터 챙기세요</div>
+    <div class="desc">"우린 안 될 거야"는 확인한 뒤에 해도 늦지 않아요.</div>
+  </div>
+  <h3>소득 기준으로 본 지원의 3단계 (2026년 기준, 대략)</h3>
+  <table class="t">
+    <tr><th style="width:22%">구분</th><th style="width:30%">기준</th><th>대표 혜택</th></tr>
+    <tr><td>소득 무관</td><td>나이 등 조건만 맞으면</td><td>보청기 급여(장애 등록 시), 임플란트·틀니 보험, 무료 예방접종, 건강검진, 장기요양, 본인부담상한제, 치매 선별검사</td></tr>
+    <tr><td>비교적 넉넉한 기준</td><td>기준중위소득 140% 이하 등</td><td>치매치료관리비 (지역마다 다름)</td></tr>
+    <tr><td>기초연금 수준</td><td>소득인정액 단독 월 247만 원·부부 395.2만 원 이하</td><td>기초연금, 노인일자리(공익형), 노인맞춤돌봄</td></tr>
+    <tr><td>저소득</td><td>수급자·차상위 등</td><td>무릎 수술비, 보청기 추가 지원, 본인부담 감경 등</td></tr>
+  </table>
+  <p class="small">※ 소득인정액은 소득과 재산을 함께 계산한 값이라 실제 월급·연금과 달라요. 정확한 판정은 행정복지센터에서 받아요.</p>
+  <h3>신청 신호등</h3>
+  <table class="t tl">
+    <tr><th style="width:20%">상황</th><th style="width:40%">🟢 미리 신청</th><th>🔴 이미 지났으면</th></tr>
+    <tr><td>보청기 · 수술</td><td style="font-weight:400">구입·수술 <b>전에</b> 신청과 등록</td><td style="font-weight:400">먼저 사거나 수술하면 지원이 어려울 수 있어요</td></tr>
+    <tr><td>병원비</td><td style="font-weight:400">공단 안내문·계좌 등록</td><td style="font-weight:400">본인부담상한제는 3년 안에 신청하면 받을 수 있어요</td></tr>
+    <tr><td>돌봄</td><td style="font-weight:400">상태가 나빠지기 전 등급 신청</td><td style="font-weight:400">지금이라도 신청, 판정까지 시간이 걸려요</td></tr>
+  </table>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>부모님께 여쭤 보세요. <b>"요즘 사려고 하시거나, 수술하려고 하시는 거 있어요?"</b> 답이 있다면 그게 가장 먼저 확인할 지원이에요.</p>
+  </div>
+</section>
+
+<section id="ch2" class="pb">
+  <div class="ch-head">
+    <div class="lab">제2장 · 신청 원칙</div>
+    <div class="big">착각 → 원칙</div>
+    <div class="sub">3대 착각 vs 먼저 신청 · 한 곳에 묻기 · 우편물 챙기기</div>
+    <div class="desc">지원금은 아는 사람이 아니라 신청한 사람이 받아요.</div>
+  </div>
+  <h3>부모님 지원에 대한 3대 착각</h3>
+  <table class="t">
+    <tr><th style="width:31%">✕ 흔한 오해</th><th style="width:37%">실제로는</th><th>✓ 이렇게 바꿔요</th></tr>
+    <tr><td>"우리는 소득이 있어서 안 돼"</td><td>소득과 관계없는 지원이 꽤 많아요</td><td>"소득 무관부터"</td></tr>
+    <tr><td>"사고 나서 신청하면 되지"</td><td>보청기·수술비 등은 미리 신청해야 받을 수 있는 경우가 많아요</td><td>"먼저 신청"</td></tr>
+    <tr><td>"알아서 연락 오겠지"</td><td>대부분 신청해야 받아요. 공단 안내문도 버리면 끝이에요</td><td>"우편물 챙기기"</td></tr>
+  </table>
+  <h3>신청 3원칙</h3>
+  <div class="step"><span class="n">원칙 1</span><span class="h">먼저 신청 — 사기 전, 수술 전, 등록 전</span>
+    <p>보청기, 무릎 수술, 복지용구는 <b>구입·시술 전에</b> 대상 여부와 절차를 확인해요.</p></div>
+  <div class="step"><span class="n">원칙 2</span><span class="h">한 곳에 묻기 — 129 또는 행정복지센터</span>
+    <p>어디에 물어야 할지 모르면 <b>보건복지상담센터 129</b>에 "부모님이 받을 수 있는 지원을 알고 싶어요"라고 시작해요.</p></div>
+  <div class="step"><span class="n">원칙 3</span><span class="h">우편물 챙기기 — 공단 안내문이 곧 돈</span>
+    <p class="say">"엄마, 건강보험공단에서 오는 우편은 버리지 말고 사진 찍어서 보내 주세요."</p></div>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>휴대폰에 <b>129 · 1577-1000 · 부모님 주소지 행정복지센터</b> 번호를 저장하세요.</p>
+  </div>
+</section>
+
+<section id="ch3" class="pb tight">
+  <div class="ch-head compact">
+    <div class="lab">제3장 · 체크 1</div>
+    <div class="big">혜택 01 → 15</div>
+    <div class="sub">병원비 · 의료 지원</div>
+    <div class="desc">금액·기준은 2026년 기준이며 바뀔 수 있어요.</div>
+  </div>
+  <p class="hint">✕ 흔한 모습을 누르면 ✓ 바꾸는 방법이 펼쳐져요</p><div class="grp">[귀 · 이 · 무릎 · 눈] 혜택 1~6</div>
+  <details class="item"><summary><span class="no">01</span><span class="st"><b class="h">보청기 건강보험 급여</b><div class="x">매장에서 먼저 사기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">청각장애로 등록된 분이 대상. 기준액 <b>131만 원</b>, 5년에 1회. 건강보험 90%, 차상위·의료급여 100% 수준. <b>이비인후과 → 장애 등록 → 처방 → 등록 업소 구입</b> 순서.</div><div class="tip">지자체 자체 보청기 지원이 있는 곳도 있어요. 주민센터에 물어보세요.</div></div></details>
+  <details class="item"><summary><span class="no">02</span><span class="st"><b class="h">임플란트 건강보험</b><div class="x">비급여로 견적 받기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">만 65세 이상, 평생 2개, 본인부담 <b>30%</b>(일반). 치과에서 "보험 되는 방법으로" 요청해요.</div></div></details>
+  <details class="item"><summary><span class="no">03</span><span class="st"><b class="h">틀니 건강보험</b><div class="x">"틀니는 다 비싸"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">만 65세 이상, 완전·부분틀니 <b>7년에 1회</b>, 본인부담 30%(일반). 장착 뒤 3개월 6회 무료 조정.</div></div></details>
+  <details class="item"><summary><span class="no">04</span><span class="st"><b class="h">노인 무릎인공관절 수술비 지원</b><div class="x">수술 뒤에 알아보기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">만 60세 이상 저소득 어르신 중 조건에 맞는 분. 무릎당 <b>120만 원</b>(양쪽 240만 원) 한도. <b>수술 전에</b> 보건소에 신청해요.</div></div></details>
+  <details class="item"><summary><span class="no">05</span><span class="st"><b class="h">장애인 보조기기 급여</b><div class="x">장애 등록을 피하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">등록된 장애인은 휠체어·전동스쿠터·욕창예방방석 등 품목별 기준액의 <b>90%</b>(의료급여·차상위 100%) 지원. 등록하면 열리는 지원이 많아요.</div></div></details>
+  <details class="item"><summary><span class="no">06</span><span class="st"><b class="h">눈 수술 · 안경 지원</b><div class="x">비용 걱정에 미루기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">저소득 어르신 개안수술 등 <b>지자체·민간 지원 사업</b>이 있는 경우가 있어요. 보건소에 문의해요.</div></div></details>
+  <div class="grp">[검사 · 병원비] 혜택 7~15</div>
+  <details class="item"><summary><span class="no">07</span><span class="st"><b class="h">치매 선별검사 무료</b><div class="x">"치매 검사는 비싸"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">만 60세 이상 <b>치매안심센터에서 무료</b>. 진단·감별검사비도 소득 기준 충족 시 지원.</div></div></details>
+  <details class="item"><summary><span class="no">08</span><span class="st"><b class="h">치매치료관리비</b><div class="x">"소득이 있어서 안 될 거야"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">치매 치료 약값 등 <b>월 3만 원(연 36만 원)</b> 한도. 소득 기준은 지자체마다 달라요(중위소득 140% 이하 등). 진단 후 바로 신청.</div></div></details>
+  <details class="item"><summary><span class="no">09</span><span class="st"><b class="h">국가건강검진</b><div class="x">아픈 데 없으니 미루기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">일반건강검진은 무료. 암검진도 대장암·자궁경부암은 무료, 다른 암검진은 <b>건강보험료 하위 50%</b> 가구 무료(그 외 일부 부담).</div></div></details>
+  <details class="item"><summary><span class="no">10</span><span class="st"><b class="h">본인부담상한제</b><div class="x">공단 우편물 버리기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">1년 동안 낸 급여 본인부담금이 소득분위별 상한액을 넘으면 <b>초과분을 돌려받아요</b>. 2025년 진료분 1분위 상한 89만 원. 건강마컨의 본인부담상한제 책 참고.</div></div></details>
+  <details class="item"><summary><span class="no">11</span><span class="st"><b class="h">재난적의료비 지원</b><div class="x">"우리 형편엔 해당 없겠지"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">소득 대비 큰 의료비가 나왔을 때 연간 최대 <b>5,000만 원</b>까지 지원. 기준중위소득 100% 이하 중심(일부 200%까지 개별 심사). 건강보험공단에 문의해요.</div></div></details>
+  <details class="item"><summary><span class="no">12</span><span class="st"><b class="h">독감 무료 예방접종</b><div class="x">"감기 안 걸려"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">만 65세 이상 <b>매년 가을 무료</b>. 보건소·지정 의료기관.</div></div></details>
+  <details class="item"><summary><span class="no">13</span><span class="st"><b class="h">폐렴구균 무료 예방접종</b><div class="x">맞았는지 모르기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">만 65세 이상 <b>무료</b>. 예방접종도우미 누리집이나 보건소에서 이력 확인.</div></div></details>
+  <details class="item"><summary><span class="no">14</span><span class="st"><b class="h">대상포진 예방접종</b><div class="x">비싸서 포기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">지자체에 따라 <b>무료·할인 지원</b>이 있어요. 주소지 보건소에 물어보세요.</div></div></details>
+  <details class="item"><summary><span class="no">15</span><span class="st"><b class="h">건강보험료 · 의료비 경감</b><div class="x">"그냥 내지 뭐"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">소득이 줄었거나 저소득이면 <b>차상위 본인부담경감</b>, 의료급여 등으로 병원비 부담이 줄 수 있어요. 행정복지센터에서 상담해요.</div></div></details>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>1·4번(보청기·무릎 수술)은 <b>사기·수술 전 신청</b>이 원칙이에요. 부모님 계획이 있다면 이번 주에 먼저 확인해요.</p>
+  </div>
+</section>
+
+<section id="ch4" class="pb tight">
+  <div class="ch-head compact">
+    <div class="lab">제4장 · 체크 2</div>
+    <div class="big">혜택 16 → 30</div>
+    <div class="sub">돌봄 · 생활 지원</div>
+    <div class="desc">혼자 사시는 부모님, 돌봄이 필요한 부모님이라면 꼭.</div>
+  </div>
+  <div class="grp">[돌봄] 혜택 16~22</div>
+  <details class="item"><summary><span class="no">16</span><span class="st"><b class="h">장기요양 등급</b><div class="x">"요양원 갈 때나 받는 거"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">만 65세 이상(또는 노인성 질병)으로 혼자 생활이 어려우면 신청. <b>방문요양·주야간보호·복지용구</b>가 열려요. 신청은 1577-1000.</div></div></details>
+  <details class="item"><summary><span class="no">17</span><span class="st"><b class="h">복지용구 지원</b><div class="x">안전 손잡이·보행기를 자비로</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">장기요양 등급자는 <b>연 160만 원 한도</b>에서 구입·대여(본인부담 15% 등). 한도는 1년마다 초기화돼요.</div></div></details>
+  <details class="item"><summary><span class="no">18</span><span class="st"><b class="h">장기요양 본인부담 감경</b><div class="x">자동으로 될 줄 알기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">건강보험료 하위 구간이면 본인부담이 <b>9% 또는 6%</b>로 줄어요. <b>신청해야</b> 적용돼요.</div></div></details>
+  <details class="item"><summary><span class="no">19</span><span class="st"><b class="h">노인맞춤돌봄서비스</b><div class="x">"등급이 없으니 안 돼"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">만 65세 이상 수급자·차상위·<b>기초연금 수급자</b> 중 돌봄이 필요한 분. 안부 확인, 생활 지원. 장기요양 등급이 없어도 가능해요.</div></div></details>
+  <details class="item"><summary><span class="no">20</span><span class="st"><b class="h">응급안전안심서비스</b><div class="x">혼자 사시는데 그냥 두기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">화재·움직임 감지, 응급 호출 장비를 집에 설치해 <b>119와 연결</b>. 대상이면 무료. 주민센터·노인복지관에 신청.</div></div></details>
+  <details class="item"><summary><span class="no">21</span><span class="st"><b class="h">치매 어르신 돌봄 서비스</b><div class="x">가족이 다 떠안기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">치매안심센터의 <b>쉼터, 조호물품, 배회 인식표</b>, 장기요양 <b>인지지원등급</b>.</div></div></details>
+  <details class="item"><summary><span class="no">22</span><span class="st"><b class="h">가족 돌봄 휴가 · 휴직</b><div class="x">휴가를 다 쓰고 버티기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">자녀가 직장인이라면 <b>가족돌봄휴가·휴직</b> 제도를 회사와 고용노동부(1350)에 확인해요.</div></div></details>
+  <div class="grp">[생활] 혜택 23~30</div>
+  <details class="item"><summary><span class="no">23</span><span class="st"><b class="h">기초연금</b><div class="x">"재산이 있어서 안 돼"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">만 65세 이상, 소득인정액 <b>단독 월 247만 원·부부 395.2만 원 이하</b>(2026년). 소득과 재산을 함께 계산하니 직접 확인해요. 65세 생일 한 달 전부터 신청 가능.</div></div></details>
+  <details class="item"><summary><span class="no">24</span><span class="st"><b class="h">노인일자리</b><div class="x">"이 나이에 무슨 일"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">공익형(기초연금 수급자 중심), 사회서비스형 등. <b>활동비와 사람 만남</b>을 함께 얻어요. 노인복지관·주민센터.</div></div></details>
+  <details class="item"><summary><span class="no">25</span><span class="st"><b class="h">지하철 무임 · 교통 지원</b><div class="x">모르고 요금 내기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">만 65세 이상 <b>도시철도 무임</b>. 지자체별 버스·택시 지원이 있는 곳도 있어요.</div></div></details>
+  <details class="item"><summary><span class="no">26</span><span class="st"><b class="h">에너지 · 통신비 감면</b><div class="x">"그런 게 있어?"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">기초연금 수급자 등은 <b>통신요금 감면</b>, 취약계층은 <b>에너지바우처</b> 대상이 될 수 있어요. 통신사·주민센터에 확인해요.</div></div></details>
+  <details class="item"><summary><span class="no">27</span><span class="st"><b class="h">노인복지관 프로그램</b><div class="x">집에만 계시기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">운동, 노래, 스마트폰 교실, 식사. <b>무료·저렴한</b> 프로그램이 많아요.</div></div></details>
+  <details class="item"><summary><span class="no">28</span><span class="st"><b class="h">주거 안전 개선</b><div class="x">미끄러운 욕실 그대로</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">지자체·복지관의 <b>안전 손잡이 설치, 주거 개선</b> 사업이 있는 곳이 있어요. 장기요양 등급자는 복지용구로도 가능.</div></div></details>
+  <details class="item"><summary><span class="no">29</span><span class="st"><b class="h">한곳에서 찾아보기</b><div class="x">하나씩 검색하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o"><b>복지로(bokjiro.go.kr) "복지서비스 모의계산"</b>이나 정부24 혜택 알리미로 부모님 조건을 넣어 한 번에 찾아봐요.</div></div></details>
+  <details class="item"><summary><span class="no">30</span><span class="st"><b class="h">형제끼리 나눠 챙기기</b><div class="x">한 사람이 다 떠안기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">부록 <b>형제 공유 카드</b>로 "누가 어느 신청을 맡을지" 나눠요.</div></div></details>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>혼자 사시는 부모님이라면 <b>20번 응급안전안심서비스</b>부터 신청해 드려요. 멀리 사는 자녀에게 가장 큰 안심장치예요.</p>
+  </div>
+</section>
+
+<section id="appx" class="pb">
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/corerun_1?nt_source=geongang&amp;nt_medium=shelf&amp;nt_detail=eb_subsidy_shelf" data-hit="shop-subsidy" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>코어런보조기 스토어</b><small>부모님 생활 보호대·보조기 모음</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>건강마컨 책장 무료 전자책 45권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/gcmind_7/" target="_blank" rel="noopener">인스타 @gcmind_7</a> · <a href="https://drive.google.com/file/d/12dgS8SKkV9Rdmw4JXrwdHjZFbkhEVo3j/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/koko7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="chk nobreak">
+    <div class="ct">부모님 상황별 혜택 지도</div>
+    <div class="cs">해당하는 칸의 혜택 번호를 찾아 확인해요</div>
+    <table class="memo">
+      <tr><td class="lbl">잘 안 들리세요</td><td>1 보청기 · 5 보조기기</td></tr>
+      <tr><td class="lbl">이가 불편하세요</td><td>2 임플란트 · 3 틀니</td></tr>
+      <tr><td class="lbl">무릎 수술 예정</td><td>4 수술비 지원 · 10 본인부담상한제</td></tr>
+      <tr><td class="lbl">기억력이 걱정돼요</td><td>7 치매 검사 · 8 치료관리비 · 21 치매 돌봄</td></tr>
+      <tr><td class="lbl">병원비가 많이 나왔어요</td><td>10 본인부담상한제 · 11 재난적의료비 · 15 경감</td></tr>
+      <tr><td class="lbl">혼자 생활이 힘드세요</td><td>16 장기요양 · 17 복지용구 · 19 맞춤돌봄</td></tr>
+      <tr><td class="lbl">혼자 사세요</td><td>19 맞춤돌봄 · 20 응급안전안심</td></tr>
+      <tr><td class="lbl">만 65세가 되셨어요</td><td>12·13 접종 · 23 기초연금 · 25 교통</td></tr>
+    </table>
+  </div>
+  <div class="chk nobreak" style="margin-top:5mm">
+    <div class="ct">신청 전 체크</div>
+    <div class="cs">전화하기 전에 준비해 두면 한 번에 끝나요</div>
+    <ul>
+      <li>부모님 신분증 · 주소 · 건강보험 자격(직장·지역·피부양자)</li>
+      <li>대리 신청 시 가족관계증명서 · 신청인 신분증</li>
+      <li>병원 진단서·처방전 (보청기·수술·치매 등)</li>
+      <li>통장 사본 (환급·지원금 입금용)</li>
+      <li>"사기 전 · 수술 전 신청"인지 먼저 확인</li>
+    </ul>
+  </div>
+</section>
+
+<section class="pb">
+  <div class="card nobreak">
+    <div class="ct">형제 단톡방 공유 카드</div>
+    <div class="cs">사진으로 찍어 형제와 나눠요 · 누가 맡을지 이름을 적어요</div>
+    <table class="memo">
+      <tr><td class="lbl">공단 우편물 확인 · 계좌 등록</td><td>담당:</td></tr>
+      <tr><td class="lbl">장기요양 등급 신청 · 방문조사 동행</td><td>담당:</td></tr>
+      <tr><td class="lbl">치매안심센터 · 예방접종</td><td>담당:</td></tr>
+      <tr><td class="lbl">보청기 · 치과 · 무릎 진료 동행</td><td>담당:</td></tr>
+      <tr><td class="lbl">기초연금 · 맞춤돌봄 · 응급안전 신청</td><td>담당:</td></tr>
+    </table>
+    <div class="call" style="margin-top:3mm">
+      <b>☎ 129</b> 보건복지상담센터 · <b>☎ 1577-1000</b> 국민건강보험공단<br>
+      <b>☎ 1899-9988</b> 치매상담콜센터 · 부모님 주소지 행정복지센터 <span class="blank"></span>
+    </div>
+  </div>
+</section>
+
+<section id="end" class="pb">
+  <h2 class="pt">에필로그 · 신청서 한 장의 효도</h2>
+  <p>부모님 세대는 "나라에 손 벌리는 것 같다"며 지원을 망설이시기도 해요. 하지만 이 제도들은 부모님이 평생 낸 세금과 보험료로 만들어진 <b>당연한 권리</b>예요.</p>
+  <p>자녀가 할 일은 어렵지 않아요. 순서를 알고, 사기 전에 묻고, 우편물을 챙기는 것. 신청서 한 장이 부모님의 한 달을 바꿀 수 있어요.</p>
+  <div class="mentor">
+    <div class="lb">멘토의 마지막 한마디</div>
+    <p>부모님께 이렇게 말씀드려 보세요. <b>"엄마, 이건 엄마가 평생 낸 보험료로 받는 거예요. 같이 신청해요."</b></p>
+  </div>
+  <h2 class="pt" style="margin-top:7mm">자주 묻는 질문</h2>
+  <div class="faq">
+    <div class="q">Q. 자녀가 대신 신청할 수 있나요?</div>
+    <p class="a">A. 대부분 가족 대리 신청이 가능해요. 가족관계증명서와 신청인 신분증이 필요한 경우가 많아요. 기관마다 서류가 다르니 미리 물어보세요.</p>
+    <div class="q">Q. 자녀 소득 때문에 부모님 지원이 안 될 수도 있나요?</div>
+    <p class="a">A. 제도마다 달라요. 기초연금처럼 부모님 부부 기준인 것도 있고, 가구 기준인 것도 있어요. 행정복지센터에서 확인하세요.</p>
+    <div class="q">Q. 지원금 문자가 왔는데 진짜인가요?</div>
+    <p class="a">A. 링크를 누르지 말고 해당 기관 대표번호로 직접 확인하세요. 공공기관은 문자로 계좌 비밀번호를 묻지 않아요.</p>
+  </div>
+</section>
+
+<section class="pb">
+  <h2 class="pt">이용 안내</h2>
+  <ol class="guide">
+    <li>이 책은 2026년 10월 기준으로 공개된 노인 건강·돌봄 관련 공공 지원 제도를 정리한 <b>교육 참고 자료</b>이며, 법률·세무 자문이나 기관의 공식 판정을 대신하지 않습니다.</li>
+    <li>지원 금액·대상·소득 기준·절차는 해마다, 지방자치단체마다 달라질 수 있습니다. 신청 전 행정복지센터, 보건소, 국민건강보험공단(1577-1000), 보건복지상담센터(129)에서 반드시 확인하십시오.</li>
+    <li>보청기·수술비·복지용구 등 일부 지원은 구입·시술 전에 신청해야 하므로 순서를 먼저 확인하십시오.</li>
+  </ol>
+  <div class="disc">
+    <div class="dh">[면책조항 및 안내 고지]</div>
+    <p>본 전자책은 일반 정보 제공 목적의 <b>참고 자료</b>입니다. 이 책의 내용을 근거로 한 신청 결과나 지원 여부를 보장하지 않으며, 실제 지원은 관계 기관의 판정에 따릅니다. 지원금 사칭 문자·전화에 주의하십시오.</p>
+  </div>
+  <h2 class="pt" style="margin-top:5mm">책임 및 저작권 안내</h2>
+  <ol class="guide">
+    <li>저자와 펴낸곳은 정보의 정확성을 위해 노력하였으나, 이 책의 내용을 근거로 한 개인의 판단과 그 결과에 대해 법적 책임을 지지 않습니다.</li>
+    <li>건강마컨은 닥터코어런을 운영하는 (주)옥시젠인터렉티브가 만드는 건강 정보 채널입니다. 책 속 배너와 링크는 저자가 운영하는 채널 및 판매처로 연결되며, 이 책의 본문은 특정 상품의 효능이나 효과를 보증하지 않습니다.</li>
+    <li>이 책의 저작권은 건강마컨에게 있으며, 개인적 이용(가정 내 인쇄 및 지도·카드 인쇄 포함)을 제외한 무단 복제·배포·재판매·공중송신·2차 가공을 금합니다.</li>
+  </ol>
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/corerun_1?nt_source=geongang&amp;nt_medium=shelf&amp;nt_detail=eb_subsidy_shelf" data-hit="shop-subsidy" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>코어런보조기 스토어</b><small>부모님 생활 보호대·보조기 모음</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>건강마컨 책장 무료 전자책 45권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/gcmind_7/" target="_blank" rel="noopener">인스타 @gcmind_7</a> · <a href="https://drive.google.com/file/d/12dgS8SKkV9Rdmw4JXrwdHjZFbkhEVo3j/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/koko7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="colophon" style="margin-top:3mm;padding-top:3mm">
+    <div class="bt">《몰라서 못 받는 부모님 혜택》</div>
+    지은이 건강마컨 · 펴낸곳 건강마컨 건강백서<br>
+    2026년 10월 기준 개정판<br>
+    ⓒ 건강마컨. All rights reserved.
+  </div>
+</section>
+
+<div id="guide"><div class="gbox"></div></div><script>window.SHELF={"ch": "health", "short": "건강마컨 책장"};</script><script>
+(function(){
+  var C = window.SHELF, NS = /localhost|127\.0\.0\.1|^$/.test(location.hostname) ? 'oxy-books-test' : 'oxy-books';
+  function hit(k){ try { fetch('https://abacus.jasoncameron.dev/hit/' + NS + '/' + C.ch + '-' + k, {mode:'cors', keepalive:true}).catch(function(){}); } catch(e){} }
+  window.shelfHit = hit;
+  var ua = navigator.userAgent;
+  var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  var android = /Android/i.test(ua), ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var kakao = /KAKAOTALK/i.test(ua);
+  var inapp = kakao || /Instagram|FBAN|FBAV|FB_IAB|NAVER\(|NAVER|Line\/|DaumApps|Threads|BAND\//i.test(ua);
+  var samsung = /SamsungBrowser/i.test(ua);
+  if (standalone) document.documentElement.classList.add('standalone');
+  var page = document.body.dataset.page;
+  var first = !sessionStorage.getItem('sh_seen'); sessionStorage.setItem('sh_seen', '1');
+  if (page === 'shelf') { hit('open'); if (first && (standalone || /from=home/.test(location.search))) hit('home'); }
+  else { hit('book-' + document.body.dataset.key); if (first && standalone) hit('home'); }
+
+  var deferred = null;
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred = e; });
+  window.addEventListener('appinstalled', function(){ hit('installed'); });
+
+  var here = location.href.split('#')[0];
+  function chromeIntent(){ return 'intent://' + location.host + location.pathname + location.search + '#Intent;scheme=https;package=com.android.chrome;end'; }
+  function guideHTML(){
+    var s = '<b class="gt">📌 홈 화면에 책장 저장하기</b>';
+    if (inapp) {
+      s += '<p class="gw">지금은 인스타·카톡·네이버 같은 <b>앱 안 화면</b>이라 바로 저장이 안 돼요. 먼저 Chrome이나 Safari로 열어 주세요.</p>';
+      if (kakao) s += '<a class="gbtn" href="kakaotalk://web/openExternal?url=' + encodeURIComponent(here) + '">기본 브라우저로 열기</a>';
+      else if (android) s += '<a class="gbtn" href="' + chromeIntent() + '">Chrome으로 열기</a><p class="gs">안 열리면: 오른쪽 위 <b>⋮</b> → <b>다른 브라우저로 열기</b>(또는 Chrome에서 열기)</p>';
+      else s += '<ol class="gl"><li>오른쪽 위(또는 아래) <b>···</b> 누르기</li><li><b>Safari로 열기</b>(외부 브라우저로 열기) 누르기</li><li>Safari에서 이 버튼을 한 번 더 누르면 저장 방법이 나와요</li></ol>';
+      s += '<button class="gcopy" type="button">주소 복사하기</button><p class="gs">주소를 복사해 Chrome·Safari 주소창에 붙여 넣어도 돼요.</p>';
+    } else if (ios) {
+      s += '<ol class="gl"><li>화면 아래 가운데 <b>공유 버튼(□↑)</b> 누르기<br><span class="gs">버튼이 안 보이면 화면을 살짝 위로 올려 보세요</span></li><li>목록을 올려서 <b>「홈 화면에 추가」</b> 누르기</li><li>오른쪽 위 <b>「추가」</b> 누르면 끝!</li></ol>';
+    } else if (samsung) {
+      s += '<ol class="gl"><li>화면 아래 <b>≡ (메뉴)</b> 누르기</li><li><b>「현재 페이지 추가」</b> → <b>「홈 화면」</b></li><li><b>「추가」</b> 누르면 끝!</li></ol>';
+    } else {
+      s += '<ol class="gl"><li>오른쪽 위 <b>⋮</b> 누르기</li><li><b>「홈 화면에 추가」</b> 또는 <b>「앱 설치」</b> 누르기</li><li><b>「추가」</b>(설치) 누르면 끝!</li></ol>';
+    }
+    s += '<p class="gn">저장하면 홈 화면에 <b>' + C.short + '</b> 아이콘이 생겨요. 새 책이 나오면 책장에 저절로 늘어나요.</p><button class="gclose" type="button">닫기</button>';
+    return s;
+  }
+  function openGuide(){
+    hit('savebtn');
+    if (deferred && !inapp) { var d = deferred; deferred = null; d.prompt(); d.userChoice.then(function(r){ if (r.outcome === 'accepted') hit('installed'); }); return; }
+    var m = document.getElementById('guide');
+    m.querySelector('.gbox').innerHTML = guideHTML(); m.classList.add('on');
+    var cp = m.querySelector('.gcopy');
+    if (cp) cp.onclick = function(){ (navigator.clipboard ? navigator.clipboard.writeText(here) : Promise.reject()).then(function(){ cp.textContent = '복사됐어요 ✓'; }, function(){ prompt('이 주소를 복사하세요', here); }); };
+    m.querySelector('.gclose').onclick = function(){ m.classList.remove('on'); };
+  }
+  document.getElementById('guide').addEventListener('click', function(e){ if (e.target.id === 'guide') this.classList.remove('on'); });
+  document.querySelectorAll('[data-save]').forEach(function(b){ b.addEventListener('click', function(e){ e.preventDefault(); openGuide(); }); });
+  document.querySelectorAll('a[data-hit]').forEach(function(a){ a.addEventListener('click', function(){ hit(a.dataset.hit); }); });
+  if (inapp && !standalone) {
+    var b = document.createElement('div'); b.className = 'inapp';
+    b.innerHTML = '📌 홈 화면에 저장하려면 <b>' + (ios ? 'Safari로' : 'Chrome으로') + ' 열기</b>가 필요해요 <a href="#" data-save>방법</a>';
+    document.body.insertBefore(b, document.body.firstChild);
+    b.querySelector('a').addEventListener('click', function(e){ e.preventDefault(); openGuide(); });
+  }
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function(){});
+
+  // 체크 칸 저장 · 모두 펼치기 (책 쪽)
+  var key = 'ebook_' + (document.body.dataset.key || 'shelf'), saved = {};
+  try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch(e) {}
+  document.querySelectorAll('label.ck input').forEach(function(box, i){
+    box.checked = !!saved[i];
+    box.addEventListener('change', function(){ saved[i] = box.checked; localStorage.setItem(key, JSON.stringify(saved)); });
+  });
+  var all = document.getElementById('openall');
+  if (all) all.addEventListener('click', function(e){ e.preventDefault();
+    var items = document.querySelectorAll('details.item'); var open = !items[0].open;
+    items.forEach(function(d){ d.open = open; }); all.textContent = open ? '모두 접기' : '모두 펼치기'; });
+  // 마지막으로 본 책 기억
+  if (page === 'book') localStorage.setItem('sh_last', JSON.stringify({k: document.body.dataset.key, t: document.title}));
+  var last = document.getElementById('last');
+  if (last) { try { var l = JSON.parse(localStorage.getItem('sh_last')); var a = document.querySelector('.book[data-k="' + l.k + '"]');
+    if (a) { last.innerHTML = '📖 이어 읽기 · <a href="' + a.getAttribute('href') + '">' + a.querySelector('.bt').textContent + '</a>'; last.hidden = false; } } catch(e) {} }
+})();
+</script></body></html>

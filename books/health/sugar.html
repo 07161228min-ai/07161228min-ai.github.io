@@ -1,0 +1,616 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>아이 간식 남은 거 먹는 엄마의 숨은 당 _ 건강마컨 건강백서</title><meta name="theme-color" content="#0f766e"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="건강마컨 책장"><style>
+  @page { size: A4; margin: 20mm 17mm 18mm; }
+  :root {
+    --purple: #0f766e; --purple-d: #0b5752; --purple-l: #e7f4f1;
+    --green: #c2571f; --green-l: #fdf3ec; --coral: #e2736c; --red: #d64545;
+    --text: #232323; --gray: #6b6b6b; --line: #e3e0e8;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body { font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; color: var(--text); font-size: 10.6pt; line-height: 1.75; word-break: keep-all; }
+  p { margin: 0 0 9pt; }
+  b, strong { font-weight: 700; }
+  .pb { break-before: page; }
+  .nobreak { break-inside: avoid; }
+
+  /* cover */
+  .cover { height: 257mm; display: flex; flex-direction: column; padding-top: 18mm; }
+  .series { color: var(--green); font-weight: 700; font-size: 11pt; margin-bottom: 14mm; }
+  .keyword { color: var(--purple); font-size: 56pt; font-weight: 900; line-height: 1.1; margin-bottom: 4mm; letter-spacing: -1px; }
+  .title { font-size: 25pt; font-weight: 800; line-height: 1.38; margin-bottom: 7mm; }
+  .hook { color: var(--gray); font-size: 12.5pt; line-height: 1.7; margin-bottom: 6mm; }
+  .tags span { display: inline-block; border: 1px solid #d9d6de; border-radius: 20px; padding: 1px 11px; font-size: 8.8pt; color: #555; margin: 0 5px 5px 0; }
+  .cover-foot { margin-top: auto; font-size: 10pt; line-height: 1.9; border-bottom: 1px solid var(--line); padding-bottom: 5mm; }
+  .cover-foot b { color: var(--purple); }
+  .cover-foot .muted { color: var(--gray); font-size: 9pt; }
+
+  /* toc */
+  h1.sec { font-size: 15pt; font-weight: 800; margin: 0 0 6mm; padding-bottom: 3mm; border-bottom: 2px solid var(--text); }
+  table.toc { width: 100%; border-collapse: collapse; margin-bottom: 7mm; }
+  table.toc td { padding: 7px 4px; border-bottom: 1px solid var(--line); font-size: 10.4pt; vertical-align: top; }
+  table.toc td.k { width: 14mm; color: var(--purple); font-weight: 800; }
+  .notice { background: #f7f6f9; border: 1px solid var(--line); border-radius: 6px; padding: 10px 14px; font-size: 9.4pt; color: #555; line-height: 1.7; }
+  .notice.red { background: #fdf2f1; border-color: #f0c8c4; color: #8a2f2a; }
+
+  /* section titles */
+  h2.pt { font-size: 15pt; font-weight: 800; margin: 0 0 5mm; }
+  h3 { font-size: 12.4pt; color: var(--purple); font-weight: 800; margin: 7mm 0 3mm; }
+  h4 { font-size: 11pt; font-weight: 800; margin: 5mm 0 2mm; }
+  h3, h4 { break-after: avoid; page-break-after: avoid; }
+
+  .mentor { background: var(--purple-l); border-left: 4px solid var(--purple); border-radius: 0 6px 6px 0; padding: 10px 15px; margin: 5mm 0; break-inside: avoid; }
+  .mentor .lb { font-size: 8.8pt; color: var(--purple); font-weight: 800; margin-bottom: 2px; }
+  .mentor p { margin: 0; }
+
+  ol.use, ul.dot { padding-left: 18px; margin: 0 0 9pt; }
+  ol.use li, ul.dot li { margin-bottom: 4px; }
+
+  /* banners */
+  .banners { border: 1.5px solid #9fd3c9; background: #f3faf8; border-radius: 4px; padding: 14px 26px; margin: 0 0 9mm; break-inside: avoid; }
+  .banners a { display: block; text-align: center; color: #fff; text-decoration: none; font-weight: 700; font-size: 10.4pt; padding: 10px 6px; margin: 9px 0; border-radius: 3px; box-shadow: 3px 3px 0 rgba(0,0,0,.18); }
+  .b1 { background: #0f8f84; } .b2 { background: #8a68c4; } .b3 { background: #e0a92b; } .b4 { background: #e0694f; } .b5 { background: #3f6fb5; }
+
+  /* chapter head */
+  .ch-head { border-top: 3px solid var(--purple); padding-top: 4mm; margin-bottom: 6mm; break-inside: avoid; }
+  .ch-head .lab { color: var(--green); font-size: 9.4pt; font-weight: 700; }
+  .ch-head .big { color: var(--purple); font-size: 27pt; font-weight: 900; line-height: 1.25; margin: 1mm 0 1mm; }
+  .ch-head .sub { font-size: 14pt; font-weight: 800; line-height: 1.4; margin-bottom: 2mm; }
+  .ch-head .desc { color: var(--gray); font-size: 10pt; }
+  .ch-head.compact .big { font-size: 21pt; }
+  .ch-head.compact { margin-bottom: 3mm; }
+
+  /* tables */
+  table.t { width: 100%; border-collapse: collapse; margin: 2mm 0 6mm; font-size: 9.4pt; line-height: 1.55; break-inside: avoid; }
+  table.t th { background: var(--purple-l); color: var(--purple-d); text-align: left; padding: 5px 8px; font-weight: 800; border-bottom: 1.5px solid #a9d6cf; }
+  table.t td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.t td:first-child { font-weight: 700; }
+  .tl td.g { background: #e6f5ea; font-weight: 800; color: #1d6b37; }
+  .tl td.y { background: #fff6d9; font-weight: 800; color: #8a6200; }
+  .tl td.r { background: #fde7e5; font-weight: 800; color: #a12a22; }
+
+  /* summary */
+  .sum { background: var(--green-l); border: 1.5px solid #f0c7a8; border-radius: 6px; padding: 11px 16px; margin: 6mm 0 8mm; break-inside: avoid; }
+  .sum .lb { color: var(--green); font-weight: 800; font-size: 9.4pt; margin-bottom: 3px; }
+  .sum p { margin: 0; font-size: 10.6pt; }
+
+  /* steps */
+  .step { border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; margin: 0 0 3mm; break-inside: avoid; }
+  .step .n { display: inline-block; background: var(--purple); color: #fff; font-weight: 800; font-size: 9pt; padding: 1px 9px; border-radius: 10px; margin-right: 6px; }
+  .step .h { font-weight: 800; font-size: 11pt; }
+  .step p { margin: 4px 0 0; font-size: 10pt; }
+  .step .say { color: var(--purple-d); font-weight: 700; }
+
+  /* items */
+  .grp { display: block; width: fit-content; background: var(--purple); color: #fff; font-weight: 800; font-size: 10pt; padding: 3px 12px; border-radius: 4px; margin: 3mm 0 3mm; break-after: avoid; page-break-after: avoid; }
+  .item { border: 1px solid var(--line); border-radius: 8px; padding: 5px 12px 4px; margin: 0 0 2mm; break-inside: avoid; }
+  .item .hd { font-weight: 800; font-size: 10.4pt; margin-bottom: 2px; }
+  .item .hd .no { color: #9a9a9a; margin-right: 6px; }
+  .item .x { color: #444; font-size: 9.2pt; margin-bottom: 2px; }
+  .item .x::before { content: "✕"; color: var(--red); font-weight: 900; margin-right: 6px; }
+  .item .o { background: var(--purple-l); border-left: 4px solid var(--purple); padding: 3px 9px; font-weight: 700; font-size: 9.4pt; line-height: 1.5; margin-bottom: 3px; }
+  .item .o::before { content: "✓"; display: inline-block; background: var(--green); color: #fff; width: 15px; height: 15px; line-height: 15px; text-align: center; border-radius: 3px; font-size: 9pt; margin-right: 6px; }
+  .item .tip { color: var(--gray); font-size: 8.6pt; line-height: 1.45; }
+  .item .tip::before { content: "💡 "; }
+  .item .sos { color: var(--red); font-size: 8.6pt; font-weight: 700; line-height: 1.45; margin-top: 2px; }
+  .item .sos::before { content: "🚨 "; }
+
+  /* card */
+  .card { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; break-inside: avoid; }
+  .card .ct { text-align: center; font-size: 14pt; font-weight: 900; color: var(--purple-d); }
+  .card .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 9px; }
+  .cols { display: flex; gap: 14px; }
+  .cols > div { flex: 1; }
+  .cg { margin-bottom: 8px; }
+  .cg .gh { display: inline-block; background: var(--green); color: #fff; font-size: 8.6pt; font-weight: 800; padding: 1px 9px; border-radius: 3px; margin-bottom: 3px; }
+  .cg ol { margin: 0; padding-left: 0; list-style: none; font-size: 8.9pt; line-height: 1.6; }
+  .cg ol li { display: flex; gap: 6px; }
+  .cg ol li .i { color: var(--purple); font-weight: 800; min-width: 15px; }
+  .call { background: #fdf2f1; border: 1.5px dashed #e39a93; border-radius: 8px; padding: 8px 12px; font-size: 9pt; line-height: 1.65; margin-top: 4px; }
+  .call b { color: var(--red); }
+
+  /* flow chart */
+  .flow { display: flex; flex-direction: column; gap: 0; }
+  .flow .fs { display: flex; align-items: center; gap: 10px; border: 1.5px solid #a9d6cf; border-radius: 8px; padding: 6px 12px; background: #fff; }
+  .flow .fs .tm { flex: 0 0 22mm; color: var(--purple); font-weight: 900; font-size: 9.6pt; }
+  .flow .fs .qq { flex: 1; font-weight: 700; font-size: 9.8pt; }
+  .flow .fs .aa { flex: 0 0 52mm; font-size: 9pt; color: var(--green); font-weight: 700; }
+  .flow .ar { text-align: center; color: #8cc5bc; font-size: 9pt; line-height: 1.2; }
+  .flow .fs.red { border-color: #e9a29c; background: #fdf2f1; }
+  .flow .fs.red .tm, .flow .fs.red .aa { color: var(--red); }
+
+  /* checklist */
+  .chk { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; }
+  .chk .ct { text-align: center; font-size: 13pt; font-weight: 900; color: var(--purple-d); }
+  .chk .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 8px; }
+  .chk ul { list-style: none; padding: 0; margin: 2px 0 8px; font-size: 9.4pt; line-height: 1.55; }
+  .chk ul li { padding: 3px 0; border-bottom: 1px dotted #ddd; }
+  .chk ul li::before { content: "☐"; margin-right: 7px; color: var(--purple); }
+  .fill { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; table-layout: fixed; }
+  .fill td { border: 1px solid #ddd; padding: 6px 8px; }
+  .fill td:nth-child(odd) { background: var(--purple-l); font-weight: 700; width: 20%; }
+  .fill td:nth-child(even) { width: 30%; }
+  .small { font-size: 8.6pt; color: var(--gray); line-height: 1.6; }
+
+  table.q { width: 100%; border-collapse: collapse; font-size: 9.6pt; margin: 2mm 0 4mm; }
+  table.q td { border-bottom: 1px solid var(--line); padding: 3.5px 6px; vertical-align: middle; }
+  table.q td.n { width: 8mm; color: var(--purple); font-weight: 800; }
+  table.q td.b { width: 16mm; text-align: center; color: var(--purple); font-weight: 700; white-space: nowrap; }
+  table.q tr.hot td.n::after { content: "★"; color: #e85d4a; margin-left: 1px; }
+
+  table.log { width: 100%; border-collapse: collapse; font-size: 9pt; margin: 2mm 0 4mm; }
+  table.log th { background: var(--purple-l); color: var(--purple-d); padding: 5px 4px; border: 1px solid #bfe0da; font-weight: 800; }
+  table.log td { border: 1px solid #cfe7e2; padding: 9px 5px; text-align: center; }
+  table.log td:first-child { font-weight: 700; background: #f5fbfa; }
+
+  table.memo { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; }
+  table.memo td { border: 1px solid #cfe7e2; padding: 7px 8px; vertical-align: top; }
+  table.memo td.lbl { background: var(--purple-l); font-weight: 700; width: 24%; }
+  .lines { height: 9mm; border-bottom: 1px dotted #aaa; }
+
+  .faq .q { font-weight: 800; margin-top: 4mm; }
+  .faq .a { margin: 1mm 0 0; }
+
+  ol.guide { padding-left: 18px; font-size: 9.2pt; line-height: 1.6; }
+  ol.guide li { margin-bottom: 3px; }
+  .disc { border: 2px solid #333; border-radius: 4px; padding: 10px 14px; margin: 4mm 0; font-size: 9.3pt; line-height: 1.65; break-inside: avoid; }
+  .disc .dh { font-weight: 900; font-size: 11pt; margin-bottom: 4px; }
+  .disc p { margin: 0 0 6px; }
+  .colophon { margin-top: 5mm; padding-top: 4mm; border-top: 1px solid var(--line); text-align: center; font-size: 9.6pt; line-height: 1.7; color: #444; }
+  .colophon .bt { font-size: 12pt; font-weight: 900; color: var(--text); }
+
+  .slogan { color: var(--purple); font-weight: 800; font-size: 10.4pt; margin-bottom: 3mm; }
+  .slogan span { display:block; color: var(--gray); font-weight: 500; font-size: 9.6pt; }
+
+.item{margin-bottom:1.5mm;padding:4px 11px 3px}.item .o{line-height:1.42;font-size:9.1pt}.item .x{font-size:8.9pt;margin-bottom:1px}.item .hd{font-size:10.2pt;margin-bottom:1px}.item .tip,.item .sos{font-size:8.4pt}.grp{margin:2mm 0 2mm}.tight .item{padding:3px 11px 2px;margin-bottom:1.2mm}.tight .item .o{line-height:1.36}.tight .sum{margin:3mm 0 0;padding:8px 14px}
+
+@page { size: auto; }
+html { background: #efedf3; }
+body { max-width: 640px; margin: 0 auto; background: #fff; font-size: 17px; line-height: 1.75; padding: 0 0 90px; }
+section { padding: 26px 20px 10px; scroll-margin-top: 56px; }
+.pb { break-before: auto; border-top: 10px solid #efedf3; }
+p { margin: 0 0 12px; }
+.cover { height: auto; min-height: 78vh; padding-top: 40px; }
+.series { font-size: 15px; margin-bottom: 28px; }
+.keyword { font-size: 40px; }
+.title { font-size: 24px; }
+.hook { font-size: 16px; }
+.tags span { font-size: 13px; }
+.cover-foot { font-size: 15px; margin-top: 30px; }
+.cover-foot .muted { font-size: 13px; }
+h1.sec, h2.pt { font-size: 22px; }
+h3 { font-size: 19px; margin: 26px 0 10px; }
+h4 { font-size: 17px; }
+table.toc td { font-size: 16px; padding: 13px 4px; }
+table.toc td.k { width: 52px; }
+table.toc a { color: inherit; text-decoration: none; display: block; }
+table.toc a::after { content: " ›"; color: var(--purple); font-weight: 800; }
+table.t { display: block; overflow-x: auto; }
+table.t th, table.t td { font-size: 15px; padding: 7px 8px; line-height: 1.55; }
+.notice { font-size: 15px; }
+.small, .muted { font-size: 14px; }
+.ch-head .big { font-size: 34px !important; }
+.ch-head .lab, .ch-head .sub, .ch-head .desc { font-size: 15px !important; }
+.mentor p, .sum p { font-size: 16px; }
+.grp { font-size: 16px; margin: 18px 0 8px !important; }
+.cols { display: block !important; }
+.chk .ct, .card .ct { font-size: 19px; }
+.chk .cs, .card .cs { font-size: 14px; }
+.chk td, .card li, .card td { font-size: 15px; }
+.faq .q { font-size: 17px; } .faq .a { font-size: 16px; }
+.guide li, .disc p { font-size: 14px; }
+.colophon { font-size: 14px; }
+/* 누르면 펼치는 항목 */
+details.item { border: 1px solid var(--line); border-radius: 12px; margin: 0 0 10px !important; padding: 0 !important; background: #fff; }
+details.item summary { list-style: none; cursor: pointer; padding: 12px 14px; display: flex; gap: 10px; align-items: flex-start; }
+details.item summary::-webkit-details-marker { display: none; }
+details.item .no { min-width: 30px; height: 26px; border-radius: 13px; background: var(--purple); color: #fff !important;
+  font-size: 13px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin: 1px 0 0 !important; }
+details.item .st { flex: 1; }
+details.item .st b.h { display: block; font-size: 17px; font-weight: 800; line-height: 1.45; }
+details.item .st .x { font-size: 14.5px !important; color: #555; margin: 3px 0 0 !important; font-weight: 400; }
+details.item .ar { color: var(--purple); font-size: 18px; transition: transform .2s; margin-top: 1px; }
+details.item[open] .ar { transform: rotate(90deg); }
+details.item[open] summary { background: var(--purple-l); border-radius: 12px 12px 0 0; }
+details.item .bd { padding: 10px 14px 12px 14px; }
+.blank { display: inline-block; width: 64px; border-bottom: 1.5px solid #999; margin: 0 3px; }
+table.memo, table.memo tbody { display: block; width: 100%; } table.memo tr { display: flex; } table.memo td { font-size: 15px; } table.memo td.lbl { flex: 0 0 74px; }
+* { overflow-wrap: anywhere; }
+details.item .o { font-size: 16px !important; line-height: 1.6 !important; }
+details.item .tip, details.item .sos { font-size: 14.5px !important; margin-top: 6px; }
+.hint { font-size: 14px; color: var(--gray); text-align: center; margin: 0 0 12px; }
+/* 체크 칸 */
+label.ck { display: inline-flex; align-items: center; gap: 3px; cursor: pointer; margin: 2px 10px 2px 0; }
+label.ck input { width: 19px; height: 19px; accent-color: var(--purple); margin: 0 2px 0 0; }
+/* 위쪽 막대·버튼 */
+.bar { position: sticky; top: 0; z-index: 9; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line);
+  display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; font-size: 14px; font-weight: 800; color: var(--purple-d); }
+.bar a { background: var(--purple); color: #fff; text-decoration: none; border-radius: 18px; padding: 6px 14px; font-size: 14px; }
+.cta { margin: 22px 0; }
+.cta .ch { text-align: center; font-weight: 800; font-size: 17px; margin-bottom: 10px; }
+.cta a { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); border: 2px solid var(--purple);
+  border-radius: 14px; padding: 12px 14px; margin-bottom: 10px; background: #fff; }
+.cta a .ic { font-size: 26px; }
+.cta a b { display: block; font-size: 17px; color: var(--purple-d); }
+.cta a small { display: block; font-size: 13.5px; color: var(--gray); }
+.cta a .ar { margin-left: auto; color: var(--purple); font-weight: 900; font-size: 22px; }
+.navtop { display: none; }
+
+
+.bar { gap: 8px; }
+.bar > span:nth-child(2) { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar > span:last-child { display: flex; gap: 6px; flex: 0 0 auto; }
+.bar a { white-space: nowrap; flex: 0 0 auto; }
+.bar .back { background: #fff !important; color: var(--purple) !important; border: 1.5px solid var(--purple); }
+.cta .ch { font-size: 17px; }
+.more { text-align: center; font-size: 13.5px; color: #888; margin: 4px 0 18px; line-height: 1.9; }
+.more a { color: #666; }
+
+
+:root { --purple: #0f766e; --purple-d: #0b5752; --purple-l: #e7f4f2; }
+.inapp { background: #fff7d6; color: #5a4600; font-size: 14px; padding: 10px 14px; line-height: 1.5; border-bottom: 1px solid #ecd98f; }
+.inapp a { color: var(--purple-d); font-weight: 800; margin-left: 6px; }
+#guide { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: none; align-items: flex-end; justify-content: center; z-index: 99; }
+#guide.on { display: flex; }
+.gbox { background: #fff; width: 100%; max-width: 520px; border-radius: 20px 20px 0 0; padding: 22px 22px 28px; font-size: 16px; line-height: 1.65; color: #222; }
+.gt { display: block; font-size: 20px; margin-bottom: 10px; color: var(--purple-d); }
+.gl { padding-left: 22px; margin: 8px 0; } .gl li { margin: 8px 0; }
+.gw { background: var(--purple-l); border-radius: 10px; padding: 10px 12px; font-size: 15px; }
+.gs { color: #777; font-size: 13.5px; }
+.gn { font-size: 14.5px; color: #555; border-top: 1px dashed #ddd; padding-top: 10px; margin-top: 12px; }
+.gbtn, .gclose, .gcopy { display: block; width: 100%; text-align: center; border-radius: 12px; padding: 13px; font-size: 16px; font-weight: 800; margin-top: 10px; border: 0; text-decoration: none; font-family: inherit; }
+.gbtn { background: var(--purple); color: #fff; }
+.gcopy { background: #fff; color: var(--purple-d); border: 1.5px solid var(--purple); }
+.gclose { background: #eee; color: #444; }
+.standalone [data-save] { display: none !important; }
+</style></head><body data-page="book" data-key="sugar"><div class="bar"><a class="back" href="./">‹ 책장</a><span>아이 간식 남은 거 먹는 엄마의 숨은</span><span><a href="#toc">목차</a> <a href="#" id="openall" style="background:#fff;color:var(--purple);border:1.5px solid var(--purple)">펼치기</a></span></div>
+
+<section class="cover">
+  <div class="series">건강마컨 건강백서 · 엄마 몸 건강</div>
+  <div class="keyword">단것 안 먹는데?</div>
+  <div class="title">아이 간식 남은 거 먹는 엄마의 숨은 당<br>검진 혈당 숫자 읽기와 생활 30가지</div>
+  <div class="hook">"과자도 안 사 먹는데 검진에서 혈당이 100을 넘었대요."<br>엄마 하루에 숨어 있는 당과 검진 숫자 해석법<br>혈당 숫자 해석표 · 7일 숨은 당 기록표 · 진료가 필요한 신호</div>
+  <div class="tags"><span>엄마 몸</span><span>혈당</span><span>당뇨 전단계</span><span>임신성 당뇨</span><span>건강검진</span><span>30~40대 엄마</span></div>
+  <div class="cover-foot">
+    <div class="slogan">건강하고 단단한 마인드컨트롤<span>몸도 마음도 단단한 엄마는 무엇이든 해낼 수 있어요</span></div>
+    지은이 <b>건강마컨</b><br>
+    펴낸곳 <b>건강마컨 건강백서</b><br>
+    <span class="muted">2026년 10월 기준</span>
+  </div>
+</section>
+
+<section id="toc" class="pb">
+  <h1 class="sec">목차</h1>
+  <table class="toc">
+    <tr><td class="k"><a href="#start">시작</a></td><td><a href="#start">프롤로그 · 단것은 안 먹는다고 생각했는데</a></td></tr>
+    <tr><td class="k"><a href="#ch1">1장</a></td><td><a href="#ch1">숫자 읽기 · 공복혈당 · 당화혈색소 해석표</a></td></tr>
+    <tr><td class="k"><a href="#ch2">2장</a></td><td><a href="#ch2">관리 원칙 · 3대 착각 vs 숨은 당 찾기 · 순서 바꾸기 · 움직이기</a></td></tr>
+    <tr><td class="k"><a href="#ch3">3장</a></td><td><a href="#ch3">체크 1 엄마 하루에 숨은 당 (상황 1~15)</a></td></tr>
+    <tr><td class="k"><a href="#ch4">4장</a></td><td><a href="#ch4">체크 2 생활 습관 · 진료받을 때 (상황 16~30)</a></td></tr>
+    <tr><td class="k"><a href="#appx">5장</a></td><td><a href="#appx">부록 · 7일 숨은 당 기록표 · 엄마 한 접시 공식 · 진료 메모</a></td></tr>
+    <tr><td class="k"><a href="#end">끝</a></td><td><a href="#end">에필로그 · 자주 묻는 질문 · 이용 안내 · 면책조항 · 판권</a></td></tr>
+  </table>
+  <div class="notice red">
+    <b>이럴 땐 바로 진료를 받으세요.</b> 심한 갈증, 소변이 지나치게 많아짐, 이유 없는 체중 감소가 함께 있을 때는 빨리 진료를 받으세요. 구토, 심한 복통, 숨이 가쁘고 처지거나 의식이 흐려지면 <b>119</b>에 연락하세요. 임신 중이라면 혈당 관련 판단은 반드시 산부인과와 상의하세요.
+  </div>
+  <p></p>
+  <div class="notice">
+    이 책은 혈당에 관한 일반 정보를 담은 <b>참고 자료</b>예요. 진단이나 치료를 대신하지 않아요. 당뇨병 진단은 정해진 검사를 반복해 의사가 내려요. 식사 조절과 약은 반드시 의료진과 상의하세요.
+  </div>
+</section>
+
+<section id="start" class="pb">
+  <h2 class="pt">프롤로그 · 단것은 안 먹는다고 생각했는데</h2>
+  <p>과자도, 케이크도 잘 안 먹어요. 그런데 검진 결과에 공복혈당 104. "내가 왜?"</p>
+  <p>하루를 돌아보면 이래요. 아침은 아이가 남긴 시리얼과 우유, 오전엔 믹스커피, 점심은 아이 하원 전 급하게 빵 하나, 오후엔 아이 간식 남은 젤리와 주스, 저녁은 흰밥 한 그릇 반. 밤에는 하루 보상으로 달달한 라떼. <b>"단것"은 안 먹었는데, 당은 하루 종일 먹었어요.</b></p>
+  <p>공복혈당 100~125는 <b>당뇨 전단계</b>예요. 당뇨는 아니지만, 지금부터 습관을 바꾸면 되돌리거나 늦출 수 있는 시기라는 신호예요. 특히 임신 중 임신성 당뇨를 겪었다면 출산 뒤에도 정기 검사가 꼭 필요해요.</p>
+  <div class="mentor">
+    <div class="lb">멘토의 따뜻한 조언</div>
+    <p>혈당 관리는 굶는 게 아니라 <b>숨은 당을 찾아내고 먹는 순서를 바꾸는 것</b>이에요. 오늘 하루 먹은 것을 적어 보는 것부터 시작해요.</p>
+  </div>
+  <h4>이 책 사용법</h4>
+  <ol class="use">
+    <li>1장 <b>숫자 해석표</b>에 검진 결과를 대 보세요.</li>
+    <li>3장 15가지 중 내 하루에 있는 <b>숨은 당</b>에 동그라미를 쳐요.</li>
+    <li>부록 <b>7일 기록표</b>로 일주일만 적어 보면 줄일 곳이 보여요.</li>
+  </ol>
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=geongang&amp;nt_medium=shelf&amp;nt_detail=eb_sugar_shelf" data-hit="shop-sugar" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>닥터코어런 스토어</b><small>엄마·가족 생활 건강 용품 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>건강마컨 책장 무료 전자책 45권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/gcmind_7/" target="_blank" rel="noopener">인스타 @gcmind_7</a> · <a href="https://drive.google.com/file/d/1ThbUit8dF0Dk4yje0B2HTunObMOIHBNV/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/koko7" target="_blank" rel="noopener">링크 모음</a></div>
+</section>
+
+<section id="ch1" class="pb">
+  <div class="ch-head">
+    <div class="lab">제1장 · 숫자 읽기</div>
+    <div class="big">100 · 126 · 5.7</div>
+    <div class="sub">공복혈당 · 당화혈색소 해석표</div>
+    <div class="desc">검진표의 숫자가 어느 칸에 있는지 먼저 확인해요.</div>
+  </div>
+  <h3>혈당 숫자 해석표 (일반 진단 기준)</h3>
+  <table class="t tl">
+    <tr><th style="width:22%">검사</th><th style="width:22%">🟢 정상</th><th style="width:28%">🟡 당뇨 전단계</th><th>🔴 당뇨병 기준</th></tr>
+    <tr><td>공복혈당 (mg/dL)</td><td style="font-weight:400">100 미만</td><td style="font-weight:400">100~125 (공복혈당장애)</td><td style="font-weight:400">126 이상</td></tr>
+    <tr><td>당화혈색소 (%)</td><td style="font-weight:400">5.7 미만</td><td style="font-weight:400">5.7~6.4</td><td style="font-weight:400">6.5 이상</td></tr>
+    <tr><td>당부하 2시간 (mg/dL)</td><td style="font-weight:400">140 미만</td><td style="font-weight:400">140~199 (내당능장애)</td><td style="font-weight:400">200 이상</td></tr>
+    <tr><td>대응</td><td class="g">지금 습관 유지</td><td class="y">생활 습관 바꾸고 정기 검사</td><td class="r">내과에서 확인 검사</td></tr>
+  </table>
+  <p class="small">※ 당뇨병 진단은 보통 다른 날 다시 검사하거나 여러 검사를 함께 보고 의사가 내려요. 한 번의 숫자로 스스로 진단하지 마세요.</p>
+  <h3>두 숫자가 다르게 나왔다면</h3>
+  <table class="t">
+    <tr><th style="width:26%">검사</th><th>무엇을 보여 주나</th></tr>
+    <tr><td>공복혈당</td><td>검사 당일 아침, 8시간 이상 굶은 상태의 혈당이에요. 전날 늦은 야식, 잠 부족, 스트레스에 영향을 받을 수 있어요</td></tr>
+    <tr><td>당화혈색소</td><td>최근 2~3개월 평균 혈당을 보여 줘요. 하루 컨디션의 영향을 덜 받아요. 빈혈이나 출산 직후에는 해석이 달라질 수 있어요</td></tr>
+  </table>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>검진 결과지에서 <b>공복혈당과 당화혈색소</b>를 찾아 표에 대 보세요. 노란 칸이라면 이번 주부터 7일 기록을 시작하고, 빨간 칸이라면 내과 예약부터 해요.</p>
+  </div>
+</section>
+
+<section id="ch2" class="pb">
+  <div class="ch-head">
+    <div class="lab">제2장 · 관리 원칙</div>
+    <div class="big">착각 → 원칙</div>
+    <div class="sub">3대 착각 vs 숨은 당 찾기 · 순서 바꾸기 · 움직이기</div>
+    <div class="desc">당뇨 전단계는 되돌리거나 늦출 수 있는 기회예요.</div>
+  </div>
+  <h3>엄마 혈당에 대한 3대 착각</h3>
+  <table class="t">
+    <tr><th style="width:31%">✕ 흔한 오해</th><th style="width:37%">실제로는</th><th>✓ 이렇게 바꿔요</th></tr>
+    <tr><td>"단것만 안 먹으면 돼"</td><td>흰밥, 빵, 떡, 주스, 믹스커피도 혈당을 빠르게 올려요</td><td>"숨은 당 찾기"</td></tr>
+    <tr><td>"마른 편이라 괜찮아"</td><td>체중이 정상이어도 혈당이 높을 수 있어요. 가족력과 생활 습관도 중요해요</td><td>"숫자로 확인"</td></tr>
+    <tr><td>"전단계면 아직 괜찮아"</td><td>전단계는 지금 바꾸면 늦출 수 있다는 신호예요. 그냥 두면 당뇨로 이어지기 쉬워요</td><td>"지금이 기회"</td></tr>
+  </table>
+  <h3>엄마 혈당 관리 3원칙</h3>
+  <div class="step"><span class="n">원칙 1</span><span class="h">숨은 당 찾기 — 마시는 당부터 줄이기</span>
+    <p>주스, 믹스커피, 달달한 라떼, 탄산음료처럼 <b>마시는 당</b>은 혈당을 빠르게 올려요. 물과 무가당 차로 바꾸는 게 가장 쉬운 시작이에요.</p></div>
+  <div class="step"><span class="n">원칙 2</span><span class="h">순서 바꾸기 — 채소 → 단백질 → 밥</span>
+    <p>같은 식사라도 <b>채소와 단백질을 먼저</b> 먹고 밥을 나중에 먹으면 혈당이 덜 급하게 오르는 데 도움이 될 수 있어요.</p></div>
+  <div class="step"><span class="n">원칙 3</span><span class="h">움직이기 — 식후 10~15분 걷기</span>
+    <p class="say">"밥 먹고 아이랑 동네 한 바퀴." 식사 뒤 가볍게 움직이면 혈당 관리에 도움이 돼요.</p></div>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>오늘 마신 음료를 모두 적어 보세요. 그중 <b>달달한 음료 하나</b>를 내일부터 물이나 무가당 차로 바꿔요.</p>
+  </div>
+</section>
+
+<section id="ch3" class="pb tight">
+  <div class="ch-head compact">
+    <div class="lab">제3장 · 체크 1</div>
+    <div class="big">상황 01 → 15</div>
+    <div class="sub">엄마 하루에 숨은 당</div>
+    <div class="desc">내 하루에 있는 것에 동그라미를 쳐 보세요.</div>
+  </div>
+  <p class="hint">✕ 흔한 모습을 누르면 ✓ 바꾸는 방법이 펼쳐져요</p><div class="grp">[아이와 함께 먹는 당] 상황 1~8</div>
+  <details class="item"><summary><span class="no">01</span><span class="st"><b class="h">아이가 남긴 간식을 먹을 때</b><div class="x">"버리기 아까워서" 젤리, 과자 마저 먹기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">남은 간식은 <b>바로 밀폐 용기에</b> 담아 아이 다음 간식으로. 엄마 입은 쓰레기통이 아니에요.</div></div></details>
+  <details class="item"><summary><span class="no">02</span><span class="st"><b class="h">아이 주스와 요구르트를 같이 마실 때</b><div class="x">"과일 주스는 건강하잖아"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">주스는 과일보다 당이 빠르게 흡수돼요. 엄마는 <b>통과일 조금</b>이나 물로 바꿔요.</div></div></details>
+  <details class="item"><summary><span class="no">03</span><span class="st"><b class="h">아침을 아이 시리얼로 때울 때</b><div class="x">달콤한 시리얼에 우유 한 그릇</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">아침엔 <b>달걀, 두부, 무가당 요구르트</b>처럼 단백질을 함께. 시리얼은 당이 적은 것으로 양을 줄여요.</div></div></details>
+  <details class="item"><summary><span class="no">04</span><span class="st"><b class="h">아이 하원 전 빵이나 떡으로 점심을 때울 때</b><div class="x">서서 빵 하나로 끝내기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">빵·떡만 먹으면 혈당이 빠르게 올라요. <b>달걀이나 우유, 채소</b>를 곁들여요.</div></div></details>
+  <details class="item"><summary><span class="no">05</span><span class="st"><b class="h">키즈카페에서 음료와 간식을 함께 먹을 때</b><div class="x">아이 따라 달달한 음료 주문하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">엄마 음료는 <b>아메리카노나 무가당 차</b>. 아이 간식을 나눠 먹지 않아요.</div></div></details>
+  <details class="item"><summary><span class="no">06</span><span class="st"><b class="h">과일을 간식으로 많이 먹을 때</b><div class="x">"과일은 괜찮지" 하고 한 접시 가득</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">과일도 당이 있어요. 하루 <b>주먹 한두 개 분량</b> 정도로, 식사 직후보다 간식으로 조금씩.</div></div></details>
+  <details class="item"><summary><span class="no">07</span><span class="st"><b class="h">아이 생일, 행사마다 케이크가 있을 때</b><div class="x">"오늘만" 하며 매주 케이크</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">행사 날엔 <b>작은 한 조각</b>만, 대신 그날 다른 단 음식은 쉬어요.</div></div></details>
+  <details class="item"><summary><span class="no">08</span><span class="st"><b class="h">아이 반찬에 설탕·물엿이 많을 때</b><div class="x">아이 입맛에 맞춰 달게 조리하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">조림, 볶음에 들어가는 설탕과 물엿을 <b>조금씩 줄여요</b>. 가족 모두의 혈당과 입맛을 함께 지켜요.</div></div></details>
+  <div class="grp">[엄마 혼자 먹는 당] 상황 9~15</div>
+  <details class="item"><summary><span class="no">09</span><span class="st"><b class="h">믹스커피로 하루를 버틸 때</b><div class="x">하루 서너 잔</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">믹스커피 한 잔에도 설탕이 들어 있어요. <b>블랙커피나 무가당 라떼</b>로 바꾸고 잔 수를 줄여요.</div></div></details>
+  <details class="item"><summary><span class="no">10</span><span class="st"><b class="h">밤에 아이 재우고 보상으로 단 걸 먹을 때</b><div class="x">아이스크림, 달달한 라떼</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">밤 보상은 <b>따뜻한 차, 견과류 한 줌</b>으로. 늦은 단 음식은 공복혈당에도 영향을 줄 수 있어요.</div></div></details>
+  <details class="item"><summary><span class="no">11</span><span class="st"><b class="h">흰밥을 한 그릇 반 먹을 때</b><div class="x">반찬 없이 밥으로 배 채우기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">밥은 <b>평소보다 3분의 1 줄이고</b> 채소와 단백질 반찬을 늘려요. 잡곡을 섞어도 좋아요.</div></div></details>
+  <details class="item"><summary><span class="no">12</span><span class="st"><b class="h">끼니를 거르다 한 번에 몰아 먹을 때</b><div class="x">하루 종일 굶고 저녁 폭식</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">굶었다 몰아 먹으면 혈당이 크게 출렁여요. <b>작게라도 세 번</b> 먹어요.</div></div></details>
+  <details class="item"><summary><span class="no">13</span><span class="st"><b class="h">배달 음식 소스와 드레싱</b><div class="x">소스를 듬뿍 찍어 먹기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">양념치킨, 떡볶이, 달콤한 드레싱에 당이 숨어 있어요. <b>소스는 따로 받아</b> 조금만.</div></div></details>
+  <details class="item"><summary><span class="no">14</span><span class="st"><b class="h">"건강 간식"을 자주 먹을 때</b><div class="x">그래놀라, 에너지바, 가당 요구르트</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">이름은 건강해 보여도 당이 많은 경우가 있어요. <b>영양성분표의 당류</b>를 확인해요.</div></div></details>
+  <details class="item"><summary><span class="no">15</span><span class="st"><b class="h">잠이 부족한 날 단 게 당길 때</b><div class="x">피곤하면 당 충전</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">잠 부족은 단 음식을 더 찾게 만들 수 있어요. <b>덩어리 잠</b>을 늘리는 것도 혈당 관리예요.</div></div></details>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>동그라미 친 것 중 <b>가장 자주 하는 것 하나</b>만 이번 주에 바꿔요. 1번(아이 간식 마저 먹기)과 9번(믹스커피)이 가장 흔한 시작점이에요.</p>
+  </div>
+</section>
+
+<section id="ch4" class="pb tight">
+  <div class="ch-head compact">
+    <div class="lab">제4장 · 체크 2</div>
+    <div class="big">상황 16 → 30</div>
+    <div class="sub">생활 습관 · 진료받을 때</div>
+    <div class="desc">굶지 말고, 순서와 양을 바꿔요.</div>
+  </div>
+  <div class="grp">[생활 습관] 상황 16~24</div>
+  <details class="item"><summary><span class="no">16</span><span class="st"><b class="h">식단을 어떻게 짤지 모를 때</b><div class="x">탄수화물을 완전히 끊기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">부록 <b>엄마 한 접시 공식</b>: 접시 반은 채소, 4분의 1은 단백질, 4분의 1은 밥. 끊기보다 비율을 바꿔요.</div></div></details>
+  <details class="item"><summary><span class="no">17</span><span class="st"><b class="h">먹는 순서를 바꾸고 싶을 때</b><div class="x">밥부터 크게 한 숟가락</div></span><span class="ar">›</span></summary><div class="bd"><div class="o"><b>채소 → 단백질 → 밥</b> 순서로. 같은 식사라도 혈당이 덜 급하게 오르는 데 도움이 될 수 있어요.</div></div></details>
+  <details class="item"><summary><span class="no">18</span><span class="st"><b class="h">식사 후 바로 앉거나 누울 때</b><div class="x">밥 먹고 바로 소파에</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">식후 <b>10~15분 가볍게 걷기</b>. 설거지, 아이와 동네 한 바퀴도 좋아요.</div></div></details>
+  <details class="item"><summary><span class="no">19</span><span class="st"><b class="h">운동할 시간이 없을 때</b><div class="x">"시간 나면 해야지"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">일주일 150분, <b>하루 30분 빠르게 걷기</b>가 흔히 권해지는 목표예요. 10분씩 나눠도 괜찮아요.</div></div></details>
+  <details class="item"><summary><span class="no">20</span><span class="st"><b class="h">체중을 줄이고 싶을 때</b><div class="x">굶는 다이어트</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">과체중이라면 <b>체중의 5~7%만 줄여도</b> 당뇨 예방에 도움이 된다고 알려져 있어요. 천천히, 오래 할 수 있는 방법으로.</div></div></details>
+  <details class="item"><summary><span class="no">21</span><span class="st"><b class="h">영양성분표를 볼 때</b><div class="x">칼로리만 보기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o"><b>당류(g)</b>를 같이 봐요. 같은 종류라도 제품마다 차이가 커요.</div></div></details>
+  <details class="item"><summary><span class="no">22</span><span class="st"><b class="h">혈당에 좋다는 제품을 보면</b><div class="x">광고만 보고 영양제부터 사기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">특정 제품보다 <b>식사, 걷기, 잠</b>이 기본이에요. 제품이나 영양제를 먹고 싶다면 의사나 약사와 먼저 상의해요.</div></div></details>
+  <details class="item"><summary><span class="no">23</span><span class="st"><b class="h">가족 모두 바꾸고 싶을 때</b><div class="x">엄마만 따로 먹기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">집에 <b>주스와 과자를 쌓아 두지 않기</b>. 가족 간식을 과일, 견과류, 무가당 요구르트로 바꾸면 모두에게 좋아요.</div></div></details>
+  <details class="item"><summary><span class="no">24</span><span class="st"><b class="h">몇 주 잘하다 다시 무너졌을 때</b><div class="x">"역시 나는 안 돼" 포기하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">무너지는 날은 누구나 있어요. <b>다음 끼니부터 다시</b>. 일주일 중 5일만 지켜도 충분해요.</div></div></details>
+  <div class="grp">[진료받을 때] 상황 25~30</div>
+  <details class="item"><summary><span class="no">25</span><span class="st"><b class="h">임신성 당뇨를 겪었을 때</b><div class="x">"출산하고 정상 됐으니 끝"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">임신성 당뇨를 겪었다면 나중에 당뇨가 생길 위험이 더 높다고 알려져 있어요. <b>출산 후 검사와 이후 정기 검사</b>를 꼭 받아요.</div></div></details>
+  <details class="item"><summary><span class="no">26</span><span class="st"><b class="h">공복혈당이 100~125일 때</b><div class="x">결과지만 보고 넘기기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">생활 습관을 바꾸고 <b>정기적으로 다시 검사</b>해요. 다음 검사 시기는 내과에서 상담해요.</div></div></details>
+  <details class="item"><summary><span class="no">27</span><span class="st"><b class="h">공복혈당 126 이상, 당화혈색소 6.5 이상일 때</b><div class="x">"다시 재면 낮게 나오겠지" 하고 미루기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o"><b>내과에서 확인 검사</b>를 받아요. 진단과 관리 방법을 의사와 함께 정해요.</div></div></details>
+  <details class="item"><summary><span class="no">28</span><span class="st"><b class="h">다음 임신을 계획할 때</b><div class="x">임신 후에 확인하면 된다고 생각하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">혈당이 높았던 적이 있다면 <b>임신 전에</b> 확인하고 상담받는 게 좋아요.</div></div></details>
+  <details class="item"><summary><span class="no">29</span><span class="st"><b class="h">갈증, 잦은 소변, 체중 감소가 함께 있을 때</b><div class="x">"요즘 물을 많이 마셔서"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">혈당이 많이 높을 때 나타날 수 있는 신호예요. <b>빨리 진료</b>를 받아요.</div><div class="sos">구토, 복통, 숨가쁨, 의식이 흐려지면 즉시 119.</div></div></details>
+  <details class="item"><summary><span class="no">30</span><span class="st"><b class="h">진료를 받으러 갈 때</b><div class="x">"혈당이 좀 높대요" 한마디만 하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">검진 결과지, <b>7일 숨은 당 기록표</b>, 임신성 당뇨 이력, 가족력을 들고 가요.</div></div></details>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>오늘 저녁 식사에서 <b>채소 → 단백질 → 밥</b> 순서로 먹고, 식사 뒤 10분 걸어 보세요. 25번에 해당한다면 이번 달 안에 혈당 검사를 예약해요.</p>
+  </div>
+</section>
+
+<section id="appx" class="pb">
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=geongang&amp;nt_medium=shelf&amp;nt_detail=eb_sugar_shelf" data-hit="shop-sugar" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>닥터코어런 스토어</b><small>엄마·가족 생활 건강 용품 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>건강마컨 책장 무료 전자책 45권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/gcmind_7/" target="_blank" rel="noopener">인스타 @gcmind_7</a> · <a href="https://drive.google.com/file/d/1ThbUit8dF0Dk4yje0B2HTunObMOIHBNV/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/koko7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="chk nobreak">
+    <div class="ct">7일 숨은 당 기록표</div>
+    <div class="cs">먹은 것 중 숨은 당이 있었던 곳에 ○ · 일주일 뒤 가장 많은 줄부터 줄여요</div>
+    <table class="log">
+      <tr><th style="width:32%">숨은 당</th><th>월</th><th>화</th><th>수</th><th>목</th><th>금</th><th>토</th><th>일</th></tr>
+      <tr><td>아이 간식 남은 것</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>주스 · 탄산 · 가당 음료</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>믹스커피 · 달달한 라떼</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>빵 · 떡으로 한 끼</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>밥 한 그릇 반 이상</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>밤 단 간식</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>식후 10분 걷기 ✔</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    </table>
+    <div style="display:flex;gap:8px">
+      <div style="flex:1;background:#e6f5ea;border-radius:8px;padding:7px 10px;font-size:9pt"><b>🟢 ○가 줄어요</b> 그 습관 유지.</div>
+      <div style="flex:1;background:#fff6d9;border-radius:8px;padding:7px 10px;font-size:9pt"><b>🟡 전단계 숫자</b> 기록 계속 + 정기 검사.</div>
+      <div style="flex:1;background:#fde7e5;border-radius:8px;padding:7px 10px;font-size:9pt"><b>🔴 갈증·다뇨·체중 감소</b> 빨리 진료.</div>
+    </div>
+  </div>
+</section>
+
+<section class="pb">
+  <div class="card">
+    <div class="ct">엄마 한 접시 공식</div>
+    <div class="cs">끊지 말고 비율을 바꿔요 · 아이 밥 차릴 때 엄마 접시도 함께</div>
+    <div class="cols">
+      <div>
+        <div class="cg"><span class="gh">접시 나누기</span><ol>
+          <li><span class="i">½</span>채소 · 나물 · 버섯 · 해조류</li>
+          <li><span class="i">¼</span>단백질 · 생선 · 달걀 · 두부 · 살코기</li>
+          <li><span class="i">¼</span>밥 · 잡곡 · 고구마</li></ol></div>
+      </div>
+      <div>
+        <div class="cg"><span class="gh">먹는 법</span><ol>
+          <li><span class="i">1</span>채소부터 → 단백질 → 밥</li>
+          <li><span class="i">2</span>앉아서, 15분 이상 천천히</li>
+          <li><span class="i">3</span>음료는 물이나 무가당 차</li>
+          <li><span class="i">4</span>먹고 나서 10분 걷기</li></ol></div>
+      </div>
+    </div>
+  </div>
+  <div class="chk nobreak" style="margin-top:6mm">
+    <div class="ct">진료 메모 · 병원에 들고 가세요</div>
+    <div class="cs">진료 시간은 짧아요. 미리 적어 가면 빠뜨리지 않아요</div>
+    <table class="memo">
+      <tr><td class="lbl">공복혈당 · 당화혈색소</td><td>공복 <span class="blank"></span> mg/dL · 당화혈색소 <span class="blank"></span> %</td></tr>
+      <tr><td class="lbl">임신성 당뇨 이력</td><td><label class="ck"><input type="checkbox">없음 </label><label class="ck"><input type="checkbox">있음 (언제: )</label></td></tr>
+      <tr><td class="lbl">가족력</td><td><label class="ck"><input type="checkbox">부 </label><label class="ck"><input type="checkbox">모 </label><label class="ck"><input type="checkbox">형제</label></td></tr>
+      <tr><td class="lbl">수유 · 임신 계획</td><td></td></tr>
+      <tr><td class="lbl">물어볼 것 1</td><td>당뇨 전단계인가요? 추가 검사가 필요한가요?</td></tr>
+      <tr><td class="lbl">물어볼 것 2</td><td>다음 검사는 언제 받으면 되나요?</td></tr>
+      <tr><td class="lbl">물어볼 것 3</td><td>제 식사에서 가장 먼저 바꿀 것은 무엇인가요?</td></tr>
+      <tr><td class="lbl">물어볼 것 4</td><td>다음 임신 전에 무엇을 준비해야 하나요?</td></tr>
+    </table>
+  </div>
+</section>
+
+<section id="end" class="pb">
+  <h2 class="pt">에필로그 · 엄마 접시도 아이 접시만큼 소중해요</h2>
+  <p>아이 밥은 골고루, 싱겁게, 제때 챙기면서 엄마 밥은 남은 것, 서서, 급하게. 많은 엄마의 현실이에요. 그런데 엄마의 혈당 숫자는 그 식사들의 결과예요.</p>
+  <p>당뇨 전단계는 <b>"지금 바꾸면 늦출 수 있다"</b>는 신호예요. 음료 하나 바꾸기, 순서 바꾸기, 식후 10분 걷기. 작은 습관이 10년 뒤 엄마 몸을 바꿔요.</p>
+  <div class="mentor">
+    <div class="lb">멘토의 마지막 한마디</div>
+    <p>오늘 아이 밥을 차릴 때 엄마 접시도 하나 꺼내 보세요. <b>"나도 앉아서, 제대로 먹는다."</b> 그게 단단한 몸의 시작이에요.</p>
+  </div>
+  <h2 class="pt" style="margin-top:7mm">자주 묻는 질문</h2>
+  <div class="faq">
+    <div class="q">Q. 공복혈당 102인데 당뇨인가요?</div>
+    <p class="a">A. 100~125는 당뇨 전단계(공복혈당장애) 범위예요. 당뇨는 아니지만 생활 습관을 바꾸고 정기적으로 다시 검사하는 게 좋아요.</p>
+    <div class="q">Q. 수유 중인데 혈당 관리를 해도 되나요?</div>
+    <p class="a">A. 수유 중에는 충분한 영양이 필요해요. 굶거나 극단적으로 탄수화물을 끊지 말고, 숨은 당을 줄이는 방식으로 하세요. 걱정되면 진료 때 상담하세요.</p>
+    <div class="q">Q. 혈당에 좋다는 차나 영양제를 먹으면 되나요?</div>
+    <p class="a">A. 이 책에서는 특정 제품을 권하지 않아요. 식사, 움직임, 잠이 기본이고, 제품을 먹고 싶다면 의사나 약사와 먼저 상의하세요.</p>
+  </div>
+</section>
+
+<section class="pb">
+  <h2 class="pt">이용 안내</h2>
+  <ol class="guide">
+    <li>이 책은 2026년 10월 기준으로 공개된 혈당 관련 일반 정보를 정리한 <b>교육 참고 자료</b>이며, 진단·치료·처방을 대신하지 않습니다.</li>
+    <li>책 속 해석표와 기록표는 <b>이해와 자기 관찰을 돕기 위한 것</b>이며 진단 결과가 아닙니다. 진단은 반복 검사를 바탕으로 담당 의사가 내립니다.</li>
+    <li>식사 조절, 약물, 영양제·건강기능식품 복용은 반드시 담당 의료진과 상의하십시오. 임신 중이거나 수유 중이라면 특히 주의하십시오.</li>
+  </ol>
+  <div class="disc">
+    <div class="dh">[면책조항 및 안내 고지]</div>
+    <p>본 전자책은 일반 정보 제공 목적의 <b>참고 자료</b>입니다. 심한 갈증과 다뇨, 이유 없는 체중 감소가 있거나 구토·복통·호흡 곤란·의식 저하가 있는 경우 <b>본서를 참고하기에 앞서</b> 즉시 진료를 받거나 119에 연락하십시오.</p>
+  </div>
+  <h2 class="pt" style="margin-top:5mm">책임 및 저작권 안내</h2>
+  <ol class="guide">
+    <li>저자와 펴낸곳은 정보의 정확성을 위해 노력하였으나, 이 책의 내용을 근거로 한 개인의 판단과 그 결과에 대해 법적 책임을 지지 않습니다.</li>
+    <li>건강마컨은 닥터코어런을 운영하는 (주)옥시젠인터렉티브가 만드는 건강 정보 채널입니다. 책 속 배너와 링크는 저자가 운영하는 채널 및 판매처로 연결되며, 이 책의 본문은 특정 상품의 효능이나 효과를 보증하지 않습니다.</li>
+    <li>이 책의 저작권은 건강마컨에게 있으며, 개인적 이용(가정 내 인쇄 및 기록표·카드 인쇄 포함)을 제외한 무단 복제·배포·재판매·공중송신·2차 가공을 금합니다.</li>
+  </ol>
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=geongang&amp;nt_medium=shelf&amp;nt_detail=eb_sugar_shelf" data-hit="shop-sugar" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>닥터코어런 스토어</b><small>엄마·가족 생활 건강 용품 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>건강마컨 책장 무료 전자책 45권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/gcmind_7/" target="_blank" rel="noopener">인스타 @gcmind_7</a> · <a href="https://drive.google.com/file/d/1ThbUit8dF0Dk4yje0B2HTunObMOIHBNV/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/koko7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="colophon" style="margin-top:3mm;padding-top:3mm">
+    <div class="bt">《아이 간식 남은 거 먹는 엄마의 숨은 당》</div>
+    지은이 건강마컨 · 펴낸곳 건강마컨 건강백서<br>
+    2026년 10월 기준 개정판<br>
+    ⓒ 건강마컨. All rights reserved.
+  </div>
+</section>
+
+<div id="guide"><div class="gbox"></div></div><script>window.SHELF={"ch": "health", "short": "건강마컨 책장"};</script><script>
+(function(){
+  var C = window.SHELF, NS = /localhost|127\.0\.0\.1|^$/.test(location.hostname) ? 'oxy-books-test' : 'oxy-books';
+  function hit(k){ try { fetch('https://abacus.jasoncameron.dev/hit/' + NS + '/' + C.ch + '-' + k, {mode:'cors', keepalive:true}).catch(function(){}); } catch(e){} }
+  window.shelfHit = hit;
+  var ua = navigator.userAgent;
+  var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  var android = /Android/i.test(ua), ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var kakao = /KAKAOTALK/i.test(ua);
+  var inapp = kakao || /Instagram|FBAN|FBAV|FB_IAB|NAVER\(|NAVER|Line\/|DaumApps|Threads|BAND\//i.test(ua);
+  var samsung = /SamsungBrowser/i.test(ua);
+  if (standalone) document.documentElement.classList.add('standalone');
+  var page = document.body.dataset.page;
+  var first = !sessionStorage.getItem('sh_seen'); sessionStorage.setItem('sh_seen', '1');
+  if (page === 'shelf') { hit('open'); if (first && (standalone || /from=home/.test(location.search))) hit('home'); }
+  else { hit('book-' + document.body.dataset.key); if (first && standalone) hit('home'); }
+
+  var deferred = null;
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred = e; });
+  window.addEventListener('appinstalled', function(){ hit('installed'); });
+
+  var here = location.href.split('#')[0];
+  function chromeIntent(){ return 'intent://' + location.host + location.pathname + location.search + '#Intent;scheme=https;package=com.android.chrome;end'; }
+  function guideHTML(){
+    var s = '<b class="gt">📌 홈 화면에 책장 저장하기</b>';
+    if (inapp) {
+      s += '<p class="gw">지금은 인스타·카톡·네이버 같은 <b>앱 안 화면</b>이라 바로 저장이 안 돼요. 먼저 Chrome이나 Safari로 열어 주세요.</p>';
+      if (kakao) s += '<a class="gbtn" href="kakaotalk://web/openExternal?url=' + encodeURIComponent(here) + '">기본 브라우저로 열기</a>';
+      else if (android) s += '<a class="gbtn" href="' + chromeIntent() + '">Chrome으로 열기</a><p class="gs">안 열리면: 오른쪽 위 <b>⋮</b> → <b>다른 브라우저로 열기</b>(또는 Chrome에서 열기)</p>';
+      else s += '<ol class="gl"><li>오른쪽 위(또는 아래) <b>···</b> 누르기</li><li><b>Safari로 열기</b>(외부 브라우저로 열기) 누르기</li><li>Safari에서 이 버튼을 한 번 더 누르면 저장 방법이 나와요</li></ol>';
+      s += '<button class="gcopy" type="button">주소 복사하기</button><p class="gs">주소를 복사해 Chrome·Safari 주소창에 붙여 넣어도 돼요.</p>';
+    } else if (ios) {
+      s += '<ol class="gl"><li>화면 아래 가운데 <b>공유 버튼(□↑)</b> 누르기<br><span class="gs">버튼이 안 보이면 화면을 살짝 위로 올려 보세요</span></li><li>목록을 올려서 <b>「홈 화면에 추가」</b> 누르기</li><li>오른쪽 위 <b>「추가」</b> 누르면 끝!</li></ol>';
+    } else if (samsung) {
+      s += '<ol class="gl"><li>화면 아래 <b>≡ (메뉴)</b> 누르기</li><li><b>「현재 페이지 추가」</b> → <b>「홈 화면」</b></li><li><b>「추가」</b> 누르면 끝!</li></ol>';
+    } else {
+      s += '<ol class="gl"><li>오른쪽 위 <b>⋮</b> 누르기</li><li><b>「홈 화면에 추가」</b> 또는 <b>「앱 설치」</b> 누르기</li><li><b>「추가」</b>(설치) 누르면 끝!</li></ol>';
+    }
+    s += '<p class="gn">저장하면 홈 화면에 <b>' + C.short + '</b> 아이콘이 생겨요. 새 책이 나오면 책장에 저절로 늘어나요.</p><button class="gclose" type="button">닫기</button>';
+    return s;
+  }
+  function openGuide(){
+    hit('savebtn');
+    if (deferred && !inapp) { var d = deferred; deferred = null; d.prompt(); d.userChoice.then(function(r){ if (r.outcome === 'accepted') hit('installed'); }); return; }
+    var m = document.getElementById('guide');
+    m.querySelector('.gbox').innerHTML = guideHTML(); m.classList.add('on');
+    var cp = m.querySelector('.gcopy');
+    if (cp) cp.onclick = function(){ (navigator.clipboard ? navigator.clipboard.writeText(here) : Promise.reject()).then(function(){ cp.textContent = '복사됐어요 ✓'; }, function(){ prompt('이 주소를 복사하세요', here); }); };
+    m.querySelector('.gclose').onclick = function(){ m.classList.remove('on'); };
+  }
+  document.getElementById('guide').addEventListener('click', function(e){ if (e.target.id === 'guide') this.classList.remove('on'); });
+  document.querySelectorAll('[data-save]').forEach(function(b){ b.addEventListener('click', function(e){ e.preventDefault(); openGuide(); }); });
+  document.querySelectorAll('a[data-hit]').forEach(function(a){ a.addEventListener('click', function(){ hit(a.dataset.hit); }); });
+  if (inapp && !standalone) {
+    var b = document.createElement('div'); b.className = 'inapp';
+    b.innerHTML = '📌 홈 화면에 저장하려면 <b>' + (ios ? 'Safari로' : 'Chrome으로') + ' 열기</b>가 필요해요 <a href="#" data-save>방법</a>';
+    document.body.insertBefore(b, document.body.firstChild);
+    b.querySelector('a').addEventListener('click', function(e){ e.preventDefault(); openGuide(); });
+  }
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function(){});
+
+  // 체크 칸 저장 · 모두 펼치기 (책 쪽)
+  var key = 'ebook_' + (document.body.dataset.key || 'shelf'), saved = {};
+  try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch(e) {}
+  document.querySelectorAll('label.ck input').forEach(function(box, i){
+    box.checked = !!saved[i];
+    box.addEventListener('change', function(){ saved[i] = box.checked; localStorage.setItem(key, JSON.stringify(saved)); });
+  });
+  var all = document.getElementById('openall');
+  if (all) all.addEventListener('click', function(e){ e.preventDefault();
+    var items = document.querySelectorAll('details.item'); var open = !items[0].open;
+    items.forEach(function(d){ d.open = open; }); all.textContent = open ? '모두 접기' : '모두 펼치기'; });
+  // 마지막으로 본 책 기억
+  if (page === 'book') localStorage.setItem('sh_last', JSON.stringify({k: document.body.dataset.key, t: document.title}));
+  var last = document.getElementById('last');
+  if (last) { try { var l = JSON.parse(localStorage.getItem('sh_last')); var a = document.querySelector('.book[data-k="' + l.k + '"]');
+    if (a) { last.innerHTML = '📖 이어 읽기 · <a href="' + a.getAttribute('href') + '">' + a.querySelector('.bt').textContent + '</a>'; last.hidden = false; } } catch(e) {} }
+})();
+</script></body></html>

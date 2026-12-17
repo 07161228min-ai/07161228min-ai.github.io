@@ -1,0 +1,623 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>부모님 집 낙상 점검 30 · 친정 가는 날 30분이면 돼요 _ 건강마컨 건강백서</title><meta name="theme-color" content="#0f766e"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="건강마컨 책장"><style>
+  @page { size: A4; margin: 20mm 17mm 18mm; }
+  :root {
+    --purple: #0f766e; --purple-d: #0b5752; --purple-l: #e7f4f1;
+    --green: #c2571f; --green-l: #fdf3ec; --coral: #e2736c; --red: #d64545;
+    --text: #232323; --gray: #6b6b6b; --line: #e3e0e8;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body { font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; color: var(--text); font-size: 10.6pt; line-height: 1.75; word-break: keep-all; }
+  p { margin: 0 0 9pt; }
+  b, strong { font-weight: 700; }
+  .pb { break-before: page; }
+  .nobreak { break-inside: avoid; }
+
+  /* cover */
+  .cover { height: 257mm; display: flex; flex-direction: column; padding-top: 18mm; }
+  .series { color: var(--green); font-weight: 700; font-size: 11pt; margin-bottom: 14mm; }
+  .keyword { color: var(--purple); font-size: 56pt; font-weight: 900; line-height: 1.1; margin-bottom: 4mm; letter-spacing: -1px; }
+  .title { font-size: 25pt; font-weight: 800; line-height: 1.38; margin-bottom: 7mm; }
+  .hook { color: var(--gray); font-size: 12.5pt; line-height: 1.7; margin-bottom: 6mm; }
+  .tags span { display: inline-block; border: 1px solid #d9d6de; border-radius: 20px; padding: 1px 11px; font-size: 8.8pt; color: #555; margin: 0 5px 5px 0; }
+  .cover-foot { margin-top: auto; font-size: 10pt; line-height: 1.9; border-bottom: 1px solid var(--line); padding-bottom: 5mm; }
+  .cover-foot b { color: var(--purple); }
+  .cover-foot .muted { color: var(--gray); font-size: 9pt; }
+
+  /* toc */
+  h1.sec { font-size: 15pt; font-weight: 800; margin: 0 0 6mm; padding-bottom: 3mm; border-bottom: 2px solid var(--text); }
+  table.toc { width: 100%; border-collapse: collapse; margin-bottom: 7mm; }
+  table.toc td { padding: 7px 4px; border-bottom: 1px solid var(--line); font-size: 10.4pt; vertical-align: top; }
+  table.toc td.k { width: 14mm; color: var(--purple); font-weight: 800; }
+  .notice { background: #f7f6f9; border: 1px solid var(--line); border-radius: 6px; padding: 10px 14px; font-size: 9.4pt; color: #555; line-height: 1.7; }
+  .notice.red { background: #fdf2f1; border-color: #f0c8c4; color: #8a2f2a; }
+
+  /* section titles */
+  h2.pt { font-size: 15pt; font-weight: 800; margin: 0 0 5mm; }
+  h3 { font-size: 12.4pt; color: var(--purple); font-weight: 800; margin: 7mm 0 3mm; }
+  h4 { font-size: 11pt; font-weight: 800; margin: 5mm 0 2mm; }
+  h3, h4 { break-after: avoid; page-break-after: avoid; }
+
+  .mentor { background: var(--purple-l); border-left: 4px solid var(--purple); border-radius: 0 6px 6px 0; padding: 10px 15px; margin: 5mm 0; break-inside: avoid; }
+  .mentor .lb { font-size: 8.8pt; color: var(--purple); font-weight: 800; margin-bottom: 2px; }
+  .mentor p { margin: 0; }
+
+  ol.use, ul.dot { padding-left: 18px; margin: 0 0 9pt; }
+  ol.use li, ul.dot li { margin-bottom: 4px; }
+
+  /* banners */
+  .banners { border: 1.5px solid #9fd3c9; background: #f3faf8; border-radius: 4px; padding: 14px 26px; margin: 0 0 9mm; break-inside: avoid; }
+  .banners a { display: block; text-align: center; color: #fff; text-decoration: none; font-weight: 700; font-size: 10.4pt; padding: 10px 6px; margin: 9px 0; border-radius: 3px; box-shadow: 3px 3px 0 rgba(0,0,0,.18); }
+  .b1 { background: #0f8f84; } .b2 { background: #8a68c4; } .b3 { background: #e0a92b; } .b4 { background: #e0694f; } .b5 { background: #3f6fb5; }
+
+  /* chapter head */
+  .ch-head { border-top: 3px solid var(--purple); padding-top: 4mm; margin-bottom: 6mm; break-inside: avoid; }
+  .ch-head .lab { color: var(--green); font-size: 9.4pt; font-weight: 700; }
+  .ch-head .big { color: var(--purple); font-size: 27pt; font-weight: 900; line-height: 1.25; margin: 1mm 0 1mm; }
+  .ch-head .sub { font-size: 14pt; font-weight: 800; line-height: 1.4; margin-bottom: 2mm; }
+  .ch-head .desc { color: var(--gray); font-size: 10pt; }
+  .ch-head.compact .big { font-size: 21pt; }
+  .ch-head.compact { margin-bottom: 3mm; }
+
+  /* tables */
+  table.t { width: 100%; border-collapse: collapse; margin: 2mm 0 6mm; font-size: 9.4pt; line-height: 1.55; break-inside: avoid; }
+  table.t th { background: var(--purple-l); color: var(--purple-d); text-align: left; padding: 5px 8px; font-weight: 800; border-bottom: 1.5px solid #a9d6cf; }
+  table.t td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.t td:first-child { font-weight: 700; }
+  .tl td.g { background: #e6f5ea; font-weight: 800; color: #1d6b37; }
+  .tl td.y { background: #fff6d9; font-weight: 800; color: #8a6200; }
+  .tl td.r { background: #fde7e5; font-weight: 800; color: #a12a22; }
+
+  /* summary */
+  .sum { background: var(--green-l); border: 1.5px solid #f0c7a8; border-radius: 6px; padding: 11px 16px; margin: 6mm 0 8mm; break-inside: avoid; }
+  .sum .lb { color: var(--green); font-weight: 800; font-size: 9.4pt; margin-bottom: 3px; }
+  .sum p { margin: 0; font-size: 10.6pt; }
+
+  /* steps */
+  .step { border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; margin: 0 0 3mm; break-inside: avoid; }
+  .step .n { display: inline-block; background: var(--purple); color: #fff; font-weight: 800; font-size: 9pt; padding: 1px 9px; border-radius: 10px; margin-right: 6px; }
+  .step .h { font-weight: 800; font-size: 11pt; }
+  .step p { margin: 4px 0 0; font-size: 10pt; }
+  .step .say { color: var(--purple-d); font-weight: 700; }
+
+  /* items */
+  .grp { display: block; width: fit-content; background: var(--purple); color: #fff; font-weight: 800; font-size: 10pt; padding: 3px 12px; border-radius: 4px; margin: 3mm 0 3mm; break-after: avoid; page-break-after: avoid; }
+  .item { border: 1px solid var(--line); border-radius: 8px; padding: 5px 12px 4px; margin: 0 0 2mm; break-inside: avoid; }
+  .item .hd { font-weight: 800; font-size: 10.4pt; margin-bottom: 2px; }
+  .item .hd .no { color: #9a9a9a; margin-right: 6px; }
+  .item .x { color: #444; font-size: 9.2pt; margin-bottom: 2px; }
+  .item .x::before { content: "✕"; color: var(--red); font-weight: 900; margin-right: 6px; }
+  .item .o { background: var(--purple-l); border-left: 4px solid var(--purple); padding: 3px 9px; font-weight: 700; font-size: 9.4pt; line-height: 1.5; margin-bottom: 3px; }
+  .item .o::before { content: "✓"; display: inline-block; background: var(--green); color: #fff; width: 15px; height: 15px; line-height: 15px; text-align: center; border-radius: 3px; font-size: 9pt; margin-right: 6px; }
+  .item .tip { color: var(--gray); font-size: 8.6pt; line-height: 1.45; }
+  .item .tip::before { content: "💡 "; }
+  .item .sos { color: var(--red); font-size: 8.6pt; font-weight: 700; line-height: 1.45; margin-top: 2px; }
+  .item .sos::before { content: "🚨 "; }
+
+  /* card */
+  .card { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; break-inside: avoid; }
+  .card .ct { text-align: center; font-size: 14pt; font-weight: 900; color: var(--purple-d); }
+  .card .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 9px; }
+  .cols { display: flex; gap: 14px; }
+  .cols > div { flex: 1; }
+  .cg { margin-bottom: 8px; }
+  .cg .gh { display: inline-block; background: var(--green); color: #fff; font-size: 8.6pt; font-weight: 800; padding: 1px 9px; border-radius: 3px; margin-bottom: 3px; }
+  .cg ol { margin: 0; padding-left: 0; list-style: none; font-size: 8.9pt; line-height: 1.6; }
+  .cg ol li { display: flex; gap: 6px; }
+  .cg ol li .i { color: var(--purple); font-weight: 800; min-width: 15px; }
+  .call { background: #fdf2f1; border: 1.5px dashed #e39a93; border-radius: 8px; padding: 8px 12px; font-size: 9pt; line-height: 1.65; margin-top: 4px; }
+  .call b { color: var(--red); }
+
+  /* flow chart */
+  .flow { display: flex; flex-direction: column; gap: 0; }
+  .flow .fs { display: flex; align-items: center; gap: 10px; border: 1.5px solid #a9d6cf; border-radius: 8px; padding: 6px 12px; background: #fff; }
+  .flow .fs .tm { flex: 0 0 22mm; color: var(--purple); font-weight: 900; font-size: 9.6pt; }
+  .flow .fs .qq { flex: 1; font-weight: 700; font-size: 9.8pt; }
+  .flow .fs .aa { flex: 0 0 52mm; font-size: 9pt; color: var(--green); font-weight: 700; }
+  .flow .ar { text-align: center; color: #8cc5bc; font-size: 9pt; line-height: 1.2; }
+  .flow .fs.red { border-color: #e9a29c; background: #fdf2f1; }
+  .flow .fs.red .tm, .flow .fs.red .aa { color: var(--red); }
+
+  /* checklist */
+  .chk { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; }
+  .chk .ct { text-align: center; font-size: 13pt; font-weight: 900; color: var(--purple-d); }
+  .chk .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 8px; }
+  .chk ul { list-style: none; padding: 0; margin: 2px 0 8px; font-size: 9.4pt; line-height: 1.55; }
+  .chk ul li { padding: 3px 0; border-bottom: 1px dotted #ddd; }
+  .chk ul li::before { content: "☐"; margin-right: 7px; color: var(--purple); }
+  .fill { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; table-layout: fixed; }
+  .fill td { border: 1px solid #ddd; padding: 6px 8px; }
+  .fill td:nth-child(odd) { background: var(--purple-l); font-weight: 700; width: 20%; }
+  .fill td:nth-child(even) { width: 30%; }
+  .small { font-size: 8.6pt; color: var(--gray); line-height: 1.6; }
+
+  table.q { width: 100%; border-collapse: collapse; font-size: 9.6pt; margin: 2mm 0 4mm; }
+  table.q td { border-bottom: 1px solid var(--line); padding: 3.5px 6px; vertical-align: middle; }
+  table.q td.n { width: 8mm; color: var(--purple); font-weight: 800; }
+  table.q td.b { width: 16mm; text-align: center; color: var(--purple); font-weight: 700; white-space: nowrap; }
+  table.q tr.hot td.n::after { content: "★"; color: #e85d4a; margin-left: 1px; }
+
+  table.log { width: 100%; border-collapse: collapse; font-size: 9pt; margin: 2mm 0 4mm; }
+  table.log th { background: var(--purple-l); color: var(--purple-d); padding: 5px 4px; border: 1px solid #bfe0da; font-weight: 800; }
+  table.log td { border: 1px solid #cfe7e2; padding: 9px 5px; text-align: center; }
+  table.log td:first-child { font-weight: 700; background: #f5fbfa; }
+
+  table.memo { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; }
+  table.memo td { border: 1px solid #cfe7e2; padding: 7px 8px; vertical-align: top; }
+  table.memo td.lbl { background: var(--purple-l); font-weight: 700; width: 24%; }
+  .lines { height: 9mm; border-bottom: 1px dotted #aaa; }
+
+  .faq .q { font-weight: 800; margin-top: 4mm; }
+  .faq .a { margin: 1mm 0 0; }
+
+  ol.guide { padding-left: 18px; font-size: 9.2pt; line-height: 1.6; }
+  ol.guide li { margin-bottom: 3px; }
+  .disc { border: 2px solid #333; border-radius: 4px; padding: 10px 14px; margin: 4mm 0; font-size: 9.3pt; line-height: 1.65; break-inside: avoid; }
+  .disc .dh { font-weight: 900; font-size: 11pt; margin-bottom: 4px; }
+  .disc p { margin: 0 0 6px; }
+  .colophon { margin-top: 5mm; padding-top: 4mm; border-top: 1px solid var(--line); text-align: center; font-size: 9.6pt; line-height: 1.7; color: #444; }
+  .colophon .bt { font-size: 12pt; font-weight: 900; color: var(--text); }
+
+  .slogan { color: var(--purple); font-weight: 800; font-size: 10.4pt; margin-bottom: 3mm; }
+  .slogan span { display:block; color: var(--gray); font-weight: 500; font-size: 9.6pt; }
+
+.item{margin-bottom:1.5mm;padding:4px 11px 3px}.item .o{line-height:1.42;font-size:9.1pt}.item .x{font-size:8.9pt;margin-bottom:1px}.item .hd{font-size:10.2pt;margin-bottom:1px}.item .tip,.item .sos{font-size:8.4pt}.grp{margin:2mm 0 2mm}.tight .item{padding:3px 11px 2px;margin-bottom:1.2mm}.tight .item .o{line-height:1.36}.tight .sum{margin:3mm 0 0;padding:8px 14px}
+
+@page { size: auto; }
+html { background: #efedf3; }
+body { max-width: 640px; margin: 0 auto; background: #fff; font-size: 17px; line-height: 1.75; padding: 0 0 90px; }
+section { padding: 26px 20px 10px; scroll-margin-top: 56px; }
+.pb { break-before: auto; border-top: 10px solid #efedf3; }
+p { margin: 0 0 12px; }
+.cover { height: auto; min-height: 78vh; padding-top: 40px; }
+.series { font-size: 15px; margin-bottom: 28px; }
+.keyword { font-size: 40px; }
+.title { font-size: 24px; }
+.hook { font-size: 16px; }
+.tags span { font-size: 13px; }
+.cover-foot { font-size: 15px; margin-top: 30px; }
+.cover-foot .muted { font-size: 13px; }
+h1.sec, h2.pt { font-size: 22px; }
+h3 { font-size: 19px; margin: 26px 0 10px; }
+h4 { font-size: 17px; }
+table.toc td { font-size: 16px; padding: 13px 4px; }
+table.toc td.k { width: 52px; }
+table.toc a { color: inherit; text-decoration: none; display: block; }
+table.toc a::after { content: " ›"; color: var(--purple); font-weight: 800; }
+table.t { display: block; overflow-x: auto; }
+table.t th, table.t td { font-size: 15px; padding: 7px 8px; line-height: 1.55; }
+.notice { font-size: 15px; }
+.small, .muted { font-size: 14px; }
+.ch-head .big { font-size: 34px !important; }
+.ch-head .lab, .ch-head .sub, .ch-head .desc { font-size: 15px !important; }
+.mentor p, .sum p { font-size: 16px; }
+.grp { font-size: 16px; margin: 18px 0 8px !important; }
+.cols { display: block !important; }
+.chk .ct, .card .ct { font-size: 19px; }
+.chk .cs, .card .cs { font-size: 14px; }
+.chk td, .card li, .card td { font-size: 15px; }
+.faq .q { font-size: 17px; } .faq .a { font-size: 16px; }
+.guide li, .disc p { font-size: 14px; }
+.colophon { font-size: 14px; }
+/* 누르면 펼치는 항목 */
+details.item { border: 1px solid var(--line); border-radius: 12px; margin: 0 0 10px !important; padding: 0 !important; background: #fff; }
+details.item summary { list-style: none; cursor: pointer; padding: 12px 14px; display: flex; gap: 10px; align-items: flex-start; }
+details.item summary::-webkit-details-marker { display: none; }
+details.item .no { min-width: 30px; height: 26px; border-radius: 13px; background: var(--purple); color: #fff !important;
+  font-size: 13px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin: 1px 0 0 !important; }
+details.item .st { flex: 1; }
+details.item .st b.h { display: block; font-size: 17px; font-weight: 800; line-height: 1.45; }
+details.item .st .x { font-size: 14.5px !important; color: #555; margin: 3px 0 0 !important; font-weight: 400; }
+details.item .ar { color: var(--purple); font-size: 18px; transition: transform .2s; margin-top: 1px; }
+details.item[open] .ar { transform: rotate(90deg); }
+details.item[open] summary { background: var(--purple-l); border-radius: 12px 12px 0 0; }
+details.item .bd { padding: 10px 14px 12px 14px; }
+.blank { display: inline-block; width: 64px; border-bottom: 1.5px solid #999; margin: 0 3px; }
+table.memo, table.memo tbody { display: block; width: 100%; } table.memo tr { display: flex; } table.memo td { font-size: 15px; } table.memo td.lbl { flex: 0 0 74px; }
+* { overflow-wrap: anywhere; }
+details.item .o { font-size: 16px !important; line-height: 1.6 !important; }
+details.item .tip, details.item .sos { font-size: 14.5px !important; margin-top: 6px; }
+.hint { font-size: 14px; color: var(--gray); text-align: center; margin: 0 0 12px; }
+/* 체크 칸 */
+label.ck { display: inline-flex; align-items: center; gap: 3px; cursor: pointer; margin: 2px 10px 2px 0; }
+label.ck input { width: 19px; height: 19px; accent-color: var(--purple); margin: 0 2px 0 0; }
+/* 위쪽 막대·버튼 */
+.bar { position: sticky; top: 0; z-index: 9; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line);
+  display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; font-size: 14px; font-weight: 800; color: var(--purple-d); }
+.bar a { background: var(--purple); color: #fff; text-decoration: none; border-radius: 18px; padding: 6px 14px; font-size: 14px; }
+.cta { margin: 22px 0; }
+.cta .ch { text-align: center; font-weight: 800; font-size: 17px; margin-bottom: 10px; }
+.cta a { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); border: 2px solid var(--purple);
+  border-radius: 14px; padding: 12px 14px; margin-bottom: 10px; background: #fff; }
+.cta a .ic { font-size: 26px; }
+.cta a b { display: block; font-size: 17px; color: var(--purple-d); }
+.cta a small { display: block; font-size: 13.5px; color: var(--gray); }
+.cta a .ar { margin-left: auto; color: var(--purple); font-weight: 900; font-size: 22px; }
+.navtop { display: none; }
+
+
+.bar { gap: 8px; }
+.bar > span:nth-child(2) { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar > span:last-child { display: flex; gap: 6px; flex: 0 0 auto; }
+.bar a { white-space: nowrap; flex: 0 0 auto; }
+.bar .back { background: #fff !important; color: var(--purple) !important; border: 1.5px solid var(--purple); }
+.cta .ch { font-size: 17px; }
+.more { text-align: center; font-size: 13.5px; color: #888; margin: 4px 0 18px; line-height: 1.9; }
+.more a { color: #666; }
+
+
+:root { --purple: #0f766e; --purple-d: #0b5752; --purple-l: #e7f4f2; }
+.inapp { background: #fff7d6; color: #5a4600; font-size: 14px; padding: 10px 14px; line-height: 1.5; border-bottom: 1px solid #ecd98f; }
+.inapp a { color: var(--purple-d); font-weight: 800; margin-left: 6px; }
+#guide { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: none; align-items: flex-end; justify-content: center; z-index: 99; }
+#guide.on { display: flex; }
+.gbox { background: #fff; width: 100%; max-width: 520px; border-radius: 20px 20px 0 0; padding: 22px 22px 28px; font-size: 16px; line-height: 1.65; color: #222; }
+.gt { display: block; font-size: 20px; margin-bottom: 10px; color: var(--purple-d); }
+.gl { padding-left: 22px; margin: 8px 0; } .gl li { margin: 8px 0; }
+.gw { background: var(--purple-l); border-radius: 10px; padding: 10px 12px; font-size: 15px; }
+.gs { color: #777; font-size: 13.5px; }
+.gn { font-size: 14.5px; color: #555; border-top: 1px dashed #ddd; padding-top: 10px; margin-top: 12px; }
+.gbtn, .gclose, .gcopy { display: block; width: 100%; text-align: center; border-radius: 12px; padding: 13px; font-size: 16px; font-weight: 800; margin-top: 10px; border: 0; text-decoration: none; font-family: inherit; }
+.gbtn { background: var(--purple); color: #fff; }
+.gcopy { background: #fff; color: var(--purple-d); border: 1.5px solid var(--purple); }
+.gclose { background: #eee; color: #444; }
+.standalone [data-save] { display: none !important; }
+</style></head><body data-page="book" data-key="fall"><div class="bar"><a class="back" href="./">‹ 책장</a><span>부모님 집 낙상 점검 30</span><span><a href="#toc">목차</a> <a href="#" id="openall" style="background:#fff;color:var(--purple);border:1.5px solid var(--purple)">펼치기</a></span></div>
+
+<section class="cover">
+  <div class="series">건강마컨 건강백서 · 부모님 돌봄</div>
+  <div class="keyword">친정 가는 날</div>
+  <div class="title">부모님 집 낙상 점검 30<br>30분이면 돼요</div>
+  <div class="hook">"엄마, 화장실 바닥 미끄럽지 않아? 괜찮다, 조심하면 된다."<br>조심만으로는 막기 어려운 집 안 낙상, 방마다 바꿀 30가지<br>방별 30분 점검표 · 넘어졌을 때 대처 · 병원 메모</div>
+  <div class="tags"><span>부모님건강</span><span>낙상 예방</span><span>욕실 안전</span><span>밤 조명</span><span>복지용구</span><span>30~40대 자녀</span></div>
+  <div class="cover-foot">
+    <div class="slogan">건강하고 단단한 마인드컨트롤<span>몸도 마음도 단단한 엄마는 무엇이든 해낼 수 있어요</span></div>
+    지은이 <b>건강마컨</b><br>
+    펴낸곳 <b>건강마컨 건강백서</b><br>
+    <span class="muted">2026년 10월 기준</span>
+  </div>
+</section>
+
+<section id="toc" class="pb">
+  <h1 class="sec">목차</h1>
+  <table class="toc">
+    <tr><td class="k"><a href="#start">시작</a></td><td><a href="#start">프롤로그 · "괜찮다"는 말 뒤에 숨은 문턱</a></td></tr>
+    <tr><td class="k"><a href="#ch1">1장</a></td><td><a href="#ch1">왜 넘어지실까 · 몸·약·눈·집, 네 가지가 겹칠 때</a></td></tr>
+    <tr><td class="k"><a href="#ch2">2장</a></td><td><a href="#ch2">점검 원칙 · 3대 착각 vs 방별 우선순위</a></td></tr>
+    <tr><td class="k"><a href="#ch3">3장</a></td><td><a href="#ch3">체크 1 집 안 공간별 점검 (상황 1~15)</a></td></tr>
+    <tr><td class="k"><a href="#ch4">4장</a></td><td><a href="#ch4">체크 2 몸·생활·넘어진 뒤 (상황 16~30)</a></td></tr>
+    <tr><td class="k"><a href="#appx">5장</a></td><td><a href="#appx">부록 · 30분 점검 카드 · 방별 체크표 · 넘어짐 기록 · 병원 메모</a></td></tr>
+    <tr><td class="k"><a href="#end">끝</a></td><td><a href="#end">에필로그 · 자주 묻는 질문 · 이용 안내 · 면책조항 · 판권</a></td></tr>
+  </table>
+  <div class="notice red">
+    <b>이럴 땐 바로 119 또는 응급실로.</b> 넘어진 뒤 일어나지 못하실 때, 머리를 부딪친 뒤 구토·심한 두통·말이 어눌함·졸림·의식이 흐려질 때, 다리가 짧아지거나 바깥으로 돌아가 있고 서지 못하실 때, 가슴 통증이나 숨이 찬 증상이 함께 있을 때는 기다리지 말고 119에 연락하세요.
+  </div>
+  <p></p>
+  <div class="notice">
+    이 책은 부모님 낙상 예방에 관한 일반 정보를 담은 <b>참고 자료</b>예요. 진단이나 치료를 대신하지 않아요. 넘어지는 일이 잦거나 어지럼이 있다면 원인을 찾기 위해 의료진과 상의하세요. 드시는 약에 관한 판단은 반드시 의사·약사와 함께 하세요.
+  </div>
+</section>
+
+<section id="start" class="pb">
+  <h2 class="pt">프롤로그 · "괜찮다"는 말 뒤에 숨은 문턱</h2>
+  <p>아이들 데리고 친정에 간 주말. 화장실 앞 매트가 자꾸 밀리고, 거실 바닥엔 전선이 지나가고, 밤에 화장실 가는 길은 깜깜해요. "엄마, 이거 위험해." 하면 돌아오는 대답은 늘 같아요. "괜찮다, 조심하면 된다."</p>
+  <p>그런데 질병관리청 손상 통계(2025년 11월 발표, 2023년 기준)를 보면, <b>손상으로 입원한 75세 이상 어르신의 72.5%가 추락·낙상</b> 때문이었어요. 국가건강정보포털도 집 안에서 생기는 낙상이 많다고 안내해요. 조심하는 마음만으로는 막기 어렵다는 뜻이에요.</p>
+  <p>이 책은 친정이나 시댁에 가는 날, <b>30분 안에</b> 둘러보고 바꿀 수 있는 것부터 정리했어요. 큰 공사보다 매트 하나, 전등 하나, 손잡이 하나가 먼저예요.</p>
+  <div class="mentor">
+    <div class="lb">멘토의 따뜻한 조언</div>
+    <p>부모님께 "위험해요"보다 <b>"우리 애들이 뛰다가 미끄러질까 봐요"</b>라고 말해 보세요. 손주를 위한 거라면 의외로 쉽게 바꾸세요.</p>
+  </div>
+  <h4>이 책 사용법</h4>
+  <ol class="use">
+    <li>1~2장으로 <b>왜 넘어지시는지</b> 알아 두고 가요.</li>
+    <li>부록 <b>30분 점검 카드</b>를 휴대폰에 저장해 방마다 체크해요.</li>
+    <li>못 바꾼 것은 다음 방문 때까지 할 일로 적어 두고, 형제자매와 나눠요.</li>
+  </ol>
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/corerun_1?nt_source=geongang&amp;nt_medium=shelf&amp;nt_detail=eb_fall_shelf" data-hit="shop-fall" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>코어런보조기 스토어</b><small>부모님 생활 보호대·보조기 모음</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>건강마컨 책장 무료 전자책 45권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/gcmind_7/" target="_blank" rel="noopener">인스타 @gcmind_7</a> · <a href="https://drive.google.com/file/d/1MycpcAW8z4zD5JY9kXsf_TbTTGxnAsX1/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/koko7" target="_blank" rel="noopener">링크 모음</a></div>
+</section>
+
+<section id="ch1" class="pb">
+  <div class="ch-head">
+    <div class="lab">제1장 · 왜 넘어지실까</div>
+    <div class="big">몸 · 약 · 눈 · 집</div>
+    <div class="sub">네 가지가 겹칠 때 낙상이 잦아져요</div>
+    <div class="desc">원인을 알면 바꿀 곳이 보여요.</div>
+  </div>
+  <h3>낙상을 부르는 요인 (국가건강정보포털 기준)</h3>
+  <table class="t">
+    <tr><th style="width:20%">구분</th><th style="width:44%">이런 것</th><th>자녀가 볼 것</th></tr>
+    <tr><td>몸</td><td>다리 근력 저하, 걸음이 불안함, 앉았다 일어설 때 어지러움(기립 저혈압), 발 문제</td><td>의자에서 일어나실 때 손을 짚는지, 걸음이 짧아졌는지</td></tr>
+    <tr><td>약·술</td><td>약의 부작용이나 함께 드시는 약끼리의 영향, <b>여러 가지 약을 함께 드실 때</b>, 음주</td><td>드시는 약 봉투 전부 · 최근 바뀐 약</td></tr>
+    <tr><td>눈</td><td>시력 저하, 맞지 않는 안경</td><td>안과 검진이 언제였는지</td></tr>
+    <tr><td>집</td><td>물기 있는 욕실 바닥, 미끄러운 장판·마루, 문턱, 계단, 어두운 조명, 바닥의 전선·물건</td><td>3장 공간별 점검</td></tr>
+    <tr><td>신발</td><td>헐렁하거나 미끄러운 신발·슬리퍼</td><td>실내화·외출화 밑창</td></tr>
+  </table>
+  <p class="small">※ 국가건강정보포털(질병관리청, 2026년 7월 수정)은 이런 요인이 <b>여러 개 겹칠수록</b> 낙상이 잦아진다고 안내해요.</p>
+  <h3>넘어진 뒤가 더 무서운 이유</h3>
+  <p>어르신은 가벼운 낙상에도 <b>골절이나 머리 손상</b>으로 이어질 수 있어요. 그리고 한 번 넘어진 뒤 "또 넘어질까 봐" 덜 움직이시면 근력이 더 약해져 다시 넘어지기 쉬워져요. 그래서 낙상 예방은 <b>집을 바꾸는 일 + 몸을 지키는 일</b>이 함께 가야 해요.</p>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>부모님께 전화로 <b>"최근 1년 안에 넘어지거나 넘어질 뻔한 적 있으세요?"</b> 한 가지만 여쭤보세요. 있다면 4장 26~30번을 먼저 보세요.</p>
+  </div>
+</section>
+
+<section id="ch2" class="pb">
+  <div class="ch-head">
+    <div class="lab">제2장 · 점검 원칙</div>
+    <div class="big">착각 → 원칙</div>
+    <div class="sub">3대 착각 vs 방별 우선순위</div>
+    <div class="desc">어디부터 바꿀지 순서를 정해요.</div>
+  </div>
+  <h3>낙상에 대한 3대 착각</h3>
+  <table class="t">
+    <tr><th style="width:31%">✕ 흔한 오해</th><th style="width:37%">실제로는</th><th>✓ 이렇게 바꿔요</th></tr>
+    <tr><td>"조심하시면 안 넘어진다"</td><td>낙상은 몸·약·눈·집 요인이 겹쳐서 생겨요. 조심만으로는 막기 어려워요</td><td>"조심 + 집 바꾸기"</td></tr>
+    <tr><td>"넘어질까 봐 덜 움직이시는 게 안전하다"</td><td>덜 움직이면 근력이 약해져 오히려 낙상이 잦아질 수 있어요</td><td>"안전하게, 꾸준히 움직이기"</td></tr>
+    <tr><td>"아픈 데 없으면 병원 안 가도 된다"</td><td>머리를 부딪쳤거나 넘어진 뒤 통증이 계속되면 골절·출혈을 확인해야 해요</td><td>"부딪쳤으면 확인부터"</td></tr>
+  </table>
+  <h3>방별 우선순위 · 30분이면 이 순서로</h3>
+  <table class="t">
+    <tr><th style="width:18%">순서</th><th style="width:22%">공간</th><th>먼저 볼 것</th></tr>
+    <tr><td>1 (10분)</td><td>욕실</td><td>바닥 물기 · 미끄럼 방지 매트·스티커 · 변기 옆 손잡이 · 문 앞 깔개</td></tr>
+    <tr><td>2 (7분)</td><td>침실 → 욕실 가는 길</td><td>침대 옆 바로 켜는 조명 · 밤길 조명 · 침대 높이 · 바닥 물건</td></tr>
+    <tr><td>3 (7분)</td><td>거실·주방</td><td>전선 · 밀리는 러그 · 싱크대 앞 물기 · 높은 곳 물건</td></tr>
+    <tr><td>4 (6분)</td><td>현관·계단·문턱</td><td>문턱 · 계단 조명·손잡이 · 신발 · 현관 의자</td></tr>
+  </table>
+  <p class="small">※ 국가건강정보포털은 욕실 손잡이·미끄럼 방지 깔개, 계단·침실·욕실 조명, 바닥의 걸리는 물건 치우기, 문턱 없애기 등을 집 안 예방법으로 안내해요.</p>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>다음 방문 날짜를 정하고, 장바구니에 <b>욕실 미끄럼 방지 매트·스티커, 센서 조명</b>을 담아 두세요. 가서 바로 붙일 수 있어요.</p>
+  </div>
+</section>
+
+<section id="ch3" class="pb tight">
+  <div class="ch-head compact">
+    <div class="lab">제3장 · 체크 1</div>
+    <div class="big">상황 01 → 15</div>
+    <div class="sub">집 안 공간별 점검</div>
+    <div class="desc">✕ 흔한 모습 → ✓ 이렇게 바꿔요</div>
+  </div>
+  <p class="hint">✕ 흔한 모습을 누르면 ✓ 바꾸는 방법이 펼쳐져요</p><div class="grp">[욕실] 상황 1~5</div>
+  <details class="item"><summary><span class="no">01</span><span class="st"><b class="h">샤워 후 바닥이 늘 젖어 있을 때</b><div class="x">"마르겠지" 하고 그대로</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">물기는 <b>바로 닦는 습관</b>이 첫째예요. 바닥 밀대나 마른 수건을 손 닿는 곳에 두세요.</div></div></details>
+  <details class="item"><summary><span class="no">02</span><span class="st"><b class="h">타일 바닥이 반들반들할 때</b><div class="x">발 매트 하나 깔고 끝</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">욕실 바닥과 욕조 안에 <b>미끄럼 방지 스티커·매트</b>를 붙여요. 문 앞 깔개도 뒷면이 미끄럼 방지인 것으로.</div><div class="tip">💡 들뜨거나 말린 매트는 오히려 걸려요. 가장자리가 납작한지 확인해요.</div></div></details>
+  <details class="item"><summary><span class="no">03</span><span class="st"><b class="h">변기에서 일어나실 때 벽이나 수건걸이를 잡으실 때</b><div class="x">수건걸이에 체중 싣기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">수건걸이는 체중을 견디게 만든 게 아니에요. <b>변기 옆·욕조 벽에 안전 손잡이</b>를 설치해요. 어지러우시면 좌변기 안전 보조대도 있어요.</div></div></details>
+  <details class="item"><summary><span class="no">04</span><span class="st"><b class="h">서서 샤워하시다 휘청일 때</b><div class="x">"빨리 끝내면 돼"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o"><b>샤워 의자</b>에 앉아 씻으시면 한 발로 서는 순간이 줄어요. 샴푸·비누는 허리를 숙이지 않는 높이에.</div></div></details>
+  <details class="item"><summary><span class="no">05</span><span class="st"><b class="h">욕실 문을 안에서 잠그실 때</b><div class="x">늘 잠그고 씻기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">넘어지셨을 때 가족이 바로 들어갈 수 있어야 해요. 혼자 사시면 <b>잠그지 않기</b>, 또는 밖에서 열 수 있는 손잡이로.</div></div></details>
+  <div class="grp">[침실 · 밤길] 상황 6~9</div>
+  <details class="item"><summary><span class="no">06</span><span class="st"><b class="h">밤에 화장실 가실 때 불을 안 켜실 때</b><div class="x">"눈에 익어서 괜찮아"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">침대 옆에 <b>바로 켤 수 있는 조명</b>, 침실에서 욕실까지 <b>센서 등</b>을 달아요. 어두운 전구는 밝은 LED로.</div></div></details>
+  <details class="item"><summary><span class="no">07</span><span class="st"><b class="h">자다 깨서 벌떡 일어나실 때</b><div class="x">알람 소리에 급히 일어나기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">누운 채 잠깐 → <b>앉아서 잠깐</b> → 일어서기. 국가건강정보포털도 특히 밤에 급하게 일어나지 말라고 안내해요.</div></div></details>
+  <details class="item"><summary><span class="no">08</span><span class="st"><b class="h">침대가 너무 낮거나 높을 때</b><div class="x">푹 꺼지는 침대 그대로</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">걸터앉았을 때 <b>발이 바닥에 닿고 무릎이 직각</b>쯤이면 일어나기 편해요. 필요하면 침대 안전 난간도 있어요.</div></div></details>
+  <details class="item"><summary><span class="no">09</span><span class="st"><b class="h">침대 옆 바닥에 물건이 쌓여 있을 때</b><div class="x">자주 쓰니까 바닥에</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">휴대폰·안경·물은 <b>협탁 위</b>에. 침대에서 욕실까지 바닥에는 아무것도 두지 않아요.</div></div></details>
+  <div class="grp">[거실 · 주방] 상황 10~12</div>
+  <details class="item"><summary><span class="no">10</span><span class="st"><b class="h">전선이 거실을 가로지를 때</b><div class="x">"다들 조심해서 다녀"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">전선은 <b>벽을 따라</b> 정리하고 몰딩·클립으로 고정해요. 걸리는 상자·낮은 가구도 길에서 치워요.</div></div></details>
+  <details class="item"><summary><span class="no">11</span><span class="st"><b class="h">러그·카펫이 자꾸 밀릴 때</b><div class="x">발로 툭툭 펴기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">밀리는 러그는 <b>치우거나</b> 미끄럼 방지 패드를 밑에 깔아요. 가장자리가 말린 것은 버려요.</div></div></details>
+  <details class="item"><summary><span class="no">12</span><span class="st"><b class="h">높은 선반 물건을 의자 밟고 꺼내실 때</b><div class="x">바퀴 의자·식탁 의자 위에 서기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">자주 쓰는 물건은 <b>허리와 눈 사이 높이</b>로 옮겨요. 싱크대 앞은 물기·기름기를 바로 닦고 고무 매트를.</div></div></details>
+  <div class="grp">[현관 · 계단 · 문턱] 상황 13~15</div>
+  <details class="item"><summary><span class="no">13</span><span class="st"><b class="h">방마다 문턱이 있을 때</b><div class="x">"수십 년 다녔는데"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">문턱은 가능하면 <b>없애거나 경사판</b>으로 낮춰요. 어렵다면 눈에 띄는 색 테이프라도 붙여요.</div></div></details>
+  <details class="item"><summary><span class="no">14</span><span class="st"><b class="h">계단이 어둡고 손잡이가 한쪽뿐일 때</b><div class="x">벽 짚고 다니기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">계단은 <b>밝게</b>, 손잡이는 <b>튼튼한지</b> 흔들어 보고 점검해요. 계단 끝 모서리에 미끄럼 방지 테이프도.</div></div></details>
+  <details class="item"><summary><span class="no">15</span><span class="st"><b class="h">현관에서 서서 신발을 신으실 때</b><div class="x">한 발로 서서 신기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">현관에 <b>작은 의자</b>를 두고 앉아서 신으시게 해요. 긴 구둣주걱도 도움이 돼요.</div></div></details>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>1~15번 중 <b>지금 바로 되는 것 3가지</b>(물기 닦기 도구, 전선 정리, 협탁 정리)를 오늘 해 드리고, 손잡이·조명은 다음 방문 할 일로 적어요.</p>
+  </div>
+</section>
+
+<section id="ch4" class="pb tight">
+  <div class="ch-head compact">
+    <div class="lab">제4장 · 체크 2</div>
+    <div class="big">상황 16 → 30</div>
+    <div class="sub">몸 · 생활 · 넘어진 뒤</div>
+    <div class="desc">집을 바꿨다면, 이제 몸을 지킬 차례예요.</div>
+  </div>
+  <div class="grp">[몸 · 약 · 눈] 상황 16~21</div>
+  <details class="item"><summary><span class="no">16</span><span class="st"><b class="h">의자에서 일어나실 때 손을 꼭 짚으실 때</b><div class="x">"나이 들면 다 그래"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">다리 근력이 약해졌다는 신호일 수 있어요. 국가건강정보포털은 <b>다리 근력 운동 주 2~3회</b>와 스트레칭, 균형 운동을 권해요. 몸 상태에 맞는 운동은 의료진과 상의해요.</div></div></details>
+  <details class="item"><summary><span class="no">17</span><span class="st"><b class="h">어떤 운동을 하실지 막막할 때</b><div class="x">유튜브 아무 영상이나</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">질병관리청이 <b>노인 낙상 예방 운동 프로그램(동영상)</b>을 운동 능력에 맞춰 난이도별로 만들어 보급하고 있어요. 함께 틀어 놓고 해 보세요.</div></div></details>
+  <details class="item"><summary><span class="no">18</span><span class="st"><b class="h">약 봉투가 여러 개일 때</b><div class="x">각 병원 약을 그냥 다 드시기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">어지럼을 일으킬 수 있는 약이 있어요. <b>드시는 약 전부</b>(다른 병원 약 포함)를 들고 가 의사·약사에게 한 번에 확인받아요. 약을 임의로 끊거나 줄이지 않아요.</div></div></details>
+  <details class="item"><summary><span class="no">19</span><span class="st"><b class="h">일어설 때 핑 돌 때</b><div class="x">"빈혈인가 보다" 하고 넘기기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">앉았다 일어설 때 어지러움은 낙상 위험 요인이에요. <b>천천히 일어서기</b>를 습관으로 하고, 자주 반복되면 진료 때 꼭 말씀드려요.</div><div class="sos">어지러움과 함께 한쪽 팔다리 힘 빠짐·말 어눌함·얼굴 처짐이 있으면 바로 119.</div></div></details>
+  <details class="item"><summary><span class="no">20</span><span class="st"><b class="h">안경을 오래 바꾸지 않으셨을 때</b><div class="x">"보이긴 보여"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o"><b>안과 검진</b>을 받고 지금 눈에 맞는 안경을 쓰시게 해요. 다초점 안경은 계단에서 발밑이 흐릴 수 있으니 처음엔 조심.</div></div></details>
+  <details class="item"><summary><span class="no">21</span><span class="st"><b class="h">저녁 반주가 늘었을 때</b><div class="x">"한두 잔인데 뭐"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">술은 균형 감각에 영향을 줘요. 특히 <b>밤에 화장실 가시는 길</b>이 위험해져요. 절주를 권해요.</div></div></details>
+  <div class="grp">[신발 · 외출 · 겨울] 상황 22~25</div>
+  <details class="item"><summary><span class="no">22</span><span class="st"><b class="h">뒤축 없는 슬리퍼를 신으실 때</b><div class="x">"집에선 편한 게 최고"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o"><b>발에 꼭 맞고 밑창이 미끄럽지 않은</b> 실내화를 사 드려요. 양말만 신고 마루를 걷는 것도 미끄러워요.</div></div></details>
+  <details class="item"><summary><span class="no">23</span><span class="st"><b class="h">지팡이·보행기를 거부하실 때</b><div class="x">"아직 그런 거 필요 없다"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">걸음이 불안하시면 실버카·보행기가 도움이 돼요. 높이가 맞아야 하니 <b>직접 써 보고</b> 고르세요. 장기요양 등급이 있으면 복지용구로 알아볼 수 있어요(29번).</div></div></details>
+  <details class="item"><summary><span class="no">24</span><span class="st"><b class="h">눈 오는 날에도 장 보러 나가실 때</b><div class="x">"조금만 다녀올게"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">눈·얼음 길, 경사로, 튀어나온 보도블록은 피하시게 해요. 그런 날은 <b>배달이나 자녀가 대신</b>. 집 앞 눈은 바로 치우고, 어려우면 도움을 요청해요.</div></div></details>
+  <details class="item"><summary><span class="no">25</span><span class="st"><b class="h">마트·지하철에서</b><div class="x">계단으로 빨리</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">계단 대신 <b>엘리베이터</b>, 에스컬레이터에서는 <b>손잡이</b>를 잡으시게 해요. 양손에 짐을 들지 않게 장바구니 카트를.</div></div></details>
+  <div class="grp">[넘어진 뒤 · 혼자 사실 때] 상황 26~30</div>
+  <details class="item"><summary><span class="no">26</span><span class="st"><b class="h">넘어지셨는데 "괜찮다"고 하실 때</b><div class="x">아프다는 말씀 없으면 넘어가기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">어르신은 가벼운 낙상에도 골절이 생길 수 있어요. 국가건강정보포털은 낙상 후 <b>바로 확인하고 치료</b>하라고 안내해요. 넘어진 원인도 함께 찾아요.</div><div class="sos">심한 통증, 걷기 어려움, 다리 모양 이상, 일어나지 못함은 바로 진료·119.</div></div></details>
+  <details class="item"><summary><span class="no">27</span><span class="st"><b class="h">머리를 부딪치셨을 때</b><div class="x">혹만 문지르고 끝</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">머리 손상은 시간이 지나 증상이 나타날 수 있어요. 그날과 다음 날 <b>두통·구토·졸림·말투 변화</b>를 지켜보고, 이상하면 바로 진료를 받아요.</div><div class="sos">구토, 심한 두통, 의식이 흐려짐, 경련은 즉시 119.</div></div></details>
+  <details class="item"><summary><span class="no">28</span><span class="st"><b class="h">넘어진 뒤 허리·등이 계속 아프실 때</b><div class="x">"근육 놀랐겠지" 하고 파스만</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">가벼운 낙상 뒤에도 통증이 이어지면 <b>척추 압박골절</b>을 의심해 볼 수 있어요. 며칠 지나도 아프면 진료로 확인해요.</div></div></details>
+  <details class="item"><summary><span class="no">29</span><span class="st"><b class="h">손잡이·보행기 비용이 부담될 때</b><div class="x">전부 자비로</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">장기요양 등급이 있으면 <b>복지용구</b>로 연 160만 원 한도 안에서 구입·대여할 수 있어요(본인부담 15% 등, 2026년 기준). 지자체·복지관의 주거 안전 사업도 있는 곳이 있어요. 문의 국민건강보험공단 1577-1000.</div></div></details>
+  <details class="item"><summary><span class="no">30</span><span class="st"><b class="h">혼자 사셔서 넘어져도 아무도 모를까 걱정될 때</b><div class="x">매일 불안해하기만</div></span><span class="ar">›</span></summary><div class="bd"><div class="o"><b>정해진 시간 안부 전화</b>, 가까운 이웃·관리실 연락처, 휴대폰 단축번호를 정해 두세요. 넘어진 뒤 휴대폰이 손에 닿게 늘 몸 가까이 두시게 해요.</div></div></details>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>다음 진료 때 부모님과 함께 <b>약 봉투 전부</b>를 들고 가서 "어지럼 생길 수 있는 약이 있나요?" 한 가지를 여쭤보세요.</p>
+  </div>
+</section>
+
+<section id="appx" class="pb">
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/corerun_1?nt_source=geongang&amp;nt_medium=shelf&amp;nt_detail=eb_fall_shelf" data-hit="shop-fall" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>코어런보조기 스토어</b><small>부모님 생활 보호대·보조기 모음</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>건강마컨 책장 무료 전자책 45권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/gcmind_7/" target="_blank" rel="noopener">인스타 @gcmind_7</a> · <a href="https://drive.google.com/file/d/1MycpcAW8z4zD5JY9kXsf_TbTTGxnAsX1/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/koko7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="card nobreak">
+    <div class="ct">30분 점검 카드</div>
+    <div class="cs">친정·시댁 가는 날, 이 순서로 둘러봐요</div>
+    <div class="cols">
+      <div>
+        <div class="cg"><span class="gh">욕실 · 침실</span><ol>
+          <li><span class="i">1</span>욕실 바닥 미끄럼 방지</li>
+          <li><span class="i">2</span>변기 옆 · 욕조 손잡이</li>
+          <li><span class="i">3</span>샤워 의자 · 문 잠금</li>
+          <li><span class="i">4</span>침대 옆 조명 · 밤길 센서 등</li>
+          <li><span class="i">5</span>침대 높이 · 바닥 물건</li></ol></div>
+      </div>
+      <div>
+        <div class="cg"><span class="gh">거실 · 현관 · 몸</span><ol>
+          <li><span class="i">6</span>전선 · 밀리는 러그</li>
+          <li><span class="i">7</span>문턱 · 계단 조명·손잡이</li>
+          <li><span class="i">8</span>현관 의자 · 실내화 밑창</li>
+          <li><span class="i">9</span>약 봉투 전부 확인</li>
+          <li><span class="i">10</span>안경 · 안부 전화 시간</li></ol></div>
+      </div>
+    </div>
+  </div>
+  <div class="chk nobreak" style="margin-top:6mm">
+    <div class="ct">방별 체크표 · 바꾼 것 / 다음에 할 것</div>
+    <div class="cs">형제자매와 사진으로 나눠 할 일을 정해요</div>
+    <table class="memo">
+      <tr><td class="lbl">욕실</td><td><label class="ck"><input type="checkbox">바꿈 </label><span class="blank"></span> / <label class="ck"><input type="checkbox">다음에 </label><span class="blank"></span></td></tr>
+      <tr><td class="lbl">침실·밤길</td><td><label class="ck"><input type="checkbox">바꿈 </label><span class="blank"></span> / <label class="ck"><input type="checkbox">다음에 </label><span class="blank"></span></td></tr>
+      <tr><td class="lbl">거실·주방</td><td><label class="ck"><input type="checkbox">바꿈 </label><span class="blank"></span> / <label class="ck"><input type="checkbox">다음에 </label><span class="blank"></span></td></tr>
+      <tr><td class="lbl">현관·계단</td><td><label class="ck"><input type="checkbox">바꿈 </label><span class="blank"></span> / <label class="ck"><input type="checkbox">다음에 </label><span class="blank"></span></td></tr>
+      <tr><td class="lbl">누가 언제</td><td></td></tr>
+    </table>
+  </div>
+</section>
+
+<section class="pb">
+  <div class="chk nobreak">
+    <div class="ct">넘어짐 기록 · 진료 때 보여 드려요</div>
+    <div class="cs">넘어질 뻔한 것도 적어요 · 원인을 찾는 단서가 돼요</div>
+    <table class="memo">
+      <tr><td class="lbl">날짜·시간</td><td><span class="blank"></span>월 <span class="blank"></span>일 · 오전/오후/밤 <span class="blank"></span>시</td></tr>
+      <tr><td class="lbl">장소</td><td><label class="ck"><input type="checkbox">욕실 </label><label class="ck"><input type="checkbox">침실 </label><label class="ck"><input type="checkbox">거실 </label><label class="ck"><input type="checkbox">주방 </label><label class="ck"><input type="checkbox">현관</label>·계단 <label class="ck"><input type="checkbox">바깥</label></td></tr>
+      <tr><td class="lbl">그때 하던 일</td><td><label class="ck"><input type="checkbox">일어서다 </label><label class="ck"><input type="checkbox">걷다 </label><label class="ck"><input type="checkbox">씻다 </label><label class="ck"><input type="checkbox">밤에 화장실 </label><label class="ck"><input type="checkbox">기타 </label><span class="blank"></span></td></tr>
+      <tr><td class="lbl">직전 느낌</td><td><label class="ck"><input type="checkbox">어지러움 </label><label class="ck"><input type="checkbox">다리 힘 빠짐 </label><label class="ck"><input type="checkbox">걸려서 </label><label class="ck"><input type="checkbox">미끄러져서 </label><label class="ck"><input type="checkbox">모름</label></td></tr>
+      <tr><td class="lbl">다친 곳</td><td><label class="ck"><input type="checkbox">머리 </label><label class="ck"><input type="checkbox">손목 </label><label class="ck"><input type="checkbox">엉덩이</label>·허벅지 <label class="ck"><input type="checkbox">허리 </label><label class="ck"><input type="checkbox">없음</label></td></tr>
+      <tr><td class="lbl">그 뒤 바꾼 것</td><td></td></tr>
+    </table>
+  </div>
+  <div class="chk nobreak" style="margin-top:6mm">
+    <div class="ct">병원 메모 · 진료 때 여쭤볼 것</div>
+    <div class="cs">짧은 진료 시간, 미리 적어 가요</div>
+    <table class="memo">
+      <tr><td class="lbl">최근 넘어짐</td><td>최근 1년 <span class="blank"></span>번 · 넘어질 뻔한 적 <span class="blank"></span>번</td></tr>
+      <tr><td class="lbl">드시는 약</td><td>병원 <span class="blank"></span>곳 · 약 <span class="blank"></span>가지 · "어지럼 생길 수 있는 약이 있나요?"</td></tr>
+      <tr><td class="lbl">어지러움</td><td><label class="ck"><input type="checkbox">일어설 때 </label><label class="ck"><input type="checkbox">아침 </label><label class="ck"><input type="checkbox">식후 </label><label class="ck"><input type="checkbox">밤 </label>· 얼마나 자주 <span class="blank"></span></td></tr>
+      <tr><td class="lbl">운동</td><td>"집에서 해도 되는 다리·균형 운동은요?"</td></tr>
+      <tr><td class="lbl">더 여쭤볼 것</td><td></td></tr>
+    </table>
+  </div>
+</section>
+
+<section id="end" class="pb">
+  <h2 class="pt">에필로그 · 매트 한 장이 지키는 것</h2>
+  <p>부모님 집을 둘러보다 보면 마음이 바빠져요. 바꿀 게 너무 많아 보이거든요. 하지만 한 번에 다 하지 않아도 괜찮아요. 오늘은 욕실, 다음엔 밤길 조명. <b>한 번 갈 때 하나씩</b>이면 충분해요.</p>
+  <p>그리고 "조심하세요"라는 말 대신, 같이 운동 영상을 틀어 놓고 일어섰다 앉았다 해 보세요. 손주들이 따라 하면 그게 제일 즐거운 운동 시간이 돼요.</p>
+  <div class="mentor">
+    <div class="lb">멘토의 마지막 한마디</div>
+    <p>낙상 예방은 부모님을 불편하게 하는 일이 아니라, <b>부모님이 오래 혼자 걸으시게</b> 돕는 일이에요.</p>
+  </div>
+  <h2 class="pt" style="margin-top:7mm">자주 묻는 질문</h2>
+  <div class="faq">
+    <div class="q">Q. 부모님이 손잡이 설치를 싫어하세요.</div>
+    <p class="a">A. "손주들도 잡을 수 있게"라고 말씀드려 보세요. 미끄럼 방지 스티커처럼 눈에 덜 띄는 것부터 시작해도 좋아요.</p>
+    <div class="q">Q. 넘어지셨는데 아프지 않다고 하세요. 병원에 가야 하나요?</div>
+    <p class="a">A. 머리를 부딪치셨거나 통증·걷기 불편이 있으면 진료로 확인하세요. 괜찮아 보여도 며칠간 통증과 변화를 지켜보고, 넘어지는 일이 반복되면 원인을 찾기 위해 진료를 받으세요.</p>
+    <div class="q">Q. 복지용구는 누구나 받을 수 있나요?</div>
+    <p class="a">A. 장기요양 등급을 받은 분이 대상이에요. 등급 신청과 품목은 국민건강보험공단(1577-1000)에 문의하세요. 건강마컨의 장기요양 재가급여 책도 함께 보세요.</p>
+  </div>
+</section>
+
+<section class="pb">
+  <h2 class="pt">이용 안내</h2>
+  <ol class="guide">
+    <li>이 책은 2026년 10월 기준으로 질병관리청 국가건강정보포털(낙상, 2026년 7월 수정)과 질병관리청 손상 발생 현황 통계 보도자료(2025년 11월) 등 공개 자료를 바탕으로 정리한 <b>교육 참고 자료</b>이며, 진단·치료·처방을 대신하지 않습니다.</li>
+    <li>책 속 운동 횟수와 점검 순서는 일반적인 예시이며 개인의 상태를 판단하지 않습니다. 질환이 있거나 넘어짐이 반복되는 경우 의료진과 상의하십시오.</li>
+    <li>약에 관한 내용은 일반 안내이며, 약을 끊거나 바꾸는 판단은 반드시 의사·약사와 함께 하십시오.</li>
+    <li>복지용구 한도와 본인부담률은 2026년 기준이며 바뀔 수 있으므로 국민건강보험공단에서 최신 기준을 확인하십시오.</li>
+  </ol>
+  <div class="disc">
+    <div class="dh">[면책조항 및 안내 고지]</div>
+    <p>본 전자책은 일반 정보 제공 목적의 <b>참고 자료</b>입니다. 넘어진 뒤 일어나지 못하는 경우, 머리를 부딪친 뒤 구토·심한 두통·의식 변화가 있는 경우, 심한 통증이나 다리 모양 이상이 있는 경우, 한쪽 팔다리 힘 빠짐·말 어눌함이 있는 경우 <b>본서를 참고하기에 앞서</b> 즉시 119에 연락하거나 진료를 받으십시오.</p>
+  </div>
+  <h2 class="pt" style="margin-top:5mm">책임 및 저작권 안내</h2>
+  <ol class="guide">
+    <li>저자와 펴낸곳은 정보의 정확성을 위해 노력하였으나, 이 책의 내용을 근거로 한 개인의 판단과 그 결과에 대해 법적 책임을 지지 않습니다.</li>
+    <li>건강마컨은 닥터코어런을 운영하는 (주)옥시젠인터렉티브가 만드는 건강 정보 채널입니다. 책 속 배너와 링크는 저자가 운영하는 채널 및 판매처로 연결되며, 이 책의 본문은 특정 상품의 효능이나 효과를 보증하지 않습니다.</li>
+    <li>이 책의 저작권은 건강마컨에게 있으며, 개인적 이용(가정 내 인쇄 및 카드·기록표 인쇄 포함)을 제외한 무단 복제·배포·재판매·공중송신·2차 가공을 금합니다.</li>
+  </ol>
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/corerun_1?nt_source=geongang&amp;nt_medium=shelf&amp;nt_detail=eb_fall_shelf" data-hit="shop-fall" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>코어런보조기 스토어</b><small>부모님 생활 보호대·보조기 모음</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>건강마컨 책장 무료 전자책 45권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/gcmind_7/" target="_blank" rel="noopener">인스타 @gcmind_7</a> · <a href="https://drive.google.com/file/d/1MycpcAW8z4zD5JY9kXsf_TbTTGxnAsX1/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/koko7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="colophon" style="margin-top:3mm;padding-top:3mm">
+    <div class="bt">《부모님 집 낙상 점검 30》</div>
+    지은이 건강마컨 · 펴낸곳 건강마컨 건강백서<br>
+    2026년 10월 기준 초판<br>
+    ⓒ 건강마컨. All rights reserved.
+  </div>
+</section>
+
+<div id="guide"><div class="gbox"></div></div><script>window.SHELF={"ch": "health", "short": "건강마컨 책장"};</script><script>
+(function(){
+  var C = window.SHELF, NS = /localhost|127\.0\.0\.1|^$/.test(location.hostname) ? 'oxy-books-test' : 'oxy-books';
+  function hit(k){ try { fetch('https://abacus.jasoncameron.dev/hit/' + NS + '/' + C.ch + '-' + k, {mode:'cors', keepalive:true}).catch(function(){}); } catch(e){} }
+  window.shelfHit = hit;
+  var ua = navigator.userAgent;
+  var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  var android = /Android/i.test(ua), ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var kakao = /KAKAOTALK/i.test(ua);
+  var inapp = kakao || /Instagram|FBAN|FBAV|FB_IAB|NAVER\(|NAVER|Line\/|DaumApps|Threads|BAND\//i.test(ua);
+  var samsung = /SamsungBrowser/i.test(ua);
+  if (standalone) document.documentElement.classList.add('standalone');
+  var page = document.body.dataset.page;
+  var first = !sessionStorage.getItem('sh_seen'); sessionStorage.setItem('sh_seen', '1');
+  if (page === 'shelf') { hit('open'); if (first && (standalone || /from=home/.test(location.search))) hit('home'); }
+  else { hit('book-' + document.body.dataset.key); if (first && standalone) hit('home'); }
+
+  var deferred = null;
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred = e; });
+  window.addEventListener('appinstalled', function(){ hit('installed'); });
+
+  var here = location.href.split('#')[0];
+  function chromeIntent(){ return 'intent://' + location.host + location.pathname + location.search + '#Intent;scheme=https;package=com.android.chrome;end'; }
+  function guideHTML(){
+    var s = '<b class="gt">📌 홈 화면에 책장 저장하기</b>';
+    if (inapp) {
+      s += '<p class="gw">지금은 인스타·카톡·네이버 같은 <b>앱 안 화면</b>이라 바로 저장이 안 돼요. 먼저 Chrome이나 Safari로 열어 주세요.</p>';
+      if (kakao) s += '<a class="gbtn" href="kakaotalk://web/openExternal?url=' + encodeURIComponent(here) + '">기본 브라우저로 열기</a>';
+      else if (android) s += '<a class="gbtn" href="' + chromeIntent() + '">Chrome으로 열기</a><p class="gs">안 열리면: 오른쪽 위 <b>⋮</b> → <b>다른 브라우저로 열기</b>(또는 Chrome에서 열기)</p>';
+      else s += '<ol class="gl"><li>오른쪽 위(또는 아래) <b>···</b> 누르기</li><li><b>Safari로 열기</b>(외부 브라우저로 열기) 누르기</li><li>Safari에서 이 버튼을 한 번 더 누르면 저장 방법이 나와요</li></ol>';
+      s += '<button class="gcopy" type="button">주소 복사하기</button><p class="gs">주소를 복사해 Chrome·Safari 주소창에 붙여 넣어도 돼요.</p>';
+    } else if (ios) {
+      s += '<ol class="gl"><li>화면 아래 가운데 <b>공유 버튼(□↑)</b> 누르기<br><span class="gs">버튼이 안 보이면 화면을 살짝 위로 올려 보세요</span></li><li>목록을 올려서 <b>「홈 화면에 추가」</b> 누르기</li><li>오른쪽 위 <b>「추가」</b> 누르면 끝!</li></ol>';
+    } else if (samsung) {
+      s += '<ol class="gl"><li>화면 아래 <b>≡ (메뉴)</b> 누르기</li><li><b>「현재 페이지 추가」</b> → <b>「홈 화면」</b></li><li><b>「추가」</b> 누르면 끝!</li></ol>';
+    } else {
+      s += '<ol class="gl"><li>오른쪽 위 <b>⋮</b> 누르기</li><li><b>「홈 화면에 추가」</b> 또는 <b>「앱 설치」</b> 누르기</li><li><b>「추가」</b>(설치) 누르면 끝!</li></ol>';
+    }
+    s += '<p class="gn">저장하면 홈 화면에 <b>' + C.short + '</b> 아이콘이 생겨요. 새 책이 나오면 책장에 저절로 늘어나요.</p><button class="gclose" type="button">닫기</button>';
+    return s;
+  }
+  function openGuide(){
+    hit('savebtn');
+    if (deferred && !inapp) { var d = deferred; deferred = null; d.prompt(); d.userChoice.then(function(r){ if (r.outcome === 'accepted') hit('installed'); }); return; }
+    var m = document.getElementById('guide');
+    m.querySelector('.gbox').innerHTML = guideHTML(); m.classList.add('on');
+    var cp = m.querySelector('.gcopy');
+    if (cp) cp.onclick = function(){ (navigator.clipboard ? navigator.clipboard.writeText(here) : Promise.reject()).then(function(){ cp.textContent = '복사됐어요 ✓'; }, function(){ prompt('이 주소를 복사하세요', here); }); };
+    m.querySelector('.gclose').onclick = function(){ m.classList.remove('on'); };
+  }
+  document.getElementById('guide').addEventListener('click', function(e){ if (e.target.id === 'guide') this.classList.remove('on'); });
+  document.querySelectorAll('[data-save]').forEach(function(b){ b.addEventListener('click', function(e){ e.preventDefault(); openGuide(); }); });
+  document.querySelectorAll('a[data-hit]').forEach(function(a){ a.addEventListener('click', function(){ hit(a.dataset.hit); }); });
+  if (inapp && !standalone) {
+    var b = document.createElement('div'); b.className = 'inapp';
+    b.innerHTML = '📌 홈 화면에 저장하려면 <b>' + (ios ? 'Safari로' : 'Chrome으로') + ' 열기</b>가 필요해요 <a href="#" data-save>방법</a>';
+    document.body.insertBefore(b, document.body.firstChild);
+    b.querySelector('a').addEventListener('click', function(e){ e.preventDefault(); openGuide(); });
+  }
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function(){});
+
+  // 체크 칸 저장 · 모두 펼치기 (책 쪽)
+  var key = 'ebook_' + (document.body.dataset.key || 'shelf'), saved = {};
+  try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch(e) {}
+  document.querySelectorAll('label.ck input').forEach(function(box, i){
+    box.checked = !!saved[i];
+    box.addEventListener('change', function(){ saved[i] = box.checked; localStorage.setItem(key, JSON.stringify(saved)); });
+  });
+  var all = document.getElementById('openall');
+  if (all) all.addEventListener('click', function(e){ e.preventDefault();
+    var items = document.querySelectorAll('details.item'); var open = !items[0].open;
+    items.forEach(function(d){ d.open = open; }); all.textContent = open ? '모두 접기' : '모두 펼치기'; });
+  // 마지막으로 본 책 기억
+  if (page === 'book') localStorage.setItem('sh_last', JSON.stringify({k: document.body.dataset.key, t: document.title}));
+  var last = document.getElementById('last');
+  if (last) { try { var l = JSON.parse(localStorage.getItem('sh_last')); var a = document.querySelector('.book[data-k="' + l.k + '"]');
+    if (a) { last.innerHTML = '📖 이어 읽기 · <a href="' + a.getAttribute('href') + '">' + a.querySelector('.bt').textContent + '</a>'; last.hidden = false; } } catch(e) {} }
+})();
+</script></body></html>

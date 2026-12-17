@@ -1,0 +1,631 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>침 삼킬 때 목이 아플 때 30 · 겨울 목감기부터 병원 가야 할 신호까지 _ 건강마컨 건강백서</title><meta name="theme-color" content="#0f766e"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="건강마컨 책장"><style>
+  @page { size: A4; margin: 20mm 17mm 18mm; }
+  :root {
+    --purple: #0f766e; --purple-d: #0b5752; --purple-l: #e7f4f1;
+    --green: #c2571f; --green-l: #fdf3ec; --coral: #e2736c; --red: #d64545;
+    --text: #232323; --gray: #6b6b6b; --line: #e3e0e8;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body { font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; color: var(--text); font-size: 10.6pt; line-height: 1.75; word-break: keep-all; }
+  p { margin: 0 0 9pt; }
+  b, strong { font-weight: 700; }
+  .pb { break-before: page; }
+  .nobreak { break-inside: avoid; }
+
+  /* cover */
+  .cover { height: 257mm; display: flex; flex-direction: column; padding-top: 18mm; }
+  .series { color: var(--green); font-weight: 700; font-size: 11pt; margin-bottom: 14mm; }
+  .keyword { color: var(--purple); font-size: 56pt; font-weight: 900; line-height: 1.1; margin-bottom: 4mm; letter-spacing: -1px; }
+  .title { font-size: 25pt; font-weight: 800; line-height: 1.38; margin-bottom: 7mm; }
+  .hook { color: var(--gray); font-size: 12.5pt; line-height: 1.7; margin-bottom: 6mm; }
+  .tags span { display: inline-block; border: 1px solid #d9d6de; border-radius: 20px; padding: 1px 11px; font-size: 8.8pt; color: #555; margin: 0 5px 5px 0; }
+  .cover-foot { margin-top: auto; font-size: 10pt; line-height: 1.9; border-bottom: 1px solid var(--line); padding-bottom: 5mm; }
+  .cover-foot b { color: var(--purple); }
+  .cover-foot .muted { color: var(--gray); font-size: 9pt; }
+
+  /* toc */
+  h1.sec { font-size: 15pt; font-weight: 800; margin: 0 0 6mm; padding-bottom: 3mm; border-bottom: 2px solid var(--text); }
+  table.toc { width: 100%; border-collapse: collapse; margin-bottom: 7mm; }
+  table.toc td { padding: 7px 4px; border-bottom: 1px solid var(--line); font-size: 10.4pt; vertical-align: top; }
+  table.toc td.k { width: 14mm; color: var(--purple); font-weight: 800; }
+  .notice { background: #f7f6f9; border: 1px solid var(--line); border-radius: 6px; padding: 10px 14px; font-size: 9.4pt; color: #555; line-height: 1.7; }
+  .notice.red { background: #fdf2f1; border-color: #f0c8c4; color: #8a2f2a; }
+
+  /* section titles */
+  h2.pt { font-size: 15pt; font-weight: 800; margin: 0 0 5mm; }
+  h3 { font-size: 12.4pt; color: var(--purple); font-weight: 800; margin: 7mm 0 3mm; }
+  h4 { font-size: 11pt; font-weight: 800; margin: 5mm 0 2mm; }
+  h3, h4 { break-after: avoid; page-break-after: avoid; }
+
+  .mentor { background: var(--purple-l); border-left: 4px solid var(--purple); border-radius: 0 6px 6px 0; padding: 10px 15px; margin: 5mm 0; break-inside: avoid; }
+  .mentor .lb { font-size: 8.8pt; color: var(--purple); font-weight: 800; margin-bottom: 2px; }
+  .mentor p { margin: 0; }
+
+  ol.use, ul.dot { padding-left: 18px; margin: 0 0 9pt; }
+  ol.use li, ul.dot li { margin-bottom: 4px; }
+
+  /* banners */
+  .banners { border: 1.5px solid #9fd3c9; background: #f3faf8; border-radius: 4px; padding: 14px 26px; margin: 0 0 9mm; break-inside: avoid; }
+  .banners a { display: block; text-align: center; color: #fff; text-decoration: none; font-weight: 700; font-size: 10.4pt; padding: 10px 6px; margin: 9px 0; border-radius: 3px; box-shadow: 3px 3px 0 rgba(0,0,0,.18); }
+  .b1 { background: #0f8f84; } .b2 { background: #8a68c4; } .b3 { background: #e0a92b; } .b4 { background: #e0694f; } .b5 { background: #3f6fb5; }
+
+  /* chapter head */
+  .ch-head { border-top: 3px solid var(--purple); padding-top: 4mm; margin-bottom: 6mm; break-inside: avoid; }
+  .ch-head .lab { color: var(--green); font-size: 9.4pt; font-weight: 700; }
+  .ch-head .big { color: var(--purple); font-size: 27pt; font-weight: 900; line-height: 1.25; margin: 1mm 0 1mm; }
+  .ch-head .sub { font-size: 14pt; font-weight: 800; line-height: 1.4; margin-bottom: 2mm; }
+  .ch-head .desc { color: var(--gray); font-size: 10pt; }
+  .ch-head.compact .big { font-size: 21pt; }
+  .ch-head.compact { margin-bottom: 3mm; }
+
+  /* tables */
+  table.t { width: 100%; border-collapse: collapse; margin: 2mm 0 6mm; font-size: 9.4pt; line-height: 1.55; break-inside: avoid; }
+  table.t th { background: var(--purple-l); color: var(--purple-d); text-align: left; padding: 5px 8px; font-weight: 800; border-bottom: 1.5px solid #a9d6cf; }
+  table.t td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.t td:first-child { font-weight: 700; }
+  .tl td.g { background: #e6f5ea; font-weight: 800; color: #1d6b37; }
+  .tl td.y { background: #fff6d9; font-weight: 800; color: #8a6200; }
+  .tl td.r { background: #fde7e5; font-weight: 800; color: #a12a22; }
+
+  /* summary */
+  .sum { background: var(--green-l); border: 1.5px solid #f0c7a8; border-radius: 6px; padding: 11px 16px; margin: 6mm 0 8mm; break-inside: avoid; }
+  .sum .lb { color: var(--green); font-weight: 800; font-size: 9.4pt; margin-bottom: 3px; }
+  .sum p { margin: 0; font-size: 10.6pt; }
+
+  /* steps */
+  .step { border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; margin: 0 0 3mm; break-inside: avoid; }
+  .step .n { display: inline-block; background: var(--purple); color: #fff; font-weight: 800; font-size: 9pt; padding: 1px 9px; border-radius: 10px; margin-right: 6px; }
+  .step .h { font-weight: 800; font-size: 11pt; }
+  .step p { margin: 4px 0 0; font-size: 10pt; }
+  .step .say { color: var(--purple-d); font-weight: 700; }
+
+  /* items */
+  .grp { display: block; width: fit-content; background: var(--purple); color: #fff; font-weight: 800; font-size: 10pt; padding: 3px 12px; border-radius: 4px; margin: 3mm 0 3mm; break-after: avoid; page-break-after: avoid; }
+  .item { border: 1px solid var(--line); border-radius: 8px; padding: 5px 12px 4px; margin: 0 0 2mm; break-inside: avoid; }
+  .item .hd { font-weight: 800; font-size: 10.4pt; margin-bottom: 2px; }
+  .item .hd .no { color: #9a9a9a; margin-right: 6px; }
+  .item .x { color: #444; font-size: 9.2pt; margin-bottom: 2px; }
+  .item .x::before { content: "✕"; color: var(--red); font-weight: 900; margin-right: 6px; }
+  .item .o { background: var(--purple-l); border-left: 4px solid var(--purple); padding: 3px 9px; font-weight: 700; font-size: 9.4pt; line-height: 1.5; margin-bottom: 3px; }
+  .item .o::before { content: "✓"; display: inline-block; background: var(--green); color: #fff; width: 15px; height: 15px; line-height: 15px; text-align: center; border-radius: 3px; font-size: 9pt; margin-right: 6px; }
+  .item .tip { color: var(--gray); font-size: 8.6pt; line-height: 1.45; }
+  .item .tip::before { content: "💡 "; }
+  .item .sos { color: var(--red); font-size: 8.6pt; font-weight: 700; line-height: 1.45; margin-top: 2px; }
+  .item .sos::before { content: "🚨 "; }
+
+  /* card */
+  .card { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; break-inside: avoid; }
+  .card .ct { text-align: center; font-size: 14pt; font-weight: 900; color: var(--purple-d); }
+  .card .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 9px; }
+  .cols { display: flex; gap: 14px; }
+  .cols > div { flex: 1; }
+  .cg { margin-bottom: 8px; }
+  .cg .gh { display: inline-block; background: var(--green); color: #fff; font-size: 8.6pt; font-weight: 800; padding: 1px 9px; border-radius: 3px; margin-bottom: 3px; }
+  .cg ol { margin: 0; padding-left: 0; list-style: none; font-size: 8.9pt; line-height: 1.6; }
+  .cg ol li { display: flex; gap: 6px; }
+  .cg ol li .i { color: var(--purple); font-weight: 800; min-width: 15px; }
+  .call { background: #fdf2f1; border: 1.5px dashed #e39a93; border-radius: 8px; padding: 8px 12px; font-size: 9pt; line-height: 1.65; margin-top: 4px; }
+  .call b { color: var(--red); }
+
+  /* flow chart */
+  .flow { display: flex; flex-direction: column; gap: 0; }
+  .flow .fs { display: flex; align-items: center; gap: 10px; border: 1.5px solid #a9d6cf; border-radius: 8px; padding: 6px 12px; background: #fff; }
+  .flow .fs .tm { flex: 0 0 22mm; color: var(--purple); font-weight: 900; font-size: 9.6pt; }
+  .flow .fs .qq { flex: 1; font-weight: 700; font-size: 9.8pt; }
+  .flow .fs .aa { flex: 0 0 52mm; font-size: 9pt; color: var(--green); font-weight: 700; }
+  .flow .ar { text-align: center; color: #8cc5bc; font-size: 9pt; line-height: 1.2; }
+  .flow .fs.red { border-color: #e9a29c; background: #fdf2f1; }
+  .flow .fs.red .tm, .flow .fs.red .aa { color: var(--red); }
+
+  /* checklist */
+  .chk { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; }
+  .chk .ct { text-align: center; font-size: 13pt; font-weight: 900; color: var(--purple-d); }
+  .chk .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 8px; }
+  .chk ul { list-style: none; padding: 0; margin: 2px 0 8px; font-size: 9.4pt; line-height: 1.55; }
+  .chk ul li { padding: 3px 0; border-bottom: 1px dotted #ddd; }
+  .chk ul li::before { content: "☐"; margin-right: 7px; color: var(--purple); }
+  .fill { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; table-layout: fixed; }
+  .fill td { border: 1px solid #ddd; padding: 6px 8px; }
+  .fill td:nth-child(odd) { background: var(--purple-l); font-weight: 700; width: 20%; }
+  .fill td:nth-child(even) { width: 30%; }
+  .small { font-size: 8.6pt; color: var(--gray); line-height: 1.6; }
+
+  table.q { width: 100%; border-collapse: collapse; font-size: 9.6pt; margin: 2mm 0 4mm; }
+  table.q td { border-bottom: 1px solid var(--line); padding: 3.5px 6px; vertical-align: middle; }
+  table.q td.n { width: 8mm; color: var(--purple); font-weight: 800; }
+  table.q td.b { width: 16mm; text-align: center; color: var(--purple); font-weight: 700; white-space: nowrap; }
+  table.q tr.hot td.n::after { content: "★"; color: #e85d4a; margin-left: 1px; }
+
+  table.log { width: 100%; border-collapse: collapse; font-size: 9pt; margin: 2mm 0 4mm; }
+  table.log th { background: var(--purple-l); color: var(--purple-d); padding: 5px 4px; border: 1px solid #bfe0da; font-weight: 800; }
+  table.log td { border: 1px solid #cfe7e2; padding: 9px 5px; text-align: center; }
+  table.log td:first-child { font-weight: 700; background: #f5fbfa; }
+
+  table.memo { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; }
+  table.memo td { border: 1px solid #cfe7e2; padding: 7px 8px; vertical-align: top; }
+  table.memo td.lbl { background: var(--purple-l); font-weight: 700; width: 24%; }
+  .lines { height: 9mm; border-bottom: 1px dotted #aaa; }
+
+  .faq .q { font-weight: 800; margin-top: 4mm; }
+  .faq .a { margin: 1mm 0 0; }
+
+  ol.guide { padding-left: 18px; font-size: 9.2pt; line-height: 1.6; }
+  ol.guide li { margin-bottom: 3px; }
+  .disc { border: 2px solid #333; border-radius: 4px; padding: 10px 14px; margin: 4mm 0; font-size: 9.3pt; line-height: 1.65; break-inside: avoid; }
+  .disc .dh { font-weight: 900; font-size: 11pt; margin-bottom: 4px; }
+  .disc p { margin: 0 0 6px; }
+  .colophon { margin-top: 5mm; padding-top: 4mm; border-top: 1px solid var(--line); text-align: center; font-size: 9.6pt; line-height: 1.7; color: #444; }
+  .colophon .bt { font-size: 12pt; font-weight: 900; color: var(--text); }
+
+  .slogan { color: var(--purple); font-weight: 800; font-size: 10.4pt; margin-bottom: 3mm; }
+  .slogan span { display:block; color: var(--gray); font-weight: 500; font-size: 9.6pt; }
+
+.item{margin-bottom:1.5mm;padding:4px 11px 3px}.item .o{line-height:1.42;font-size:9.1pt}.item .x{font-size:8.9pt;margin-bottom:1px}.item .hd{font-size:10.2pt;margin-bottom:1px}.item .tip,.item .sos{font-size:8.4pt}.grp{margin:2mm 0 2mm}.tight .item{padding:3px 11px 2px;margin-bottom:1.2mm}.tight .item .o{line-height:1.36}.tight .sum{margin:3mm 0 0;padding:8px 14px}
+
+@page { size: auto; }
+html { background: #efedf3; }
+body { max-width: 640px; margin: 0 auto; background: #fff; font-size: 17px; line-height: 1.75; padding: 0 0 90px; }
+section { padding: 26px 20px 10px; scroll-margin-top: 56px; }
+.pb { break-before: auto; border-top: 10px solid #efedf3; }
+p { margin: 0 0 12px; }
+.cover { height: auto; min-height: 78vh; padding-top: 40px; }
+.series { font-size: 15px; margin-bottom: 28px; }
+.keyword { font-size: 40px; }
+.title { font-size: 24px; }
+.hook { font-size: 16px; }
+.tags span { font-size: 13px; }
+.cover-foot { font-size: 15px; margin-top: 30px; }
+.cover-foot .muted { font-size: 13px; }
+h1.sec, h2.pt { font-size: 22px; }
+h3 { font-size: 19px; margin: 26px 0 10px; }
+h4 { font-size: 17px; }
+table.toc td { font-size: 16px; padding: 13px 4px; }
+table.toc td.k { width: 52px; }
+table.toc a { color: inherit; text-decoration: none; display: block; }
+table.toc a::after { content: " ›"; color: var(--purple); font-weight: 800; }
+table.t { display: block; overflow-x: auto; }
+table.t th, table.t td { font-size: 15px; padding: 7px 8px; line-height: 1.55; }
+.notice { font-size: 15px; }
+.small, .muted { font-size: 14px; }
+.ch-head .big { font-size: 34px !important; }
+.ch-head .lab, .ch-head .sub, .ch-head .desc { font-size: 15px !important; }
+.mentor p, .sum p { font-size: 16px; }
+.grp { font-size: 16px; margin: 18px 0 8px !important; }
+.cols { display: block !important; }
+.chk .ct, .card .ct { font-size: 19px; }
+.chk .cs, .card .cs { font-size: 14px; }
+.chk td, .card li, .card td { font-size: 15px; }
+.faq .q { font-size: 17px; } .faq .a { font-size: 16px; }
+.guide li, .disc p { font-size: 14px; }
+.colophon { font-size: 14px; }
+/* 누르면 펼치는 항목 */
+details.item { border: 1px solid var(--line); border-radius: 12px; margin: 0 0 10px !important; padding: 0 !important; background: #fff; }
+details.item summary { list-style: none; cursor: pointer; padding: 12px 14px; display: flex; gap: 10px; align-items: flex-start; }
+details.item summary::-webkit-details-marker { display: none; }
+details.item .no { min-width: 30px; height: 26px; border-radius: 13px; background: var(--purple); color: #fff !important;
+  font-size: 13px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin: 1px 0 0 !important; }
+details.item .st { flex: 1; }
+details.item .st b.h { display: block; font-size: 17px; font-weight: 800; line-height: 1.45; }
+details.item .st .x { font-size: 14.5px !important; color: #555; margin: 3px 0 0 !important; font-weight: 400; }
+details.item .ar { color: var(--purple); font-size: 18px; transition: transform .2s; margin-top: 1px; }
+details.item[open] .ar { transform: rotate(90deg); }
+details.item[open] summary { background: var(--purple-l); border-radius: 12px 12px 0 0; }
+details.item .bd { padding: 10px 14px 12px 14px; }
+.blank { display: inline-block; width: 64px; border-bottom: 1.5px solid #999; margin: 0 3px; }
+table.memo, table.memo tbody { display: block; width: 100%; } table.memo tr { display: flex; } table.memo td { font-size: 15px; } table.memo td.lbl { flex: 0 0 74px; }
+* { overflow-wrap: anywhere; }
+details.item .o { font-size: 16px !important; line-height: 1.6 !important; }
+details.item .tip, details.item .sos { font-size: 14.5px !important; margin-top: 6px; }
+.hint { font-size: 14px; color: var(--gray); text-align: center; margin: 0 0 12px; }
+/* 체크 칸 */
+label.ck { display: inline-flex; align-items: center; gap: 3px; cursor: pointer; margin: 2px 10px 2px 0; }
+label.ck input { width: 19px; height: 19px; accent-color: var(--purple); margin: 0 2px 0 0; }
+/* 위쪽 막대·버튼 */
+.bar { position: sticky; top: 0; z-index: 9; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line);
+  display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; font-size: 14px; font-weight: 800; color: var(--purple-d); }
+.bar a { background: var(--purple); color: #fff; text-decoration: none; border-radius: 18px; padding: 6px 14px; font-size: 14px; }
+.cta { margin: 22px 0; }
+.cta .ch { text-align: center; font-weight: 800; font-size: 17px; margin-bottom: 10px; }
+.cta a { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); border: 2px solid var(--purple);
+  border-radius: 14px; padding: 12px 14px; margin-bottom: 10px; background: #fff; }
+.cta a .ic { font-size: 26px; }
+.cta a b { display: block; font-size: 17px; color: var(--purple-d); }
+.cta a small { display: block; font-size: 13.5px; color: var(--gray); }
+.cta a .ar { margin-left: auto; color: var(--purple); font-weight: 900; font-size: 22px; }
+.navtop { display: none; }
+
+
+.bar { gap: 8px; }
+.bar > span:nth-child(2) { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar > span:last-child { display: flex; gap: 6px; flex: 0 0 auto; }
+.bar a { white-space: nowrap; flex: 0 0 auto; }
+.bar .back { background: #fff !important; color: var(--purple) !important; border: 1.5px solid var(--purple); }
+.cta .ch { font-size: 17px; }
+.more { text-align: center; font-size: 13.5px; color: #888; margin: 4px 0 18px; line-height: 1.9; }
+.more a { color: #666; }
+
+
+:root { --purple: #0f766e; --purple-d: #0b5752; --purple-l: #e7f4f2; }
+.inapp { background: #fff7d6; color: #5a4600; font-size: 14px; padding: 10px 14px; line-height: 1.5; border-bottom: 1px solid #ecd98f; }
+.inapp a { color: var(--purple-d); font-weight: 800; margin-left: 6px; }
+#guide { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: none; align-items: flex-end; justify-content: center; z-index: 99; }
+#guide.on { display: flex; }
+.gbox { background: #fff; width: 100%; max-width: 520px; border-radius: 20px 20px 0 0; padding: 22px 22px 28px; font-size: 16px; line-height: 1.65; color: #222; }
+.gt { display: block; font-size: 20px; margin-bottom: 10px; color: var(--purple-d); }
+.gl { padding-left: 22px; margin: 8px 0; } .gl li { margin: 8px 0; }
+.gw { background: var(--purple-l); border-radius: 10px; padding: 10px 12px; font-size: 15px; }
+.gs { color: #777; font-size: 13.5px; }
+.gn { font-size: 14.5px; color: #555; border-top: 1px dashed #ddd; padding-top: 10px; margin-top: 12px; }
+.gbtn, .gclose, .gcopy { display: block; width: 100%; text-align: center; border-radius: 12px; padding: 13px; font-size: 16px; font-weight: 800; margin-top: 10px; border: 0; text-decoration: none; font-family: inherit; }
+.gbtn { background: var(--purple); color: #fff; }
+.gcopy { background: #fff; color: var(--purple-d); border: 1.5px solid var(--purple); }
+.gclose { background: #eee; color: #444; }
+.standalone [data-save] { display: none !important; }
+</style></head><body data-page="book" data-key="throat"><div class="bar"><a class="back" href="./">‹ 책장</a><span>침 삼킬 때 목이 아플 때 30</span><span><a href="#toc">목차</a> <a href="#" id="openall" style="background:#fff;color:var(--purple);border:1.5px solid var(--purple)">펼치기</a></span></div>
+<section class="cover">
+  <div class="series">건강마컨 건강백서 · 우리 가족</div>
+  <div class="keyword">목 아픔</div>
+  <div class="title">침 삼킬 때 목이 아플 때 30<br>겨울 목감기부터 병원 가야 할 신호까지</div>
+  <div class="hook">"침만 삼켜도 따끔해." "엄마 목소리가 왜 그래?"<br>물·습도·목 쉬기부터 아이에게 안 옮기기, 부모님 삼킴 신호까지 30가지<br>하루 목 관리 카드 · 🚨 병원 신호 카드 · 이번 주 체크 6</div>
+  <div class="tags"><span>목 아픔</span><span>침 삼킬 때 통증</span><span>겨울 목감기</span><span>목 건조</span><span>육아맘</span><span>부모님 건강</span></div>
+  <div class="cover-foot">
+    <div class="slogan">건강하고 단단한 마인드컨트롤<span>몸도 마음도 단단한 엄마는 무엇이든 해낼 수 있어요</span></div>
+    지은이 <b>건강마컨</b><br>
+    펴낸곳 <b>건강마컨 건강백서</b><br>
+    <span class="muted">2026년 12월 기준</span>
+  </div>
+</section>
+
+<section id="toc" class="pb">
+  <h1 class="sec">목차</h1>
+  <table class="toc">
+    <tr><td class="k"><a href="#start">시작</a></td><td><a href="#start">프롤로그 · "엄마, 목소리가 왜 그래?"</a></td></tr>
+    <tr><td class="k"><a href="#ch1">1장</a></td><td><a href="#ch1">겨울에 목이 아픈 이유 · 건조한 공기·감기·목 많이 쓰기</a></td></tr>
+    <tr><td class="k"><a href="#ch2">2장</a></td><td><a href="#ch2">3대 착각 vs 원칙 4가지 · 물 · 습도 · 목 쉬기 · 신호 보기</a></td></tr>
+    <tr><td class="k"><a href="#ch3">3장</a></td><td><a href="#ch3">체크 1 물·공기·목 쓰기·생활 (상황 1~15)</a></td></tr>
+    <tr><td class="k"><a href="#ch4">4장</a></td><td><a href="#ch4">체크 2 아이·부모님 챙기기·🚨 병원 신호 (상황 16~30)</a></td></tr>
+    <tr><td class="k"><a href="#appx">5장</a></td><td><a href="#appx">부록 · 하루 목 관리 카드 · 🚨 병원 신호 카드 · 이번 주 체크 6</a></td></tr>
+    <tr><td class="k"><a href="#end">끝</a></td><td><a href="#end">에필로그 · 자주 묻는 질문 · 이용 안내 · 면책조항 · 판권</a></td></tr>
+  </table>
+  <div class="notice red">
+    <b>이럴 땐 집에서 버티지 마세요.</b> <b>침을 못 삼켜 흘림 · 입을 잘 못 벌림 · 목소리가 입에 뭘 문 것처럼 웅얼거림 · 숨쉬기 힘듦</b>이 있으면 <b>오늘 바로 응급실</b>로 가요(숨이 막히면 <b>119</b>). 그 밖에 목 한쪽만 붓고 심하게 아픔, 고열이 계속됨, 3일 넘게 열·통증이 심해짐, 목 아픔이 1주 넘게 낫지 않음, 쉰 목소리가 2주 넘게 이어짐, 피 섞인 가래, 목에 만져지는 덩어리가 있으면 <b>이비인후과·내과 진료</b>를 받으세요. 약은 진료받고 안내받은 대로 써요.
+  </div>
+  <p></p>
+  <div class="notice">
+    이 책은 겨울에 목이 자주 아픈 육아맘과 그 가족(아이·부모님)이 생활에서 해 볼 수 있는 <b>일반적인 목 관리 순서</b>와 병원에 가야 할 신호를 담은 참고 자료예요. 질병관리청 국가건강정보포털의 인두염·감기 관련 일반 안내를 참고해 정리했어요. 목이 아픈 원인과 증상은 사람마다 다르니, 걱정되면 <b>이비인후과·내과 전문의</b>와 상의하세요.
+  </div>
+</section>
+
+<section id="start" class="pb">
+  <h2 class="pt">프롤로그 · "엄마, 목소리가 왜 그래?"</h2>
+  <p>아침에 일어나 침을 삼키는데 목이 따끔해요. 밤새 보일러를 틀어 둔 방은 바짝 말라 있고, 어제는 아이 감기를 간호하며 몇 번이나 안아 줬어요. 아이가 묻네요. "엄마, 목소리가 왜 그래?"</p>
+  <p>겨울 목 아픔은 대부분 <b>건조한 공기와 감기</b>에서 시작해요. 많은 경우 며칠 쉬면서 나아지지만, 그동안 물을 덜 마시고, 목을 계속 쓰고, 아이에게 옮기고, 부모님의 삼킴 불편을 "감기겠지" 하고 넘기기 쉬워요.</p>
+  <p>이 책의 순서는 네 가지예요. <b>물 자주 → 습도 챙기기 → 목 쉬기 → 신호 보기.</b> 그리고 집에서 버티면 안 되는 신호는 따로 카드로 정리했어요.</p>
+  <div class="mentor">
+    <div class="lb">멘토의 따뜻한 조언</div>
+    <p>목이 아픈 날은 <b>"말 줄이고 물 늘리는 날"</b>이에요. 아이에게 "오늘 엄마 목이 쉬는 날이야"라고 먼저 말해 두면 마음도 편해져요.</p>
+  </div>
+  <h4>이 책 사용법</h4>
+  <ol class="use">
+    <li>1장 표로 <b>내 목이 왜 아픈지</b> 요즘 생활을 먼저 떠올려요.</li>
+    <li>3·4장 30가지 중 <b>지금 바로 바꿀 수 있는 것</b> 세 개만 골라요.</li>
+    <li>부록 <b>🚨 병원 신호 카드</b>는 사진으로 저장하고, 부모님께도 보내 드려요.</li>
+  </ol>
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=geongang&amp;nt_medium=shelf&amp;nt_detail=eb_throat_shelf" data-hit="shop-throat" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>닥터코어런 스토어</b><small>엄마·가족 생활 건강 용품 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>건강마컨 책장 무료 전자책 45권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/gcmind_7/" target="_blank" rel="noopener">인스타 @gcmind_7</a> · <a href="https://drive.google.com/file/d/16yM2WTfr8K9-MVHW7WCISnKbIcsNA66y/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/koko7" target="_blank" rel="noopener">링크 모음</a></div>
+</section>
+
+<section id="ch1" class="pb">
+  <div class="ch-head">
+    <div class="lab">제1장 · 원인</div>
+    <div class="big">겨울에 목이 아픈 이유</div>
+    <div class="sub">건조한 공기 · 감기 · 목 많이 쓰기</div>
+    <div class="desc">목 아픔은 대부분 감기 같은 바이러스 감염과 건조한 공기에서 시작해요.</div>
+  </div>
+  <h3>겨울에 목을 힘들게 하는 장면</h3>
+  <table class="t">
+    <tr><th style="width:26%">장면</th><th>목에 일어나는 일</th></tr>
+    <tr><td>난방한 방에서 잠</td><td>공기가 건조해 아침에 목이 바짝 마르고 따끔해요</td></tr>
+    <tr><td>입 벌리고 자기</td><td>코가 막혀 입으로 숨 쉬면 목이 더 말라요</td></tr>
+    <tr><td>아이 감기 간호</td><td>가까이 안고 돌보다 감기가 옮기 쉬워요</td></tr>
+    <tr><td>큰 소리로 부르기·노래</td><td>목을 많이 쓰면 목이 붓고 쉬기 쉬워요</td></tr>
+    <tr><td>물을 덜 마심</td><td>겨울엔 갈증을 덜 느껴 목이 더 마르기 쉬워요</td></tr>
+    <tr><td>담배 연기</td><td>흡연·간접흡연은 목을 자극해요</td></tr>
+  </table>
+  <h3>며칠 쉬며 지켜볼 때와 진료가 필요할 때</h3>
+  <table class="t">
+    <tr><th style="width:36%">이런 모습이면</th><th>이렇게</th></tr>
+    <tr><td>따끔함·건조함·가벼운 콧물·기침</td><td>물·습도·목 쉬기로 며칠 지켜보기</td></tr>
+    <tr><td>3일 넘게 열·통증이 심해짐 · 목 아픔 1주 넘게 · 쉰 목소리 2주 넘게</td><td>미루지 말고 <b>이비인후과·내과</b></td></tr>
+    <tr><td>고열이 계속됨 · 목 한쪽만 붓고 심하게 아픔</td><td><b>이비인후과·내과</b>에서 원인 확인</td></tr>
+    <tr><td>침 흘림 · 입을 잘 못 벌림 · 웅얼거리는 목소리 · 숨쉬기 힘듦</td><td><b>오늘 바로 응급실</b> (숨 막히면 <b>119</b>)</td></tr>
+  </table>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>오늘 자는 방의 공기가 얼마나 건조한지 살펴봐요. 목 아픔은 <b>공기·물·목 쓰기</b>부터 바꾸는 게 시작이에요.</p>
+  </div>
+</section>
+
+<section id="ch2" class="pb">
+  <div class="ch-head">
+    <div class="lab">제2장 · 원칙</div>
+    <div class="big">3대 착각 vs 원칙 4가지</div>
+    <div class="sub">물 · 습도 · 목 쉬기 · 신호 보기</div>
+    <div class="desc">집에서 할 일은 단순해요. 대신 신호는 놓치지 않아요.</div>
+  </div>
+  <h3>목 아픔 3대 착각</h3>
+  <table class="t">
+    <tr><th style="width:42%">✕ 흔한 오해</th><th>✓ 이렇게 바꿔요</th></tr>
+    <tr><td>"목 아플 땐 속삭이면 덜 힘들지"</td><td>속삭이는 것도 목에 힘이 들어가요. <b>말을 줄이는 게</b> 쉬는 거예요</td></tr>
+    <tr><td>"목감기는 참으면 다 나아"</td><td>대부분 나아지지만 <b>🚨 신호</b>가 있으면 진료가 먼저예요</td></tr>
+    <tr><td>"남이 먹던 약 먹으면 빨리 낫겠지"</td><td>원인마다 다르니 약은 <b>진료받고 안내대로</b> 써요</td></tr>
+  </table>
+  <h3>원칙 4가지</h3>
+  <table class="t">
+    <tr><th style="width:22%">원칙</th><th>방법</th></tr>
+    <tr><td>① 물 자주</td><td>미지근한 물을 조금씩 자주 · 목이 마르기 전에</td></tr>
+    <tr><td>② 습도</td><td>난방한 방은 가습기·젖은 빨래 · 가습기는 자주 씻기</td></tr>
+    <tr><td>③ 목 쉬기</td><td>말 줄이기 · 큰 소리·속삭임 모두 자제 · 충분히 자기</td></tr>
+    <tr><td>④ 신호 보기</td><td>열·통증·삼킴·숨쉬기를 하루 두 번 살피기 · 🚨 신호면 진료</td></tr>
+  </table>
+  <div class="mentor">
+    <div class="lb">멘토의 따뜻한 조언</div>
+    <p>목이 아플 땐 <b>"물병은 눈앞에"</b>. 식탁·소파·침대 옆에 하나씩 두면 하루 물이 저절로 늘어요.</p>
+  </div>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>물병 하나를 <b>지금 앉은 자리 옆</b>에 두고, 오늘은 큰 소리로 부르는 대신 아이 곁으로 가서 말해 봐요.</p>
+  </div>
+</section>
+
+<section id="ch3" class="pb tight">
+  <div class="ch-head compact">
+    <div class="lab">제3장 · 체크 1</div>
+    <div class="big">상황 1 → 15</div>
+    <div class="sub">물 · 공기 · 목 쓰기 · 생활</div>
+    <div class="desc">하루에 가장 자주 하는 일부터 바꿔요.</div>
+  </div>
+  <p class="hint">✕ 흔한 모습을 누르면 ✓ 바꾸는 방법이 펼쳐져요</p><div class="grp">[물과 먹는 것] 상황 1~5</div>
+  <details class="item"><summary><span class="no">01</span><span class="st"><b class="h">목이 아파서 물도 덜 마실 때</b><div class="x">삼킬 때 아프니 물도 참기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">목이 마르면 더 따끔해요. <b>미지근한 물을 한 모금씩 자주</b> 마셔요. 한 번에 많이보다 조금씩 여러 번이 편해요.</div></div></details>
+  <details class="item"><summary><span class="no">02</span><span class="st"><b class="h">뜨거운 차를 후후 불며 마실 때</b><div class="x">"뜨거워야 목이 풀리지"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">너무 뜨거운 음료는 아픈 목을 자극할 수 있어요. <b>따뜻하거나 미지근하게</b> 식혀서 마셔요.</div></div></details>
+  <details class="item"><summary><span class="no">03</span><span class="st"><b class="h">밥 먹기가 힘들 때</b><div class="x">아프니까 굶기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">삼키기 편한 <b>죽·수프처럼 부드러운 음식</b>을 조금씩 먹어요. 맵고 짜고 거친 음식은 목이 나을 때까지 잠시 쉬어요.</div></div></details>
+  <details class="item"><summary><span class="no">04</span><span class="st"><b class="h">커피만 계속 마실 때</b><div class="x">물 대신 커피 서너 잔</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">커피를 마셔도 <b>물은 따로</b> 챙겨요. 물병을 눈에 보이는 곳에 두면 잊지 않아요.</div></div></details>
+  <details class="item"><summary><span class="no">05</span><span class="st"><b class="h">미지근한 소금물 가글을 들었을 때</b><div class="x">진하게 타서 하루에 수십 번</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">미지근한 소금물 가글은 목이 아플 때 <b>흔히 쓰는 방법</b>이에요. 너무 진하지 않게, 삼키지 말고 뱉어요. 따갑거나 불편하면 멈춰요. 어린아이는 삼킬 수 있으니 하지 않아요.</div></div></details>
+  <div class="grp">[집 공기와 잠] 상황 6~9</div>
+  <details class="item"><summary><span class="no">06</span><span class="st"><b class="h">보일러 켜고 자면 아침 목이 바짝 마를 때</b><div class="x">가습은 아이 방만</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">내가 자는 방도 <b>가습기나 젖은 빨래</b>로 습도를 챙겨요. 가습기는 물을 매일 갈고 자주 씻어요.</div></div></details>
+  <details class="item"><summary><span class="no">07</span><span class="st"><b class="h">코가 막혀 입으로 숨 쉬고 잘 때</b><div class="x">입 벌리고 자서 아침마다 따끔</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">입으로 숨 쉬면 목이 더 말라요. 자기 전 <b>방 습도</b>를 챙기고, 코막힘이 오래가면 진료로 원인을 확인해요.</div></div></details>
+  <details class="item"><summary><span class="no">08</span><span class="st"><b class="h">환기는 추워서 안 할 때</b><div class="x">하루 종일 창문 꽁꽁</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">감기 걸린 가족이 있으면 공기가 고이지 않게 <b>짧게 자주 환기</b>해요. 아이·부모님이 찬 바람을 직접 맞지 않게 다른 방에 있을 때 해요.</div></div></details>
+  <details class="item"><summary><span class="no">09</span><span class="st"><b class="h">아이 재우고 늦게까지 깨어 있을 때</b><div class="x">밤 1시까지 휴대폰</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">목이 아플 땐 <b>잠이 쉼</b>이에요. 아이 잘 때 같이 일찍 자는 날을 만들어요.</div></div></details>
+  <div class="grp">[목 쓰기] 상황 10~13</div>
+  <details class="item"><summary><span class="no">10</span><span class="st"><b class="h">아이를 큰 소리로 부를 때</b><div class="x">"밥 먹어!" 거실에서 방까지</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">목이 아픈 날은 <b>아이 곁으로 가서</b> 말해요. 손뼉·작은 종처럼 "모이자" 신호를 정해 두면 목을 덜 써요.</div></div></details>
+  <details class="item"><summary><span class="no">11</span><span class="st"><b class="h">목이 아파서 속삭일 때</b><div class="x">속삭이면 괜찮겠지</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">속삭이는 것도 목에 힘이 들어가요. 쉬어야 할 땐 <b>말 자체를 줄이고</b> 필요하면 메모·문자로.</div></div></details>
+  <details class="item"><summary><span class="no">12</span><span class="st"><b class="h">그림책을 실감 나게 오래 읽어 줄 때</b><div class="x">목이 쉬어도 매일 밤 열 권</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">목이 아픈 날은 <b>한 권만</b>, 오디오북이나 아빠 차례로 바꿔요. "엄마 목이 쉬는 날"이라고 말해 주면 아이도 이해해요.</div></div></details>
+  <details class="item"><summary><span class="no">13</span><span class="st"><b class="h">헛기침을 자주 할 때</b><div class="x">목이 칼칼해서 "큼큼"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">잦은 헛기침은 목을 더 자극할 수 있어요. <b>물 한 모금</b>으로 대신해 봐요.</div></div></details>
+  <div class="grp">[생활] 상황 14~15</div>
+  <details class="item"><summary><span class="no">14</span><span class="st"><b class="h">가족 중에 담배 피우는 사람이 있을 때</b><div class="x">베란다에서 피우면 괜찮다고</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">흡연과 간접흡연은 목을 자극해요. 목이 아픈 동안엔 <b>집 안팎 담배 연기를 피하고</b>, 금연은 보건소 금연클리닉에서 도움을 받을 수 있어요.</div></div></details>
+  <details class="item"><summary><span class="no">15</span><span class="st"><b class="h">아파도 쉬지 않고 집안일을 다 할 때</b><div class="x">"엄마는 아프면 안 돼"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">목 아픈 날은 <b>몸도 쉬어야</b> 해요. 오늘 할 일 중 하나는 미루거나 가족에게 맡겨요.</div></div></details>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>오늘은 <b>물 한 모금씩 자주 + 자는 방 습도 + 말 줄이기</b>. 저녁에 목 상태를 아침과 비교해 봐요.</p>
+  </div>
+</section>
+
+<section id="ch4" class="pb tight">
+  <div class="ch-head compact">
+    <div class="lab">제4장 · 체크 2</div>
+    <div class="big">상황 16 → 30</div>
+    <div class="sub">아이에게 안 옮기기 · 부모님 챙기기 · 🚨 병원 신호</div>
+    <div class="desc">내 목, 아이, 부모님까지. 그리고 버티면 안 되는 신호.</div>
+  </div>
+  <div class="grp">[아이에게 안 옮기기] 상황 16~19</div>
+  <details class="item"><summary><span class="no">16</span><span class="st"><b class="h">목이 아픈데 아이를 계속 안아 줄 때</b><div class="x">얼굴 맞대고 뽀뽀</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">감기는 가까이 있을수록 잘 옮아요. 아이를 돌볼 땐 <b>마스크</b>를 쓰고, 얼굴을 맞대는 뽀뽀는 잠시 쉬어요.</div></div></details>
+  <details class="item"><summary><span class="no">17</span><span class="st"><b class="h">기침·재채기를 손으로 막을 때</b><div class="x">손으로 막고 그 손으로 아이 손 잡기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">기침·재채기는 <b>휴지나 옷소매</b>로 가리고, 그 뒤엔 <b>손을 씻어요</b>. 아이 밥 차리기 전에도 한 번 더.</div></div></details>
+  <details class="item"><summary><span class="no">18</span><span class="st"><b class="h">컵·수건을 같이 쓸 때</b><div class="x">물컵 하나로 온 가족</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">아픈 동안엔 <b>컵·수건·숟가락을 따로</b> 써요. 아이 먹던 음식 맛보기도 잠시 쉬어요.</div></div></details>
+  <details class="item"><summary><span class="no">19</span><span class="st"><b class="h">아이도 목이 아프다고 할 때</b><div class="x">엄마 감기약 나눠 먹이기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">아이는 어른 약을 함께 먹지 않아요. 아이가 잘 못 먹고 잘 못 마시거나 열이 나면 <b>소아청소년과</b>에서 확인해요.</div><div class="sos">아이가 침을 흘리며 못 삼키거나 숨쉬기 힘들어하면 오늘 바로 응급실(숨 막히면 119).</div></div></details>
+  <div class="grp">[부모님 챙기기] 상황 20~23</div>
+  <details class="item"><summary><span class="no">20</span><span class="st"><b class="h">부모님이 "목이 칼칼한 건 늘 그래" 하실 때</b><div class="x">통화로 "괜찮지?"만 묻기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">"열은 없어요? 물 삼킬 때 아파요? 얼마나 됐어요?" <b>세 가지를 구체적으로</b> 여쭤봐요.</div></div></details>
+  <details class="item"><summary><span class="no">21</span><span class="st"><b class="h">부모님이 식사 때 자주 사레들릴 때</b><div class="x">"나이 들면 다 그래"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">삼킴이 계속 불편하면 음식·물이 기도로 넘어갈 위험이 커질 수 있어요. <b>사레가 잦거나 삼키기가 계속 불편하면 진료</b>를 받으시도록 해요.</div></div></details>
+  <details class="item"><summary><span class="no">22</span><span class="st"><b class="h">부모님 목소리가 몇 주째 쉬어 있을 때</b><div class="x">감기 끝물이겠지</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">쉰 목소리가 <b>2주 넘게</b> 이어지면 이비인후과에서 확인해요.</div></div></details>
+  <details class="item"><summary><span class="no">23</span><span class="st"><b class="h">부모님 목에 만져지는 게 있을 때</b><div class="x">"아프지 않으니 괜찮아"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">아프지 않아도 <b>목에 만져지는 덩어리</b>가 있으면 진료로 확인해요. 병원 같이 가는 날을 먼저 잡아 드려요.</div></div></details>
+  <div class="grp">[🚨 병원에 가야 할 신호] 상황 24~30</div>
+  <details class="item"><summary><span class="no">24</span><span class="st"><b class="h">침도 못 삼켜 흘릴 정도일 때</b><div class="x">"하루만 더 참아 보자"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">침을 삼키지 못해 흘릴 만큼 아프면 <b>오늘 바로 응급실</b>로 가요.</div></div></details>
+  <details class="item"><summary><span class="no">25</span><span class="st"><b class="h">숨쉬기가 힘들 때</b><div class="x">"목이 부어서 그래"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">숨쉬기가 힘들면 <b>오늘 바로 응급실</b>로, 숨이 막히면 <b>바로 119</b>에 연락해요.</div><div class="sos">기다리지 말고 바로.</div></div></details>
+  <details class="item"><summary><span class="no">26</span><span class="st"><b class="h">입을 잘 못 벌리고 목소리가 웅얼거릴 때</b><div class="x">입에 뜨거운 감자를 문 듯한 목소리</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">입이 잘 안 벌어지거나 <b>목소리가 웅얼거리면</b> 목 깊은 곳 염증 신호일 수 있어요. <b>오늘 바로 응급실</b>로 가요.</div></div></details>
+  <details class="item"><summary><span class="no">27</span><span class="st"><b class="h">목 한쪽만 붓고 심하게 아플 때</b><div class="x">한쪽만 아프니 괜찮겠지</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">한쪽만 유난히 붓고 심하게 아프면 <b>이비인후과·내과</b>에서 원인을 확인해요.</div></div></details>
+  <details class="item"><summary><span class="no">28</span><span class="st"><b class="h">고열이 계속되거나 3일 넘게 심해질 때</b><div class="x">해열만 하며 버티기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o"><b>고열이 계속되거나</b>, 3일 넘게 열·통증이 심해지거나, <b>1주 넘게 낫지 않으면</b> 이비인후과·내과로 가요.</div></div></details>
+  <details class="item"><summary><span class="no">29</span><span class="st"><b class="h">가래에 피가 섞여 나올 때</b><div class="x">목이 헐어서 그렇겠지</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">가래에 <b>피가 섞여</b> 나오면 진료로 확인해요.</div></div></details>
+  <details class="item"><summary><span class="no">30</span><span class="st"><b class="h">목 아픔 1주, 쉰 목소리 2주 넘게 갈 때</b><div class="x">"원래 목이 약해"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">목 아픔이 <b>1주 넘게</b> 낫지 않으면 이비인후과·내과로, 쉰 목소리가 <b>2주 넘게</b> 이어지면 이비인후과에서 원인을 확인해요.</div></div></details>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>오늘 부록 <b>🚨 병원 신호 카드</b>를 사진으로 저장하고, 부모님께도 보내 드려요.</p>
+  </div>
+</section>
+
+<section id="appx" class="pb">
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=geongang&amp;nt_medium=shelf&amp;nt_detail=eb_throat_shelf" data-hit="shop-throat" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>닥터코어런 스토어</b><small>엄마·가족 생활 건강 용품 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>건강마컨 책장 무료 전자책 45권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/gcmind_7/" target="_blank" rel="noopener">인스타 @gcmind_7</a> · <a href="https://drive.google.com/file/d/16yM2WTfr8K9-MVHW7WCISnKbIcsNA66y/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/koko7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="chk nobreak">
+    <div class="ct">하루 목 관리 카드 · 사진으로 저장해요</div>
+    <div class="cs">물 자주 · 습도 · 목 쉬기 · 신호 보기</div>
+    <table class="memo">
+      <tr><td class="lbl">아침</td><td><label class="ck"><input type="checkbox">일어나서 미지근한 물 한 컵 </label>· <label class="ck"><input type="checkbox">열</label>·목 상태 확인</td></tr>
+      <tr><td class="lbl">낮</td><td><label class="ck"><input type="checkbox">물병은 눈앞에 </label>· <label class="ck"><input type="checkbox">큰 소리 대신 곁에 가서 말하기</label></td></tr>
+      <tr><td class="lbl">식사</td><td><label class="ck"><input type="checkbox">부드러운 음식 </label>· <label class="ck"><input type="checkbox">너무 뜨겁거나 매운 것 쉬기</label></td></tr>
+      <tr><td class="lbl">아이와</td><td><label class="ck"><input type="checkbox">마스크 </label>· <label class="ck"><input type="checkbox">기침은 소매로 </label>· <label class="ck"><input type="checkbox">손 씻기 </label>· <label class="ck"><input type="checkbox">컵</label>·수건 따로</td></tr>
+      <tr><td class="lbl">밤</td><td><label class="ck"><input type="checkbox">자는 방 습도 </label>· <label class="ck"><input type="checkbox">가습기 물 갈기 </label>· <label class="ck"><input type="checkbox">일찍 자기</label></td></tr>
+      <tr><td class="lbl">하루 두 번</td><td><label class="ck"><input type="checkbox">열 </label>· <label class="ck"><input type="checkbox">삼킴 </label>· <label class="ck"><input type="checkbox">숨쉬기 </label>· <label class="ck"><input type="checkbox">목소리 → 🚨 신호면 진료</label></td></tr>
+    </table>
+  </div>
+  <div class="chk nobreak" style="margin-top:6mm">
+    <div class="ct">목 아픔 기록 · 진료 갈 때 보여 줘요</div>
+    <div class="cs">언제부터 · 얼마나 · 무엇이 같이</div>
+    <table class="memo">
+      <tr><td class="lbl">시작한 날</td><td><span class="blank"></span> 월 <span class="blank"></span> 일 · 오늘로 <span class="blank"></span> 일째</td></tr>
+      <tr><td class="lbl">열</td><td><label class="ck"><input type="checkbox">없음 </label>· <label class="ck"><input type="checkbox">있음 (가장 높았던 때 </label><span class="blank"></span> )</td></tr>
+      <tr><td class="lbl">같이 있는 증상</td><td><label class="ck"><input type="checkbox">콧물 </label>· <label class="ck"><input type="checkbox">기침 </label>· <label class="ck"><input type="checkbox">쉰 목소리 </label>· <label class="ck"><input type="checkbox">귀 통증 </label>· <label class="ck"><input type="checkbox">기타 </label><span class="blank"></span></td></tr>
+      <tr><td class="lbl">가족</td><td>같이 아픈 사람: <span class="blank"></span> (아이·배우자·부모님)</td></tr>
+    </table>
+  </div>
+</section>
+
+<section class="pb">
+  <div class="card nobreak">
+    <div class="ct">🚨 병원에 가야 할 신호 · 사진으로 저장해요</div>
+    <div class="cs">가벼운 목 아픔은 물·습도·쉼으로 · 아래 신호는 진료가 먼저</div>
+    <div class="cols">
+      <div>
+        <div class="cg"><span class="gh">오늘 바로 응급실</span><ol>
+          <li><span class="i">1</span>숨이 막힘 → 바로 119</li>
+          <li><span class="i">2</span>숨쉬기 힘듦</li>
+          <li><span class="i">3</span>침도 못 삼켜 흘림</li>
+          <li><span class="i">4</span>입을 잘 못 벌림</li>
+          <li><span class="i">5</span>목소리가 웅얼거림</li></ol></div>
+      </div>
+      <div>
+        <div class="cg"><span class="gh">이비인후과·내과 진료</span><ol>
+          <li><span class="i">6</span>목 한쪽만 붓고 심하게 아픔</li>
+          <li><span class="i">7</span>고열 계속 · 3일 넘게 심해짐</li>
+          <li><span class="i">8</span>목 아픔 1주 · 쉰 목소리 2주 넘게</li>
+          <li><span class="i">9</span>피 섞인 가래 · 목에 덩어리</li>
+          <li><span class="i">10</span>부모님 사레·삼킴 불편이 계속됨</li></ol></div>
+      </div>
+    </div>
+  </div>
+  <div class="chk nobreak" style="margin-top:6mm">
+    <div class="ct">이번 주 목 건강 체크 6</div>
+    <div class="cs">하나씩 바꾸고 표시해요</div>
+    <table class="memo">
+      <tr><td class="lbl">1</td><td><label class="ck"><input type="checkbox">식탁</label>·소파·침대 옆에 물병 하나씩</td></tr>
+      <tr><td class="lbl">2</td><td><label class="ck"><input type="checkbox">자는 방 습도 챙기기 </label>· 가습기 자주 씻기</td></tr>
+      <tr><td class="lbl">3</td><td><label class="ck"><input type="checkbox">큰 소리로 부르는 대신 "모이자" 신호 정하기</label></td></tr>
+      <tr><td class="lbl">4</td><td><label class="ck"><input type="checkbox">아플 땐 마스크</label>·손 씻기·컵 따로</td></tr>
+      <tr><td class="lbl">5</td><td><label class="ck"><input type="checkbox">부모님께 🚨 신호 카드 보내 드리기</label></td></tr>
+      <tr><td class="lbl">6</td><td><label class="ck"><input type="checkbox">🚨 신호가 있으면 진료 예약</label></td></tr>
+    </table>
+  </div>
+</section>
+
+<section id="end" class="pb">
+  <h2 class="pt">에필로그 · 목이 쉬는 날, 가족이 대신 말해 주는 날</h2>
+  <p>목이 아픈 날, 엄마는 말을 줄이고 물병을 곁에 두었어요. 아이는 "엄마 목 쉬는 날"이라며 그림책을 아빠에게 가져가고, 친정엄마에게는 신호 카드를 보내 드렸어요. "엄마도 요즘 사레가 자주 들려." 그 한마디에 다음 주 병원 가는 날을 같이 잡았죠.</p>
+  <p>목 아픔은 대부분 며칠 쉬면 지나가요. 그 며칠을 잘 쉬는 법, 그리고 버티면 안 되는 신호를 아는 것. 그게 우리 가족 겨울을 지키는 방법이에요.</p>
+  <div class="mentor">
+    <div class="lb">멘토의 마지막 한마디</div>
+    <p>"참으면 낫겠지"가 아니라 <b>"쉬면서 신호 보기"</b>. 엄마 목이 쉬는 날, 가족이 대신 말해 줄 거예요.</p>
+  </div>
+  <h2 class="pt" style="margin-top:7mm">자주 묻는 질문</h2>
+  <div class="faq">
+    <div class="q">Q. 목 아플 때 어떤 약을 먹어야 하나요?</div>
+    <p class="a">A. 목 아픔의 원인은 여러 가지라 이 책은 약을 추천하지 않아요. 약이 필요하면 진료를 받거나 약사와 상의하고, 안내받은 대로 쓰세요.</p>
+    <div class="q">Q. 목에 좋은 음식이 있나요?</div>
+    <p class="a">A. 특정 음식이 목을 낫게 한다고 말하긴 어려워요. 삼키기 편한 부드러운 음식과 <b>충분한 물</b>, 쉼이 기본이에요.</p>
+    <div class="q">Q. 아이에게 옮을까 봐 걱정돼요.</div>
+    <p class="a">A. 돌볼 때 마스크, 기침은 소매로, 자주 손 씻기, 컵·수건 따로 쓰기를 지켜요. 아이가 열이 나거나 잘 못 먹으면 소아청소년과에서 확인해요.</p>
+  </div>
+</section>
+
+<section class="pb">
+  <h2 class="pt">이용 안내</h2>
+  <ol class="guide">
+    <li>이 책은 2026년 12월 기준으로 질병관리청 국가건강정보포털의 인두염·감기 관련 일반 안내를 참고해, 육아맘과 그 가족의 생활에 맞춰 정리한 <b>교육 참고 자료</b>입니다.</li>
+    <li>목 아픔의 원인과 증상은 사람마다 다르니, 증상이 이어지거나 심해지면 이비인후과·내과 전문의와 상의하십시오. 이 책은 특정 약·사탕·스프레이·건강기능식품·음식을 추천하지 않습니다.</li>
+    <li>🚨 신호는 대표적인 예이며, 이 밖에도 평소와 다른 증상이 생기면 의료기관에 문의하십시오. 침을 못 삼키거나 숨쉬기가 힘들면 오늘 바로 응급실로 가고, 숨이 막히면 즉시 119에 연락하십시오.</li>
+  </ol>
+  <div class="disc">
+    <div class="dh">[면책조항 및 안내 고지]</div>
+    <p>본 전자책은 일반 정보 제공 목적의 <b>참고 자료</b>이며 의학적 진단·치료를 대신하지 않습니다. 숨쉬기 곤란, 침을 삼키지 못함, 입 벌리기 어려움, 계속되는 고열, 오래가는 목 아픔이 있으면 <b>본서를 참고하기에 앞서</b> 의료기관에서 진료를 받으십시오. 약 사용은 반드시 의료진·약사와 상의하십시오.</p>
+    <p>이 책은 질병관리청과 관련이 없습니다. 내용 오류나 개선 의견이 있으시면 건강마컨 채널로 알려 주십시오. 확인 후 개정판에 반영하겠습니다.</p>
+  </div>
+  <h2 class="pt" style="margin-top:5mm">책임 및 저작권 안내</h2>
+  <ol class="guide">
+    <li>저자와 펴낸곳은 정보의 정확성을 위해 노력하였으나, 이 책의 내용을 근거로 한 개인의 판단과 그 결과에 대해 법적 책임을 지지 않습니다.</li>
+    <li>책 속 배너와 링크는 건강마컨 채널과 닥터코어런 공식 페이지로 연결되며, 그곳에 닥터코어런 제품 안내가 들어 있어요. 이 책의 본문은 특정 상품의 효능이나 효과를 보증하지 않습니다.</li>
+    <li>이 책의 저작권은 건강마컨에게 있으며, 개인적 이용(가정 내 인쇄 및 카드·기록표 인쇄 포함)을 제외한 무단 복제·배포·재판매·공중송신·2차 가공을 금합니다.</li>
+  </ol>
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=geongang&amp;nt_medium=shelf&amp;nt_detail=eb_throat_shelf" data-hit="shop-throat" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>닥터코어런 스토어</b><small>엄마·가족 생활 건강 용품 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>건강마컨 책장 무료 전자책 45권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/gcmind_7/" target="_blank" rel="noopener">인스타 @gcmind_7</a> · <a href="https://drive.google.com/file/d/16yM2WTfr8K9-MVHW7WCISnKbIcsNA66y/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/koko7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="colophon" style="margin-top:3mm;padding-top:3mm">
+    <div class="bt">《침 삼킬 때 목이 아플 때 30》</div>
+    지은이 건강마컨 · 펴낸곳 건강마컨 건강백서<br>
+    2026년 12월 기준 초판<br>
+    ⓒ 건강마컨. All rights reserved.
+  </div>
+</section>
+
+<div id="guide"><div class="gbox"></div></div><script>window.SHELF={"ch": "health", "short": "건강마컨 책장"};</script><script>
+(function(){
+  var C = window.SHELF, NS = /localhost|127\.0\.0\.1|^$/.test(location.hostname) ? 'oxy-books-test' : 'oxy-books';
+  function hit(k){ try { fetch('https://abacus.jasoncameron.dev/hit/' + NS + '/' + C.ch + '-' + k, {mode:'cors', keepalive:true}).catch(function(){}); } catch(e){} }
+  window.shelfHit = hit;
+  var ua = navigator.userAgent;
+  var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  var android = /Android/i.test(ua), ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var kakao = /KAKAOTALK/i.test(ua);
+  var inapp = kakao || /Instagram|FBAN|FBAV|FB_IAB|NAVER\(|NAVER|Line\/|DaumApps|Threads|BAND\//i.test(ua);
+  var samsung = /SamsungBrowser/i.test(ua);
+  if (standalone) document.documentElement.classList.add('standalone');
+  var page = document.body.dataset.page;
+  var first = !sessionStorage.getItem('sh_seen'); sessionStorage.setItem('sh_seen', '1');
+  if (page === 'shelf') { hit('open'); if (first && (standalone || /from=home/.test(location.search))) hit('home'); }
+  else { hit('book-' + document.body.dataset.key); if (first && standalone) hit('home'); }
+
+  var deferred = null;
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred = e; });
+  window.addEventListener('appinstalled', function(){ hit('installed'); });
+
+  var here = location.href.split('#')[0];
+  function chromeIntent(){ return 'intent://' + location.host + location.pathname + location.search + '#Intent;scheme=https;package=com.android.chrome;end'; }
+  function guideHTML(){
+    var s = '<b class="gt">📌 홈 화면에 책장 저장하기</b>';
+    if (inapp) {
+      s += '<p class="gw">지금은 인스타·카톡·네이버 같은 <b>앱 안 화면</b>이라 바로 저장이 안 돼요. 먼저 Chrome이나 Safari로 열어 주세요.</p>';
+      if (kakao) s += '<a class="gbtn" href="kakaotalk://web/openExternal?url=' + encodeURIComponent(here) + '">기본 브라우저로 열기</a>';
+      else if (android) s += '<a class="gbtn" href="' + chromeIntent() + '">Chrome으로 열기</a><p class="gs">안 열리면: 오른쪽 위 <b>⋮</b> → <b>다른 브라우저로 열기</b>(또는 Chrome에서 열기)</p>';
+      else s += '<ol class="gl"><li>오른쪽 위(또는 아래) <b>···</b> 누르기</li><li><b>Safari로 열기</b>(외부 브라우저로 열기) 누르기</li><li>Safari에서 이 버튼을 한 번 더 누르면 저장 방법이 나와요</li></ol>';
+      s += '<button class="gcopy" type="button">주소 복사하기</button><p class="gs">주소를 복사해 Chrome·Safari 주소창에 붙여 넣어도 돼요.</p>';
+    } else if (ios) {
+      s += '<ol class="gl"><li>화면 아래 가운데 <b>공유 버튼(□↑)</b> 누르기<br><span class="gs">버튼이 안 보이면 화면을 살짝 위로 올려 보세요</span></li><li>목록을 올려서 <b>「홈 화면에 추가」</b> 누르기</li><li>오른쪽 위 <b>「추가」</b> 누르면 끝!</li></ol>';
+    } else if (samsung) {
+      s += '<ol class="gl"><li>화면 아래 <b>≡ (메뉴)</b> 누르기</li><li><b>「현재 페이지 추가」</b> → <b>「홈 화면」</b></li><li><b>「추가」</b> 누르면 끝!</li></ol>';
+    } else {
+      s += '<ol class="gl"><li>오른쪽 위 <b>⋮</b> 누르기</li><li><b>「홈 화면에 추가」</b> 또는 <b>「앱 설치」</b> 누르기</li><li><b>「추가」</b>(설치) 누르면 끝!</li></ol>';
+    }
+    s += '<p class="gn">저장하면 홈 화면에 <b>' + C.short + '</b> 아이콘이 생겨요. 새 책이 나오면 책장에 저절로 늘어나요.</p><button class="gclose" type="button">닫기</button>';
+    return s;
+  }
+  function openGuide(){
+    hit('savebtn');
+    if (deferred && !inapp) { var d = deferred; deferred = null; d.prompt(); d.userChoice.then(function(r){ if (r.outcome === 'accepted') hit('installed'); }); return; }
+    var m = document.getElementById('guide');
+    m.querySelector('.gbox').innerHTML = guideHTML(); m.classList.add('on');
+    var cp = m.querySelector('.gcopy');
+    if (cp) cp.onclick = function(){ (navigator.clipboard ? navigator.clipboard.writeText(here) : Promise.reject()).then(function(){ cp.textContent = '복사됐어요 ✓'; }, function(){ prompt('이 주소를 복사하세요', here); }); };
+    m.querySelector('.gclose').onclick = function(){ m.classList.remove('on'); };
+  }
+  document.getElementById('guide').addEventListener('click', function(e){ if (e.target.id === 'guide') this.classList.remove('on'); });
+  document.querySelectorAll('[data-save]').forEach(function(b){ b.addEventListener('click', function(e){ e.preventDefault(); openGuide(); }); });
+  document.querySelectorAll('a[data-hit]').forEach(function(a){ a.addEventListener('click', function(){ hit(a.dataset.hit); }); });
+  if (inapp && !standalone) {
+    var b = document.createElement('div'); b.className = 'inapp';
+    b.innerHTML = '📌 홈 화면에 저장하려면 <b>' + (ios ? 'Safari로' : 'Chrome으로') + ' 열기</b>가 필요해요 <a href="#" data-save>방법</a>';
+    document.body.insertBefore(b, document.body.firstChild);
+    b.querySelector('a').addEventListener('click', function(e){ e.preventDefault(); openGuide(); });
+  }
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function(){});
+
+  // 체크 칸 저장 · 모두 펼치기 (책 쪽)
+  var key = 'ebook_' + (document.body.dataset.key || 'shelf'), saved = {};
+  try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch(e) {}
+  document.querySelectorAll('label.ck input').forEach(function(box, i){
+    box.checked = !!saved[i];
+    box.addEventListener('change', function(){ saved[i] = box.checked; localStorage.setItem(key, JSON.stringify(saved)); });
+  });
+  var all = document.getElementById('openall');
+  if (all) all.addEventListener('click', function(e){ e.preventDefault();
+    var items = document.querySelectorAll('details.item'); var open = !items[0].open;
+    items.forEach(function(d){ d.open = open; }); all.textContent = open ? '모두 접기' : '모두 펼치기'; });
+  // 마지막으로 본 책 기억
+  if (page === 'book') localStorage.setItem('sh_last', JSON.stringify({k: document.body.dataset.key, t: document.title}));
+  var last = document.getElementById('last');
+  if (last) { try { var l = JSON.parse(localStorage.getItem('sh_last')); var a = document.querySelector('.book[data-k="' + l.k + '"]');
+    if (a) { last.innerHTML = '📖 이어 읽기 · <a href="' + a.getAttribute('href') + '">' + a.querySelector('.bt').textContent + '</a>'; last.hidden = false; } } catch(e) {} }
+})();
+</script></body></html>
