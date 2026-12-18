@@ -1,0 +1,609 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>병원·조리원 출산가방 완전 체크리스트 _ 맘들의 정보터</title><meta name="theme-color" content="#6a4a9c"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="정보터 책장"><style>
+  @page { size: A4; margin: 20mm 17mm 18mm; }
+  :root {
+    --purple: #6a4a9c; --purple-d: #4e3578; --purple-l: #f1ecf8;
+    --green: #3d8a68; --green-l: #eef7f2; --coral: #e2736c; --red: #d64545;
+    --text: #232323; --gray: #6b6b6b; --line: #e3e0e8;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body { font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; color: var(--text); font-size: 10.6pt; line-height: 1.75; word-break: keep-all; }
+  p { margin: 0 0 9pt; }
+  b, strong { font-weight: 700; }
+  .pb { break-before: page; }
+  .nobreak { break-inside: avoid; }
+
+  /* cover */
+  .cover { height: 257mm; display: flex; flex-direction: column; padding-top: 18mm; }
+  .series { color: var(--green); font-weight: 700; font-size: 11pt; margin-bottom: 14mm; }
+  .keyword { color: var(--purple); font-size: 56pt; font-weight: 900; line-height: 1.1; margin-bottom: 4mm; letter-spacing: -1px; }
+  .title { font-size: 25pt; font-weight: 800; line-height: 1.38; margin-bottom: 7mm; }
+  .hook { color: var(--gray); font-size: 12.5pt; line-height: 1.7; margin-bottom: 6mm; }
+  .tags span { display: inline-block; border: 1px solid #d9d6de; border-radius: 20px; padding: 1px 11px; font-size: 8.8pt; color: #555; margin: 0 5px 5px 0; }
+  .cover-foot { margin-top: auto; font-size: 10pt; line-height: 1.9; border-bottom: 1px solid var(--line); padding-bottom: 5mm; }
+  .cover-foot b { color: var(--purple); }
+  .cover-foot .muted { color: var(--gray); font-size: 9pt; }
+
+  /* toc */
+  h1.sec { font-size: 15pt; font-weight: 800; margin: 0 0 6mm; padding-bottom: 3mm; border-bottom: 2px solid var(--text); }
+  table.toc { width: 100%; border-collapse: collapse; margin-bottom: 7mm; }
+  table.toc td { padding: 7px 4px; border-bottom: 1px solid var(--line); font-size: 10.4pt; vertical-align: top; }
+  table.toc td.k { width: 14mm; color: var(--purple); font-weight: 800; }
+  .notice { background: #f7f6f9; border: 1px solid var(--line); border-radius: 6px; padding: 10px 14px; font-size: 9.4pt; color: #555; line-height: 1.7; }
+  .notice.red { background: #fdf2f1; border-color: #f0c8c4; color: #8a2f2a; }
+
+  /* section titles */
+  h2.pt { font-size: 15pt; font-weight: 800; margin: 0 0 5mm; }
+  h3 { font-size: 12.4pt; color: var(--purple); font-weight: 800; margin: 7mm 0 3mm; }
+  h4 { font-size: 11pt; font-weight: 800; margin: 5mm 0 2mm; }
+  h3, h4 { break-after: avoid; page-break-after: avoid; }
+
+  .mentor { background: var(--purple-l); border-left: 4px solid var(--purple); border-radius: 0 6px 6px 0; padding: 10px 15px; margin: 5mm 0; break-inside: avoid; }
+  .mentor .lb { font-size: 8.8pt; color: var(--purple); font-weight: 800; margin-bottom: 2px; }
+  .mentor p { margin: 0; }
+
+  ol.use, ul.dot { padding-left: 18px; margin: 0 0 9pt; }
+  ol.use li, ul.dot li { margin-bottom: 4px; }
+
+  /* banners */
+  .banners { border: 1.5px solid #e8a9a2; background: #fdf7f5; border-radius: 4px; padding: 14px 26px; margin: 0 0 9mm; break-inside: avoid; }
+  .banners a { display: block; text-align: center; color: #fff; text-decoration: none; font-weight: 700; font-size: 10.4pt; padding: 10px 6px; margin: 9px 0; border-radius: 3px; box-shadow: 3px 3px 0 rgba(0,0,0,.18); }
+  .b1 { background: #e7756f; } .b2 { background: #4fa486; } .b3 { background: #9b7bc6; }
+
+  /* chapter head */
+  .ch-head { border-top: 3px solid var(--purple); padding-top: 4mm; margin-bottom: 6mm; break-inside: avoid; }
+  .ch-head .lab { color: var(--green); font-size: 9.4pt; font-weight: 700; }
+  .ch-head .big { color: var(--purple); font-size: 27pt; font-weight: 900; line-height: 1.25; margin: 1mm 0 1mm; }
+  .ch-head .sub { font-size: 14pt; font-weight: 800; line-height: 1.4; margin-bottom: 2mm; }
+  .ch-head .desc { color: var(--gray); font-size: 10pt; }
+  .ch-head.compact .big { font-size: 21pt; }
+  .ch-head.compact { margin-bottom: 3mm; }
+
+  /* tables */
+  table.t { width: 100%; border-collapse: collapse; margin: 2mm 0 6mm; font-size: 9.4pt; line-height: 1.55; break-inside: avoid; }
+  table.t th { background: var(--purple-l); color: var(--purple-d); text-align: left; padding: 5px 8px; font-weight: 800; border-bottom: 1.5px solid #cfc2e4; }
+  table.t td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.t td:first-child { font-weight: 700; }
+  .tl td.g { background: #e6f5ea; font-weight: 800; color: #1d6b37; }
+  .tl td.y { background: #fff6d9; font-weight: 800; color: #8a6200; }
+  .tl td.r { background: #fde7e5; font-weight: 800; color: #a12a22; }
+
+  /* summary */
+  .sum { background: var(--green-l); border: 1.5px solid #b9dcc9; border-radius: 6px; padding: 11px 16px; margin: 6mm 0 8mm; break-inside: avoid; }
+  .sum .lb { color: var(--green); font-weight: 800; font-size: 9.4pt; margin-bottom: 3px; }
+  .sum p { margin: 0; font-size: 10.6pt; }
+
+  /* steps */
+  .step { border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; margin: 0 0 3mm; break-inside: avoid; }
+  .step .n { display: inline-block; background: var(--purple); color: #fff; font-weight: 800; font-size: 9pt; padding: 1px 9px; border-radius: 10px; margin-right: 6px; }
+  .step .h { font-weight: 800; font-size: 11pt; }
+  .step p { margin: 4px 0 0; font-size: 10pt; }
+  .step .say { color: var(--purple-d); font-weight: 700; }
+
+  /* items */
+  .grp { display: block; width: fit-content; background: var(--purple); color: #fff; font-weight: 800; font-size: 10pt; padding: 3px 12px; border-radius: 4px; margin: 3mm 0 3mm; break-after: avoid; page-break-after: avoid; }
+  .item { border: 1px solid var(--line); border-radius: 8px; padding: 5px 12px 4px; margin: 0 0 2mm; break-inside: avoid; }
+  .item .hd { font-weight: 800; font-size: 10.4pt; margin-bottom: 2px; }
+  .item .hd .no { color: #9a9a9a; margin-right: 6px; }
+  .item .x { color: #444; font-size: 9.2pt; margin-bottom: 2px; }
+  .item .x::before { content: "✕"; color: var(--red); font-weight: 900; margin-right: 6px; }
+  .item .o { background: var(--purple-l); border-left: 4px solid var(--purple); padding: 3px 9px; font-weight: 700; font-size: 9.4pt; line-height: 1.5; margin-bottom: 3px; }
+  .item .o::before { content: "✓"; display: inline-block; background: var(--green); color: #fff; width: 15px; height: 15px; line-height: 15px; text-align: center; border-radius: 3px; font-size: 9pt; margin-right: 6px; }
+  .item .tip { color: var(--gray); font-size: 8.6pt; line-height: 1.45; }
+  .item .tip::before { content: "💡 "; }
+  .item .sos { color: var(--red); font-size: 8.6pt; font-weight: 700; line-height: 1.45; margin-top: 2px; }
+  .item .sos::before { content: "🚨 "; }
+
+  /* card */
+  .card { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; break-inside: avoid; }
+  .card .ct { text-align: center; font-size: 14pt; font-weight: 900; color: var(--purple-d); }
+  .card .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 9px; }
+  .cols { display: flex; gap: 14px; }
+  .cols > div { flex: 1; }
+  .cg { margin-bottom: 8px; }
+  .cg .gh { display: inline-block; background: var(--green); color: #fff; font-size: 8.6pt; font-weight: 800; padding: 1px 9px; border-radius: 3px; margin-bottom: 3px; }
+  .cg ol { margin: 0; padding-left: 0; list-style: none; font-size: 8.9pt; line-height: 1.6; }
+  .cg ol li { display: flex; gap: 6px; }
+  .cg ol li .i { color: var(--purple); font-weight: 800; min-width: 15px; }
+  .call { background: #fdf2f1; border: 1.5px dashed #e39a93; border-radius: 8px; padding: 8px 12px; font-size: 9pt; line-height: 1.65; margin-top: 4px; }
+  .call b { color: var(--red); }
+
+  /* flow chart */
+  .flow { display: flex; flex-direction: column; gap: 0; }
+  .flow .fs { display: flex; align-items: center; gap: 10px; border: 1.5px solid #cfc2e4; border-radius: 8px; padding: 6px 12px; background: #fff; }
+  .flow .fs .tm { flex: 0 0 22mm; color: var(--purple); font-weight: 900; font-size: 9.6pt; }
+  .flow .fs .qq { flex: 1; font-weight: 700; font-size: 9.8pt; }
+  .flow .fs .aa { flex: 0 0 52mm; font-size: 9pt; color: var(--green); font-weight: 700; }
+  .flow .ar { text-align: center; color: #b3a3d1; font-size: 9pt; line-height: 1.2; }
+  .flow .fs.red { border-color: #e9a29c; background: #fdf2f1; }
+  .flow .fs.red .tm, .flow .fs.red .aa { color: var(--red); }
+
+  /* checklist */
+  .chk { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; }
+  .chk .ct { text-align: center; font-size: 13pt; font-weight: 900; color: var(--purple-d); }
+  .chk .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 8px; }
+  .chk ul { list-style: none; padding: 0; margin: 2px 0 8px; font-size: 9.4pt; line-height: 1.55; }
+  .chk ul li { padding: 3px 0; border-bottom: 1px dotted #ddd; }
+  .chk ul li::before { content: "☐"; margin-right: 7px; color: var(--purple); }
+  .fill { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; table-layout: fixed; }
+  .fill td { border: 1px solid #ddd; padding: 6px 8px; }
+  .fill td:nth-child(odd) { background: var(--purple-l); font-weight: 700; width: 20%; }
+  .fill td:nth-child(even) { width: 30%; }
+  .small { font-size: 8.6pt; color: var(--gray); line-height: 1.6; }
+
+  table.q { width: 100%; border-collapse: collapse; font-size: 9.6pt; margin: 2mm 0 4mm; }
+  table.q td { border-bottom: 1px solid var(--line); padding: 3.5px 6px; vertical-align: middle; }
+  table.q td.n { width: 8mm; color: var(--purple); font-weight: 800; }
+  table.q td.b { width: 16mm; text-align: center; color: var(--purple); font-weight: 700; white-space: nowrap; }
+  table.q tr.hot td.n::after { content: "★"; color: #e85d4a; margin-left: 1px; }
+
+  table.log { width: 100%; border-collapse: collapse; font-size: 9pt; margin: 2mm 0 4mm; }
+  table.log th { background: var(--purple-l); color: var(--purple-d); padding: 5px 4px; border: 1px solid #d8cdea; font-weight: 800; }
+  table.log td { border: 1px solid #e0d8ec; padding: 9px 5px; text-align: center; }
+  table.log td:first-child { font-weight: 700; background: #faf8fd; }
+
+  table.memo { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; }
+  table.memo td { border: 1px solid #ddd3ea; padding: 7px 8px; vertical-align: top; }
+  table.memo td.lbl { background: var(--purple-l); font-weight: 700; width: 24%; }
+  .lines { height: 9mm; border-bottom: 1px dotted #aaa; }
+
+  .faq .q { font-weight: 800; margin-top: 4mm; }
+  .faq .a { margin: 1mm 0 0; }
+
+  ol.guide { padding-left: 18px; font-size: 9.2pt; line-height: 1.6; }
+  ol.guide li { margin-bottom: 3px; }
+  .disc { border: 2px solid #333; border-radius: 4px; padding: 10px 14px; margin: 4mm 0; font-size: 9.3pt; line-height: 1.65; break-inside: avoid; }
+  .disc .dh { font-weight: 900; font-size: 11pt; margin-bottom: 4px; }
+  .disc p { margin: 0 0 6px; }
+  .colophon { margin-top: 5mm; padding-top: 4mm; border-top: 1px solid var(--line); text-align: center; font-size: 9.6pt; line-height: 1.7; color: #444; }
+  .colophon .bt { font-size: 12pt; font-weight: 900; color: var(--text); }
+
+
+[id] { scroll-margin-top: 60px; }
+p.pic { text-align: center; margin: 14px 0; }
+p.pic img { max-width: 100%; height: auto; border-radius: 12px; }
+.mentor, .sum { margin: 14px 0; }
+.item .say { color: var(--purple-d); font-weight: 700; background: var(--purple-l); border-radius: 8px; padding: 6px 10px; margin: 6px 0; }
+
+
+@page { size: auto; }
+html { background: #efedf3; }
+body { max-width: 640px; margin: 0 auto; background: #fff; font-size: 17px; line-height: 1.75; padding: 0 0 90px; }
+section { padding: 26px 20px 10px; scroll-margin-top: 56px; }
+.pb { break-before: auto; border-top: 10px solid #efedf3; }
+p { margin: 0 0 12px; }
+.cover { height: auto; min-height: 78vh; padding-top: 40px; }
+.series { font-size: 15px; margin-bottom: 28px; }
+.keyword { font-size: 40px; }
+.title { font-size: 24px; }
+.hook { font-size: 16px; }
+.tags span { font-size: 13px; }
+.cover-foot { font-size: 15px; margin-top: 30px; }
+.cover-foot .muted { font-size: 13px; }
+h1.sec, h2.pt { font-size: 22px; }
+h3 { font-size: 19px; margin: 26px 0 10px; }
+h4 { font-size: 17px; }
+table.toc td { font-size: 16px; padding: 13px 4px; }
+table.toc td.k { width: 52px; }
+table.toc a { color: inherit; text-decoration: none; display: block; }
+table.toc a::after { content: " ›"; color: var(--purple); font-weight: 800; }
+table.t { display: block; overflow-x: auto; }
+table.t th, table.t td { font-size: 15px; padding: 7px 8px; line-height: 1.55; }
+.notice { font-size: 15px; }
+.small, .muted { font-size: 14px; }
+.ch-head .big { font-size: 34px !important; }
+.ch-head .lab, .ch-head .sub, .ch-head .desc { font-size: 15px !important; }
+.mentor p, .sum p { font-size: 16px; }
+.grp { font-size: 16px; margin: 18px 0 8px !important; }
+.cols { display: block !important; }
+.chk .ct, .card .ct { font-size: 19px; }
+.chk .cs, .card .cs { font-size: 14px; }
+.chk td, .card li, .card td { font-size: 15px; }
+.faq .q { font-size: 17px; } .faq .a { font-size: 16px; }
+.guide li, .disc p { font-size: 14px; }
+.colophon { font-size: 14px; }
+/* 누르면 펼치는 항목 */
+details.item { border: 1px solid var(--line); border-radius: 12px; margin: 0 0 10px !important; padding: 0 !important; background: #fff; }
+details.item summary { list-style: none; cursor: pointer; padding: 12px 14px; display: flex; gap: 10px; align-items: flex-start; }
+details.item summary::-webkit-details-marker { display: none; }
+details.item .no { min-width: 30px; height: 26px; border-radius: 13px; background: var(--purple); color: #fff !important;
+  font-size: 13px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin: 1px 0 0 !important; }
+details.item .st { flex: 1; }
+details.item .st b.h { display: block; font-size: 17px; font-weight: 800; line-height: 1.45; }
+details.item .st .x { font-size: 14.5px !important; color: #555; margin: 3px 0 0 !important; font-weight: 400; }
+details.item .ar { color: var(--purple); font-size: 18px; transition: transform .2s; margin-top: 1px; }
+details.item[open] .ar { transform: rotate(90deg); }
+details.item[open] summary { background: var(--purple-l); border-radius: 12px 12px 0 0; }
+details.item .bd { padding: 10px 14px 12px 14px; }
+.blank { display: inline-block; width: 64px; border-bottom: 1.5px solid #999; margin: 0 3px; }
+table.memo, table.memo tbody { display: block; width: 100%; } table.memo tr { display: flex; } table.memo td { font-size: 15px; } table.memo td.lbl { flex: 0 0 74px; }
+* { overflow-wrap: anywhere; }
+details.item .o { font-size: 16px !important; line-height: 1.6 !important; }
+details.item .tip, details.item .sos { font-size: 14.5px !important; margin-top: 6px; }
+.hint { font-size: 14px; color: var(--gray); text-align: center; margin: 0 0 12px; }
+/* 체크 칸 */
+label.ck { display: inline-flex; align-items: center; gap: 3px; cursor: pointer; margin: 2px 10px 2px 0; }
+label.ck input { width: 19px; height: 19px; accent-color: var(--purple); margin: 0 2px 0 0; }
+/* 위쪽 막대·버튼 */
+.bar { position: sticky; top: 0; z-index: 9; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line);
+  display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; font-size: 14px; font-weight: 800; color: var(--purple-d); }
+.bar a { background: var(--purple); color: #fff; text-decoration: none; border-radius: 18px; padding: 6px 14px; font-size: 14px; }
+.cta { margin: 22px 0; }
+.cta .ch { text-align: center; font-weight: 800; font-size: 17px; margin-bottom: 10px; }
+.cta a { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); border: 2px solid var(--purple);
+  border-radius: 14px; padding: 12px 14px; margin-bottom: 10px; background: #fff; }
+.cta a .ic { font-size: 26px; }
+.cta a b { display: block; font-size: 17px; color: var(--purple-d); }
+.cta a small { display: block; font-size: 13.5px; color: var(--gray); }
+.cta a .ar { margin-left: auto; color: var(--purple); font-weight: 900; font-size: 22px; }
+.navtop { display: none; }
+
+
+.bar { gap: 8px; }
+.bar > span:nth-child(2) { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar > span:last-child { display: flex; gap: 6px; flex: 0 0 auto; }
+.bar a { white-space: nowrap; flex: 0 0 auto; }
+.bar .back { background: #fff !important; color: var(--purple) !important; border: 1.5px solid var(--purple); }
+.cta .ch { font-size: 17px; }
+.more { text-align: center; font-size: 13.5px; color: #888; margin: 4px 0 18px; line-height: 1.9; }
+.more a { color: #666; }
+
+
+:root { --purple: #6a4a9c; --purple-d: #4e3578; --purple-l: #f1ecf8; }
+.inapp { background: #fff7d6; color: #5a4600; font-size: 14px; padding: 10px 14px; line-height: 1.5; border-bottom: 1px solid #ecd98f; }
+.inapp a { color: var(--purple-d); font-weight: 800; margin-left: 6px; }
+#guide { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: none; align-items: flex-end; justify-content: center; z-index: 99; }
+#guide.on { display: flex; }
+.gbox { background: #fff; width: 100%; max-width: 520px; border-radius: 20px 20px 0 0; padding: 22px 22px 28px; font-size: 16px; line-height: 1.65; color: #222; }
+.gt { display: block; font-size: 20px; margin-bottom: 10px; color: var(--purple-d); }
+.gl { padding-left: 22px; margin: 8px 0; } .gl li { margin: 8px 0; }
+.gw { background: var(--purple-l); border-radius: 10px; padding: 10px 12px; font-size: 15px; }
+.gs { color: #777; font-size: 13.5px; }
+.gn { font-size: 14.5px; color: #555; border-top: 1px dashed #ddd; padding-top: 10px; margin-top: 12px; }
+.gbtn, .gclose, .gcopy { display: block; width: 100%; text-align: center; border-radius: 12px; padding: 13px; font-size: 16px; font-weight: 800; margin-top: 10px; border: 0; text-decoration: none; font-family: inherit; }
+.gbtn { background: var(--purple); color: #fff; }
+.gcopy { background: #fff; color: var(--purple-d); border: 1.5px solid var(--purple); }
+.gclose { background: #eee; color: #444; }
+.standalone [data-save] { display: none !important; }
+</style></head><body data-page="book" data-key="bag"><div class="bar"><a class="back" href="./">‹ 책장</a><span>병원</span><span><a href="#toc">목차</a> <a href="#" id="openall" style="background:#fff;color:var(--purple);border:1.5px solid var(--purple)">펼치기</a></span></div>
+<section class="cover" id="cover"><div class="series">맘들의 정보터 출산준비 가이드</div>
+<div class="keyword">A·B·C</div>
+<div class="title">병원·조리원<br>출산가방 완전 체크리스트</div>
+<div class="hook">출산가방, 너무 많이 싸도 문제입니다.<br>진짜 필요한 것만 알려드릴게요</div>
+<div class="tags"><span>출산</span><span>육아</span><span>라이프스타일</span><span>실전자취·가정</span></div>
+<div class="cover-foot">지은이 <b>건강마컨</b><br>펴낸곳 <b>맘들의 정보터</b><br><span class="muted">2026년 9월 29일 기준</span></div>
+</section>
+<section class="pb" id="toc"><h1 class="sec">목차</h1><table class="toc"><tr><td class="k"><a href="#start">시작</a></td><td><a href="#start">프롤로그 · 캐리어 앞에서 한숨 쉬는 예비 엄마·아빠에게</a></td></tr><tr><td class="k"><a href="#ch1">1부</a></td><td><a href="#ch1">출산가방 황금 원칙 · 캐리어 다이어트 3대 공식</a></td></tr><tr><td class="k"><a href="#ch2">2부</a></td><td><a href="#ch2">공간별 이원화 패킹 · 입원실 가방 vs 조리원 가방</a></td></tr><tr><td class="k"><a href="#ch3">3부</a></td><td><a href="#ch3">사전 확인 · 전화 한 통으로 짐 줄이는 법</a></td></tr><tr><td class="k"><a href="#ch4">4부</a></td><td><a href="#ch4">자연분만 vs 제왕절개 · 분만 방식별 특화 준비물</a></td></tr><tr><td class="k"><a href="#ch5">5부</a></td><td><a href="#ch5">가져가지 마세요! 계륵템 TOP 7</a></td></tr><tr><td class="k"><a href="#ch6">6부</a></td><td><a href="#ch6">산모 회복 &amp; 수유 실전 아이템</a></td></tr><tr><td class="k"><a href="#a20808">7부</a></td><td><a href="#a20808">남편을 위한 3초 컷 수납법 &amp; 남편 짐</a></td></tr><tr><td class="k"><a href="#ch8">8부</a></td><td><a href="#ch8">아기 맞이 퇴원 가방</a></td></tr><tr><td class="k"><a href="#ch9">9부</a></td><td><a href="#ch9">출산가방 Q&amp;A BEST 6</a></td></tr><tr><td class="k"><a href="#a54699">부록</a></td><td><a href="#a54699">출산가방 최종 점검 한 장 체크표</a></td></tr><tr><td class="k"><a href="#end">끝</a></td><td><a href="#end">에필로그 · 이용 안내 · 면책조항 · 판권</a></td></tr></table><div class="notice">이 책은 2026년 9월 29일 기준으로 작성되었습니다. 병원·조리원마다 제공 품목과 규정이 다르므로 목록은 &#x27;기본값&#x27;으로 쓰시고, 담당 의료진과 기관의 안내를 언제나 우선하세요. 자세한 이용 안내와 면책조항은 책 마지막에 있습니다.</div><p></p></section>
+<section class="pb" id="start">
+<h2 class="pt">프롤로그 · 캐리어 앞에서 한숨 쉬는 두 분에게</h2>
+<p>출산가방 싸려고 캐리어 펼쳤다가 한숨부터 쉬셨나요?</p>
+<p>맘카페를 보면 이것도 사야 할 것 같고 저것도 필수템이라는데, 막상</p>
+<p>가방은 터질 것 같고 불안하셨을 거예요.</p>
+<p>하지만 병원과 조리원에서 <b>진짜 쓰는 건 따로</b> 있습니다. 짐만 잔뜩 싸서</p>
+<p>그대로 들고 오는 일 없도록, 선배 맘이 옆에서 짐 싸주듯 차근차근 정리해</p>
+<p>드릴게요.</p>
+<div class="mentor"><div class="lb">선배 맘 멘토의 한마디</div><p>출산가방의 목표는 &#x27;다 챙기기&#x27;가 아니라 &#x27;필요할 때 바로 꺼내기&#x27;예요.</p><p>가방이 가벼울수록 병실에서 마음도 가벼워집니다.</p></div>
+<h4>이 책은 이렇게 쓰세요.</h4>
+<p>1. 3부의 &#x27;전화 확인 5가지&#x27;를 먼저 해서 <b>빼도 되는 짐</b>부터 지웁니다.</p>
+<p>2. 2부·4부를 보며 <b>가방 A·B·C</b>를 나눠 쌉니다.</p>
+<p>3. 7부대로 지퍼백에 번호를 붙이고, 부록 체크표를 <b>캐리어 옆에</b> 둡니다.</p>
+<div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://mkt.shopping.naver.com/link/6ad0364f04217b35835a4265?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_bag_shelf" data-hit="shop-bag" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마를 위한 준비물, 산후복대도 미리</b><small>대한민국 제조 · 닥터코어런 산후복대</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1WQkFLMkdI2JeTc9QhXtymp_qMbubXUjQ/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+</section>
+<section class="pb" id="ch1">
+<div class="ch-head compact"><div class="lab">제1부 · 출산가방 황금 원칙</div><div class="big">3대 공식</div><div class="sub">캐리어 다이어트의 기본</div><div class="desc">무엇을 넣을지보다 &#x27;어떤 기준으로 뺄지&#x27;를 먼저 정하면 짐이 절반으로 줄어요.</div></div>
+<h3>공식 1. 공간을 나눈다</h3>
+<p>병원 입원실은 좁고, 머무는 기간도 짧아요. 반면 조리원은 방이 있고 약 2주를 지냅니다. <b>필요한 시기가 다른 짐을 한 가방에 넣으면</b>, 병실에서</p>
+<p>조리원 짐을 헤치며 물건을 찾게 됩니다.</p>
+<h3>공식 2. 중복을 뺀다</h3>
+<p>병원과 조리원이 기본으로 주는 물건을 또 챙기는 것이 짐이 불어나는 가장 큰 이유예요. <b>기관이 주는 것은 가방에서 뺀다</b>, 이 한 줄만 지켜도 캐리어가</p>
+<p>가벼워집니다.</p>
+<h3>공식 3. 필수와 선택을 가른다</h3>
+<p>&#x27;없으면 당장 곤란한 것&#x27;만 필수, &#x27;있으면 편한 것&#x27;은 선택입니다. 선택 품목은 필요해지면 <b>남편이 가져오거나 배송</b>으로 해결할 수 있어요.</p>
+<table class="t"><tr><th>구분</th><th>기준</th><th>예시</th></tr><tr><td>필수</td><td>입원 첫날부터 없으면 곤란</td><td>신분증·산모수첩, 산모용 속옷, 세면도구, 충전기, 빨대</td></tr><tr><td>선택</td><td>있으면 편하지만 나중에 받아도 됨</td><td>개인 베개, 화장품, 여벌 실내복 추가분</td></tr><tr><td>빼기</td><td>기관 제공 또는 사용 시기가 먼 것</td><td>유축기 본체, 수유쿠션, 아기 외출복</td></tr></table>
+<h4>오늘 밤 캐리어에 바로 넣는 실천 액션</h4>
+<p>1. 캐리어 두 개와 파우치 하나를 꺼내 A·B·C 메모지를 붙이기</p>
+<p>2. 신분증·산모수첩을 가방 A 맨 위 포켓에 먼저 넣기</p>
+</section>
+<section class="pb" id="ch2">
+<div class="ch-head compact"><div class="lab">제2부 · 공간별 이원화 패킹</div><div class="big">가방 A · B · C</div><div class="sub">입원실 가방 vs 조리원 가방</div><div class="desc">병원에서 꺼낼 가방과 조리원에서 풀 가방을 나누면, 병실에서 짐 뒤적일 일이 없어져요.</div></div>
+<table class="t"><tr><th>가방</th><th>크기·위치</th><th>쓰는 시기</th></tr><tr><td>A 분만· 입원실</td><td>기내용 20인치 또는 보스턴백, 현관 대기</td><td>진통~퇴원 (흔히 자연분만 2~3일, 제왕절개 4~5일 안팎, 병원마다 다름)</td></tr><tr><td>B 산후조리원</td><td>24인치 캐리어, 차 트렁크나 현관</td><td>조리원 입소~퇴소 (약 2주)</td></tr><tr><td>C 남편·퇴원</td><td>작은 가방 또는 큰 파우치</td><td>입원 중 남편 사용 + 아기 퇴원 날</td></tr></table>
+<h3>A 분만·입원실 가방</h3>
+<table class="t"><tr><td>□</td><td><b>서류 파우치</b> — 신분증, 산모수첩, 국민행복카드, 병원 안내서류</td></tr><tr><td>□</td><td>입는 산모용 오버나이트(안심팬티류) 1팩</td></tr><tr><td>□</td><td>압박스타킹 (의료진이 권한 경우)</td></tr><tr><td>□</td><td>뒤꿈치 있는 미끄럼 방지 슬리퍼</td></tr><tr><td>□</td><td>꺾이는 빨대가 달린 텀블러</td></tr><tr><td>□ □ □</td><td>보조배터리 + <b>2m 이상 긴 충전 케이블</b> 립밤, 수건 2장, 세면도구 (칫솔·치약·클렌저·헤어끈) 앞트임 수유 가능한 상의, 발목 조이지 않는 면양말</td></tr></table>
+<h3>B 산후조리원 가방</h3>
+<table class="t"><tr><th>□</th><th>수유브라 또는 수유나시 3~4장</th></tr><tr><td>□</td><td>일회용 모유패드 1팩</td></tr><tr><td>□</td><td>좌욕·세정용 제품 (조리원 비치 여부 확인 후)</td></tr><tr><td>□</td><td>모유저장팩 소량 (유축 계획이 있을 때)</td></tr><tr><td>□</td><td>조리원용 편한 실내복·레깅스 2~3벌 (조리원 가운 제공 여부 확인)</td></tr><tr><td>□</td><td>손목보호대</td></tr><tr><td>□</td><td>아기 가제손수건 5~10장</td></tr><tr><td>□</td><td>세탁망 1~2개, 소량 개인 세제</td></tr></table>
+<h3>C 남편 파우치 &amp; 신생아 퇴원 가방</h3>
+<table class="t"><tr><td>□</td><td>남편 갈아입을 옷 1~2벌, 세면도구, 개인 충전기</td></tr><tr><td>□</td><td>배냇저고리, 속싸개, <b>계절에 맞는 겉싸개</b>, 얇은 모자</td></tr><tr><td>□</td><td>기저귀 2~3개, 물티슈 소량</td></tr><tr><td>□</td><td>바구니형 신생아 카시트 (차에 미리 장착)</td></tr></table>
+<h3>입원부터 퇴원까지, 가방 A를 여는 순서</h3>
+<table class="t"><tr><th>시점</th><th>꺼내는 것</th><th>누가</th></tr><tr><td>입원 수속</td><td>서류 파우치</td><td>남편</td></tr><tr><td>진통·분만 대기</td><td>립밤, 빨대 텀블러, 긴 충전 케이블</td><td>남편</td></tr><tr><td>출산 직후</td><td>No.1 위생·패드, 슬리퍼</td><td>남편 → 산모</td></tr><tr><td>입원 2일째~</td><td>No.2 속옷·수유 상의, No.4 세면도구</td><td>산모</td></tr><tr><td>퇴원 날</td><td>가방 C 퇴원복, 차에서 가방 B</td><td>남편</td></tr></table>
+<p>순서대로 꺼내기 좋게 <b>먼저 쓰는 것을 위에</b> 담으면, 진통 중에 가방을</p>
+<p>뒤집어엎을 일이 없어요.</p>
+<div class="mentor"><div class="lb">선배 맘 멘토의 한마디</div><p>가방 B는 병원에 들고 갈 필요가 없어요. 퇴원 날 남편이 차에서 꺼내</p><p>조리원으로 바로 옮기면, 병실은 가방 A 하나로 충분합니다.</p></div>
+<h4>오늘 밤 캐리어에 바로 넣는 실천 액션</h4>
+<p>1. 가방 A에 슬리퍼·긴 충전 케이블·빨대 텀블러 넣기</p>
+<p>2. 가방 B 목록을 휴대폰 메모에 붙여넣고, 조리원 확인 전 품목에 &#x27;?&#x27; 표시하기</p>
+</section>
+<section class="pb" id="ch3">
+<div class="ch-head compact"><div class="lab">제3부 · 병원·조리원 사전 확인</div><div class="big">전화 한 통</div><div class="sub">물어보고 싸면 짐이 줄어요</div><div class="desc">같은 물건을 기관도 주고 나도 챙기는 &#x27;중복&#x27;을 없애는 단계입니다.</div></div>
+<h3>사전 확인 3단계</h3>
+<p>1. <b>출산 3주 전</b> — 병원과 조리원에 각각 전화해 아래 5가지를 묻습니다.</p>
+<p>2. <b>답을 적는다</b> — &#x27;제공 / 미제공 / 구매 가능&#x27;으로 메모합니다.</p>
+<p>3. <b>가방에서 뺀다</b> — 제공되는 품목은 2부 목록에서 지웁니다.</p>
+<h3>전화로 확인할 5가지</h3>
+<details class="item"><summary><span class="no">01</span><span class="st"><b class="h">산모패드 제공 여부와 양</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">입원 기간 동안 충분히 주는지, 조리원에서도 매일 주는지 묻습니다.</div></div></details>
+<details class="item"><summary><span class="no">02</span><span class="st"><b class="h">유축기 모델명과 깔때기</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">비치된 유축기 모델명, 깔때기(흔히 &#x27;유축 깔때기·깔대기 세트&#x27;)를 개인이 사야 하는지, 조리원에서 살 수 있는지 확인해요.</div></div></details>
+<details class="item"><summary><span class="no">03</span><span class="st"><b class="h">회음부 방석 구비 여부</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">자연분만 예정이라면 병실·조리원에 있는지 묻고, 없을 때만 준비합니다.</div></div></details>
+<details class="item"><summary><span class="no">04</span><span class="st"><b class="h">드라이기 유무</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">병실·조리원 방에 있는지 확인해요. 있으면 가방에서 바로 뺍니다.</div></div></details>
+<details class="item"><summary><span class="no">05</span><span class="st"><b class="h">보호자 침구·식사</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">보호자 침구와 식사 제공 여부, 보호자 출입·면회 규정을 함께 묻습니다.</div></div></details>
+<h4>전화 멘트 예시</h4>
+<p>&quot;안녕하세요, ○월 ○일 출산 예정인 ○○○입니다. 입원(입소) 짐을</p>
+<p>싸려는데요, 산모패드랑 유축기 깔때기, 회음부 방석, 드라이기,</p>
+<p>보호자 침구가 제공되는지 알 수 있을까요?&quot;</p>
+<table class="t"><tr><th>품목</th><th>병원</th><th>조리원</th></tr><tr><td>산모패드</td><td>□ 제공 □ 미제공</td><td>□ 제공 □ 미제공</td></tr><tr><td>유축기·깔때기</td><td>□ 제공 □ 개인 구매</td><td>□ 제공 □ 개인 구매</td></tr><tr><td>회음부 방석</td><td>□ 있음 □ 없음</td><td>□ 있음 □ 없음</td></tr><tr><td>드라이기</td><td>□ 있음 □ 없음</td><td>□ 있음 □ 없음</td></tr><tr><td>보호자 침구·식사</td><td>□ 제공 □ 미제공</td><td>□ 제공 □ 미제공</td></tr></table>
+<p class="small">이 표를 인쇄해서 통화하며 바로 체크하세요. 기관마다 답이 다르니 꼭 두 곳 모두 물어보세요.</p>
+<h4>오늘 밤 캐리어에 바로 넣는 실천 액션</h4>
+<p>1. 병원·조리원 번호를 저장하고 &#x27;출산 3주 전 전화&#x27; 알림 설정</p>
+<p>2. 이미 제공된다고 확인된 품목은 캐리어에서 꺼내기</p>
+</section>
+<section class="pb" id="ch4">
+<div class="ch-head compact"><div class="lab">제4부 · 분만 방식별 맞춤 대비</div><div class="big">자연분만 vs 제왕절개</div><div class="sub">분만 방식에 따라 달라지는 준비물</div><div class="desc">공통 짐은 같고, 몇 가지 &#x27;특화 아이템&#x27;만 다릅니다. 분만 방식이 바뀔 가능성도 있으니 겹치는 건 가볍게 챙겨요.</div></div>
+<table class="t"><tr><th>항목</th><th>자연분만</th><th>제왕절개</th></tr><tr><td>핵심</td><td>회음부 통증, 오로</td><td>수술 부위 통증, 누워 지내는 시간</td></tr></table>
+<h4>불편</h4>
+<table class="t"><tr><td>특화템</td><td>회음부 방석, 좌욕·세정용품, 입는 오버나이트</td><td>복대, 꺾이는 빨대, 압박스타킹, 밑위 긴</td></tr></table>
+<p>팬티, 흉터 관리 제품</p>
+<table class="t"><tr><td>속옷</td><td>입는 오버나이트 + 넉넉한 면팬티</td><td>수술 부위를 덮는 <b>밑위 긴 면팬티</b></td></tr><tr><td>확인할 것</td><td>회음부 방석·좌욕기 비치 여부</td><td>복대를 병원이 주는지, 압박스타킹 권고 여부</td></tr></table>
+<h3>자연분만 특화템</h3>
+<p><b>회음부 방석</b> — 가운데가 뚫린 도넛형 방석. 병원·조리원 비치 여부부터</p>
+<p>확인하세요.</p>
+<p><b>좌욕·세정용품</b> — 좌욕 패드나 세정용 물티슈·거품 제품. 사용법은 병원</p>
+<p>안내를 따릅니다.</p>
+<p><b>입는 오버나이트</b> — 출산 후 오로가 많은 초기에 패드보다 편하다는 산모가 많아요. 병원용 <b>1팩</b>이면 충분합니다.</p>
+<h3>제왕절개 특화템</h3>
+<p><b>복대</b> — 병원에서 처방·지급하는 곳도 있고, 개인 준비를 안내하는 곳도</p>
+<p>있어요. 먼저 병원에 물어보고, 착용 시기와 조이는 정도는 의료진</p>
+<p>안내대로. 보통 누운 자세에서 배를 받치듯 착용하고, 숨쉬기 불편할</p>
+<p>만큼 조이지 않습니다.</p>
+<p><b>꺾이는 실리콘 빨대</b> — 수술 후 한동안 누워 지내며 물을 마실 때 가장 요긴해요. 텀블러와 세트로 <b>2개</b> 챙기면 세척 중에도 걱정 없어요.</p>
+<p><b>압박스타킹</b> — 수술 전후 병원이 착용을 안내하는 경우가 많습니다.</p>
+<p>사이즈와 착용 기간은 의료진 지시를 따르고, 병원에서 지급되는지도</p>
+<p>확인하세요.</p>
+<p><b>밑위 긴 면팬티</b> — 허리 밴드가 수술 부위에 닿지 않도록 배꼽 위까지</p>
+<p>올라오는 것으로 3~4장.</p>
+<p><b>흉터 관리 제품</b> — 실리콘 겔 시트·흉터 패치 등은 <b>상처가 완전히 아물고 실밥 제거 등이 끝난 뒤, 담당 의사가 괜찮다고 할 때</b> 시작합니다. 퇴원</p>
+<p>전에는 쓸 일이 없으니 병원 가방이 아니라 조리원 가방이나 집에</p>
+<p>두세요.</p>
+<h4>⚠ 꼭 기억하세요</h4>
+<p>복대, 압박스타킹, 흉터 관리 제품은 모두 <b>산모의 회복 상태에 따라 사용 여부와 시기가 달라집니다.</b> 제품 설명이나 후기보다 담당</p>
+<p>의료진의 안내가 우선이에요.</p>
+<h4>오늘 밤 캐리어에 바로 넣는 실천 액션</h4>
+<p>1. 분만 방식과 상관없이 꺾이는 빨대·밑위 넉넉한 팬티는 가방 A에 넣기</p>
+<p>2. 다음 진료 때 &#x27;복대·압박스타킹 병원 지급 여부&#x27; 질문을 메모</p>
+<div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://mkt.shopping.naver.com/link/6ad0364f04217b35835a4265?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_bag_shelf" data-hit="shop-bag" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마를 위한 준비물, 산후복대도 미리</b><small>대한민국 제조 · 닥터코어런 산후복대</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1WQkFLMkdI2JeTc9QhXtymp_qMbubXUjQ/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+</section>
+<section class="pb" id="ch5">
+<div class="ch-head compact"><div class="lab">제5부 · 가져가지 마세요!</div><div class="big">계륵템 TOP 7</div><div class="sub">샀다가 그대로 들고 오는 물건들</div><div class="desc">&#x27;혹시 몰라서&#x27; 챙긴 물건이 캐리어를 가장 무겁게 만들어요.</div></div>
+<table class="t"><tr><th>계륵템</th><th>왜 빼나요</th><th>대체템</th></tr><tr><td>1. 두꺼운 수면양말</td><td>병실·조리원은 대체로 따뜻하고, 발목을 조이면 답답해요</td><td>발목 안 조이는 면양말 2~3켤레</td></tr><tr><td>2. 젖병·분유 대량 구매분</td><td>조리원이 쓰는 제품과 아기 반응을 보고 골라야 해요</td><td>퇴소 후 필요한 만큼 구매</td></tr><tr><td>3. 유축기 본체</td><td>병원·조리원에 비치된 곳이 많아요</td><td>비치 모델에 맞는 깔때기만</td></tr><tr><td>4. 신생아 외출복· 신발</td><td>신생아는 걸을 일도, 외출할 일도 없어요</td><td>배냇저고리 + 속싸개</td></tr><tr><td>5. 산모패드 대량</td><td>기관 제공량이 넉넉한 경우가 많아요</td><td>제공량 확인 후 1팩만</td></tr><tr><td>6. 손톱깎이 세트</td><td>조리원에서 관리해 주는 곳이 많아요</td><td>신생아용 네일파일 1개</td></tr><tr><td>7. 수유쿠션</td><td>부피가 가장 크고, 비치된 곳이 많아요</td><td>비치 여부 확인 후 집에서 쓸 것만 구매</td></tr></table>
+<h3>왜 빼야 하는지, 현장 이야기</h3>
+<p><b>수면양말</b> — 출산 직후엔 몸에 열이 오르고 땀이 많아지는 산모가 많아요. 발목을 조이는 두꺼운 양말보다 <b>얇은 면양말을 갈아 신는 편</b>이 훨씬</p>
+<p>쾌적합니다.</p>
+<p><b>젖병·분유</b> — 조리원에서는 대개 정해진 제품으로 수유해요. 집에 와서</p>
+<p>아기가 익숙한 젖꼭지와 분유를 확인한 뒤 사면, 안 맞는 제품이 찬장에</p>
+<p>쌓이지 않습니다.</p>
+<p><b>유축기 본체</b> — 병원·조리원 비치 모델을 쓰면서 깔때기만 개인용으로 쓰는</p>
+<p>경우가 흔해요. 집에서 쓸 유축기는 수유 방식이 정해진 뒤 대여나 구매를</p>
+<p>결정해도 늦지 않습니다.</p>
+<p><b>외출복·신발</b> — 선물로 받은 예쁜 외출복은 대부분 몇 달 뒤에야 입어요. 퇴원 날은 <b>배냇저고리와 겉싸개</b>면 충분합니다.</p>
+<p><b>산모패드</b> — 기관에서 넉넉히 주는데 개인 대용량 팩까지 챙기면, 그대로 다시 들고 나오게 돼요. 제공량을 확인하고 <b>여분 1팩</b>만.</p>
+<p><b>손톱깎이</b> — 신생아 손톱은 얇고 작아 깎기 어렵습니다. 조리원에서 관리해 주는 경우가 많고, 집에서는 <b>신생아용 네일파일</b>로 살살 다듬는 부모가</p>
+<p>많아요.</p>
+<p><b>수유쿠션</b> — 캐리어 공간을 가장 많이 차지하는 물건이에요. 조리원에</p>
+<p>비치된 것을 써보고, 집에서 쓸 것은 몸에 맞는 모양을 확인한 뒤 고르세요.</p>
+<div class="mentor"><div class="lb">선배 맘 멘토의 한마디</div><p>조리원 퇴소 날, 한 번도 안 연 쇼핑백을 그대로 들고 나오는 가족이</p><p>정말 많아요. 7가지만 빼도 캐리어 하나가 통째로 줄어듭니다.</p></div>
+<h4>오늘 밤 캐리어에 바로 넣는 실천 액션</h4>
+<p>1. 캐리어에서 계륵템 7가지를 꺼내 &#x27;집에 두는 상자&#x27;로 옮기기</p>
+<p>2. 장바구니 속 대용량 분유·젖병 세트 결제 보류하기</p>
+</section>
+<section class="pb" id="ch6">
+<div class="ch-head compact"><div class="lab">제6부 · 산모 회복 &amp; 수유</div><div class="big">알짜 용품</div><div class="sub">산모의 몸을 편하게 해주는 것들</div><div class="desc">많을 필요는 없어요. 매일 손이 가는 것 몇 가지면 충분합니다.</div></div>
+<h3>수유브라·수유나시</h3>
+<p>출산 후에는 가슴 크기가 달라지기 쉬워요. <b>와이어 없는 부드러운 소재</b>, 한</p>
+<p>손으로 여닫을 수 있는 구조를 고르고, 처음부터 많이 사지 말고 <b>3~4장</b>으로 시작한 뒤 몸에 맞춰 추가하세요.</p>
+<h3>모유저장팩</h3>
+<p>유축해서 보관할 계획이 있을 때만 챙기면 돼요. 조리원이 모유 보관을 어떻게 하는지 먼저 묻고, <b>소량 1팩</b>으로 시작합니다. 보관 방법은 조리원</p>
+<p>안내를 따르세요.</p>
+<h3>손목보호대</h3>
+<p>아기를 안고 수유하다 보면 손목에 부담이 많이 가요. <b>얇고 통기성 좋은 것 1개</b>를 조리원 가방에 넣어두세요.</p>
+<h3>모유패드</h3>
+<p>수유 초기에는 젖이 새는 일이 흔해요. <b>일회용 1팩</b>으로 시작하고, 필요하면</p>
+<p>세탁형을 추가합니다.</p>
+<h3>세정용품</h3>
+<p>출산 후 화장실 이용이 조심스러울 때 세정용 물티슈나 거품 제품이 도움이 돼요. 조리원 비치 여부를 먼저 보고, <b>병원용 소포장</b>만 챙기세요.</p>
+<h3>온열안대</h3>
+<p>밤낮 없는 수유로 눈이 피곤할 때 짧은 휴식에 쓰기 좋아요. 필수는 아니니 <b>선택 품목</b>으로 두세요.</p>
+<h3>가습기 선택 기준</h3>
+<p>조리원 방에 <b>가습기가 있는지 먼저</b> 확인합니다. 많은 곳이 온·습도를</p>
+<p>관리해요.</p>
+<p>개인 휴대용을 가져간다면 <b>매일 물을 갈고 세척</b>할 수 있는 단순한</p>
+<p>구조로.</p>
+<p>물에 <b>살균제나 첨가제를 넣지 않습니다.</b></p>
+<h4>오늘 밤 캐리어에 바로 넣는 실천 액션</h4>
+<p>1. 가방 B에 손목보호대·모유패드 1팩 넣기</p>
+<p>2. 온열안대·가습기는 &#x27;선택&#x27; 표시만 해두고 조리원 확인 후 결정</p>
+<table class="t"><tr><th id="a20808">제7부 · 남편을 위한 3초 컷 수납법</th><th></th><th></th></tr><tr><td>No.1 → No.5</td><td></td><td></td></tr><tr><td>번호만 말하면 바로 꺼내는 지퍼백 &quot;여보, 그거 좀…&quot; 했을 때 남편이 3초 만에 찾을 수 있게, 종류별로 투명 지퍼백에 번호를 붙여요.</td><td></td><td></td></tr><tr><td>번호</td><td>내용물</td><td>가방 속 위치</td></tr><tr><td>No.1 위생·패드</td><td>오버나이트, 산모패드, 세정용품, 물티슈</td><td>가방 A 맨 위</td></tr><tr><td>No.2 산모 속옷·의류</td><td>팬티, 수유브라, 양말, 상의</td><td>가방 A 중간</td></tr><tr><td>No.3 충전기·전자기기</td><td>보조배터리, 긴 케이블, 이어폰</td><td>가방 A 앞 포켓</td></tr><tr><td>No.4 세면도구</td><td>칫솔·치약, 클렌저, 립밤, 헤어끈</td><td>가방 A 옆면</td></tr><tr><td>No.5 아기 퇴원복</td><td>배냇저고리, 속싸개, 겉싸개, 모자</td><td>가방 C</td></tr></table>
+<h3>라벨링 요령</h3>
+<p>1. 지퍼백 겉면에 <b>큰 숫자와 품목 이름</b>을 네임펜으로 씁니다.</p>
+<p>2. 같은 번호 목록을 휴대폰 메모에 저장해 <b>부부가 공유</b>합니다.</p>
+<p>3. 입원 첫날, 남편과 함께 가방을 한 번 열어 위치를 확인합니다.</p>
+<h3>남편 전용 짐</h3>
+<details class="item"><summary><span class="no">01</span><span class="st"><b class="h">갈아입을 옷 1~2벌과 편한 신발</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">보호자 침대에서 자기 편한 옷이면 충분해요.</div></div></details>
+<details class="item"><summary><span class="no">02</span><span class="st"><b class="h">개인 세면도구·수건</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">산모 세면도구와 섞이지 않게 따로 챙깁니다.</div></div></details>
+<details class="item"><summary><span class="no">03</span><span class="st"><b class="h">개인 충전기와 보조배터리</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">양가 연락과 사진 전송으로 배터리가 빨리 닳아요.</div></div></details>
+<details class="item"><summary><span class="no">04</span><span class="st"><b class="h">얇은 겉옷</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">보호자 공간은 냉난방이 산모 병실과 다를 수 있어요.</div></div></details>
+<details class="item"><summary><span class="no">05</span><span class="st"><b class="h">간단한 간식과 물</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">진통이 길어지면 식사 시간을 놓치기 쉬워요. 산모 앞에서는 향이 강하지 않은 것으로.</div></div></details>
+<details class="item"><summary><span class="no">06</span><span class="st"><b class="h">번호 목록 메모</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">No.1~5 목록을 휴대폰 잠금화면이나 메모 즐겨찾기에 둡니다.</div></div></details>
+<h4>오늘 밤 캐리어에 바로 넣는 실천 액션</h4>
+<p>1. 투명 지퍼백 5개에 번호·품목 적어 붙이기</p>
+<p>2. 남편이 눈 감고 &quot;No.3!&quot; 했을 때 찾아보는 연습 1회</p>
+<div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://mkt.shopping.naver.com/link/6ad0364f04217b35835a4265?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_bag_shelf" data-hit="shop-bag" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마를 위한 준비물, 산후복대도 미리</b><small>대한민국 제조 · 닥터코어런 산후복대</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1WQkFLMkdI2JeTc9QhXtymp_qMbubXUjQ/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+</section>
+<section class="pb" id="ch8">
+<div class="ch-head compact"><div class="lab">제8부 · 아기 맞이 퇴원 가방</div><div class="big">퇴원 · 퇴소</div><div class="sub">아기와 처음 집에 가는 날</div><div class="desc">아기 옷은 단출하게, 대신 카시트만큼은 미리 완벽하게.</div></div>
+<h3>퇴원복 기본 세트</h3>
+<p>배냇저고리 1~2벌, 속싸개 1장, 얇은 모자 1개</p>
+<p>기저귀 2~3개, 물티슈 소량, 가제손수건 2장</p>
+<table class="t"><tr><th>계절</th><th>겉싸개</th><th>포인트</th></tr><tr><td>봄·가을</td><td>면 겉싸개 또는 얇은 블랭킷</td><td>일교차 대비 한 장 여분</td></tr><tr><td>여름</td><td>얇은 거즈 속싸개</td><td>차 안 에어컨을 미리 켜두기</td></tr><tr><td>겨울</td><td>보온 겉싸개</td><td>카시트 벨트를 채운 뒤 위에 덮기</td></tr></table>
+<h3>배냇저고리·속싸개 세탁법</h3>
+<p>1. 어른 빨래와 <b>분리 세탁</b>합니다.</p>
+<p>2. 향·형광증백제 없는 <b>저자극 세제를 적정량</b>만 씁니다.</p>
+<p>3. 헹굼을 한 번 더 하고, 완전히 말린 뒤 지퍼백에 보관합니다.</p>
+<h3>바구니형 카시트 장착</h3>
+<p>도로교통법상 <b>6세 미만 아이는 카시트 착용이 의무</b>예요. 퇴원 날 첫</p>
+<p>이동부터 태웁니다.</p>
+<p>신생아는 <b>뒷좌석에 뒤보기</b>로 설치하고, 에어백이 있는 조수석에는 두지</p>
+<p>않습니다.</p>
+<p>각도 표시기를 맞추고, 가슴클립은 <b>겨드랑이 높이</b>로.</p>
+<p>두꺼운 겉싸개를 입힌 채 벨트를 매지 않아요. 벨트가 헐거워질 수</p>
+<p>있어요.</p>
+<p>설치는 <b>출산 2주 전</b>까지 끝내고, 남편이 인형으로 한 번 연습해 둡니다.</p>
+<h3>퇴원 날, 남편의 순서</h3>
+<p>1. 퇴원 30분 전 차 시동을 걸어 <b>실내 온도를 미리 맞춥니다.</b></p>
+<p>2. 병실에서 가방 C를 열어 아기 옷을 갈아입히고, 가방 A를 정리합니다.</p>
+<p>3. 병원 수납과 서류(출생증명서 등 받을 서류)를 챙깁니다.</p>
+<p>4. 카시트에 아기를 태우고 벨트를 점검한 뒤, 산모는 뒷좌석 아기 옆에 앉습니다.</p>
+<p>5. 조리원 도착 후 트렁크의 <b>가방 B를 방으로</b> 옮기면 끝.</p>
+<h4>오늘 밤 캐리어에 바로 넣는 실천 액션</h4>
+<p>1. 세탁해 둔 배냇저고리·속싸개를 No.5 지퍼백에 넣기</p>
+<p>2. 주말에 카시트 설치 날짜 정하기</p>
+</section>
+<section class="pb" id="ch9">
+<div class="ch-head compact"><div class="lab">제9부 · 초보 부모 Q&amp;A</div><div class="big">BEST 6</div><div class="sub">출산가방, 가장 많이 묻는 질문</div></div>
+<div class="faq"><div class="q">Q. 캐리어는 몇 인치가 좋아요?</div><p class="a"><b>A. </b>병원용은 병실에 두기 편한 <b>20인치 기내용이나 보스턴백</b>, 조리원용은 <b>24인치 안팎</b>이면 충분해요. 조리원 방 수납 공간이 작다면 더 작은 것도</p></div>
+<p>괜찮습니다.</p>
+<div class="faq"><div class="q">Q. 화장품은 얼마나 챙겨요?</div><p class="a"><b>A. </b>스킨·로션·선크림 정도를 <b>여행용 소분 용기</b>에 담으면 충분해요. 수유</p></div>
+<p>중에는 향이 강한 제품은 잠시 쉬는 것도 방법입니다.</p>
+<div class="faq"><div class="q">Q. 조리원에서 빨래는 어떻게 하나요?</div><p class="a"><b>A. </b>세탁 서비스나 공용 세탁실이 있는 곳이 많아요. 없다면 <b>세탁망과 소량 세제</b>를 챙기고, 큰 빨래는 남편이 면회 때 가져가 세탁해 오면 됩니다.</p><div class="q">Q. 출산가방은 언제까지 싸야 하나요?</div><p class="a"><b>A. </b>예정일보다 일찍 신호가 올 수 있으니 <b>36주 무렵에는 가방 A를 완성</b>해</p></div>
+<p>현관에 두는 것을 권해요. 가방 B는 조금 늦어도 괜찮습니다.</p>
+<div class="faq"><div class="q">Q. 남편 옷은 며칠 치를 챙겨요?</div><p class="a"><b>A.  1~2벌</b>이면 충분해요. 입원 중에 집을 오갈 일이 생기니, 그때 바꿔 오면</p></div>
+<p>됩니다.</p>
+<div class="faq"><div class="q">Q. 조리원 없이 집에서 조리하면 가방이 필요 없나요?</div><p class="a"><b>A. </b>병원 입원용 <b>가방 A와 퇴원 가방 C</b>는 똑같이 필요해요. 가방 B 품목은</p></div>
+<p>집 수유존과 욕실에 미리 자리를 만들어 두면 됩니다.</p>
+<h4 id="a54699">병원·조리원 출산가방 최종 점검표</h4>
+<p class="small">예정일 <span class="blank"></span>월 <span class="blank"></span>일 · 분만 방식 □자연 □제왕 · 건강마컨 · 맘들의 정보터</p>
+<table class="t"><tr><th>서류 (가방 A)</th><th>전자기기·세면 (No.3·4)</th></tr><tr><td>신분증 산모수첩 국민행복카드 병원 안내서류</td><td>보조배터리 2m 이상 충전 케이블 칫솔·치약·클렌저 립밤·헤어끈 수건 2장</td></tr></table>
+<p class="hint">✕ 흔한 모습을 누르면 ✓ 바꾸는 방법이 펼쳐져요</p><div class="grp">산모 위생 (No.1) 신생아 퇴원 (No.5·가방 C)</div>
+<p>입는 오버나이트 1팩</p>
+<table class="t"><tr><td>산모패드 (제공량 확인 후) 세정용품 소포장 물티슈 회음부 방석 (자연분만·미비치 시)</td><td>배냇저고리 1~2벌 속싸개·계절 겉싸개 얇은 모자 기저귀 2~3개·가제손수건 카시트 뒤보기 장착 완료</td></tr></table>
+<div class="grp">의류 (No.2) 남편 짐</div>
+<p>밑위 넉넉한 면팬티 3~4장</p>
+<table class="t"><tr><td>수유브라·나시 3~4장 앞트임 상의·실내복 면양말 2~3켤레 미끄럼 방지 슬리퍼 압박스타킹 (의료진 권고 시)</td><td>옷 1~2벌·편한 신발 세면도구·수건 충전기·보조배터리 얇은 겉옷·간식 No.1~5 목록 메모 공유</td></tr></table>
+<p>복대 (제왕절개·병원 안내 확인)</p>
+<div class="grp">빼기 확인</div>
+<div class="grp">수유·회복 (가방 B)</div>
+<p>수면양말·아기 외출복·신발 뺐다</p>
+<p>모유패드 1팩 유축 깔때기 (비치 모델 확인) · 유축기 본체·수유쿠션 뺐다 젖병·분유 대량분 뺐다</p>
+<p>모유저장팩 소량 손목보호대 꺾이는 빨대 텀블러 2개 세탁망·소량 세제</p>
+<table class="t"><tr><td>엄마 확인 <span class="blank"></span></td><td>아빠 확인 <span class="blank"></span></td><td>병원 <span class="blank"></span> · 조리원 <span class="blank"></span></td></tr></table>
+</section>
+<section class="pb" id="end">
+<h2 class="pt">에필로그 · 가방은 가볍게, 마음은 든든하게</h2>
+<p>캐리어를 다 싸고 현관에 세워둔 순간, 조금은 마음이 놓이셨나요?</p>
+<p>빠뜨린 게 있어도 괜찮아요. 병원 앞 편의점과 남편의 두 손, 그리고 새벽 배송이 있습니다. 중요한 건 <b>당장 필요한 것이 제자리에 있는 것</b>, 그것</p>
+<p>하나예요.</p>
+<div class="mentor"><div class="lb">선배 맘 멘토의 마지막 한마디</div><p>가방은 가볍게, 마음은 든든하게. 이제 짐 걱정은 내려놓고, 아기와의</p><p>첫 만남만 기다리세요. 두 분을 진심으로 응원합니다.</p></div>
+<div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://mkt.shopping.naver.com/link/6ad0364f04217b35835a4265?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_bag_shelf" data-hit="shop-bag" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마를 위한 준비물, 산후복대도 미리</b><small>대한민국 제조 · 닥터코어런 산후복대</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1WQkFLMkdI2JeTc9QhXtymp_qMbubXUjQ/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+<h4>이용 안내</h4>
+<p class="small">1. 이 책은 2026년 9월 29일 기준으로 공개된 출산·산후 관련 공공 안내와 일반적인 병원· 산후조리원 이용 관행을 바탕으로, 출산가방 준비 순서를 정리한 일반 정보 가이드입니다.</p>
+<p class="small">2. 입원 기간(예: 자연분만 2~3일, 제왕절개 4~5일 안팎), 캐리어 크기, 품목 수량은 이해를 돕기 위한 예시입니다. 실제 입원 기간과 필요 물품은 분만 경과, 병원 방침, 산모와 아기의 상태에 따라 달라질 수 있습니다.</p>
+<p class="small">3. 병원과 산후조리원의 기본 제공 품목, 비치된 유축기 모델, 보호자 출입·식사·침구 규정은 기관마다 다르며 수시로 바뀔 수 있습니다. 짐을 싸기 전 해당 기관에 직접 확인하십시오.</p>
+<p class="small">4. 본문에 언급된 품목명(입는 오버나이트, 실리콘 겔 시트 등)은 일반적인 제품 유형을 설명하기 위한 것이며, 특정 브랜드나 제품의 효능·효과를 보증하거나 권유하지 않습니다.</p>
+<p class="small">5. 복대, 압박스타킹, 흉터 관리 제품, 좌욕 등 회복과 관련된 용품은 제품 설명서와 담당 의료진의 안내에 따라 사용하십시오. 통증, 발열, 수술 부위의 붓기·진물·출혈, 다리의 붓기나 통증이 있으면 즉시 의료진에게 알리십시오.</p>
+<p class="small">6. 카시트는 차량과 제품 설명서에 따라 설치하고, 사용 중인 제품의 안전 인증 여부를 확인하십시오.</p>
+<h4>[면책조항 및 안내 고지]</h4>
+<p>본 전자책은 2026년 9월 29일 기준 대한민국 보건복지부, 질병관리청 및 공인된 산부인과 전문 가이드라인, 실제 산후조리원 표준 운영 기준을 바탕으로 작성된 일반 출산 준비 가이드입니다. 본 도서에 수록된 준비물 목록, 분만 방식별 권장 용품(복대, 압박스타킹, 흉터 케어 제품 등)은 산모의 편의와 빠른 일상 회복을 돕기 위한 참고 자료이며, 담당 의사의 진료와 의학적 처방을 대신할 수 없습니다. 제왕절개 수술 부위 관리, 압박스타킹 착용 여부, 흉터 연고 및 패치 사용 시점은 산모의 회복 상태와 주치의의 소견에 따라 달라질 수 있으므로 반드시 담당 의료진의 안내를 우선하십시오. 아울러 병원 및 조리원의 기본 제공 품목(위생용품, 유축기 깔때기 호환</p>
+<p>규격, 보호자 식사 등)은 기관별 규정에 따라 상이할 수 있으므로 입원 전 해당 기관에 최신 정보를 확인하시기 바랍니다.</p>
+<h4>책임 및 저작권 안내</h4>
+<p class="small">1. 저자와 출판 레이블은 정보의 정확성을 위해 노력하였으나, 이 책의 내용을 근거로 한 개인의 구매 판단과 사용, 그리고 기관 규정 변경으로 인한 결과에 대해 법적 책임을 지지 않습니다. 의학적 판단이 필요한 상황에서는 반드시 의료진과 상담하십시오.</p>
+<p class="small">2. 책 속의 배너와 링크는 저자가 운영하는 채널 및 판매처로 연결되며, 링크 이동 후의 상품 정보 ·가격·구매 조건은 각 판매 페이지의 안내가 우선합니다. 이 책의 본문 내용은 특정 상품의 효능이나 효과를 보증하지 않습니다.</p>
+<p class="small">3. 이 책의 저작권은 건강마컨에게 있으며, 구매자 본인의 개인적 이용(가정 내 인쇄 포함)을 제외한 무단 복제·배포·재판매·공중송신·2차 가공을 금합니다.</p>
+<p class="small">4. 내용 오류나 변경 사항을 발견하시면 맘들의 정보터 채널로 알려주십시오. 확인 후 개정판에 반영하겠습니다.</p>
+<p class="small">《병원·조리원 출산가방 완전 체크리스트》</p>
+<p class="small">출산가방, 너무 많이 싸도 문제입니다. 진짜 필요한 것만 알려드릴게요 지은이 건강마컨 · 펴낸곳 맘들의 정보터 2026년 9월 29일 기준 초판 ⓒ 건강마컨. All rights reserved.</p>
+</section>
+<div id="guide"><div class="gbox"></div></div><script>window.SHELF={"ch": "jungbo", "short": "정보터 책장"};</script><script>
+(function(){
+  var C = window.SHELF, NS = /localhost|127\.0\.0\.1|^$/.test(location.hostname) ? 'oxy-books-test' : 'oxy-books';
+  function hit(k){ try { fetch('https://abacus.jasoncameron.dev/hit/' + NS + '/' + C.ch + '-' + k, {mode:'cors', keepalive:true}).catch(function(){}); } catch(e){} }
+  window.shelfHit = hit;
+  var ua = navigator.userAgent;
+  var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  var android = /Android/i.test(ua), ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var kakao = /KAKAOTALK/i.test(ua);
+  var inapp = kakao || /Instagram|FBAN|FBAV|FB_IAB|NAVER\(|NAVER|Line\/|DaumApps|Threads|BAND\//i.test(ua);
+  var samsung = /SamsungBrowser/i.test(ua);
+  if (standalone) document.documentElement.classList.add('standalone');
+  var page = document.body.dataset.page;
+  var first = !sessionStorage.getItem('sh_seen'); sessionStorage.setItem('sh_seen', '1');
+  if (page === 'shelf') { hit('open'); if (first && (standalone || /from=home/.test(location.search))) hit('home'); }
+  else { hit('book-' + document.body.dataset.key); if (first && standalone) hit('home'); }
+
+  var deferred = null;
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred = e; });
+  window.addEventListener('appinstalled', function(){ hit('installed'); });
+
+  var here = location.href.split('#')[0];
+  function chromeIntent(){ return 'intent://' + location.host + location.pathname + location.search + '#Intent;scheme=https;package=com.android.chrome;end'; }
+  function guideHTML(){
+    var s = '<b class="gt">📌 홈 화면에 책장 저장하기</b>';
+    if (inapp) {
+      s += '<p class="gw">지금은 인스타·카톡·네이버 같은 <b>앱 안 화면</b>이라 바로 저장이 안 돼요. 먼저 Chrome이나 Safari로 열어 주세요.</p>';
+      if (kakao) s += '<a class="gbtn" href="kakaotalk://web/openExternal?url=' + encodeURIComponent(here) + '">기본 브라우저로 열기</a>';
+      else if (android) s += '<a class="gbtn" href="' + chromeIntent() + '">Chrome으로 열기</a><p class="gs">안 열리면: 오른쪽 위 <b>⋮</b> → <b>다른 브라우저로 열기</b>(또는 Chrome에서 열기)</p>';
+      else s += '<ol class="gl"><li>오른쪽 위(또는 아래) <b>···</b> 누르기</li><li><b>Safari로 열기</b>(외부 브라우저로 열기) 누르기</li><li>Safari에서 이 버튼을 한 번 더 누르면 저장 방법이 나와요</li></ol>';
+      s += '<button class="gcopy" type="button">주소 복사하기</button><p class="gs">주소를 복사해 Chrome·Safari 주소창에 붙여 넣어도 돼요.</p>';
+    } else if (ios) {
+      s += '<ol class="gl"><li>화면 아래 가운데 <b>공유 버튼(□↑)</b> 누르기<br><span class="gs">버튼이 안 보이면 화면을 살짝 위로 올려 보세요</span></li><li>목록을 올려서 <b>「홈 화면에 추가」</b> 누르기</li><li>오른쪽 위 <b>「추가」</b> 누르면 끝!</li></ol>';
+    } else if (samsung) {
+      s += '<ol class="gl"><li>화면 아래 <b>≡ (메뉴)</b> 누르기</li><li><b>「현재 페이지 추가」</b> → <b>「홈 화면」</b></li><li><b>「추가」</b> 누르면 끝!</li></ol>';
+    } else {
+      s += '<ol class="gl"><li>오른쪽 위 <b>⋮</b> 누르기</li><li><b>「홈 화면에 추가」</b> 또는 <b>「앱 설치」</b> 누르기</li><li><b>「추가」</b>(설치) 누르면 끝!</li></ol>';
+    }
+    s += '<p class="gn">저장하면 홈 화면에 <b>' + C.short + '</b> 아이콘이 생겨요. 새 책이 나오면 책장에 저절로 늘어나요.</p><button class="gclose" type="button">닫기</button>';
+    return s;
+  }
+  function openGuide(){
+    hit('savebtn');
+    if (deferred && !inapp) { var d = deferred; deferred = null; d.prompt(); d.userChoice.then(function(r){ if (r.outcome === 'accepted') hit('installed'); }); return; }
+    var m = document.getElementById('guide');
+    m.querySelector('.gbox').innerHTML = guideHTML(); m.classList.add('on');
+    var cp = m.querySelector('.gcopy');
+    if (cp) cp.onclick = function(){ (navigator.clipboard ? navigator.clipboard.writeText(here) : Promise.reject()).then(function(){ cp.textContent = '복사됐어요 ✓'; }, function(){ prompt('이 주소를 복사하세요', here); }); };
+    m.querySelector('.gclose').onclick = function(){ m.classList.remove('on'); };
+  }
+  document.getElementById('guide').addEventListener('click', function(e){ if (e.target.id === 'guide') this.classList.remove('on'); });
+  document.querySelectorAll('[data-save]').forEach(function(b){ b.addEventListener('click', function(e){ e.preventDefault(); openGuide(); }); });
+  document.querySelectorAll('a[data-hit]').forEach(function(a){ a.addEventListener('click', function(){ hit(a.dataset.hit); }); });
+  if (inapp && !standalone) {
+    var b = document.createElement('div'); b.className = 'inapp';
+    b.innerHTML = '📌 홈 화면에 저장하려면 <b>' + (ios ? 'Safari로' : 'Chrome으로') + ' 열기</b>가 필요해요 <a href="#" data-save>방법</a>';
+    document.body.insertBefore(b, document.body.firstChild);
+    b.querySelector('a').addEventListener('click', function(e){ e.preventDefault(); openGuide(); });
+  }
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function(){});
+
+  // 체크 칸 저장 · 모두 펼치기 (책 쪽)
+  var key = 'ebook_' + (document.body.dataset.key || 'shelf'), saved = {};
+  try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch(e) {}
+  document.querySelectorAll('label.ck input').forEach(function(box, i){
+    box.checked = !!saved[i];
+    box.addEventListener('change', function(){ saved[i] = box.checked; localStorage.setItem(key, JSON.stringify(saved)); });
+  });
+  var all = document.getElementById('openall');
+  if (all) all.addEventListener('click', function(e){ e.preventDefault();
+    var items = document.querySelectorAll('details.item'); var open = !items[0].open;
+    items.forEach(function(d){ d.open = open; }); all.textContent = open ? '모두 접기' : '모두 펼치기'; });
+  // 마지막으로 본 책 기억
+  if (page === 'book') localStorage.setItem('sh_last', JSON.stringify({k: document.body.dataset.key, t: document.title}));
+  var last = document.getElementById('last');
+  if (last) { try { var l = JSON.parse(localStorage.getItem('sh_last')); var a = document.querySelector('.book[data-k="' + l.k + '"]');
+    if (a) { last.innerHTML = '📖 이어 읽기 · <a href="' + a.getAttribute('href') + '">' + a.querySelector('.bt').textContent + '</a>'; last.hidden = false; } } catch(e) {} }
+})();
+</script></body></html>

@@ -1,0 +1,530 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>3초! TV가 넘어지는 데 걸리는 시간 · 가구 넘어짐·창문 추락·문 끼임 막기 _ 맘들의 정보터</title><meta name="theme-color" content="#6a4a9c"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="정보터 책장"><style>
+  @page { size: A4; margin: 20mm 17mm 18mm; }
+  :root {
+    --purple: #6a4a9c; --purple-d: #4e3578; --purple-l: #f1ecf8;
+    --green: #3d8a68; --green-l: #eef7f2; --coral: #e2736c; --red: #d64545;
+    --text: #232323; --gray: #6b6b6b; --line: #e3e0e8;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body { font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; color: var(--text); font-size: 10.6pt; line-height: 1.75; word-break: keep-all; }
+  p { margin: 0 0 9pt; }
+  b, strong { font-weight: 700; }
+  .pb { break-before: page; }
+  .nobreak { break-inside: avoid; }
+
+  /* cover */
+  .cover { height: 257mm; display: flex; flex-direction: column; padding-top: 18mm; }
+  .series { color: var(--green); font-weight: 700; font-size: 11pt; margin-bottom: 14mm; }
+  .keyword { color: var(--purple); font-size: 56pt; font-weight: 900; line-height: 1.1; margin-bottom: 4mm; letter-spacing: -1px; }
+  .title { font-size: 25pt; font-weight: 800; line-height: 1.38; margin-bottom: 7mm; }
+  .hook { color: var(--gray); font-size: 12.5pt; line-height: 1.7; margin-bottom: 6mm; }
+  .tags span { display: inline-block; border: 1px solid #d9d6de; border-radius: 20px; padding: 1px 11px; font-size: 8.8pt; color: #555; margin: 0 5px 5px 0; }
+  .cover-foot { margin-top: auto; font-size: 10pt; line-height: 1.9; border-bottom: 1px solid var(--line); padding-bottom: 5mm; }
+  .cover-foot b { color: var(--purple); }
+  .cover-foot .muted { color: var(--gray); font-size: 9pt; }
+
+  /* toc */
+  h1.sec { font-size: 15pt; font-weight: 800; margin: 0 0 6mm; padding-bottom: 3mm; border-bottom: 2px solid var(--text); }
+  table.toc { width: 100%; border-collapse: collapse; margin-bottom: 7mm; }
+  table.toc td { padding: 7px 4px; border-bottom: 1px solid var(--line); font-size: 10.4pt; vertical-align: top; }
+  table.toc td.k { width: 14mm; color: var(--purple); font-weight: 800; }
+  .notice { background: #f7f6f9; border: 1px solid var(--line); border-radius: 6px; padding: 10px 14px; font-size: 9.4pt; color: #555; line-height: 1.7; }
+  .notice.red { background: #fdf2f1; border-color: #f0c8c4; color: #8a2f2a; }
+
+  /* section titles */
+  h2.pt { font-size: 15pt; font-weight: 800; margin: 0 0 5mm; }
+  h3 { font-size: 12.4pt; color: var(--purple); font-weight: 800; margin: 7mm 0 3mm; }
+  h4 { font-size: 11pt; font-weight: 800; margin: 5mm 0 2mm; }
+  h3, h4 { break-after: avoid; page-break-after: avoid; }
+
+  .mentor { background: var(--purple-l); border-left: 4px solid var(--purple); border-radius: 0 6px 6px 0; padding: 10px 15px; margin: 5mm 0; break-inside: avoid; }
+  .mentor .lb { font-size: 8.8pt; color: var(--purple); font-weight: 800; margin-bottom: 2px; }
+  .mentor p { margin: 0; }
+
+  ol.use, ul.dot { padding-left: 18px; margin: 0 0 9pt; }
+  ol.use li, ul.dot li { margin-bottom: 4px; }
+
+  /* banners */
+  .banners { border: 1.5px solid #e8a9a2; background: #fdf7f5; border-radius: 4px; padding: 14px 26px; margin: 0 0 9mm; break-inside: avoid; }
+  .banners a { display: block; text-align: center; color: #fff; text-decoration: none; font-weight: 700; font-size: 10.4pt; padding: 10px 6px; margin: 9px 0; border-radius: 3px; box-shadow: 3px 3px 0 rgba(0,0,0,.18); }
+  .b1 { background: #e7756f; } .b2 { background: #4fa486; } .b3 { background: #9b7bc6; }
+
+  /* chapter head */
+  .ch-head { border-top: 3px solid var(--purple); padding-top: 4mm; margin-bottom: 6mm; break-inside: avoid; }
+  .ch-head .lab { color: var(--green); font-size: 9.4pt; font-weight: 700; }
+  .ch-head .big { color: var(--purple); font-size: 27pt; font-weight: 900; line-height: 1.25; margin: 1mm 0 1mm; }
+  .ch-head .sub { font-size: 14pt; font-weight: 800; line-height: 1.4; margin-bottom: 2mm; }
+  .ch-head .desc { color: var(--gray); font-size: 10pt; }
+  .ch-head.compact .big { font-size: 21pt; }
+  .ch-head.compact { margin-bottom: 3mm; }
+
+  /* tables */
+  table.t { width: 100%; border-collapse: collapse; margin: 2mm 0 6mm; font-size: 9.4pt; line-height: 1.55; break-inside: avoid; }
+  table.t th { background: var(--purple-l); color: var(--purple-d); text-align: left; padding: 5px 8px; font-weight: 800; border-bottom: 1.5px solid #cfc2e4; }
+  table.t td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.t td:first-child { font-weight: 700; }
+  .tl td.g { background: #e6f5ea; font-weight: 800; color: #1d6b37; }
+  .tl td.y { background: #fff6d9; font-weight: 800; color: #8a6200; }
+  .tl td.r { background: #fde7e5; font-weight: 800; color: #a12a22; }
+
+  /* summary */
+  .sum { background: var(--green-l); border: 1.5px solid #b9dcc9; border-radius: 6px; padding: 11px 16px; margin: 6mm 0 8mm; break-inside: avoid; }
+  .sum .lb { color: var(--green); font-weight: 800; font-size: 9.4pt; margin-bottom: 3px; }
+  .sum p { margin: 0; font-size: 10.6pt; }
+
+  /* steps */
+  .step { border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; margin: 0 0 3mm; break-inside: avoid; }
+  .step .n { display: inline-block; background: var(--purple); color: #fff; font-weight: 800; font-size: 9pt; padding: 1px 9px; border-radius: 10px; margin-right: 6px; }
+  .step .h { font-weight: 800; font-size: 11pt; }
+  .step p { margin: 4px 0 0; font-size: 10pt; }
+  .step .say { color: var(--purple-d); font-weight: 700; }
+
+  /* items */
+  .grp { display: block; width: fit-content; background: var(--purple); color: #fff; font-weight: 800; font-size: 10pt; padding: 3px 12px; border-radius: 4px; margin: 3mm 0 3mm; break-after: avoid; page-break-after: avoid; }
+  .item { border: 1px solid var(--line); border-radius: 8px; padding: 5px 12px 4px; margin: 0 0 2mm; break-inside: avoid; }
+  .item .hd { font-weight: 800; font-size: 10.4pt; margin-bottom: 2px; }
+  .item .hd .no { color: #9a9a9a; margin-right: 6px; }
+  .item .x { color: #444; font-size: 9.2pt; margin-bottom: 2px; }
+  .item .x::before { content: "✕"; color: var(--red); font-weight: 900; margin-right: 6px; }
+  .item .o { background: var(--purple-l); border-left: 4px solid var(--purple); padding: 3px 9px; font-weight: 700; font-size: 9.4pt; line-height: 1.5; margin-bottom: 3px; }
+  .item .o::before { content: "✓"; display: inline-block; background: var(--green); color: #fff; width: 15px; height: 15px; line-height: 15px; text-align: center; border-radius: 3px; font-size: 9pt; margin-right: 6px; }
+  .item .tip { color: var(--gray); font-size: 8.6pt; line-height: 1.45; }
+  .item .tip::before { content: "💡 "; }
+  .item .sos { color: var(--red); font-size: 8.6pt; font-weight: 700; line-height: 1.45; margin-top: 2px; }
+  .item .sos::before { content: "🚨 "; }
+
+  /* card */
+  .card { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; break-inside: avoid; }
+  .card .ct { text-align: center; font-size: 14pt; font-weight: 900; color: var(--purple-d); }
+  .card .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 9px; }
+  .cols { display: flex; gap: 14px; }
+  .cols > div { flex: 1; }
+  .cg { margin-bottom: 8px; }
+  .cg .gh { display: inline-block; background: var(--green); color: #fff; font-size: 8.6pt; font-weight: 800; padding: 1px 9px; border-radius: 3px; margin-bottom: 3px; }
+  .cg ol { margin: 0; padding-left: 0; list-style: none; font-size: 8.9pt; line-height: 1.6; }
+  .cg ol li { display: flex; gap: 6px; }
+  .cg ol li .i { color: var(--purple); font-weight: 800; min-width: 15px; }
+  .call { background: #fdf2f1; border: 1.5px dashed #e39a93; border-radius: 8px; padding: 8px 12px; font-size: 9pt; line-height: 1.65; margin-top: 4px; }
+  .call b { color: var(--red); }
+
+  /* flow chart */
+  .flow { display: flex; flex-direction: column; gap: 0; }
+  .flow .fs { display: flex; align-items: center; gap: 10px; border: 1.5px solid #cfc2e4; border-radius: 8px; padding: 6px 12px; background: #fff; }
+  .flow .fs .tm { flex: 0 0 22mm; color: var(--purple); font-weight: 900; font-size: 9.6pt; }
+  .flow .fs .qq { flex: 1; font-weight: 700; font-size: 9.8pt; }
+  .flow .fs .aa { flex: 0 0 52mm; font-size: 9pt; color: var(--green); font-weight: 700; }
+  .flow .ar { text-align: center; color: #b3a3d1; font-size: 9pt; line-height: 1.2; }
+  .flow .fs.red { border-color: #e9a29c; background: #fdf2f1; }
+  .flow .fs.red .tm, .flow .fs.red .aa { color: var(--red); }
+
+  /* checklist */
+  .chk { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; }
+  .chk .ct { text-align: center; font-size: 13pt; font-weight: 900; color: var(--purple-d); }
+  .chk .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 8px; }
+  .chk ul { list-style: none; padding: 0; margin: 2px 0 8px; font-size: 9.4pt; line-height: 1.55; }
+  .chk ul li { padding: 3px 0; border-bottom: 1px dotted #ddd; }
+  .chk ul li::before { content: "☐"; margin-right: 7px; color: var(--purple); }
+  .fill { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; table-layout: fixed; }
+  .fill td { border: 1px solid #ddd; padding: 6px 8px; }
+  .fill td:nth-child(odd) { background: var(--purple-l); font-weight: 700; width: 20%; }
+  .fill td:nth-child(even) { width: 30%; }
+  .small { font-size: 8.6pt; color: var(--gray); line-height: 1.6; }
+
+  table.q { width: 100%; border-collapse: collapse; font-size: 9.6pt; margin: 2mm 0 4mm; }
+  table.q td { border-bottom: 1px solid var(--line); padding: 3.5px 6px; vertical-align: middle; }
+  table.q td.n { width: 8mm; color: var(--purple); font-weight: 800; }
+  table.q td.b { width: 16mm; text-align: center; color: var(--purple); font-weight: 700; white-space: nowrap; }
+  table.q tr.hot td.n::after { content: "★"; color: #e85d4a; margin-left: 1px; }
+
+  table.log { width: 100%; border-collapse: collapse; font-size: 9pt; margin: 2mm 0 4mm; }
+  table.log th { background: var(--purple-l); color: var(--purple-d); padding: 5px 4px; border: 1px solid #d8cdea; font-weight: 800; }
+  table.log td { border: 1px solid #e0d8ec; padding: 9px 5px; text-align: center; }
+  table.log td:first-child { font-weight: 700; background: #faf8fd; }
+
+  table.memo { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; }
+  table.memo td { border: 1px solid #ddd3ea; padding: 7px 8px; vertical-align: top; }
+  table.memo td.lbl { background: var(--purple-l); font-weight: 700; width: 24%; }
+  .lines { height: 9mm; border-bottom: 1px dotted #aaa; }
+
+  .faq .q { font-weight: 800; margin-top: 4mm; }
+  .faq .a { margin: 1mm 0 0; }
+
+  ol.guide { padding-left: 18px; font-size: 9.2pt; line-height: 1.6; }
+  ol.guide li { margin-bottom: 3px; }
+  .disc { border: 2px solid #333; border-radius: 4px; padding: 10px 14px; margin: 4mm 0; font-size: 9.3pt; line-height: 1.65; break-inside: avoid; }
+  .disc .dh { font-weight: 900; font-size: 11pt; margin-bottom: 4px; }
+  .disc p { margin: 0 0 6px; }
+  .colophon { margin-top: 5mm; padding-top: 4mm; border-top: 1px solid var(--line); text-align: center; font-size: 9.6pt; line-height: 1.7; color: #444; }
+  .colophon .bt { font-size: 12pt; font-weight: 900; color: var(--text); }
+
+
+[id] { scroll-margin-top: 60px; }
+p.pic { text-align: center; margin: 14px 0; }
+p.pic img { max-width: 100%; height: auto; border-radius: 12px; }
+.mentor, .sum { margin: 14px 0; }
+.item .say { color: var(--purple-d); font-weight: 700; background: var(--purple-l); border-radius: 8px; padding: 6px 10px; margin: 6px 0; }
+
+
+@page { size: auto; }
+html { background: #efedf3; }
+body { max-width: 640px; margin: 0 auto; background: #fff; font-size: 17px; line-height: 1.75; padding: 0 0 90px; }
+section { padding: 26px 20px 10px; scroll-margin-top: 56px; }
+.pb { break-before: auto; border-top: 10px solid #efedf3; }
+p { margin: 0 0 12px; }
+.cover { height: auto; min-height: 78vh; padding-top: 40px; }
+.series { font-size: 15px; margin-bottom: 28px; }
+.keyword { font-size: 40px; }
+.title { font-size: 24px; }
+.hook { font-size: 16px; }
+.tags span { font-size: 13px; }
+.cover-foot { font-size: 15px; margin-top: 30px; }
+.cover-foot .muted { font-size: 13px; }
+h1.sec, h2.pt { font-size: 22px; }
+h3 { font-size: 19px; margin: 26px 0 10px; }
+h4 { font-size: 17px; }
+table.toc td { font-size: 16px; padding: 13px 4px; }
+table.toc td.k { width: 52px; }
+table.toc a { color: inherit; text-decoration: none; display: block; }
+table.toc a::after { content: " ›"; color: var(--purple); font-weight: 800; }
+table.t { display: block; overflow-x: auto; }
+table.t th, table.t td { font-size: 15px; padding: 7px 8px; line-height: 1.55; }
+.notice { font-size: 15px; }
+.small, .muted { font-size: 14px; }
+.ch-head .big { font-size: 34px !important; }
+.ch-head .lab, .ch-head .sub, .ch-head .desc { font-size: 15px !important; }
+.mentor p, .sum p { font-size: 16px; }
+.grp { font-size: 16px; margin: 18px 0 8px !important; }
+.cols { display: block !important; }
+.chk .ct, .card .ct { font-size: 19px; }
+.chk .cs, .card .cs { font-size: 14px; }
+.chk td, .card li, .card td { font-size: 15px; }
+.faq .q { font-size: 17px; } .faq .a { font-size: 16px; }
+.guide li, .disc p { font-size: 14px; }
+.colophon { font-size: 14px; }
+/* 누르면 펼치는 항목 */
+details.item { border: 1px solid var(--line); border-radius: 12px; margin: 0 0 10px !important; padding: 0 !important; background: #fff; }
+details.item summary { list-style: none; cursor: pointer; padding: 12px 14px; display: flex; gap: 10px; align-items: flex-start; }
+details.item summary::-webkit-details-marker { display: none; }
+details.item .no { min-width: 30px; height: 26px; border-radius: 13px; background: var(--purple); color: #fff !important;
+  font-size: 13px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin: 1px 0 0 !important; }
+details.item .st { flex: 1; }
+details.item .st b.h { display: block; font-size: 17px; font-weight: 800; line-height: 1.45; }
+details.item .st .x { font-size: 14.5px !important; color: #555; margin: 3px 0 0 !important; font-weight: 400; }
+details.item .ar { color: var(--purple); font-size: 18px; transition: transform .2s; margin-top: 1px; }
+details.item[open] .ar { transform: rotate(90deg); }
+details.item[open] summary { background: var(--purple-l); border-radius: 12px 12px 0 0; }
+details.item .bd { padding: 10px 14px 12px 14px; }
+.blank { display: inline-block; width: 64px; border-bottom: 1.5px solid #999; margin: 0 3px; }
+table.memo, table.memo tbody { display: block; width: 100%; } table.memo tr { display: flex; } table.memo td { font-size: 15px; } table.memo td.lbl { flex: 0 0 74px; }
+* { overflow-wrap: anywhere; }
+details.item .o { font-size: 16px !important; line-height: 1.6 !important; }
+details.item .tip, details.item .sos { font-size: 14.5px !important; margin-top: 6px; }
+.hint { font-size: 14px; color: var(--gray); text-align: center; margin: 0 0 12px; }
+/* 체크 칸 */
+label.ck { display: inline-flex; align-items: center; gap: 3px; cursor: pointer; margin: 2px 10px 2px 0; }
+label.ck input { width: 19px; height: 19px; accent-color: var(--purple); margin: 0 2px 0 0; }
+/* 위쪽 막대·버튼 */
+.bar { position: sticky; top: 0; z-index: 9; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line);
+  display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; font-size: 14px; font-weight: 800; color: var(--purple-d); }
+.bar a { background: var(--purple); color: #fff; text-decoration: none; border-radius: 18px; padding: 6px 14px; font-size: 14px; }
+.cta { margin: 22px 0; }
+.cta .ch { text-align: center; font-weight: 800; font-size: 17px; margin-bottom: 10px; }
+.cta a { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); border: 2px solid var(--purple);
+  border-radius: 14px; padding: 12px 14px; margin-bottom: 10px; background: #fff; }
+.cta a .ic { font-size: 26px; }
+.cta a b { display: block; font-size: 17px; color: var(--purple-d); }
+.cta a small { display: block; font-size: 13.5px; color: var(--gray); }
+.cta a .ar { margin-left: auto; color: var(--purple); font-weight: 900; font-size: 22px; }
+.navtop { display: none; }
+
+
+.bar { gap: 8px; }
+.bar > span:nth-child(2) { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar > span:last-child { display: flex; gap: 6px; flex: 0 0 auto; }
+.bar a { white-space: nowrap; flex: 0 0 auto; }
+.bar .back { background: #fff !important; color: var(--purple) !important; border: 1.5px solid var(--purple); }
+.cta .ch { font-size: 17px; }
+.more { text-align: center; font-size: 13.5px; color: #888; margin: 4px 0 18px; line-height: 1.9; }
+.more a { color: #666; }
+
+
+:root { --purple: #6a4a9c; --purple-d: #4e3578; --purple-l: #f1ecf8; }
+.inapp { background: #fff7d6; color: #5a4600; font-size: 14px; padding: 10px 14px; line-height: 1.5; border-bottom: 1px solid #ecd98f; }
+.inapp a { color: var(--purple-d); font-weight: 800; margin-left: 6px; }
+#guide { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: none; align-items: flex-end; justify-content: center; z-index: 99; }
+#guide.on { display: flex; }
+.gbox { background: #fff; width: 100%; max-width: 520px; border-radius: 20px 20px 0 0; padding: 22px 22px 28px; font-size: 16px; line-height: 1.65; color: #222; }
+.gt { display: block; font-size: 20px; margin-bottom: 10px; color: var(--purple-d); }
+.gl { padding-left: 22px; margin: 8px 0; } .gl li { margin: 8px 0; }
+.gw { background: var(--purple-l); border-radius: 10px; padding: 10px 12px; font-size: 15px; }
+.gs { color: #777; font-size: 13.5px; }
+.gn { font-size: 14.5px; color: #555; border-top: 1px dashed #ddd; padding-top: 10px; margin-top: 12px; }
+.gbtn, .gclose, .gcopy { display: block; width: 100%; text-align: center; border-radius: 12px; padding: 13px; font-size: 16px; font-weight: 800; margin-top: 10px; border: 0; text-decoration: none; font-family: inherit; }
+.gbtn { background: var(--purple); color: #fff; }
+.gcopy { background: #fff; color: var(--purple-d); border: 1.5px solid var(--purple); }
+.gclose { background: #eee; color: #444; }
+.standalone [data-save] { display: none !important; }
+</style></head><body data-page="book" data-key="tv"><div class="bar"><a class="back" href="./">‹ 책장</a><span>3초</span><span><a href="#toc">목차</a> <a href="#" id="openall" style="background:#fff;color:var(--purple);border:1.5px solid var(--purple)">펼치기</a></span></div>
+<section class="cover" id="cover"><div class="series">맘들의 정보터 우리 아이 안전 가이드</div>
+<div class="keyword">3초!</div>
+<div class="title">TV가 넘어지는 데 걸리는 시간<br>가구 넘어짐·창문 추락·문 끼임 막는 집</div>
+<div class="hook">&quot;서랍장을 계단처럼 밟고 올라가더라고요.&quot;<br>0~7세 우리 집 구조물 사고, 오늘 바로 할 수 있는<br>안전 조치 30가지</div>
+<div class="tags"><span>육아</span><span>사고예방</span><span>가구 고정</span><span>추락 예방</span><span>0~7세</span></div>
+<div class="cover-foot">지은이 <b>건강마컨</b><br>펴낸곳 <b>맘들의 정보터</b><br><span class="muted">2026년 10월 기준</span></div>
+</section>
+<section class="pb" id="toc"><h1 class="sec">목차</h1><table class="toc"><tr><td class="k"><a href="#start">시작</a></td><td><a href="#start">프롤로그 · &quot;쿵&quot; 소리에 심장이 내려앉았던 엄마 아빠에게</a></td></tr><tr><td class="k"><a href="#ch1">1장</a></td><td><a href="#ch1">집 이해하기 · 어른에게 편한 집이 아이에게 위험한 이유</a></td></tr><tr><td class="k"><a href="#ch2">2장</a></td><td><a href="#ch2">안전 원칙 · 부모의 3대 착각 vs 3단계 집 안전 공식</a></td></tr><tr><td class="k"><a href="#ch3">3장</a></td><td><a href="#ch3">실전 처방 1 넘어짐·떨어짐 막기 (상황 1~15)</a></td></tr><tr><td class="k"><a href="#ch4">4장</a></td><td><a href="#ch4">실전 처방 2 끼임·감김·부딪힘 막기 (상황 16~30)</a></td></tr><tr><td class="k"><a href="#f25614">5장</a></td><td><a href="#f25614">부록 · 아이 눈높이 안전 점검 20 &amp; 방별 안전 체크리스트</a></td></tr><tr><td class="k"><a href="#end">끝</a></td><td><a href="#end">에필로그 · 자주 묻는 질문 · 이용 안내 · 면책조항 · 판권</a></td></tr></table><div class="notice red"><b>아이가 가구에 깔렸거나 높은 곳에서 떨어졌나요?</b> 반응이 없거나, 숨쉬기 힘들어하거나, 구토·경련·의식 이상이 있으면 이 책을 읽지 말고 <b>즉시 119에 신고</b>하세요. 목이나 허리를 다쳤을 수 있으면 억지로 일으키지 마세요.</div><p></p><div class="notice">이 책은 사고가 나기 <b>전에</b> 집을 바꾸기 위한 책입니다. 소개하는 안전용품은 특정 제품이 아닌 일반적인 종류이며, 설치할 때는 반드시 제품 설명서와 안전 기준을 따르세요. 자세한 이용 안내와 면책조항은 책 마지막에 있습니다.</div><p></p></section>
+<section class="pb" id="start">
+<h2 class="pt">프롤로그 · &quot;쿵&quot; 소리에 심장이 내려앉았던 엄마 아빠에게</h2>
+<p>거실에서 갑자기 &quot;쿵!&quot; 소리가 났어요. 달려가 보니 아이가 서랍장 앞에 주저앉아 울고 있고, 열린 서랍 세 칸이 계단처럼 튀어나와 있었죠. 서랍장이 앞으로 기울다 벽에 걸려 멈춘 걸 보고 온몸에 소름이 돋았던 경험, 혹시 있으신가요?</p>
+<p>아니면 아이가 창가 소파 위에 올라가 방충망에 손을 짚고 밖을 내다보는 모습을 보고 숨이 멎을 뻔했거나, 방문을 쾅 닫다가 아이 손가락이 끼어 자지러지게 울던 날이 떠오르실지도 몰라요.</p>
+<p>이런 사고들에는 공통점이 있어요. <b>집 안에 늘 있던 가구, 창문, 문</b>에서 일어난다는 것, 그리고 <b>단 몇 초 만에</b> 일어난다는 거예요. 부모가 아무리 눈을 떼지 않으려 해도 24시간 아이 곁에 붙어 있을 수는 없어요.</p>
+<p>그래서 이 책은 &quot;아이를 더 잘 지켜보세요&quot;라고 말하지 않아요. 대신 <b>부모가 잠깐 한눈을 팔아도 크게 다치지 않는 집</b>을 만드는 방법을 알려 드려요. 반가운 소식은, 그 방법 대부분이 비싸지 않고 오늘 바로 할 수 있다는 거예요.</p>
+<div class="mentor"><div class="lb">멘토의 따뜻한 조언</div><p>아이를 지키는 가장 확실한 방법은 &#x27;감시&#x27;가 아니라 &#x27;환경&#x27;이에요. 서랍장 하나 벽에 고정하는 10분이, 1년 내내 &quot;올라가지 마!&quot;라고 외치는 것보다 아이를 더 안전하게 지켜 줍니다.</p></div>
+<h3>이 책 사용법</h3>
+<p>1. 1~2장에서 집 안 구조물 사고가 왜 생기는지, 어떤 순서로 조치하면 되는지 익힙니다.</p>
+<p>2. 3~4장을 읽으며 우리 집에 해당하는 상황에 표시해 두세요.</p>
+<p>3. 5장의 방별 체크리스트를 들고 이번 주말 집을 한 바퀴 돌아보세요. 비용이 들지 않는 조치부터 시작하면 됩니다.</p>
+<p>4. 아이가 자라 새로운 걸 해낼 때마다(기기, 서기, 오르기, 문 열기) 다시 점검하세요.</p>
+<div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_tv_shelf" data-hit="shop-tv" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/16xEpCcQfPAdb-aCxGMBOI7oh3qOOyAzh/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+</section>
+<section class="pb" id="ch1">
+<div class="ch-head compact"><div class="lab">제1장 · 집 이해하기</div><div class="big">왜 우리 집이?</div><div class="sub">어른에게 편한 집이 아이에게 위험한 이유</div><div class="desc">집은 어른의 키와 힘에 맞춰 만들어졌어요. 아이의 눈으로 다시 보면 전혀 다른 집이 보입니다.</div></div>
+<h3>아이에게 집은 &#x27;거대한 놀이터&#x27;</h3>
+<p>어른에게 서랍장은 옷을 넣는 곳이지만, 아이에게는 <b>오르기 딱 좋은 계단</b>이에요. 창문은 바깥 구경하는 창이고, 문틈은 손가락을 넣어 보고 싶은 구멍이며, 블라인드 줄은 잡아당기고 싶은 장난감이에요.</p>
+<p>아이들은 오르고, 당기고, 매달리고, 손을 넣어 보는 것으로 세상을 배워요. 이건 혼낼 행동이 아니라 <b>건강하게 자라고 있다는 증거</b>예요. 문제는 집이 이런 행동을 견디도록 만들어져 있지 않다는 거죠.</p>
+<h3>집 안 구조물 사고 5가지 유형</h3>
+<table class="t"><tr><th>유형</th><th>이런 곳에서 일어나요</th><th>왜 위험할까?</th></tr><tr><td>넘어짐 (전도)</td><td>서랍장, TV, 책장, 전신 거울, 식탁 의자</td><td>무거운 가구가 작은 몸 위로 쓰러지면 크게 다칠 수 있음</td></tr><tr><td>떨어짐 (추락)</td><td>창문, 베란다, 계단, 침대, 이층침대</td><td>머리가 무거워 머리부터 떨어지기 쉬움</td></tr><tr><td>끼임</td><td>방문·현관문 경첩, 엘리베이터, 에스컬레이터, 유모차</td><td>손가락처럼 작은 부위에 순간적으로 큰 힘이</td></tr></table>
+<p>가해짐</p>
+<table class="t"><tr><td>감김·걸림</td><td>블라인드·커튼 줄, 옷 끈, 전선</td><td>목에 감기면 짧은 시간에도 숨이 막힐 수 있음</td></tr><tr><td>부딪힘·베임</td><td>유리 테이블, 유리문, 가구 모서리</td><td>아이 눈높이에 날카로운 모서리가 많음</td></tr></table>
+<h3>아이가 자라면 위험한 곳도 바뀌어요</h3>
+<table class="t"><tr><th>시기</th><th>새로 할 수 있게 되는 것</th><th>새로 생기는 위험</th></tr><tr><td>0~12개월</td><td>뒤집기, 기기, 가구 잡고 서기</td><td>침대 낙상, 가구 잡아당기기, 줄 감김</td></tr><tr><td>1~3세</td><td>걷기, 오르기, 서랍 열기, 문 열고 닫기</td><td>서랍장·TV 넘어짐, 문 끼임, 계단 추락</td></tr><tr><td>4~7세</td><td>의자 끌어 와 오르기, 창문·잠금장치 열기</td><td>창문·베란다 추락, 이층침대, 엘리베이터· 에스컬레이터</td></tr></table>
+<p>&quot;어제까지 못 하던 것&quot;을 오늘 해내는 게 아이예요. 그래서 집 안전 점검은 한 번으로 끝나지 않고, <b>아이의 발달 단계가 바뀔 때마다</b> 다시 해야 합니다.</p>
+<div class="sum"><div class="lb">요약 &amp; 오늘 바로 해 볼 Action Step</div><p>오늘 무릎을 꿇고 아이 눈높이로 거실을 한 바퀴 돌아보세요. &quot;저기 올라가 보고 싶다&quot;, &quot;저거 당겨 보고 싶다&quot;는 곳이 바로 오늘 조치할 곳이에요.</p></div>
+</section>
+<section class="pb" id="ch2">
+<div class="ch-head compact"><div class="lab">제2장 · 안전 원칙</div><div class="big">착각 → 공식</div><div class="sub">부모의 3대 착각 vs 3단계 집 안전 공식</div><div class="desc">사고가 난 뒤 많은 부모가 하는 말이 있어요. &quot;설마 그게 넘어질 줄은 몰랐어요.&quot;</div></div>
+<h3>사고를 부르는 부모의 3대 착각</h3>
+<table class="t"><tr><td>✕<b> 착각</b></td><td>실제로는</td><td>✓ 이렇게 바꿔요</td></tr><tr><td>&quot;이렇게 무거운 게 넘어지겠어?&quot;</td><td>무거운 가구일수록 한번 기울면 멈추지 않고, 다칠 위험도 커요</td><td>&quot;무거울수록 벽에 고정한다&quot;</td></tr><tr><td>&quot;방충망이 있으니까 괜찮아&quot;</td><td>방충망은 벌레를 막는 망이에요. 아이 몸무게를 버티도록 만들어지지</td><td>&quot;창문은 열림 제한 장치로, 창가엔 밟을 것을</td></tr></table>
+<p>두지 않는다&quot;</p>
+<p>않았어요</p>
+<table class="t"><tr><td>&quot;하지 말라고 가르쳤으니까&quot;</td><td>어린 아이는 규칙을 알아도 호기심을 이기기 어려워요</td><td>&quot;가르치는 것과 함께 환경을 바꾼다&quot;</td></tr></table>
+<p>&quot;우리 애는 얌전해서 안 올라가요&quot;라는 말도 조심해야 해요. 얌전한 아이도 어느 날 갑자기 처음으로 올라갑니다. 그 <b>첫 번째 시도</b>에서 사고가 나는 경우가 많아요.</p>
+<h3>3단계 집 안전 공식</h3>
+<p>1단계 · 아이 눈높이로 보기</p>
+<p>무릎을 꿇거나 기어 다니며 집을 봐요. 손 닿는 곳, 오를 수 있는 곳, 손가락이 들어가는 틈, 잡아당길 수 있는 줄을 찾아요.</p>
+<p>2단계 · 고정하고, 막고, 치우기</p>
+<p><b>고정</b>: 넘어질 수 있는 것은 벽이나 바닥에 고정해요. <b>막기</b>: 떨어지거나 끼일 수 있는 곳은 안전문, 열림 제한 장치, 보호대로 막아요. <b>치우기</b>: 창가의 의자, 늘어진 줄처럼 없애도 되는 위험은 아예 치워요.</p>
+<p>3단계 · 가르치고, 자랄 때마다 다시 점검</p>
+<p>4세 이후에는 &quot;창문은 어른만 열어&quot;, &quot;에스컬레이터는 노란 선 안에&quot;처럼 이유와 함께 규칙을 알려 줘요. 그리고 계절이 바뀔 때, 이사했을 때, 아이가 새로운 걸 해낼 때마다 점검해요.</p>
+<h3>&quot;서랍은 오르는 계단이 아니야. 높은 데 있는 건 엄마한테 &#x27;꺼내 줘&#x27; 하고 말해 줘.&quot;</h3>
+<h3>비용별로 시작해 보세요</h3>
+<table class="t"><tr><th>비용</th><th>할 수 있는 조치</th></tr><tr><td>0원</td><td>창가·베란다 앞 가구 옮기기, 블라인드 줄 높이 묶기, 무거운 물건 서랍장 아래칸으로, 장난감을 높은 곳에 두지 않기</td></tr><tr><td>저렴한 비용</td><td>가구 전도 방지 벨트, 문 끼임 방지대, 모서리 보호대, 서랍 잠금장치, 콘센트 덮개</td></tr><tr><td>조금 더 투자</td><td>창문 열림 제한 장치, 계단 안전문, TV 벽걸이 설치, 유리 비산 방지 필름</td></tr></table>
+<div class="sum"><div class="lb">요약 &amp; 오늘 바로 해 볼 Action Step</div><p>눈높이로 보기 → 고정·막기·치우기 → 가르치고 다시 점검. 오늘은 0원 조치 하나만 해 보세요. 창가 앞 소파나 의자를 옮기는 것부터요.</p></div>
+<div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_tv_shelf" data-hit="shop-tv" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/16xEpCcQfPAdb-aCxGMBOI7oh3qOOyAzh/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+</section>
+<section class="pb" id="ch3">
+<div class="ch-head compact"><div class="lab">제3장 · 실전 처방 1</div><div class="big">상황 01 → 15</div><div class="sub">넘어짐·떨어짐 막기 · 가구, 창문, 계단, 침대</div><div class="desc">한 번 일어나면 크게 다칠 수 있는 사고들이에요. 우리 집에 해당하는 곳부터 표시해 보세요.</div></div>
+<p class="hint">✕ 흔한 모습을 누르면 ✓ 바꾸는 방법이 펼쳐져요</p><div class="grp">[가구·TV 넘어짐] 상황 1~7</div>
+<details class="item"><summary><span class="no">01</span><span class="st"><b class="h">서랍을 계단처럼 열고 밟고 올라갈 때</b><div class="x">&quot;올라가지 마!&quot; 하고 혼내기만 하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">서랍장을 전도 방지 벨트나 L자 브래킷으로 벽에 고정하고, 무거운 물건은 아래 칸에 넣어요. 어린 아이가 있다면 서랍 잠금장치로 여러 칸이 한꺼번에 열리지 않게 해 주세요.</div><div class="tip">서랍을 여러 개 열면 무게중심이 앞으로 쏠려 넘어지기 쉬워져요. 새 가구를 살 때 고정 부품이 들어 있다면 버리지 말고 꼭 설치하세요.</div></div></details>
+<details class="item"><summary><span class="no">02</span><span class="st"><b class="h">TV가 받침대 위에 그냥 올려져 있을 때</b><div class="x">&quot;평면 TV라 가벼우니까 괜찮겠지.&quot;</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">TV는 벽걸이로 설치하거나, TV와 받침대(또는 벽)를 고정 끈으로 연결해요. 받침대도 낮고 넓으며 튼튼한 것을 쓰고, 받침대 자체도 넘어지지 않게 고정해요.</div><div class="tip">TV 앞에 리모컨이나 장난감을 두면 아이가 손을 뻗거나 받침대를 오르게 돼요. TV 주변은 비워 두세요.</div></div></details>
+<details class="item"><summary><span class="no">03</span><span class="st"><b class="h">책장·수납장 위에 장난감이나 간식을 올려 둘 때</b><div class="x">&quot;높은 데 두면 못 꺼내겠지.&quot;</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">아이가 원하는 물건을 높은 가구 위에 두지 않아요. 높은 곳은 오히려 &quot;올라가 볼까?&quot;라는 유혹이 돼요. 장난감은 아이 손이 닿는 낮은 수납함에 두세요.</div><div class="tip">책장도 벽에 고정하고, 무거운 책은 아래 칸에, 가벼운 물건은 위 칸에 정리해 무게중심을 낮춰요.</div></div></details>
+<details class="item"><summary><span class="no">04</span><span class="st"><b class="h">전셋집·월셋집이라 벽에 못을 박기 어려울 때</b><div class="x">&quot;우리 집도 아닌데 어쩔 수 없지.&quot; 하고 포기하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">먼저 집주인에게 아이 안전을 위한 작은 고정 작업이 가능한지 물어보세요. 어렵다면 무거운 가구를 벽 모서리에 붙여 배치하거나, 가구끼리 연결하고, 넘어질 위험이 큰 높은 가구는 아이 방에서 빼는 방법도 있어요.</div><div class="tip">타공 없이 쓰는 고정 제품도 있지만 벽지·벽 재질에 따라 버티는 힘이 다를 수 있어요. 설명서의 하중 기준을 꼭 확인하세요. 나중에 원상복구할 수 있도록 설치 전 사진을 남겨 두면 좋아요.</div></div></details>
+<details class="item"><summary><span class="no">05</span><span class="st"><b class="h">아이 방 가구를 새로 배치할 때</b><div class="x">예쁜 인테리어 위주로 높은 수납장을 침대 옆에 두기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">아이 방은 낮고 넓은 가구 위주로, 높은 가구는 벽에 고정해요. 침대와 아기 침대는 창문, 높은 가구, 블라인드 줄에서 떨어진 곳에 둡니다.</div><div class="tip">아이가 혼자 있는 시간이 가장 긴 곳이 아이 방이에요. 특히 아침에 부모보다 먼저 깨는 아이라면 더 꼼꼼히 점검하세요.</div></div></details>
+<details class="item"><summary><span class="no">06</span><span class="st"><b class="h">벽에 기대 세워 둔 전신 거울·매트리스·액자</b><div class="x">&quot;잠깐 세워 둔 거니까.&quot;</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">기대 세워 둔 거울, 매트리스, 큰 액자, 접은 다리미판은 아이가 잡아당기면 쉽게 넘어져요. 벽에 고정하거나 눕혀서 보관하세요.</div><div class="tip">특히 유리 거울은 넘어지며 깨지면 베임 사고로 이어질 수 있어요. 비산 방지 필름을 붙이면 깨져도 조각이 덜 흩어져요.</div></div></details>
+<details class="item"><summary><span class="no">07</span><span class="st"><b class="h">식탁 의자·유아 식탁의자 위에서 몸을 흔들 때</b><div class="x">&quot;잘 앉아 있어!&quot; 말만 하고 벨트는 안 하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">유아 식탁의자는 매번 안전벨트를 채우고, 식탁이나 벽을 발로 밀 수 없는 위치에 둬요. 큰 아이에게는 &quot;의자는 앉는 곳, 서는 곳이 아니야&quot;를 일관되게 알려 줘요.</div><div class="tip">의자를 끌고 와 싱크대나 창가로 오르는 4~5세가 많아요. 의자를 쓰지 않을 때는 식탁 안쪽으로 밀어 넣어 두세요.</div></div></details>
+<div class="grp">[창문·베란다·계단·침대 추락] 상황 8~15</div>
+<details class="item"><summary><span class="no">08</span><span class="st"><b class="h">창문 앞에 침대·소파·수납장이 있을 때</b><div class="x">&quot;창문은 닫혀 있으니까 괜찮아.&quot;</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">창문 아래에는 아이가 밟고 올라설 수 있는 가구를 두지 않아요. 침대, 소파, 장난감 수납함, 의자를 창문에서 떨어진 곳으로 옮겨요.</div><div class="tip">창문 추락은 &#x27;창문을 열 수 있는 나이&#x27;보다 &#x27;창가로 올라갈 수 있는 나이&#x27;에 이미 위험이 시작돼요. 0원으로 할 수 있는 가장 중요한 조치예요.</div></div></details>
+<details class="item"><summary><span class="no">09</span><span class="st"><b class="h">아이가 방충망에 손을 짚고 밖을 내다볼 때</b><div class="x">&quot;방충망이 있으니 떨어지진 않겠지.&quot;</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">방충망은 아이의 체중을 버티지 못해요. 아이가 방충망에 기대거나 밀지 않도록 하고, 창문이 열려 있을 때는 아이를 창가에서 떼어 놓아요.</div><div class="tip">아이에게 &quot;방충망은 종이처럼 약해서 기대면 찢어져&quot;라고 쉽게 설명해 주세요.</div></div></details>
+<details class="item"><summary><span class="no">10</span><span class="st"><b class="h">환기하려고 창문을 활짝 열어 둘 때</b><div class="x">아이가 있는 방의 창문을 끝까지 열어 두기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">창문에 열림 제한 장치(스토퍼)를 달아 아이 몸이 빠져나갈 수 없는 좁은 폭까지만 열리게 해요. 환기가 필요하면 아이 손이 닿지 않는 위쪽 창이나 다른 방 창문을 이용해요.</div><div class="tip">화재 등 비상시 어른이 쉽게 해제할 수 있는 제품인지도 함께 확인하세요.</div></div></details>
+<details class="item"><summary><span class="no">11</span><span class="st"><b class="h">베란다 난간 근처에 화분·의자·상자가 있을 때</b><div class="x">베란다에 짐을 쌓아 두고 아이 혼자 나가게 두기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">베란다 난간 근처에는 밟고 올라설 수 있는 물건을 두지 않고, 베란다 문은 아이 혼자 열 수 없게 잠금장치를 달아요.</div><div class="tip">에어컨 실외기, 빨래 건조대, 쌓아 둔 상자도 발판이 될 수 있어요. 베란다는 &#x27;아이 혼자 가지 않는 곳&#x27;으로 정해 주세요.</div></div></details>
+<details class="item"><summary><span class="no">12</span><span class="st"><b class="h">복층·계단이 있는 집</b><div class="x">계단 위쪽에 압축식(끼워 넣는) 안전문 달기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">계단 위와 아래 모두 안전문을 달아요. 특히 계단 위쪽에는 벽에 나사로 고정하는 방식의 안전문을 쓰는 것이 권장돼요.</div><div class="tip">압축식 안전문은 아이가 밀면 빠질 수 있어 계단 위쪽에는 적합하지 않아요. 안전문을 넘으려고 하는 나이가 되면 오히려 위험할 수 있으니 계단 오르내리기를 함께 연습하세요.</div></div></details>
+<details class="item"><summary><span class="no">13</span><span class="st"><b class="h">이층침대를 쓰고 싶어 할 때</b><div class="x">&quot;형이랑 같이 자니까 작은애가 위층 써도 되지.&quot;</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">어린 아이(대략 6세 미만)는 위층을 쓰지 않도록 하는 것이 일반적인 권고예요. 위층에는 사방 난간이 있어야 하고, 사다리는 단단히 고정돼야 해요. 위층에서 뛰거나 장난치지 않는 규칙도 정해요.</div><div class="tip">이층침대는 창문이나 천장 조명, 선풍기에서 떨어진 곳에 두세요. 밤에 화장실 갈 때 사다리를 내려오다 떨어지는 경우도 있어 수면등을 켜 두면 좋아요.</div></div></details>
+<details class="item"><summary><span class="no">14</span><span class="st"><b class="h">어른 침대에서 아기를 재우거나 기저귀를 갈 때</b><div class="x">&quot;잠깐 물건 가지러 가는 사이니까.&quot;</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">뒤집기를 시작하기 전이라도 어른 침대나 기저귀 교환대 위에 아기를 혼자 두지 않아요. 잠깐 자리를 비워야 하면 아기를 바닥이나 아기 침대에 내려놓아요.</div><div class="tip">침대 낙상 방지 가드는 매트리스와의 틈에 아기가 끼일 수 있어요. 영아는 침대 가드보다 규격에 맞는 아기 침대에서 따로 재우는 것이 안전해요.</div></div></details>
+<details class="item"><summary><span class="no">15</span><span class="st"><b class="h">싱크대·식탁 위에 올라가 있는 아이를 발견했을 때</b><div class="x">&quot;내려와!&quot; 크게 소리 질러 놀라게 하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">놀라서 움직이다 떨어지지 않도록 차분히 다가가 먼저 몸을 잡고 내려 줘요. 그 다음 &quot;높은 곳에 있는 게 필요하면 엄마를 불러 줘&quot;라고 알려 주고, 아이가 밟고 올라간 의자나 상자를 치워요.</div><div class="tip">아이가 직접 해 보고 싶어 하는 마음을 채워 주는 것도 방법이에요. 손잡이와 난간이 있는 아이용 발판을 써서 부모와 함께 싱크대 일을 해 보게 해 주세요.</div><div class="say">요약 &amp; 오늘 바로 해 볼 Action Step</div><div class="say">무거운 가구는 고정, 창가에는 밟을 것 없이, 아기는 높은 곳에 혼자 두지 않기. 오늘 집에서 가장 높은 가구 하나를 골라 벽에 고정해 보세요.</div></div></details>
+<div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_tv_shelf" data-hit="shop-tv" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/16xEpCcQfPAdb-aCxGMBOI7oh3qOOyAzh/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+</section>
+<section class="pb" id="ch4">
+<div class="ch-head compact"><div class="lab">제4장 · 실전 처방 2</div><div class="big">상황 16 → 30</div><div class="sub">끼임·감김·부딪힘 막기 · 문, 엘리베이터, 줄, 유리</div><div class="desc">작은 틈과 늘어진 줄 하나가 사고의 시작이에요. 생각보다 간단하게 막을 수 있어요.</div></div>
+<div class="grp">[문 끼임] 상황 16~20</div>
+<details class="item"><summary><span class="no">16</span><span class="st"><b class="h">방문 경첩 쪽 틈에 손을 넣을 때</b><div class="x">문 손잡이 쪽만 조심하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">문이 닫힐 때 경첩 쪽 틈은 손가락을 강하게 누르는 지렛대처럼 작용해요. 경첩 쪽에 끼임 방지 커버를 달고, 문이 완전히 닫히지 않게 하는 도어 스토퍼나 문닫힘 방지 쿠션을 사용해요.</div><div class="tip">아이에게는 &quot;문 옆 틈은 손 넣는 곳이 아니야&quot;라고 알려 주고, 문을 닫기 전에 &quot;문 닫는다~&quot; 하고 말하는 습관을 가족 모두 들이세요.</div></div></details>
+<details class="item"><summary><span class="no">17</span><span class="st"><b class="h">현관문·방화문이 세게 닫힐 때</b><div class="x">&quot;원래 무겁게 닫히는 문이야.&quot;</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">현관문 위의 도어클로저 속도를 조절해 천천히 닫히게 하고, 아이가 현관에서 놀지 않게 해요. 문이 닫히는 동안 아이 손이 문틀 쪽에 있지 않은지 꼭 확인해요.</div><div class="tip">도어클로저 조절이 어렵다면 관리사무소에 문의해 보세요. 바람에 갑자기 닫히는 방문은 문 고정 장치로 열어 둔 상태를 유지할 수 있어요.</div></div></details>
+<details class="item"><summary><span class="no">18</span><span class="st"><b class="h">아이가 욕실·방 안에서 문을 잠갔을 때</b><div class="x">문을 세게 흔들거나 당황해서 소리 지르기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">&quot;괜찮아, 엄마가 금방 열어 줄게&quot;라고 차분히 말하며 아이를 안심시키고, 평소 준비해 둔 비상 열쇠나 동전· 도구로 열어요. 열 수 없으면 관리사무소나 119에 도움을 요청해요.</div><div class="tip">욕실·방문 잠금장치의 비상 열쇠를 부모가 바로 꺼낼 수 있는 곳에 두세요. 어린 아이가 있다면 안쪽 잠금이 안 되게 덮개를 씌우는 방법도 있어요.</div><div class="sos"><b> 욕조에 물이 받혀 있거나, 아이가 대답하지 않거나, 위험한 물건이 안에 있다면 바로 119</b></div></div></details>
+<details class="item"><summary><span class="no">19</span><span class="st"><b class="h">자동차 문·창문에 손이 끼일 때</b><div class="x">아이가 있는지 확인하지 않고 문이나 창문 닫기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">차 문을 닫기 전에 &quot;손!&quot; 하고 말하고 아이 손 위치를 확인해요. 뒷좌석은 어린이 보호 잠금과 창문 잠금 기능을 켜 두세요.</div><div class="tip">자동 창문(파워 윈도우)은 아이가 버튼을 눌러 머리나 팔이 끼일 수 있어요. 운전석에서 뒷좌석 창문을 잠가 두세요.</div></div></details>
+<details class="item"><summary><span class="no">20</span><span class="st"><b class="h">유모차·접이식 의자·식탁을 접을 때</b><div class="x">아이가 옆에서 만지는데 그대로 접기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">접고 펴는 제품은 아이를 멀리 떨어뜨린 뒤 조작하고, 사용 중에는 잠금이 확실히 걸렸는지 &#x27;딸깍&#x27; 소리로 확인해요.</div><div class="tip">접이식 의자, 접이식 아기 침대, 다리미판의 접히는 부분은 손가락 끼임이 잦은 곳이에요. 아이가 가지고 놀지 않게 보관해 주세요.</div></div></details>
+<div class="grp">[엘리베이터·에스컬레이터·자동문] 상황 21~23</div>
+<details class="item"><summary><span class="no">21</span><span class="st"><b class="h">엘리베이터 문에 손을 대거나 기댈 때</b><div class="x">&quot;문 열릴 때 손 빼면 돼.&quot;</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">엘리베이터에서는 문에서 떨어져 안쪽 벽 쪽에 서고, 아이 손을 잡아요. 열리는 문에 손이 빨려 들어가 끼일 수 있어요. 문이 닫힐 때 손이나 발로 막지 않아요.</div><div class="tip">유모차는 바퀴가 틈에 걸리지 않게 앞바퀴부터 똑바로 들어가고 나와요. 반려동물 줄이나 아이 가방 끈이 문틈에 끼지 않게 주의하세요.</div></div></details>
+<details class="item"><summary><span class="no">22</span><span class="st"><b class="h">에스컬레이터를 탈 때</b><div class="x">아이 혼자 타게 하거나, 계단처럼 걷고 뛰게 두기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">아이 손을 잡고 발판 가운데 노란 선 안에 서요. 옷자락, 신발 끈, 말랑한 고무 샌들이 옆면 틈에 끼일 수 있어요. 손잡이를 잡고, 앉거나 손을 옆 틈에 대지 않아요.</div><div class="tip">유모차를 탄 아이는 에스컬레이터 대신 엘리베이터를 이용하세요. 내릴 때 끝에서 멈춰 서지 말고 바로 앞으로 걸어 나가요.</div></div></details>
+<details class="item"><summary><span class="no">23</span><span class="st"><b class="h">자동문·회전문을 지날 때</b><div class="x">회전문 안에서 뛰거나 장난치게 두기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">회전문은 아이와 함께 천천히 지나가거나, 옆의 일반 문을 이용해요. 자동문은 완전히 열릴 때까지 기다렸다가 지나가고, 문틀 쪽에 손을 대지 않아요.</div><div class="tip">어린 아이는 회전문 속도를 따라가기 어려워요. 유모차와 함께라면 항상 일반 문을 이용하세요.</div></div></details>
+<div class="grp">[줄·감김] 상황 24~26</div>
+<details class="item"><summary><span class="no">24</span><span class="st"><b class="h">블라인드·커튼 줄이 늘어져 있을 때</b><div class="x">줄을 창틀에 둘둘 감아 두기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">블라인드·커튼 줄은 아이 손이 닿지 않는 높은 곳에 고정하거나 줄 정리 고리를 써요. 가능하면 줄이 없는 제품으로 바꾸는 것이 가장 안전해요.</div><div class="tip">줄이 목에 감기는 사고는 소리 없이 짧은 시간에 일어날 수 있어요. 아기 침대, 침대, 소파를 블라인드가 있는 창문 옆에 두지 마세요.</div></div></details>
+<details class="item"><summary><span class="no">25</span><span class="st"><b class="h">옷 끈·목걸이·공갈젖꼭지 줄</b><div class="x">예쁘다고 후드 끈이 긴 옷을 입히거나, 공갈젖꼭지 줄을 목에 걸어 두기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">놀이터나 미끄럼틀에 갈 때는 후드 끈·허리 끈이 없는 옷을 입히고, 목걸이는 하지 않아요. 공갈젖꼭지 줄은 짧은 클립형만 쓰고, 잠잘 때는 빼 주세요.</div><div class="tip">가방 끈, 줄넘기, 장난감 줄도 놀이기구에 걸리면 위험해요. 놀이기구를 타기 전에 아이 몸에 늘어진 줄이 없는지 한 번만 확인해 주세요.</div></div></details>
+<details class="item"><summary><span class="no">26</span><span class="st"><b class="h">아기 침대 근처의 전선·모빌·장식 줄</b><div class="x">아기 침대 옆에 휴대폰 충전선이나 조명 전선 두기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">아기 침대 주변에는 전선, 긴 끈, 가랜드 장식을 두지 않아요. 모빌은 아기가 손을 뻗어 닿지 않는 높이에 달고, 아기가 기거나 앉기 시작하면 떼어 내요.</div><div class="tip">베이비 모니터 전선도 아기 침대에서 충분히 떨어뜨려 고정하세요.</div></div></details>
+<div class="grp">[유리·모서리·기타] 상황 27~30</div>
+<details class="item"><summary><span class="no">27</span><span class="st"><b class="h">유리 테이블·유리문·유리 장식장</b><div class="x">&quot;조심하면 돼.&quot; 하고 그대로 두기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">아이가 부딪힐 수 있는 높이의 유리에는 비산 방지 필름을 붙이고, 큰 유리문에는 눈에 띄는 스티커를 붙여 유리가 있다는 걸 알게 해요. 유리 테이블은 아이가 어릴 때만이라도 치우는 것이 좋아요.</div><div class="tip">유리 상판 위에 올라가거나 앉으면 깨질 수 있어요. 깨졌을 때 조각이 흩어지지 않도록 하는 것만으로도 큰 상처를 줄일 수 있어요.</div></div></details>
+<details class="item"><summary><span class="no">28</span><span class="st"><b class="h">식탁·TV장·침대 모서리</b><div class="x">&quot;한두 번 부딪혀 봐야 조심하지.&quot;</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">아이 눈높이와 머리 높이에 있는 날카로운 모서리에는 모서리 보호대를 붙여요. 아이가 뛰어다니는 동선에 모서리가 튀어나온 가구가 있다면 배치를 바꿔요.</div><div class="tip">보호대는 아이가 떼어 입에 넣을 수 있어요. 잘 붙어 있는지 주기적으로 확인하고, 떨어진 것은 바로 치우세요.</div></div></details>
+<details class="item"><summary><span class="no">29</span><span class="st"><b class="h">리클라이너·전동 소파·전동 침대</b><div class="x">아이가 버튼을 누르며 놀게 두기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">전동 가구가 움직일 때 아래쪽이나 등받이 틈에 아이가 끼일 수 있어요. 작동 전 아이가 주변에 없는지 확인하고, 아이가 있는 집에서는 잠금 기능을 쓰거나 리모컨을 높은 곳에 보관해요.</div><div class="tip">반려동물도 같은 이유로 다칠 수 있어요. 소파 아래로 기어 들어가는 아이가 있다면 아래쪽 공간을 막는 것도 방법이에요.</div></div></details>
+<details class="item"><summary><span class="no">30</span><span class="st"><b class="h">아이가 가구에 깔리거나 높은 곳에서 떨어졌을 때</b><div class="x">놀라서 아이를 번쩍 안아 올려 흔들기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">먼저 넘어진 가구를 조심해서 들어 올리고, 아이 이름을 부르며 반응과 호흡을 확인해요. 의식이 흐리거나, 구토·경련이 있거나, 목·허리 통증을 호소하면 억지로 움직이지 말고 즉시 119에 신고해요.</div><div class="tip">겉으로 괜찮아 보여도 24~48시간 동안 평소와 다른 졸림, 반복 구토, 보챔이 없는지 지켜봐 주세요. 상황별 응급 대처는 맘들의 정보터의 「119 오기 전 3분」 전자책도 함께 참고하세요.</div><div class="sos"><b> 의식 이상, 경련, 2회 이상 구토, 숨쉬기 힘듦, 팔다리를 움직이지 못함 → 즉시 119</b></div></div></details>
+<h3>상황별 집 안전 30선 요약표</h3>
+<table class="t"><tr><th>영역</th><th>핵심 한마디</th></tr><tr><td>가구·TV 넘어짐 (1~7)</td><td>&quot;무거울수록 벽에 고정&quot; / &quot;원하는 물건을 높은 곳에 두지 않기&quot;</td></tr><tr><td>창문·계단·침대 추락 (8~15)</td><td>&quot;창가엔 밟을 것 없이&quot; / &quot;방충망은 아이를 못 버틴다&quot;</td></tr><tr><td>문 끼임 (16~20)</td><td>&quot;경첩 쪽 틈을 막기&quot; / &quot;닫기 전에 &#x27;손!&#x27;&quot;</td></tr><tr><td>엘리베이터·에스컬레이터 (21~23)</td><td>&quot;문에서 떨어져 안쪽에&quot; / &quot;노란 선 안, 손 잡고&quot;</td></tr><tr><td>줄·감김 (24~26)</td><td>&quot;줄은 높이, 침대는 창문에서 멀리&quot;</td></tr><tr><td>유리·모서리·기타 (27~30)</td><td>&quot;유리는 필름, 모서리는 보호대&quot; / &quot;깔리거나 떨어지면 움직이지 말고 119&quot;</td></tr></table>
+<div class="sum"><div class="lb">요약 &amp; 오늘 바로 해 볼 Action Step</div><p>오늘 집 안의 블라인드·커튼 줄을 모두 아이 손이 닿지 않는 높이로 올려 묶어 보세요. 5분이면 끝나는 0원 조치예요.</p></div>
+<p id="f25614">아이 눈높이 우리 집 안전 점검 20</p>
+<p class="small">건강마컨 · 맘들의 정보터 · 무릎을 꿇고 아이 눈높이로 집을 돌며 확인해 보세요</p>
+<div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_tv_shelf" data-hit="shop-tv" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/16xEpCcQfPAdb-aCxGMBOI7oh3qOOyAzh/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+<div class="grp">넘어지지 않게</div>
+<p class="numl"><b>01</b> 서랍장·책장이 벽에 고정되어 있나요?</p>
+<p class="numl"><b>02</b> TV가 벽걸이 또는 고정 끈으로 고정되어 있나요?</p>
+<p class="numl"><b>03</b> 무거운 물건이 아래 칸에 있나요?</p>
+<p class="numl"><b>04</b> 높은 가구 위에 장난감·간식이 없나요?</p>
+<p class="numl"><b>05</b> 기대 세워 둔 거울·매트리스가 없나요?</p>
+<div class="grp">떨어지지 않게</div>
+<p class="numl"><b>06</b> 창문 아래에 밟고 올라설 가구가 없나요?</p>
+<p class="numl"><b>07</b> 창문에 열림 제한 장치가 있나요?</p>
+<p class="numl"><b>08</b> 베란다 난간 근처가 비어 있나요?</p>
+<p class="numl"><b>09</b> 계단 위·아래에 안전문이 있나요?</p>
+<p class="numl"><b>10</b> 어린 아이가 이층침대 위층을 쓰지 않나요?</p>
+<div class="grp">끼이지 않게</div>
+<p class="numl"><b>11</b> 방문 경첩 쪽에 끼임 방지 커버가 있나요?</p>
+<p class="numl"><b>12</b> 현관문이 천천히 닫히나요?</p>
+<p class="numl"><b>13</b> 욕실·방문 비상 열쇠 위치를 아나요?</p>
+<p class="numl"><b>14</b> 차 뒷좌석 어린이 보호 잠금이 켜져 있나요?</p>
+<p class="numl"><b>15</b> 전동 가구 리모컨이 높은 곳에 있나요?</p>
+<div class="grp">감기지 않게 · 다치지 않게</div>
+<p class="numl"><b>16</b> 블라인드·커튼 줄이 높이 묶여 있나요?</p>
+<p class="numl"><b>17</b> 아기 침대 주변에 전선·끈이 없나요?</p>
+<p class="numl"><b>18</b> 유리에 비산 방지 필름·스티커가 있나요?</p>
+<p class="numl"><b>19</b> 머리 높이 모서리에 보호대가 있나요?</p>
+<p class="numl"><b>20</b> 아이가 새로운 걸 해낼 때마다 다시 점검하나요?</p>
+<p class="small">🚨<b> 119</b> 깔림·추락 후 의식 이상, 구토, 경련 ✔<b> 점검 주기</b> 계절마다 · 이사 후 · 새 가구 들일 때 점검한 날: <span class="blank"></span> / <span class="blank"></span> / <span class="blank"></span></p>
+<p>방별 안전 체크리스트</p>
+<p class="small">해당하는 곳에 ☑ 표시하고, 아직 안 된 곳부터 하나씩 바꿔 보세요 · 점검한 날 <span class="blank"></span></p>
+<table class="t"><tr><th>거실</th><th>주방</th></tr><tr><td><label class="ck"><input type="checkbox">TV</label>·TV장 고정 <label class="ck"><input type="checkbox">책장</label>·장식장 벽 고정 <label class="ck"><input type="checkbox">창가 소파</label>·의자 이동</td><td><label class="ck"><input type="checkbox">식탁 의자 안으로 밀어 넣기 </label><label class="ck"><input type="checkbox">유아 식탁의자 벨트 사용 </label><label class="ck"><input type="checkbox">아이용 발판은 난간 있는 것으로</label></td></tr></table>
+<p><label class="ck"><input type="checkbox">유리 테이블 치우기 또는 필름</label></p>
+<h3>욕실·현관</h3>
+<p><label class="ck"><input type="checkbox">모서리 보호대</label></p>
+<p><label class="ck"><input type="checkbox">블라인드</label>·커튼 줄 정리 아이 방 · <label class="ck"><input type="checkbox">욕실 문 비상 열쇠 준비 </label><label class="ck"><input type="checkbox">현관문 닫힘 속도 조절</label></p>
+<p><label class="ck"><input type="checkbox">문 경첩 쪽 끼임 방지 커버</label></p>
+<p><label class="ck"><input type="checkbox">낮고 넓은 가구 위주 배치</label></p>
+<h3>베란다·창문·계단</h3>
+<p><label class="ck"><input type="checkbox">서랍장 고정 + 서랍 잠금</label></p>
+<table class="t"><tr><td><label class="ck"><input type="checkbox">침대를 창문</label>·줄에서 멀리 <label class="ck"><input type="checkbox">창문 열림 제한 장치 </label><label class="ck"><input type="checkbox">장난감은 낮은 곳에 침실</label></td><td><label class="ck"><input type="checkbox">난간 근처 화분</label>·상자·의자 치우기 <label class="ck"><input type="checkbox">베란다 문 잠금장치 </label><label class="ck"><input type="checkbox">모든 창문 열림 제한 장치 </label><label class="ck"><input type="checkbox">계단 위</label>·아래 안전문 (위쪽은 나사 고정식) 자동차·외출</td></tr></table>
+<p><label class="ck"><input type="checkbox">아기를 어른 침대에 혼자 두지 않기</label></p>
+<p><label class="ck"><input type="checkbox">이층침대 난간</label>·사다리 고정 <label class="ck"><input type="checkbox">전신 거울</label>·매트리스 고정 또는 눕히기 · <label class="ck"><input type="checkbox">어린이 보호 잠금 </label>· 창문 잠금 <label class="ck"><input type="checkbox">놀이터 갈 땐 끈 없는 옷 </label><label class="ck"><input type="checkbox">에스컬레이터는 손 잡고 노란 선 안</label></p>
+<p class="small">※ 이 체크리스트는 가정의 안전 상태를 돌아보기 위한 참고용이며, 모든 사고를 예방하거나 안전을 보장하지 않습니다. 안전용품은 제품 설명서에 따라 설치하고, 주기적으로 상태를 확인하세요.</p>
+</section>
+<section class="pb" id="end">
+<h2 class="pt">에필로그 · 오늘의 10분이 1년의 안심이 됩니다</h2>
+<p>이 책을 읽으며 우리 집 곳곳이 새롭게 보이셨을 거예요. 매일 지나치던 서랍장, 창가 소파, 블라인드 줄이 갑자기 마음에 걸리기 시작했다면, 이미 첫 번째 단계를 마친 거예요.</p>
+<p>모든 걸 한 번에 바꿀 필요는 없어요. 이번 주말에 하나, 다음 주에 또 하나. 0원 조치부터 하나씩 해 나가면 어느새 우리 집은 <b>아이가 마음껏 탐험해도 괜찮은 집</b>이 되어 있을 거예요.</p>
+<div class="mentor"><div class="lb">멘토의 마지막 한마디</div><p>안전한 집은 아이를 가두는 집이 아니라 <b>아이가 마음껏 움직여도 되는 집</b>이에요. &quot;안 돼!&quot;를 외치는 횟수가 줄어들수록 부모도 아이도 훨씬 편안해집니다.</p></div>
+</section>
+<section class="pb" id="s8">
+<h2 class="pt">자주 묻는 질문</h2>
+<h3>Q. 안전용품을 다 사야 하나요? 부담돼요.</h3>
+<div class="faq"><p class="a">A. 아니에요. 가장 중요한 조치 중 상당수는 비용이 들지 않아요. 창가 가구 옮기기, 블라인드 줄 묶기, 무거운 물건 아래로 옮기기부터 하세요. 그 다음 넘어지면 크게 다칠 가구 고정, 창문 열림 제한 장치처럼 &#x27;한 번 사고가 나면 큰 사고&#x27;인 곳에 먼저 투자하는 것을 권해요.</p></div>
+<h3>Q. 안전용품은 어떤 걸 골라야 하나요?</h3>
+<div class="faq"><p class="a">A. 어린이용 제품은 KC 인증 등 안전 표시를 확인하고, 우리 집 가구와 벽 재질에 맞는지, 견딜 수 있는 무게가 적혀 있는지 살펴보세요. 설치 후에는 손으로 당겨 보며 단단히 고정됐는지 꼭 확인하세요.</p></div>
+<h3>Q. 아이가 안전문을 타고 넘으려고 해요.</h3>
+<div class="faq"><p class="a">A. 안전문을 넘으려는 시기가 되면 오히려 넘다가 떨어질 위험이 생겨요. 이때부터는 계단 오르내리기를 손잡고 반복 연습하고, 계단 손잡이 잡는 습관을 들여 주세요. 안전문 사용 연령과 높이 기준은 제품 설명서를 확인하세요.</p></div>
+<h3>Q. 할머니 댁이나 친구 집에 갈 때는 어떻게 하죠?</h3>
+<div class="faq"><p class="a">A. 처음 가는 집에서는 도착하자마자 아이 눈높이로 창가, 베란다, 높은 가구, 계단을 빠르게 훑어보세요. 위험한 곳이 있으면 그 방 문을 닫아 두거나, 아이가 그쪽에 갈 때는 꼭 함께 있어 주세요.</p></div>
+</section>
+<section class="pb" id="s9">
+<h2 class="pt">이용 안내</h2>
+<p>1. 이 책은 2026년 10월 기준으로 널리 알려진 어린이 안전사고 예방 원칙과 공공기관의 생활 안전 안내를 바탕으로, 0~7세 아이가 있는 가정에서 가구 넘어짐, 추락, 끼임, 감김 사고를 줄이기 위한 방법을 정리한 교육 참고 자료입니다.</p>
+<p>2. 이 책에서 소개하는 안전용품은 특정 제품을 추천하는 것이 아니라 일반적인 종류를 안내한 것입니다. 구입·설치 시 반드시 제품 설명서, 사용 연령, 하중 기준, 안전 인증 여부를 확인하십시오.</p>
+<p>3. 벽 고정, 창문 장치 설치 등은 건물 구조와 벽 재질에 따라 적합한 방법이 다릅니다. 직접 설치가 어렵거나 확신이 없다면 전문가의 도움을 받으십시오. 임대 주택의 경우 설치 전 계약 조건과 집주인 동의를 확인하십시오.</p>
+<p>4. 이 책에 적힌 연령 기준(예: 이층침대 위층 사용)은 일반적인 권고를 쉽게 전달하기 위한 것이며, 제품별 기준과 아이의 발달 상태에 따라 판단하십시오.</p>
+<p>5. 안전 조치는 사고 위험을 줄이는 데 도움을 주지만, 보호자의 관심과 관찰을 대신하지 않습니다. 어린 아이일수록 보호자가 가까이에서 지켜보는 것이 가장 중요합니다.</p>
+<p>6. 사고로 아이가 다쳤다면 이 책의 내용보다 의료진과 119의 안내를 우선하십시오.</p>
+<p>[면책조항 및 안내 고지]</p>
+<p>본 전자책은 2026년 10월 기준 공개된 어린이 안전사고 예방 일반 정보를 바탕으로, 보호자가 가정 내 구조물 사고 위험을 이해하고 대비하도록 돕기 위해 작성된 <b>일반 교육용 참고 자료</b>입니다. 본서의 내용은 건축·시공 전문가, 제품 제조사, 안전 진단 기관의 전문적인 판단과 안내를 <b>대신할 수 없으며</b>, 의료적 진단이나 응급처치 교육을 대체하지 않습니다. 각 가정의 구조, 가구, 제품, 아이의 발달 단계는 서로 다르므로, 본서의 방법이 모든 가정에 적합하거나 사고를 예방한다고 <b>보장하지 않습니다</b>. 안전용품의 선택·설치·사용으로 발생한 문제는 해당 제품의 설명서와 제조사 안내를 따르십시오. 아이가 가구에 깔리거나 높은 곳에서 떨어져 의식 이상, 호흡 곤란, 경련, 반복 구토 등의 증상을 보이면 <b>본서를 참고하기에 앞서 즉시 119에 신고</b>하고 구급대원 및 의료진의 지시에 따르십시오. 본서에 소개된 기준, 제도, 인증 관련 내용은 작성 시점 기준이며 이후 변경될 수 있습니다.</p>
+</section>
+<section class="pb" id="s10">
+<h2 class="pt">책임 및 저작권 안내</h2>
+<p>1. 저자와 출판 레이블은 정보의 정확성을 위해 노력하였으나, 이 책의 내용을 근거로 한 개인의 판단, 안전용품의 구입·설치· 사용, 그리고 그로 인해 발생한 결과에 대해 법적 책임을 지지 않습니다.</p>
+<p>2. 책 속의 배너와 링크는 저자가 운영하는 채널 및 판매처로 연결되며, 링크 이동 후의 상품 정보·가격·구매 조건은 각 판매 페이지의 안내가 우선합니다. 이 책의 본문 내용은 특정 상품의 효능이나 효과를 보증하지 않으며, 어떤 상품도 보호자의 관찰과 안전 조치를 대신하지 않습니다.</p>
+<p>3. 이 책의 저작권은 건강마컨에게 있으며, 개인적 이용(가정 내 인쇄 및 점검표 인쇄 포함)을 제외한 무단 복제·배포·재판매· 공중송신·2차 가공을 금합니다.</p>
+<p>4. 내용 오류나 개선 의견이 있으시면 맘들의 정보터 채널로 알려주십시오. 확인 후 개정판에 반영하겠습니다.</p>
+<p>《TV가 넘어지는 데 걸리는 시간 3초》</p>
+<p>&quot;서랍장을 계단처럼 밟고 올라가더라고요.&quot; 가구 넘어짐·창문 추락·문 끼임 막는 집 안전 30가지 지은이 건강마컨 · 펴낸곳 맘들의 정보터 2026년 10월 기준 초판 ⓒ 건강마컨. All rights reserved.</p>
+</section>
+<div id="guide"><div class="gbox"></div></div><script>window.SHELF={"ch": "jungbo", "short": "정보터 책장"};</script><script>
+(function(){
+  var C = window.SHELF, NS = /localhost|127\.0\.0\.1|^$/.test(location.hostname) ? 'oxy-books-test' : 'oxy-books';
+  function hit(k){ try { fetch('https://abacus.jasoncameron.dev/hit/' + NS + '/' + C.ch + '-' + k, {mode:'cors', keepalive:true}).catch(function(){}); } catch(e){} }
+  window.shelfHit = hit;
+  var ua = navigator.userAgent;
+  var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  var android = /Android/i.test(ua), ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var kakao = /KAKAOTALK/i.test(ua);
+  var inapp = kakao || /Instagram|FBAN|FBAV|FB_IAB|NAVER\(|NAVER|Line\/|DaumApps|Threads|BAND\//i.test(ua);
+  var samsung = /SamsungBrowser/i.test(ua);
+  if (standalone) document.documentElement.classList.add('standalone');
+  var page = document.body.dataset.page;
+  var first = !sessionStorage.getItem('sh_seen'); sessionStorage.setItem('sh_seen', '1');
+  if (page === 'shelf') { hit('open'); if (first && (standalone || /from=home/.test(location.search))) hit('home'); }
+  else { hit('book-' + document.body.dataset.key); if (first && standalone) hit('home'); }
+
+  var deferred = null;
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred = e; });
+  window.addEventListener('appinstalled', function(){ hit('installed'); });
+
+  var here = location.href.split('#')[0];
+  function chromeIntent(){ return 'intent://' + location.host + location.pathname + location.search + '#Intent;scheme=https;package=com.android.chrome;end'; }
+  function guideHTML(){
+    var s = '<b class="gt">📌 홈 화면에 책장 저장하기</b>';
+    if (inapp) {
+      s += '<p class="gw">지금은 인스타·카톡·네이버 같은 <b>앱 안 화면</b>이라 바로 저장이 안 돼요. 먼저 Chrome이나 Safari로 열어 주세요.</p>';
+      if (kakao) s += '<a class="gbtn" href="kakaotalk://web/openExternal?url=' + encodeURIComponent(here) + '">기본 브라우저로 열기</a>';
+      else if (android) s += '<a class="gbtn" href="' + chromeIntent() + '">Chrome으로 열기</a><p class="gs">안 열리면: 오른쪽 위 <b>⋮</b> → <b>다른 브라우저로 열기</b>(또는 Chrome에서 열기)</p>';
+      else s += '<ol class="gl"><li>오른쪽 위(또는 아래) <b>···</b> 누르기</li><li><b>Safari로 열기</b>(외부 브라우저로 열기) 누르기</li><li>Safari에서 이 버튼을 한 번 더 누르면 저장 방법이 나와요</li></ol>';
+      s += '<button class="gcopy" type="button">주소 복사하기</button><p class="gs">주소를 복사해 Chrome·Safari 주소창에 붙여 넣어도 돼요.</p>';
+    } else if (ios) {
+      s += '<ol class="gl"><li>화면 아래 가운데 <b>공유 버튼(□↑)</b> 누르기<br><span class="gs">버튼이 안 보이면 화면을 살짝 위로 올려 보세요</span></li><li>목록을 올려서 <b>「홈 화면에 추가」</b> 누르기</li><li>오른쪽 위 <b>「추가」</b> 누르면 끝!</li></ol>';
+    } else if (samsung) {
+      s += '<ol class="gl"><li>화면 아래 <b>≡ (메뉴)</b> 누르기</li><li><b>「현재 페이지 추가」</b> → <b>「홈 화면」</b></li><li><b>「추가」</b> 누르면 끝!</li></ol>';
+    } else {
+      s += '<ol class="gl"><li>오른쪽 위 <b>⋮</b> 누르기</li><li><b>「홈 화면에 추가」</b> 또는 <b>「앱 설치」</b> 누르기</li><li><b>「추가」</b>(설치) 누르면 끝!</li></ol>';
+    }
+    s += '<p class="gn">저장하면 홈 화면에 <b>' + C.short + '</b> 아이콘이 생겨요. 새 책이 나오면 책장에 저절로 늘어나요.</p><button class="gclose" type="button">닫기</button>';
+    return s;
+  }
+  function openGuide(){
+    hit('savebtn');
+    if (deferred && !inapp) { var d = deferred; deferred = null; d.prompt(); d.userChoice.then(function(r){ if (r.outcome === 'accepted') hit('installed'); }); return; }
+    var m = document.getElementById('guide');
+    m.querySelector('.gbox').innerHTML = guideHTML(); m.classList.add('on');
+    var cp = m.querySelector('.gcopy');
+    if (cp) cp.onclick = function(){ (navigator.clipboard ? navigator.clipboard.writeText(here) : Promise.reject()).then(function(){ cp.textContent = '복사됐어요 ✓'; }, function(){ prompt('이 주소를 복사하세요', here); }); };
+    m.querySelector('.gclose').onclick = function(){ m.classList.remove('on'); };
+  }
+  document.getElementById('guide').addEventListener('click', function(e){ if (e.target.id === 'guide') this.classList.remove('on'); });
+  document.querySelectorAll('[data-save]').forEach(function(b){ b.addEventListener('click', function(e){ e.preventDefault(); openGuide(); }); });
+  document.querySelectorAll('a[data-hit]').forEach(function(a){ a.addEventListener('click', function(){ hit(a.dataset.hit); }); });
+  if (inapp && !standalone) {
+    var b = document.createElement('div'); b.className = 'inapp';
+    b.innerHTML = '📌 홈 화면에 저장하려면 <b>' + (ios ? 'Safari로' : 'Chrome으로') + ' 열기</b>가 필요해요 <a href="#" data-save>방법</a>';
+    document.body.insertBefore(b, document.body.firstChild);
+    b.querySelector('a').addEventListener('click', function(e){ e.preventDefault(); openGuide(); });
+  }
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function(){});
+
+  // 체크 칸 저장 · 모두 펼치기 (책 쪽)
+  var key = 'ebook_' + (document.body.dataset.key || 'shelf'), saved = {};
+  try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch(e) {}
+  document.querySelectorAll('label.ck input').forEach(function(box, i){
+    box.checked = !!saved[i];
+    box.addEventListener('change', function(){ saved[i] = box.checked; localStorage.setItem(key, JSON.stringify(saved)); });
+  });
+  var all = document.getElementById('openall');
+  if (all) all.addEventListener('click', function(e){ e.preventDefault();
+    var items = document.querySelectorAll('details.item'); var open = !items[0].open;
+    items.forEach(function(d){ d.open = open; }); all.textContent = open ? '모두 접기' : '모두 펼치기'; });
+  // 마지막으로 본 책 기억
+  if (page === 'book') localStorage.setItem('sh_last', JSON.stringify({k: document.body.dataset.key, t: document.title}));
+  var last = document.getElementById('last');
+  if (last) { try { var l = JSON.parse(localStorage.getItem('sh_last')); var a = document.querySelector('.book[data-k="' + l.k + '"]');
+    if (a) { last.innerHTML = '📖 이어 읽기 · <a href="' + a.getAttribute('href') + '">' + a.querySelector('.bt').textContent + '</a>'; last.hidden = false; } } catch(e) {} }
+})();
+</script></body></html>

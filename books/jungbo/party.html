@@ -1,0 +1,511 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>백일·돌잔치, 후회 없이 준비하기 · 스몰 돌, 돌상, 비용 체크리스트 _ 맘들의 정보터</title><meta name="theme-color" content="#6a4a9c"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="정보터 책장"><style>
+  @page { size: A4; margin: 20mm 17mm 18mm; }
+  :root {
+    --purple: #6a4a9c; --purple-d: #4e3578; --purple-l: #f1ecf8;
+    --green: #3d8a68; --green-l: #eef7f2; --coral: #e2736c; --red: #d64545;
+    --text: #232323; --gray: #6b6b6b; --line: #e3e0e8;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body { font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; color: var(--text); font-size: 10.6pt; line-height: 1.75; word-break: keep-all; }
+  p { margin: 0 0 9pt; }
+  b, strong { font-weight: 700; }
+  .pb { break-before: page; }
+  .nobreak { break-inside: avoid; }
+
+  /* cover */
+  .cover { height: 257mm; display: flex; flex-direction: column; padding-top: 18mm; }
+  .series { color: var(--green); font-weight: 700; font-size: 11pt; margin-bottom: 14mm; }
+  .keyword { color: var(--purple); font-size: 56pt; font-weight: 900; line-height: 1.1; margin-bottom: 4mm; letter-spacing: -1px; }
+  .title { font-size: 25pt; font-weight: 800; line-height: 1.38; margin-bottom: 7mm; }
+  .hook { color: var(--gray); font-size: 12.5pt; line-height: 1.7; margin-bottom: 6mm; }
+  .tags span { display: inline-block; border: 1px solid #d9d6de; border-radius: 20px; padding: 1px 11px; font-size: 8.8pt; color: #555; margin: 0 5px 5px 0; }
+  .cover-foot { margin-top: auto; font-size: 10pt; line-height: 1.9; border-bottom: 1px solid var(--line); padding-bottom: 5mm; }
+  .cover-foot b { color: var(--purple); }
+  .cover-foot .muted { color: var(--gray); font-size: 9pt; }
+
+  /* toc */
+  h1.sec { font-size: 15pt; font-weight: 800; margin: 0 0 6mm; padding-bottom: 3mm; border-bottom: 2px solid var(--text); }
+  table.toc { width: 100%; border-collapse: collapse; margin-bottom: 7mm; }
+  table.toc td { padding: 7px 4px; border-bottom: 1px solid var(--line); font-size: 10.4pt; vertical-align: top; }
+  table.toc td.k { width: 14mm; color: var(--purple); font-weight: 800; }
+  .notice { background: #f7f6f9; border: 1px solid var(--line); border-radius: 6px; padding: 10px 14px; font-size: 9.4pt; color: #555; line-height: 1.7; }
+  .notice.red { background: #fdf2f1; border-color: #f0c8c4; color: #8a2f2a; }
+
+  /* section titles */
+  h2.pt { font-size: 15pt; font-weight: 800; margin: 0 0 5mm; }
+  h3 { font-size: 12.4pt; color: var(--purple); font-weight: 800; margin: 7mm 0 3mm; }
+  h4 { font-size: 11pt; font-weight: 800; margin: 5mm 0 2mm; }
+  h3, h4 { break-after: avoid; page-break-after: avoid; }
+
+  .mentor { background: var(--purple-l); border-left: 4px solid var(--purple); border-radius: 0 6px 6px 0; padding: 10px 15px; margin: 5mm 0; break-inside: avoid; }
+  .mentor .lb { font-size: 8.8pt; color: var(--purple); font-weight: 800; margin-bottom: 2px; }
+  .mentor p { margin: 0; }
+
+  ol.use, ul.dot { padding-left: 18px; margin: 0 0 9pt; }
+  ol.use li, ul.dot li { margin-bottom: 4px; }
+
+  /* banners */
+  .banners { border: 1.5px solid #e8a9a2; background: #fdf7f5; border-radius: 4px; padding: 14px 26px; margin: 0 0 9mm; break-inside: avoid; }
+  .banners a { display: block; text-align: center; color: #fff; text-decoration: none; font-weight: 700; font-size: 10.4pt; padding: 10px 6px; margin: 9px 0; border-radius: 3px; box-shadow: 3px 3px 0 rgba(0,0,0,.18); }
+  .b1 { background: #e7756f; } .b2 { background: #4fa486; } .b3 { background: #9b7bc6; }
+
+  /* chapter head */
+  .ch-head { border-top: 3px solid var(--purple); padding-top: 4mm; margin-bottom: 6mm; break-inside: avoid; }
+  .ch-head .lab { color: var(--green); font-size: 9.4pt; font-weight: 700; }
+  .ch-head .big { color: var(--purple); font-size: 27pt; font-weight: 900; line-height: 1.25; margin: 1mm 0 1mm; }
+  .ch-head .sub { font-size: 14pt; font-weight: 800; line-height: 1.4; margin-bottom: 2mm; }
+  .ch-head .desc { color: var(--gray); font-size: 10pt; }
+  .ch-head.compact .big { font-size: 21pt; }
+  .ch-head.compact { margin-bottom: 3mm; }
+
+  /* tables */
+  table.t { width: 100%; border-collapse: collapse; margin: 2mm 0 6mm; font-size: 9.4pt; line-height: 1.55; break-inside: avoid; }
+  table.t th { background: var(--purple-l); color: var(--purple-d); text-align: left; padding: 5px 8px; font-weight: 800; border-bottom: 1.5px solid #cfc2e4; }
+  table.t td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.t td:first-child { font-weight: 700; }
+  .tl td.g { background: #e6f5ea; font-weight: 800; color: #1d6b37; }
+  .tl td.y { background: #fff6d9; font-weight: 800; color: #8a6200; }
+  .tl td.r { background: #fde7e5; font-weight: 800; color: #a12a22; }
+
+  /* summary */
+  .sum { background: var(--green-l); border: 1.5px solid #b9dcc9; border-radius: 6px; padding: 11px 16px; margin: 6mm 0 8mm; break-inside: avoid; }
+  .sum .lb { color: var(--green); font-weight: 800; font-size: 9.4pt; margin-bottom: 3px; }
+  .sum p { margin: 0; font-size: 10.6pt; }
+
+  /* steps */
+  .step { border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; margin: 0 0 3mm; break-inside: avoid; }
+  .step .n { display: inline-block; background: var(--purple); color: #fff; font-weight: 800; font-size: 9pt; padding: 1px 9px; border-radius: 10px; margin-right: 6px; }
+  .step .h { font-weight: 800; font-size: 11pt; }
+  .step p { margin: 4px 0 0; font-size: 10pt; }
+  .step .say { color: var(--purple-d); font-weight: 700; }
+
+  /* items */
+  .grp { display: block; width: fit-content; background: var(--purple); color: #fff; font-weight: 800; font-size: 10pt; padding: 3px 12px; border-radius: 4px; margin: 3mm 0 3mm; break-after: avoid; page-break-after: avoid; }
+  .item { border: 1px solid var(--line); border-radius: 8px; padding: 5px 12px 4px; margin: 0 0 2mm; break-inside: avoid; }
+  .item .hd { font-weight: 800; font-size: 10.4pt; margin-bottom: 2px; }
+  .item .hd .no { color: #9a9a9a; margin-right: 6px; }
+  .item .x { color: #444; font-size: 9.2pt; margin-bottom: 2px; }
+  .item .x::before { content: "✕"; color: var(--red); font-weight: 900; margin-right: 6px; }
+  .item .o { background: var(--purple-l); border-left: 4px solid var(--purple); padding: 3px 9px; font-weight: 700; font-size: 9.4pt; line-height: 1.5; margin-bottom: 3px; }
+  .item .o::before { content: "✓"; display: inline-block; background: var(--green); color: #fff; width: 15px; height: 15px; line-height: 15px; text-align: center; border-radius: 3px; font-size: 9pt; margin-right: 6px; }
+  .item .tip { color: var(--gray); font-size: 8.6pt; line-height: 1.45; }
+  .item .tip::before { content: "💡 "; }
+  .item .sos { color: var(--red); font-size: 8.6pt; font-weight: 700; line-height: 1.45; margin-top: 2px; }
+  .item .sos::before { content: "🚨 "; }
+
+  /* card */
+  .card { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; break-inside: avoid; }
+  .card .ct { text-align: center; font-size: 14pt; font-weight: 900; color: var(--purple-d); }
+  .card .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 9px; }
+  .cols { display: flex; gap: 14px; }
+  .cols > div { flex: 1; }
+  .cg { margin-bottom: 8px; }
+  .cg .gh { display: inline-block; background: var(--green); color: #fff; font-size: 8.6pt; font-weight: 800; padding: 1px 9px; border-radius: 3px; margin-bottom: 3px; }
+  .cg ol { margin: 0; padding-left: 0; list-style: none; font-size: 8.9pt; line-height: 1.6; }
+  .cg ol li { display: flex; gap: 6px; }
+  .cg ol li .i { color: var(--purple); font-weight: 800; min-width: 15px; }
+  .call { background: #fdf2f1; border: 1.5px dashed #e39a93; border-radius: 8px; padding: 8px 12px; font-size: 9pt; line-height: 1.65; margin-top: 4px; }
+  .call b { color: var(--red); }
+
+  /* flow chart */
+  .flow { display: flex; flex-direction: column; gap: 0; }
+  .flow .fs { display: flex; align-items: center; gap: 10px; border: 1.5px solid #cfc2e4; border-radius: 8px; padding: 6px 12px; background: #fff; }
+  .flow .fs .tm { flex: 0 0 22mm; color: var(--purple); font-weight: 900; font-size: 9.6pt; }
+  .flow .fs .qq { flex: 1; font-weight: 700; font-size: 9.8pt; }
+  .flow .fs .aa { flex: 0 0 52mm; font-size: 9pt; color: var(--green); font-weight: 700; }
+  .flow .ar { text-align: center; color: #b3a3d1; font-size: 9pt; line-height: 1.2; }
+  .flow .fs.red { border-color: #e9a29c; background: #fdf2f1; }
+  .flow .fs.red .tm, .flow .fs.red .aa { color: var(--red); }
+
+  /* checklist */
+  .chk { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; }
+  .chk .ct { text-align: center; font-size: 13pt; font-weight: 900; color: var(--purple-d); }
+  .chk .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 8px; }
+  .chk ul { list-style: none; padding: 0; margin: 2px 0 8px; font-size: 9.4pt; line-height: 1.55; }
+  .chk ul li { padding: 3px 0; border-bottom: 1px dotted #ddd; }
+  .chk ul li::before { content: "☐"; margin-right: 7px; color: var(--purple); }
+  .fill { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; table-layout: fixed; }
+  .fill td { border: 1px solid #ddd; padding: 6px 8px; }
+  .fill td:nth-child(odd) { background: var(--purple-l); font-weight: 700; width: 20%; }
+  .fill td:nth-child(even) { width: 30%; }
+  .small { font-size: 8.6pt; color: var(--gray); line-height: 1.6; }
+
+  table.q { width: 100%; border-collapse: collapse; font-size: 9.6pt; margin: 2mm 0 4mm; }
+  table.q td { border-bottom: 1px solid var(--line); padding: 3.5px 6px; vertical-align: middle; }
+  table.q td.n { width: 8mm; color: var(--purple); font-weight: 800; }
+  table.q td.b { width: 16mm; text-align: center; color: var(--purple); font-weight: 700; white-space: nowrap; }
+  table.q tr.hot td.n::after { content: "★"; color: #e85d4a; margin-left: 1px; }
+
+  table.log { width: 100%; border-collapse: collapse; font-size: 9pt; margin: 2mm 0 4mm; }
+  table.log th { background: var(--purple-l); color: var(--purple-d); padding: 5px 4px; border: 1px solid #d8cdea; font-weight: 800; }
+  table.log td { border: 1px solid #e0d8ec; padding: 9px 5px; text-align: center; }
+  table.log td:first-child { font-weight: 700; background: #faf8fd; }
+
+  table.memo { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; }
+  table.memo td { border: 1px solid #ddd3ea; padding: 7px 8px; vertical-align: top; }
+  table.memo td.lbl { background: var(--purple-l); font-weight: 700; width: 24%; }
+  .lines { height: 9mm; border-bottom: 1px dotted #aaa; }
+
+  .faq .q { font-weight: 800; margin-top: 4mm; }
+  .faq .a { margin: 1mm 0 0; }
+
+  ol.guide { padding-left: 18px; font-size: 9.2pt; line-height: 1.6; }
+  ol.guide li { margin-bottom: 3px; }
+  .disc { border: 2px solid #333; border-radius: 4px; padding: 10px 14px; margin: 4mm 0; font-size: 9.3pt; line-height: 1.65; break-inside: avoid; }
+  .disc .dh { font-weight: 900; font-size: 11pt; margin-bottom: 4px; }
+  .disc p { margin: 0 0 6px; }
+  .colophon { margin-top: 5mm; padding-top: 4mm; border-top: 1px solid var(--line); text-align: center; font-size: 9.6pt; line-height: 1.7; color: #444; }
+  .colophon .bt { font-size: 12pt; font-weight: 900; color: var(--text); }
+
+
+[id] { scroll-margin-top: 60px; }
+p.pic { text-align: center; margin: 14px 0; }
+p.pic img { max-width: 100%; height: auto; border-radius: 12px; }
+.mentor, .sum { margin: 14px 0; }
+.item .say { color: var(--purple-d); font-weight: 700; background: var(--purple-l); border-radius: 8px; padding: 6px 10px; margin: 6px 0; }
+
+
+@page { size: auto; }
+html { background: #efedf3; }
+body { max-width: 640px; margin: 0 auto; background: #fff; font-size: 17px; line-height: 1.75; padding: 0 0 90px; }
+section { padding: 26px 20px 10px; scroll-margin-top: 56px; }
+.pb { break-before: auto; border-top: 10px solid #efedf3; }
+p { margin: 0 0 12px; }
+.cover { height: auto; min-height: 78vh; padding-top: 40px; }
+.series { font-size: 15px; margin-bottom: 28px; }
+.keyword { font-size: 40px; }
+.title { font-size: 24px; }
+.hook { font-size: 16px; }
+.tags span { font-size: 13px; }
+.cover-foot { font-size: 15px; margin-top: 30px; }
+.cover-foot .muted { font-size: 13px; }
+h1.sec, h2.pt { font-size: 22px; }
+h3 { font-size: 19px; margin: 26px 0 10px; }
+h4 { font-size: 17px; }
+table.toc td { font-size: 16px; padding: 13px 4px; }
+table.toc td.k { width: 52px; }
+table.toc a { color: inherit; text-decoration: none; display: block; }
+table.toc a::after { content: " ›"; color: var(--purple); font-weight: 800; }
+table.t { display: block; overflow-x: auto; }
+table.t th, table.t td { font-size: 15px; padding: 7px 8px; line-height: 1.55; }
+.notice { font-size: 15px; }
+.small, .muted { font-size: 14px; }
+.ch-head .big { font-size: 34px !important; }
+.ch-head .lab, .ch-head .sub, .ch-head .desc { font-size: 15px !important; }
+.mentor p, .sum p { font-size: 16px; }
+.grp { font-size: 16px; margin: 18px 0 8px !important; }
+.cols { display: block !important; }
+.chk .ct, .card .ct { font-size: 19px; }
+.chk .cs, .card .cs { font-size: 14px; }
+.chk td, .card li, .card td { font-size: 15px; }
+.faq .q { font-size: 17px; } .faq .a { font-size: 16px; }
+.guide li, .disc p { font-size: 14px; }
+.colophon { font-size: 14px; }
+/* 누르면 펼치는 항목 */
+details.item { border: 1px solid var(--line); border-radius: 12px; margin: 0 0 10px !important; padding: 0 !important; background: #fff; }
+details.item summary { list-style: none; cursor: pointer; padding: 12px 14px; display: flex; gap: 10px; align-items: flex-start; }
+details.item summary::-webkit-details-marker { display: none; }
+details.item .no { min-width: 30px; height: 26px; border-radius: 13px; background: var(--purple); color: #fff !important;
+  font-size: 13px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin: 1px 0 0 !important; }
+details.item .st { flex: 1; }
+details.item .st b.h { display: block; font-size: 17px; font-weight: 800; line-height: 1.45; }
+details.item .st .x { font-size: 14.5px !important; color: #555; margin: 3px 0 0 !important; font-weight: 400; }
+details.item .ar { color: var(--purple); font-size: 18px; transition: transform .2s; margin-top: 1px; }
+details.item[open] .ar { transform: rotate(90deg); }
+details.item[open] summary { background: var(--purple-l); border-radius: 12px 12px 0 0; }
+details.item .bd { padding: 10px 14px 12px 14px; }
+.blank { display: inline-block; width: 64px; border-bottom: 1.5px solid #999; margin: 0 3px; }
+table.memo, table.memo tbody { display: block; width: 100%; } table.memo tr { display: flex; } table.memo td { font-size: 15px; } table.memo td.lbl { flex: 0 0 74px; }
+* { overflow-wrap: anywhere; }
+details.item .o { font-size: 16px !important; line-height: 1.6 !important; }
+details.item .tip, details.item .sos { font-size: 14.5px !important; margin-top: 6px; }
+.hint { font-size: 14px; color: var(--gray); text-align: center; margin: 0 0 12px; }
+/* 체크 칸 */
+label.ck { display: inline-flex; align-items: center; gap: 3px; cursor: pointer; margin: 2px 10px 2px 0; }
+label.ck input { width: 19px; height: 19px; accent-color: var(--purple); margin: 0 2px 0 0; }
+/* 위쪽 막대·버튼 */
+.bar { position: sticky; top: 0; z-index: 9; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line);
+  display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; font-size: 14px; font-weight: 800; color: var(--purple-d); }
+.bar a { background: var(--purple); color: #fff; text-decoration: none; border-radius: 18px; padding: 6px 14px; font-size: 14px; }
+.cta { margin: 22px 0; }
+.cta .ch { text-align: center; font-weight: 800; font-size: 17px; margin-bottom: 10px; }
+.cta a { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); border: 2px solid var(--purple);
+  border-radius: 14px; padding: 12px 14px; margin-bottom: 10px; background: #fff; }
+.cta a .ic { font-size: 26px; }
+.cta a b { display: block; font-size: 17px; color: var(--purple-d); }
+.cta a small { display: block; font-size: 13.5px; color: var(--gray); }
+.cta a .ar { margin-left: auto; color: var(--purple); font-weight: 900; font-size: 22px; }
+.navtop { display: none; }
+
+
+.bar { gap: 8px; }
+.bar > span:nth-child(2) { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar > span:last-child { display: flex; gap: 6px; flex: 0 0 auto; }
+.bar a { white-space: nowrap; flex: 0 0 auto; }
+.bar .back { background: #fff !important; color: var(--purple) !important; border: 1.5px solid var(--purple); }
+.cta .ch { font-size: 17px; }
+.more { text-align: center; font-size: 13.5px; color: #888; margin: 4px 0 18px; line-height: 1.9; }
+.more a { color: #666; }
+
+
+:root { --purple: #6a4a9c; --purple-d: #4e3578; --purple-l: #f1ecf8; }
+.inapp { background: #fff7d6; color: #5a4600; font-size: 14px; padding: 10px 14px; line-height: 1.5; border-bottom: 1px solid #ecd98f; }
+.inapp a { color: var(--purple-d); font-weight: 800; margin-left: 6px; }
+#guide { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: none; align-items: flex-end; justify-content: center; z-index: 99; }
+#guide.on { display: flex; }
+.gbox { background: #fff; width: 100%; max-width: 520px; border-radius: 20px 20px 0 0; padding: 22px 22px 28px; font-size: 16px; line-height: 1.65; color: #222; }
+.gt { display: block; font-size: 20px; margin-bottom: 10px; color: var(--purple-d); }
+.gl { padding-left: 22px; margin: 8px 0; } .gl li { margin: 8px 0; }
+.gw { background: var(--purple-l); border-radius: 10px; padding: 10px 12px; font-size: 15px; }
+.gs { color: #777; font-size: 13.5px; }
+.gn { font-size: 14.5px; color: #555; border-top: 1px dashed #ddd; padding-top: 10px; margin-top: 12px; }
+.gbtn, .gclose, .gcopy { display: block; width: 100%; text-align: center; border-radius: 12px; padding: 13px; font-size: 16px; font-weight: 800; margin-top: 10px; border: 0; text-decoration: none; font-family: inherit; }
+.gbtn { background: var(--purple); color: #fff; }
+.gcopy { background: #fff; color: var(--purple-d); border: 1.5px solid var(--purple); }
+.gclose { background: #eee; color: #444; }
+.standalone [data-save] { display: none !important; }
+</style></head><body data-page="book" data-key="party"><div class="bar"><a class="back" href="./">‹ 책장</a><span>백일</span><span><a href="#toc">목차</a> <a href="#" id="openall" style="background:#fff;color:var(--purple);border:1.5px solid var(--purple)">펼치기</a></span></div>
+<section class="cover" id="cover"><div class="series">맘들의 정보터 우리 아기 성장 가이드</div>
+<div class="keyword">축하해, 백일·돌!</div>
+<div class="title">백일·돌잔치, 후회 없이 준비하기<br>스몰 돌·돌상·비용 체크리스트</div>
+<div class="hook">&quot;남들 하는 만큼은 해야 할 것 같아서요.&quot;<br>우리 가족에게 맞는 백일·돌 준비,<br>의미부터 일정·비용·아기 컨디션까지 30가지</div>
+<div class="tags"><span>육아</span><span>0-12개월</span><span>백일</span><span>돌잔치</span><span>스몰 돌</span></div>
+<div class="cover-foot">지은이 <b>건강마컨</b><br>펴낸곳 <b>맘들의 정보터</b><br><span class="muted">2026년 10월 기준</span></div>
+</section>
+<section class="pb" id="toc"><h1 class="sec">목차</h1><table class="toc"><tr><td class="k"><a href="#start">시작</a></td><td><a href="#start">프롤로그 · 축하받고 싶은 마음과 부담 사이에서 고민하는 엄마 아빠에게</a></td></tr><tr><td class="k"><a href="#ch1">1장</a></td><td><a href="#ch1">의미 이해하기 · 백일과 돌, 왜 축하할까? 요즘 가족들의 선택</a></td></tr><tr><td class="k"><a href="#ch2">2장</a></td><td><a href="#ch2">준비 원칙 · 부모의 3대 착각 vs 3단계 준비 공식</a></td></tr><tr><td class="k"><a href="#ch3">3장</a></td><td><a href="#ch3">실전 처방 1 백일 준비 (상황 1~12)</a></td></tr><tr><td class="k"><a href="#ch4">4장</a></td><td><a href="#ch4">실전 처방 2 돌잔치 준비와 당일 (상황 13~30)</a></td></tr><tr><td class="k"><a href="#a24327">5장</a></td><td><a href="#a24327">부록 · 돌잔치 D-90 타임라인 &amp; 예산·체크리스트</a></td></tr><tr><td class="k"><a href="#end">끝</a></td><td><a href="#end">에필로그 · 자주 묻는 질문 · 이용 안내 · 면책조항 · 판권</a></td></tr></table><div class="notice red"><b>아기 안전이 먼저예요.</b> 행사 음식 중 떡·견과류·포도·사탕 등은 아기에게 질식 위험이 있고, 돌 전 아기에게 꿀은 금지예요. 돌잡이 물건 중 작은 것은 입에 넣지 않게 지켜봐 주세요. 아기가 숨쉬기 힘들어하거나 음식이 목에 걸리면 <b>즉시 119</b>에 신고하세요.</div><p></p><div class="notice">이 책의 전통·풍습 설명은 널리 알려진 일반적인 의미를 정리한 것으로, 지역과 집안에 따라 다를 수 있어요. 비용과 업체 정보는 시기와 지역에 따라 크게 달라지므로 직접 비교·확인하세요. 자세한 이용 안내와 면책조항은 책 마지막에 있습니다.</div><p></p></section>
+<section class="pb" id="start">
+<h2 class="pt">프롤로그 · 축하받고 싶은 마음과 부담 사이에서 고민하는 엄마 아빠에게</h2>
+<p>아기가 태어난 지 100일. 밤낮 없이 먹이고 재우던 날들을 지나 아기가 처음으로 소리 내어 웃던 날, &quot;벌써 백일이네&quot; 하고 가슴이 뭉클해지죠. 그리고 정신을 차리고 보면 어느새 돌이 성큼 다가와 있어요.</p>
+<p>그런데 막상 준비하려고 하면 머리가 복잡해져요. 돌잔치 비용은 얼마나 들지, 누구까지 초대해야 할지, 스튜디오 촬영은 꼭 해야 하는지, 양가 부모님 의견은 다르고, 주변에서는 &quot;그래도 돌잔치는 해야지&quot; 하고요. <b>축하받고 싶은 마음과 부담스러운 마음</b>이 동시에 드는 게 당연해요.</p>
+<p>요즘은 큰 연회장에서 하는 돌잔치부터 가족끼리 조용히 밥 한 끼 하는 &#x27;스몰 돌&#x27;, 집에서 차리는 셀프 돌상, 돌잔치 대신 가족 여행이나 기부까지 방법이 정말 다양해졌어요. 정답은 없어요. <b>우리 가족에게 맞는 방법</b>이 정답이에요.</p>
+<p>이 책은 남들 기준이 아니라 우리 가족 기준으로 백일과 돌을 준비할 수 있도록, 의미와 일정, 비용, 그리고 무엇보다 <b>주인공인 아기의 컨디션</b>까지 꼼꼼히 정리했어요.</p>
+<div class="mentor"><div class="lb">멘토의 따뜻한 조언</div><p>아기는 돌잔치의 규모를 기억하지 못해요. 하지만 그날의 사진 속 <b>엄마 아빠의 행복한 얼굴</b>은 평생 남아요. 무리해서 지친 하루보다, 웃으며 축하할 수 있는 하루를 준비하세요.</p></div>
+<h3>이 책 사용법</h3>
+<p>1. 1~2장에서 백일·돌의 의미와 우리 가족 기준 세우는 법을 먼저 읽어요.</p>
+<p>2. 백일 무렵에는 3장, 돌 3개월 전부터는 4장과 부록 타임라인을 펼쳐요.</p>
+<p>3. 부록의 예산표와 체크리스트를 부부가 함께 채우면서 결정해요.</p>
+<p>4. 양가 부모님과 의견이 다를 때는 2장의 &#x27;우리 가족 기준&#x27;을 함께 보여 드리세요.</p>
+<div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_party_shelf" data-hit="shop-party" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/14DZS3tr8jMrqO9Kynw8EQ7_8gdieIsAq/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+</section>
+<section class="pb" id="ch1">
+<div class="ch-head compact"><div class="lab">제1장 · 의미 이해하기</div><div class="big">왜 축하할까?</div><div class="sub">백일과 돌에 담긴 마음, 그리고 요즘 가족들의 선택</div><div class="desc">의미를 알면 무엇을 꼭 하고, 무엇을 줄여도 되는지 보여요.</div></div>
+<h3>백일과 돌에 담긴 의미</h3>
+<p>예전에는 아기가 무사히 자라기 어려운 시절이 있었어요. 그래서 태어나 100일을 무사히 넘긴 것, 그리고 첫 생일을 맞은 것은 가족에게 정말 큰 기쁨이고 감사였어요. 백일과 돌은 <b>&quot;건강하게 잘 자라 줘서 고마워&quot;</b>라는 마음을 나누는 날이에요.</p>
+<table class="t"><tr><th>전통 음식·풍습</th><th>널리 알려진 의미</th><th>요즘은 이렇게</th></tr><tr><td>백설기</td><td>티 없이 깨끗하고 순수하게 자라라는 마음</td><td>백일·돌상에 가장 많이 올리는 떡</td></tr><tr><td>수수팥떡</td><td>붉은 팥이 나쁜 기운을 막아 준다는 의미</td><td>열 살 무렵까지 생일마다 해 주는 집도 있어요</td></tr><tr><td>무지개떡</td><td>여러 가지 꿈을 펼치며 조화롭게 자라라는 마음</td><td>돌상을 화사하게 꾸미는 떡</td></tr><tr><td>떡 나누기</td><td>많은 사람과 나눌수록 복을 받는다는 의미</td><td>이웃·직장에 소포장 떡 돌리기</td></tr><tr><td>돌잡이</td><td>잡은 물건으로 아이의 앞날을 점쳐 보는 놀이</td><td>가족 모두 즐기는 돌잔치 하이라이트</td></tr></table>
+<p class="small">※ 음식과 풍습의 의미는 지역과 집안에 따라 조금씩 다르게 전해져요.</p>
+<h3>요즘 가족들의 백일·돌 방식</h3>
+<table class="t"><tr><th>방식</th><th>특징</th><th>이런 가족에게 맞아요</th></tr><tr><td>돌잔치 전문 연회장</td><td>장소·음식·진행·돌상이 패키지, 준비가 편함</td><td>초대 인원이 많고 축하 자리를 크게 갖고 싶을 때</td></tr><tr><td>스몰 돌 (가족 식사)</td><td>양가 가족만 한정식·호텔 등에서 식사</td><td>부담은 줄이고 의미는 챙기고 싶을 때</td></tr><tr><td>셀프 돌상 (집·대여)</td><td>돌상 소품을 대여해 집이나 스튜디오에서 촬영</td><td>사진과 추억에 집중하고 싶을 때</td></tr><tr><td>촬영 중심</td><td>스튜디오·야외 돌 촬영으로 기념</td><td>행사 대신 사진을 남기고 싶을 때</td></tr><tr><td>여행·기부 등</td><td>가족 여행, 아기 이름으로 기부, 기념 적금</td><td>특별한 방식으로 기념하고 싶을 때</td></tr></table>
+<div class="sum"><div class="lb">요약 &amp; 오늘 바로 해 볼 Action Step</div><p>오늘 부부가 &quot;우리 아기 돌, 어떤 날이었으면 좋겠어?&quot;를 한 문장씩 적어 보세요. 그 한 문장이 모든 결정의 기준이 돼요.</p></div>
+</section>
+<section class="pb" id="ch2">
+<div class="ch-head compact"><div class="lab">제2장 · 준비 원칙</div><div class="big">착각 → 공식</div><div class="sub">부모의 3대 착각 vs 3단계 준비 공식</div><div class="desc">&#x27;남들만큼&#x27;의 기준이 부모를 가장 지치게 해요.</div></div>
+<h3>준비를 힘들게 만드는 3대 착각</h3>
+<table class="t"><tr><td>✕<b> 착각</b></td><td>실제로는</td><td>✓ 이렇게 바꿔요</td></tr><tr><td>&quot;남들 하는 만큼은 해야지&quot;</td><td>방식이 다양해져서 &#x27;보통&#x27;이라는 기준이 사라졌어요</td><td>&quot;우리 가족 기준으로 정한다&quot;</td></tr><tr><td>&quot;아기를 위한 날이니 아기는 좀 참아야지&quot;</td><td>주인공이 지치면 행사도, 사진도</td><td>&quot;아기 낮잠과 수유 시간에 일정을 맞춘다&quot;</td></tr></table>
+<p>힘들어져요</p>
+<table class="t"><tr><td>&quot;일단 하고 나중에 정산하자&quot;</td><td>추가금과 옵션이 쌓이면 예산이 크게 늘어나요</td><td>&quot;예산과 계약 조건을 먼저 정하고 시작한다&quot;</td></tr></table>
+<h3>후회 없는 3단계 준비 공식</h3>
+<p>1단계 · 우리 가족 기준 정하기 — 규모·예산·방식</p>
+<p>부부가 먼저 <b>초대 범위</b>(양가 가족만? 친구까지?), <b>총예산</b>, <b>방식</b>(연회장·스몰 돌·셀프 돌상 등)을 정해요. 양가 부모님께는 부부가 정한 기준을 함께 말씀드리고 의견을 들어요.</p>
+<p>2단계 · 아기 컨디션 중심으로 일정 짜기</p>
+<p>행사 시간은 아기의 <b>낮잠 직후 기분 좋은 시간</b>으로, 행사 길이는 짧게 잡아요. 예방접종, 이앓이, 감기 등 아기 건강 일정도 함께 고려해요.</p>
+<p>3단계 · 계약과 안전 꼼꼼히 확인하기</p>
+<p>업체와 계약할 때는 포함·불포함 항목, 추가금, 취소·환불 규정, 날짜 변경 조건을 <b>서면으로</b> 확인해요. 행사 당일에는 아기 질식·삼킴 사고와 감염 예방에 신경 써요.</p>
+<h3>&quot;우리 아기가 웃을 수 있는 날, 우리가 웃을 수 있는 예산.&quot;</h3>
+<div class="sum"><div class="lb">요약 &amp; 오늘 바로 해 볼 Action Step</div><p>우리 기준 → 아기 컨디션 → 계약·안전. 오늘 부록의 예산표에 &#x27;최대 예산&#x27; 한 줄만 먼저 적어 보세요. 숫자가 정해지면 선택이 훨씬 쉬워져요.</p></div>
+<div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_party_shelf" data-hit="shop-party" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/14DZS3tr8jMrqO9Kynw8EQ7_8gdieIsAq/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+</section>
+<section class="pb" id="ch3">
+<div class="ch-head compact"><div class="lab">제3장 · 실전 처방 1</div><div class="big">상황 01 → 12</div><div class="sub">백일 준비 · 100일의 기적을 기념하는 법</div><div class="desc">백일은 크게 하지 않아도 충분히 의미 있는 날이에요.</div></div>
+<p class="hint">✕ 흔한 모습을 누르면 ✓ 바꾸는 방법이 펼쳐져요</p><div class="grp">[백일 날짜와 상차림] 상황 1~5</div>
+<details class="item"><summary><span class="no">01</span><span class="st"><b class="h">백일은 정확히 언제일까?</b><div class="x">태어난 날에 100일을 더해 계산하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">우리나라에서는 흔히 태어난 날을 1일로 세어 100번째 되는 날을 백일로 봐요. 즉, 태어난 날에 99일을 더한 날이에요. 휴대폰 &#x27;디데이&#x27; 앱에서 &#x27;1일부터 세기&#x27;로 설정하면 쉽게 확인할 수 있어요.</div><div class="tip">집안마다 계산 방식이 다를 수 있으니 양가 어른들과 날짜를 미리 맞춰 두세요. 평일이라면 가까운 주말에 기념해도 괜찮아요.</div></div></details>
+<details class="item"><summary><span class="no">02</span><span class="st"><b class="h">백일상, 무엇을 올릴까?</b><div class="x">&quot;제대로 차려야지&quot; 하고 음식을 잔뜩 준비하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">백설기와 수수팥떡을 중심으로, 과일과 아기 이름이 들어간 소품을 올리면 충분해요. 요즘은 대여 소품으로 사진용 상을 꾸미는 경우가 많아요.</div><div class="tip">백일 아기는 떡이나 과일을 먹을 수 없어요. 상차림은 &#x27;보기 위한 것&#x27;으로 생각하고, 음식은 가족이 나눠 드세요.</div></div></details>
+<details class="item"><summary><span class="no">03</span><span class="st"><b class="h">셀프 백일상, 대여해서 집에서 해도 될까?</b><div class="x">비싼 소품을 하나하나 다 사기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">백일상·돌상 소품 대여 서비스를 이용하면 테이블, 병풍, 소품 세트를 비교적 부담 없이 빌릴 수 있어요. 집에서 자연광이 잘 드는 시간에 사진을 찍어요.</div><div class="tip">대여 전 구성품 목록, 파손 시 비용, 반납 기한을 꼭 확인하세요. 아기 손이 닿는 곳에 작은 장식 소품을 두지 마세요.</div></div></details>
+<details class="item"><summary><span class="no">04</span><span class="st"><b class="h">백일 떡, 꼭 돌려야 할까?</b><div class="x">&quot;안 돌리면 서운해할까 봐&quot; 무리해서 많이 주문하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">떡을 나누는 건 기쁨을 함께하려는 마음이에요. 가까운 가족, 이웃, 직장 동료 등 정말 나누고 싶은 사람에게만 소포장으로 준비해도 충분해요.</div><div class="tip">요즘은 떡 대신 작은 간식이나 음료로 마음을 전하기도 해요. 알레르기가 있는 사람을 고려해 성분 표시를 붙이면 좋아요.</div></div></details>
+<details class="item"><summary><span class="no">05</span><span class="st"><b class="h">백일 의상, 한복을 꼭 입혀야 할까?</b><div class="x">불편한 옷을 오래 입혀 두기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">한복, 드레스, 배냇저고리 등 원하는 의상을 입혀도 좋아요. 사진 찍을 때만 잠깐 입히고, 나머지 시간은 편한 옷으로 갈아입혀 주세요.</div><div class="tip">목 주변 장식, 단추, 리본은 아기가 입에 넣거나 목을 조일 수 있어요. 머리띠는 사진 찍을 때만 잠깐 해 주세요.</div></div></details>
+<div class="grp">[백일 촬영과 기념] 상황 6~12</div>
+<details class="item"><summary><span class="no">06</span><span class="st"><b class="h">스튜디오 백일 촬영 vs 셀프 촬영</b><div class="x">비교 없이 처음 상담한 곳과 바로 계약하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">스튜디오는 결과물이 완성도 있지만 비용이 들고, 셀프 촬영은 저렴하고 자연스러운 대신 준비가 필요해요. 우리 가족이 원하는 결과물(액자, 앨범, 원본 파일)을 먼저 정하고 비교해요.</div><div class="tip">백일 아기는 촬영 시간이 길면 금방 지쳐요. 수유·낮잠 시간을 고려해 예약하고, 촬영 시간이 짧은 곳을 고르세요.</div></div></details>
+<details class="item"><summary><span class="no">07</span><span class="st"><b class="h">성장 앨범 패키지 계약, 이것만은 확인!</b><div class="x">&quot;할인해 준다&quot;는 말에 그 자리에서 장기 계약하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">백일부터 돌까지 묶은 성장 앨범 패키지는 계약 기간이 길어 분쟁 사례가 종종 알려져 있어요. 포함 촬영 횟수, 원본 제공 여부, 추가금, 중도 해지·환불 규정, 업체 폐업 시 대책을 계약서로 꼭 확인해요.</div><div class="tip">계약서와 영수증, 상담 내용은 사진으로 남겨 두세요. 분쟁이 생기면 한국소비자원 등 소비자 상담 창구의 도움을 받을 수 있어요.</div></div></details>
+<details class="item"><summary><span class="no">08</span><span class="st"><b class="h">집에서 백일 사진 잘 찍는 요령</b><div class="x">한낮 형광등 아래에서 플래시를 터뜨려 찍기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">창가의 부드러운 자연광이 들어오는 오전이나 오후에 찍어요. 하얀 이불이나 천을 배경으로 깔고, 아기 눈높이로 내려가서 찍으면 훨씬 예뻐요.</div><div class="tip">플래시는 아기 눈을 놀라게 할 수 있어요. 아기를 소품 위나 높은 곳에 올려 혼자 두지 말고, 한 사람은 반드시 아기 곁에서 지켜요.</div></div></details>
+<details class="item"><summary><span class="no">09</span><span class="st"><b class="h">백일 무렵, 사람 많은 곳에 데려가도 될까?</b><div class="x">여러 사람이 돌아가며 안고 뽀뽀하게 두기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">백일 무렵 아기는 아직 면역력이 약하고 예방접종도 진행 중이에요. 사람이 많은 장소나 긴 외출은 짧게, 안기 전 손 씻기를 부탁하고, 얼굴 뽀뽀는 정중히 사양해요.</div><div class="tip">&quot;아기가 아직 어려서 손 씻고 안아 주세요&quot;라고 미리 안내 문구를 붙여 두면 말하기가 훨씬 편해요. 감기 기운이 있는 분께는 다음에 만나자고 부탁하세요.</div></div></details>
+<details class="item"><summary><span class="no">10</span><span class="st"><b class="h">돈 들이지 않고 백일을 기념하는 방법</b><div class="x">&quot;아무것도 안 하면 서운하잖아&quot; 하고 무리하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">손발 도장 찍기, 백일 편지 쓰기, 100일 동안의 사진으로 짧은 영상 만들기, 아기 이름으로 통장 만들기 등 의미 있는 방법이 많아요.</div><div class="tip">손발 도장은 아기용 무독성 잉크나 스탬프를 쓰고, 찍은 뒤에는 바로 깨끗이 닦아 주세요.</div></div></details>
+<details class="item"><summary><span class="no">11</span><span class="st"><b class="h">시댁·친정의 의견이 다를 때</b><div class="x">한쪽 의견만 따르거나, 부부가 서로 다른 말을 하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">부부가 먼저 기준을 정한 뒤, 각자 자기 부모님께 설명하는 것이 갈등을 줄이는 방법이에요. 어른들이 중요하게 여기는 한 가지(예: 백설기, 삼신상)는 존중해 포함하는 것도 좋아요.</div><div class="tip">&quot;어머니 덕분에 잘 키우고 있어요. 이번엔 이렇게 조촐하게 하려고요&quot;처럼 감사와 함께 말씀드리면 훨씬 부드러워요.</div></div></details>
+<details class="item"><summary><span class="no">12</span><span class="st"><b class="h">백일 무렵, 엄마 몸과 마음도 챙기기</b><div class="x">행사 준비에 몰두하다 지쳐 버리기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">백일 무렵 엄마는 아직 산후 회복 중이고 수면 부족도 계속돼요. 준비는 최소한으로, 일은 가족과 나누고, 엄마도 함께 축하받는 날로 만들어요.</div><div class="tip">우울감이 2주 이상 계속되거나 일상이 힘들다면 혼자 견디지 말고 산부인과나 정신건강 상담을 받아 보세요. 백일은 엄마가 버텨 온 100일을 축하하는 날이기도 해요.</div><div class="say">요약 &amp; 오늘 바로 해 볼 Action Step</div><div class="say">백일은 &#x27;크게&#x27;보다 &#x27;의미 있게&#x27;. 오늘 아기의 손발 도장을 찍고, 그 옆에 엄마 아빠가 아기에게 하고 싶은 말을 한 줄씩 적어 보세요. 가장 소중한 백일 선물이 될 거예요.</div></div></details>
+<div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_party_shelf" data-hit="shop-party" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/14DZS3tr8jMrqO9Kynw8EQ7_8gdieIsAq/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+</section>
+<section class="pb" id="ch4">
+<div class="ch-head compact"><div class="lab">제4장 · 실전 처방 2</div><div class="big">상황 13 → 30</div><div class="sub">돌잔치 준비와 당일 · 첫 생일을 웃으며</div><div class="desc">돌잔치는 3개월 전부터 차근차근 준비하면 여유로워요.</div></div>
+<div class="grp">[규모·장소·예산] 상황 13~18</div>
+<details class="item"><summary><span class="no">13</span><span class="st"><b class="h">언제부터 준비해야 할까?</b><div class="x">한 달 전에 급하게 장소를 알아보기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">인기 있는 장소와 날짜는 빨리 마감돼요. 대략 돌 3개월 전에 방식과 예산을 정하고, 2개월 전까지 장소와 촬영을 예약하면 여유로워요. 부록의 D-90 타임라인을 따라가 보세요.</div><div class="tip">돌잔치 날짜는 꼭 생일 당일이 아니어도 돼요. 생일 전후 주말 중 가족이 모이기 편한 날로 정하는 경우가 많아요.</div></div></details>
+<details class="item"><summary><span class="no">14</span><span class="st"><b class="h">규모는 어떻게 정할까?</b><div class="x">&quot;이왕 하는 거&quot; 하고 연락처에 있는 사람 다 초대하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">&quot;아기를 직접 보고 축하해 줄 사람인가?&quot;를 기준으로 명단을 만들어요. 양가 가족 → 가까운 친척 → 친한 친구 순으로 원을 넓혀 가며 예산과 맞춰요.</div><div class="tip">초대 인원이 늘면 비용뿐 아니라 아기가 만나는 사람도 늘어나요. 아기가 낯가림 시기라면 더 작게 하는 것도 좋아요.</div></div></details>
+<details class="item"><summary><span class="no">15</span><span class="st"><b class="h">장소 고르기, 무엇을 볼까?</b><div class="x">사진과 가격만 보고 예약하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">직접 방문해서 수유실·기저귀 교환대, 아기가 쉴 수 있는 별도 공간, 주차, 엘리베이터, 계단·난간 안전을 확인해요. 음식 맛보기가 가능한지도 물어보세요.</div><div class="tip">유모차를 끌고 동선을 걸어 보세요. 할머니·할아버지 등 어르신이 이동하기 편한지도 중요해요.</div></div></details>
+<details class="item"><summary><span class="no">16</span><span class="st"><b class="h">예산, 어떻게 세울까?</b><div class="x">항목별로 그때그때 결제하다 총액을 모르게 되기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">장소·식사, 돌상, 촬영, 의상, 답례품, 초대장, 영상 등 항목별 예산을 먼저 나누고 최대 금액을 정해요. 계약할 때마다 부록 예산표에 기록해요.</div><div class="tip">추가 인원, 연장 시간, 주말 할증, 원본 파일 등 &#x27;추가금&#x27;이 붙기 쉬운 항목을 계약 전에 물어보세요. 예산의 10% 정도는 예비비로 남겨 두세요.</div></div></details>
+<details class="item"><summary><span class="no">17</span><span class="st"><b class="h">계약할 때 꼭 확인할 것</b><div class="x">&quot;구두로 다 된다고 했어요&quot; 믿고 넘어가기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">계약서에 날짜·시간, 최소 보증 인원, 포함 항목, 추가금, 취소·변경 시 위약금 규정이 적혀 있는지 확인하고, 약속받은 서비스도 계약서에 적어 달라고 요청해요.</div><div class="tip">아기가 아파 날짜를 바꿔야 할 수도 있어요. 날짜 변경이 가능한지, 그 조건은 무엇인지 꼭 물어보세요.</div></div></details>
+<details class="item"><summary><span class="no">18</span><span class="st"><b class="h">스몰 돌, 어떻게 하면 의미 있을까?</b><div class="x">&quot;작게 하니까 대충&quot; 생각하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">양가 가족만 모여 식사하고, 작은 돌상과 돌잡이, 가족 사진, 아기에게 쓴 편지 낭독 순서를 넣으면 짧지만 깊은 시간이 돼요.</div><div class="tip">개별 룸이 있는 식당을 예약하면 아기가 편하게 쉬고 기저귀를 갈기에도 좋아요. 돌상 소품 대여를 함께 이용해 보세요.</div></div></details>
+<div class="grp">[돌상·돌잡이·의상·답례품] 상황 19~24</div>
+<details class="item"><summary><span class="no">19</span><span class="st"><b class="h">돌상에는 무엇을 올릴까?</b><div class="x">의미를 모른 채 업체 구성 그대로만 받기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">백설기, 수수팥떡, 무지개떡, 과일, 국수(오래 살라는 의미) 등을 많이 올려요. 요즘은 아기 이름 장식, 사진, 꽃으로 꾸미는 경우도 많아요.</div><div class="tip">돌상의 의미를 담은 작은 카드를 만들어 두면 손님들에게도 좋은 이야깃거리가 돼요.</div></div></details>
+<details class="item"><summary><span class="no">20</span><span class="st"><b class="h">돌잡이 물건과 의미</b><div class="x">&quot;이거 잡아야 해!&quot; 하고 원하는 물건을 아기 앞에 밀어 주기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">실(장수), 돈(재물), 연필·책(학문), 판사봉(법조인), 마이크(연예·방송), 청진기(의료), 마우스(IT) 등 가족이 바라는 의미를 담아 4~6개 정도 준비해요. 무엇을 잡든 축복이에요.</div><div class="tip">돌잡이는 아이의 앞날을 정하는 게 아니라 가족 모두 웃는 놀이예요. 아기가 아무것도 안 잡거나 울어도 &quot;자유로운 영혼이구나!&quot; 하고 웃어 주세요.</div></div></details>
+<details class="item"><summary><span class="no">21</span><span class="st"><b class="h">돌잡이 물건, 안전하게!</b><div class="x">동전, 작은 장난감, 뾰족한 물건을 돌잡이에 올리기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">돌잡이 물건은 입에 쏙 들어가지 않는 크기로, 뾰족하거나 깨지기 쉬운 것은 피해요. 돈은 동전 대신 지폐나 모형으로, 실은 짧게 묶어 목에 감기지 않게 해요.</div><div class="tip">돌잡이가 끝나면 작은 물건은 바로 치우세요. 돌 무렵 아기는 뭐든 입에 넣는 시기예요.</div><div class="sos"><b> 동전·작은 부품을 삼켰거나 숨쉬기 힘들어하면 즉시 119</b></div></div></details>
+<details class="item"><summary><span class="no">22</span><span class="st"><b class="h">돌복, 한복과 드레스 중 무엇을?</b><div class="x">무겁고 답답한 옷을 행사 내내 입히기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">전통 돌복(남아 사규삼·복건, 여아 색동저고리·굴레 등)이나 드레스·턱시도 등 원하는 스타일을 고르되, 입히고 벗기기 쉬운 옷을 골라요. 사진과 돌잡이 순서에만 입히고 나머지는 편한 옷으로 갈아입혀요.</div><div class="tip">대여를 이용하면 비용을 줄일 수 있어요. 행사 전에 한 번 입혀 보고 사이즈와 아기 반응을 확인하세요.</div></div></details>
+<details class="item"><summary><span class="no">23</span><span class="st"><b class="h">성장 영상, 꼭 만들어야 할까?</b><div class="x">밤새 영상 편집하다 행사 전날 녹초 되기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">1년 동안의 사진을 모아 3~5분 정도의 짧은 영상이면 충분해요. 미리 달마다 &#x27;베스트 사진 3장&#x27;을 골라 두면 편집이 훨씬 쉬워요.</div><div class="tip">영상은 선택이에요. 대신 사진 몇 장을 액자로 전시하거나, 1년 사진첩을 놓아 두는 것도 좋아요.</div></div></details>
+<details class="item"><summary><span class="no">24</span><span class="st"><b class="h">답례품, 무엇이 좋을까?</b><div class="x">비싼 답례품으로 예산을 크게 늘리기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">손님 입장에서 실용적이고 부담 없는 것이 좋아요. 떡, 수건, 작은 간식, 아기 이름이 들어간 감사 카드 등을 많이 해요.</div><div class="tip">음식 답례품은 유통기한과 알레르기 성분 표시를 확인하세요. 감사 카드에 아기 사진 한 장과 짧은 인사를 넣으면 오래 기억돼요.</div></div></details>
+<div class="grp">[돌잔치 당일과 그 이후] 상황 25~30</div>
+<details class="item"><summary><span class="no">25</span><span class="st"><b class="h">행사 시간, 아기 리듬에 맞추기</b><div class="x">아기 낮잠 시간과 겹치는 시간에 행사 잡기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">아기가 낮잠을 자고 일어나 기분 좋은 시간에 맞춰 행사를 시작하고, 전체 진행은 짧게(2시간 안팎) 잡아요. 수유·간식 시간도 진행 순서에 넣어 두세요.</div><div class="tip">이동 중 차에서 낮잠을 재울 수 있게 출발 시간을 조정하는 것도 방법이에요. 아기가 울면 진행을 잠시 멈추고 쉬게 해 주세요.</div></div></details>
+<details class="item"><summary><span class="no">26</span><span class="st"><b class="h">돌 무렵 예방접종과 겹칠 때</b><div class="x">돌잔치 전날 예방접종을 맞히기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">돌 무렵에는 여러 예방접종이 몰려 있어요. 접종 후 열이나 보챔이 생길 수 있으니, 접종 일정과 행사 날짜를 소아청소년과 의사와 상의해 여유 있게 조정해요.</div><div class="tip">접종을 미루는 것보다 행사 날짜를 조정하는 편이 나을 때도 있어요. 예방접종 도우미 등에서 우리 아기 접종 일정을 미리 확인하세요.</div></div></details>
+<details class="item"><summary><span class="no">27</span><span class="st"><b class="h">돌잔치 음식, 아기에게 줘도 될까?</b><div class="x">손님들이 떡, 과일, 과자를 아기 입에 넣어 주게 두기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">떡, 견과류, 통포도·방울토마토, 사탕, 젤리는 질식 위험이 있어요. 꿀이 들어간 음식은 돌 전에는 금지예요. 아기 음식은 따로 준비해 부모가 직접 먹여요.</div><div class="tip">&quot;아기 음식은 엄마가 따로 챙길게요&quot;라고 미리 양가 부모님께 부탁해 두세요. 처음 먹는 음식은 행사 날 시작하지 마세요.</div><div class="sos"><b> 음식이 목에 걸려 소리를 못 내거나 숨을 못 쉬면 즉시 119 + 기도 이물 제거 처치</b></div></div></details>
+<details class="item"><summary><span class="no">28</span><span class="st"><b class="h">많은 사람이 안고 싶어 할 때</b><div class="x">아기가 울어도 차례로 계속 안아 보게 하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">아기가 낯가림을 하거나 지치면 부모 품으로 데려와 쉬게 해요. 손 씻기를 부탁하고, 얼굴 뽀뽀는 정중히 사양해요.</div><div class="tip">사진 찍을 때만 잠깐 안아 보고, 나머지 시간은 부모가 안고 인사하는 방식이 아기에게 편해요.</div></div></details>
+<details class="item"><summary><span class="no">29</span><span class="st"><b class="h">축의금·선물 정리와 감사 인사</b><div class="x">정신없이 받아 두고 누가 무엇을 주었는지 잊어버리기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">당일 믿을 만한 가족 한 사람에게 접수를 부탁하고, 행사 후 바로 명단과 금액·선물을 정리해요. 일주일 안에 아기 사진과 함께 감사 인사를 보내요.</div><div class="tip">받은 축하를 정리해 두면 나중에 다른 가족의 경조사 때 참고가 돼요. 아기 이름 통장에 기념으로 일부를 저축하는 가정도 많아요.</div></div></details>
+<details class="item"><summary><span class="no">30</span><span class="st"><b class="h">돌잔치를 하지 않기로 했을 때</b><div class="x">&quot;아기에게 미안하다&quot;며 자책하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">돌잔치는 선택이에요. 가족 여행, 아기 이름으로 기부, 기념 적금, 1년 앨범 만들기, 가족끼리의 생일 케이크 한 조각도 충분히 특별한 첫 생일이에요.</div><div class="tip">주변의 &quot;왜 안 해?&quot;라는 말에는 &quot;우리 가족끼리 조용히 축하하기로 했어요&quot;라고 웃으며 답하면 충분해요.</div></div></details>
+<h3>상황별 백일·돌 준비 30선 요약표</h3>
+<table class="t"><tr><th>영역</th><th>핵심 한마디</th></tr><tr><td>백일 날짜·상차림 (1~5)</td><td>&quot;태어난 날이 1일, 100번째 날&quot; / &quot;상차림은 보기 위한 것, 의상은 잠깐만&quot;</td></tr><tr><td>백일 촬영·기념 (6~12)</td><td>&quot;성장 앨범은 계약서부터&quot; / &quot;엄마의 100일도 함께 축하&quot;</td></tr><tr><td>규모·장소·예산 (13~18)</td><td>&quot;3개월 전 시작, 항목별 예산&quot; / &quot;계약은 서면으로, 날짜 변경 조건 확인&quot;</td></tr><tr><td>돌상·돌잡이·의상·답례품 (19~24)</td><td>&quot;무엇을 잡든 축복&quot; / &quot;돌잡이 물건은 입에 안 들어가는 크기로&quot;</td></tr><tr><td>당일과 그 이후 (25~30)</td><td>&quot;아기 낮잠 후 2시간 안팎&quot; / &quot;떡·견과·꿀은 아기에게 주지 않기&quot;</td></tr></table>
+<div class="sum"><div class="lb">요약 &amp; 오늘 바로 해 볼 Action Step</div><p>오늘 휴대폰 사진첩에서 매달 가장 좋아하는 사진 한 장씩, 열두 장을 골라 &#x27;돌&#x27; 앨범을 만들어 두세요. 돌잔치를 어떤 방식으로 하든 가장 소중한 준비물이 될 거예요.</p></div>
+<p>돌잔치 D-90 준비 타임라인</p>
+<p class="small">건강마컨 · 맘들의 정보터 · 날짜 옆에 체크하며 부부가 함께 준비하세요</p>
+<div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_party_shelf" data-hit="shop-party" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/14DZS3tr8jMrqO9Kynw8EQ7_8gdieIsAq/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+<div class="grp">D-90 ~ D-60</div>
+<p class="numl"><b>01</b> 부부가 방식·규모·최대 예산 정하기</p>
+<p class="numl"><b>02</b> 양가 부모님께 계획 말씀드리기</p>
+<p class="numl"><b>03</b> 행사 날짜 후보 2~3개 정하기</p>
+<p class="numl"><b>04</b> 장소 방문·비교 후 예약 (계약서 확인)</p>
+<p class="numl"><b>05</b> 촬영 업체 또는 셀프 촬영 결정</p>
+<div class="grp">D-60 ~ D-30</div>
+<p class="numl"><b>06</b> 초대 명단 정리</p>
+<p class="numl"><b>07</b> 돌상·돌복 대여 예약</p>
+<p class="numl"><b>08</b> 돌잡이 물건 준비 (안전한 크기)</p>
+<p class="numl"><b>09</b> 예방접종 일정과 행사 날짜 확인</p>
+<p class="numl"><b>10</b> 답례품 결정·주문</p>
+<div class="grp">D-30 ~ D-7</div>
+<p class="numl"><b>11</b> 초대장 발송 (모바일 초대장 등)</p>
+<p class="numl"><b>12</b> 성장 영상·사진 준비</p>
+<p class="numl"><b>13</b> 진행 순서·사회자 정하기</p>
+<p class="numl"><b>14</b> 최종 인원 업체에 전달</p>
+<p class="numl"><b>15</b> 돌복 미리 입혀 보기</p>
+<div class="grp">D-3 ~ 당일</div>
+<p class="numl"><b>16</b> 아기 컨디션 체크, 이상 시 병원 상담</p>
+<p class="numl"><b>17</b> 기저귀 가방·여벌 옷·아기 음식 챙기기</p>
+<p class="numl"><b>18</b> 접수 담당 가족에게 부탁하기</p>
+<p class="numl"><b>19</b> 당일: 아기 낮잠 후 출발, 2시간 안팎 진행</p>
+<details class="item"><summary><span class="no">20</span><span class="st"><b class="h">행사 후 일주일 안에 감사 인사</b></span><span class="ar">›</span></summary><div class="bd"><div class="say">🎂<b> 돌잔치 날짜</b> <span class="blank"></span> <b>장소</b> <span class="blank"></span> 👶<b> 아기 낮잠 시간</b> <span class="blank"></span> ~ <span class="blank"></span></div></div></details>
+<p id="a24327">우리 가족 백일·돌 예산표 &amp; 체크리스트</p>
+<p class="small">계약할 때마다 바로 적어 두세요 · 최대 예산 <span class="blank"></span> (예비비 10% 포함)</p>
+<table class="t"><tr><td>항목</td><td>예산</td><td>실제 금액</td><td>계약일·업체</td><td>추가금·환불 조건 메모</td></tr></table>
+<p>장소·식사 돌상 (대여·구입) 촬영 (스튜디오·스냅) 의상 (아기·가족) 답례품 초대장·영상 떡·기타 합계</p>
+<table class="t"><tr><th>계약 전 확인</th><th>아기 안전 확인</th></tr><tr><td><label class="ck"><input type="checkbox">포함</label>·불포함 항목을 서면으로 받았다 <label class="ck"><input type="checkbox">최소 보증 인원과 추가 인원 비용을 안다 </label><label class="ck"><input type="checkbox">취소</label>·날짜 변경 위약금 규정을 확인했다 <label class="ck"><input type="checkbox">원본 파일 제공 여부를 확인했다 (촬영) </label><label class="ck"><input type="checkbox">구두 약속을 계약서에 적어 달라고 했다</label></td><td><label class="ck"><input type="checkbox">돌잡이 물건이 입에 들어가지 않는 크기다 </label><label class="ck"><input type="checkbox">아기 음식을 따로 준비했다 (떡</label>·견과·꿀 ✕) <label class="ck"><input type="checkbox">수유실</label>·기저귀 교환대·쉴 공간이 있다 <label class="ck"><input type="checkbox">예방접종 일정을 의사와 상의했다 </label><label class="ck"><input type="checkbox">손 씻기</label>·뽀뽀 자제 안내를 준비했다</td></tr></table>
+<p class="small">※ 이 예산표와 체크리스트는 가정의 준비를 돕기 위한 참고용입니다. 실제 비용과 계약 조건은 업체와 지역에 따라 다르므로 반드시 직접 확인하세요.</p>
+</section>
+<section class="pb" id="end">
+<h2 class="pt">에필로그 · 가장 소중한 선물은 이미 받았어요</h2>
+<p>백일과 돌을 준비하다 보면 정할 것도, 신경 쓸 것도 많아서 정작 그날의 의미를 잊을 때가 있어요. 돌잔치가 끝난 밤, 지쳐 잠든 아기를 바라보며 &quot;오늘 우리 아기는 행복했을까?&quot; 하고 생각하게 되죠.</p>
+<p>기억해 주세요. 이날 가장 축하받아야 할 것은 화려한 돌상이 아니라 <b>1년 동안 무사히 자라 준 아기</b>, 그리고 <b>그 1년을 버텨 온 엄마 아빠</b>예요. 그 사실만으로 이미 충분히 특별한 날이에요.</p>
+<div class="mentor"><div class="lb">멘토의 마지막 한마디</div><p>크게 하든 작게 하든, 하든 안 하든, <b>가족이 함께 웃은 날이라면 그게 최고의 첫 생일</b>이에요. 우리 아기 첫 생일을 진심으로 축하드려요.</p></div>
+</section>
+<section class="pb" id="s8">
+<h2 class="pt">자주 묻는 질문</h2>
+<h3>Q. 축의금 문화 때문에 초대하기가 부담스러워요.</h3>
+<div class="faq"><p class="a">A. 그래서 요즘은 가족끼리 하는 스몰 돌을 선택하는 경우가 많아요. 초대한다면 &quot;축하해 주시는 마음만으로 감사해요&quot;라는 문구를 넣거나, 부담 없는 자리임을 미리 알려 드리는 것도 방법이에요.</p></div>
+<h3>Q. 돌잔치를 안 하면 나중에 아이가 서운해할까요?</h3>
+<div class="faq"><p class="a">A. 아이는 돌잔치 자체를 기억하지 못해요. 대신 그날의 사진과 가족이 들려주는 이야기를 기억해요. 어떤 방식이든 아이를 축하했던 사진과 편지를 남겨 두세요.</p></div>
+<h3>Q. 돌잔치 날 아기가 아프면 어떡하죠?</h3>
+<div class="faq"><p class="a">A. 아기 건강이 가장 먼저예요. 그래서 계약할 때 날짜 변경 조건을 꼭 확인해 두라고 강조했어요. 열이 나거나 많이 처지면 무리하지 말고 진료를 받은 뒤 일정을 조정하세요.</p></div>
+<h3>Q. 쌍둥이·연년생 돌잔치는 어떻게 하나요?</h3>
+<div class="faq"><p class="a">A. 쌍둥이는 돌상과 돌잡이를 각각 준비하거나 함께 꾸밀 수 있어요. 아기가 둘이면 돌보는 손이 더 필요하니 가족에게 역할을 미리 나눠 부탁하고, 행사 시간은 더 짧게 잡는 것을 추천해요.</p></div>
+</section>
+<section class="pb" id="s9">
+<h2 class="pt">이용 안내</h2>
+<p>1. 이 책은 2026년 10월 기준으로 널리 알려진 백일·돌 풍습과 일반적인 행사 준비 정보, 영유아 안전 수칙을 바탕으로, 보호자가 우리 가족에게 맞는 기념 방식을 결정하는 데 참고할 수 있도록 정리한 생활 정보 참고 자료입니다.</p>
+<p>2. 백일·돌 음식과 풍습의 의미는 지역과 집안에 따라 다르게 전해질 수 있으며, 이 책의 설명은 널리 알려진 일반적인 내용입니다.</p>
+<p>3. 행사 비용, 업체 서비스, 계약 조건은 시기, 지역, 업체에 따라 크게 다르므로 반드시 직접 비교하고 계약서를 확인하십시오. 이 책은 특정 업체나 상품을 추천하지 않습니다.</p>
+<p>4. 계약 관련 분쟁이 생기면 계약서와 증빙 자료를 바탕으로 업체와 협의하고, 필요 시 한국소비자원 등 공식 소비자 상담 창구를 이용하십시오.</p>
+<p>5. 예방접종 일정, 아기 건강 상태, 음식 섭취에 관한 판단은 소아청소년과 의사와 상의하십시오.</p>
+<p>6. 행사 중 아기에게 질식, 알레르기 반응, 낙상 등 응급 상황이 생기면 즉시 119에 신고하십시오.</p>
+<p>[면책조항 및 안내 고지]</p>
+<p>본 전자책은 2026년 10월 기준 공개된 일반 생활 정보와 영유아 안전 정보를 바탕으로, 보호자의 백일·돌 준비를 돕기 위해 작성된 <b>일반 참고 자료</b>입니다. 본서의 내용은 법률 자문, 소비자 분쟁 상담, 의료 상담을 <b>대신할 수 없으며</b>, 특정 업체나 상품, 비용 수준을 보장하거나 추천하지 않습니다. 각 가정의 상황과 지역, 업체 조건에 따라 결과는 달라질 수 있으며, 본서의 내용을 따른 결과에 대해 <b>보장하지 않습니다</b>. 행사 중 아기가 음식이나 물건으로 숨쉬기 힘들어하거나, 알레르기 반응, 낙상, 고열 등의 증상을 보이면 <b>본서를 참고하기에 앞서 즉시 119에 신고</b>하거나 의료기관을 방문하십시오. 본서에 소개된 풍습, 제도, 서비스 관련 내용은 작성 시점 기준이며 이후 변경될 수 있습니다.</p>
+</section>
+<section class="pb" id="s10">
+<h2 class="pt">책임 및 저작권 안내</h2>
+<p>1. 저자와 출판 레이블은 정보의 정확성을 위해 노력하였으나, 이 책의 내용을 근거로 한 개인의 판단과 계약, 행사 진행, 그리고 그로 인해 발생한 결과에 대해 법적 책임을 지지 않습니다.</p>
+<p>2. 책 속의 배너와 링크는 저자가 운영하는 채널 및 판매처로 연결되며, 링크 이동 후의 상품 정보·가격·구매 조건은 각 판매 페이지의 안내가 우선합니다. 이 책의 본문 내용은 특정 상품의 효능이나 효과를 보증하지 않습니다.</p>
+<p>3. 이 책의 저작권은 건강마컨에게 있으며, 개인적 이용(가정 내 인쇄 및 타임라인·예산표 인쇄 포함)을 제외한 무단 복제·배포 ·재판매·공중송신·2차 가공을 금합니다.</p>
+<p>4. 내용 오류나 개선 의견이 있으시면 맘들의 정보터 채널로 알려주십시오. 확인 후 개정판에 반영하겠습니다.</p>
+<p>《백일·돌잔치, 후회 없이 준비하기》</p>
+<p>&quot;남들 하는 만큼은 해야 할 것 같아서요.&quot; 스몰 돌·돌상·비용 체크리스트 30가지 지은이 건강마컨 · 펴낸곳 맘들의 정보터 2026년 10월 기준 초판 ⓒ 건강마컨. All rights reserved.</p>
+</section>
+<div id="guide"><div class="gbox"></div></div><script>window.SHELF={"ch": "jungbo", "short": "정보터 책장"};</script><script>
+(function(){
+  var C = window.SHELF, NS = /localhost|127\.0\.0\.1|^$/.test(location.hostname) ? 'oxy-books-test' : 'oxy-books';
+  function hit(k){ try { fetch('https://abacus.jasoncameron.dev/hit/' + NS + '/' + C.ch + '-' + k, {mode:'cors', keepalive:true}).catch(function(){}); } catch(e){} }
+  window.shelfHit = hit;
+  var ua = navigator.userAgent;
+  var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  var android = /Android/i.test(ua), ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var kakao = /KAKAOTALK/i.test(ua);
+  var inapp = kakao || /Instagram|FBAN|FBAV|FB_IAB|NAVER\(|NAVER|Line\/|DaumApps|Threads|BAND\//i.test(ua);
+  var samsung = /SamsungBrowser/i.test(ua);
+  if (standalone) document.documentElement.classList.add('standalone');
+  var page = document.body.dataset.page;
+  var first = !sessionStorage.getItem('sh_seen'); sessionStorage.setItem('sh_seen', '1');
+  if (page === 'shelf') { hit('open'); if (first && (standalone || /from=home/.test(location.search))) hit('home'); }
+  else { hit('book-' + document.body.dataset.key); if (first && standalone) hit('home'); }
+
+  var deferred = null;
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred = e; });
+  window.addEventListener('appinstalled', function(){ hit('installed'); });
+
+  var here = location.href.split('#')[0];
+  function chromeIntent(){ return 'intent://' + location.host + location.pathname + location.search + '#Intent;scheme=https;package=com.android.chrome;end'; }
+  function guideHTML(){
+    var s = '<b class="gt">📌 홈 화면에 책장 저장하기</b>';
+    if (inapp) {
+      s += '<p class="gw">지금은 인스타·카톡·네이버 같은 <b>앱 안 화면</b>이라 바로 저장이 안 돼요. 먼저 Chrome이나 Safari로 열어 주세요.</p>';
+      if (kakao) s += '<a class="gbtn" href="kakaotalk://web/openExternal?url=' + encodeURIComponent(here) + '">기본 브라우저로 열기</a>';
+      else if (android) s += '<a class="gbtn" href="' + chromeIntent() + '">Chrome으로 열기</a><p class="gs">안 열리면: 오른쪽 위 <b>⋮</b> → <b>다른 브라우저로 열기</b>(또는 Chrome에서 열기)</p>';
+      else s += '<ol class="gl"><li>오른쪽 위(또는 아래) <b>···</b> 누르기</li><li><b>Safari로 열기</b>(외부 브라우저로 열기) 누르기</li><li>Safari에서 이 버튼을 한 번 더 누르면 저장 방법이 나와요</li></ol>';
+      s += '<button class="gcopy" type="button">주소 복사하기</button><p class="gs">주소를 복사해 Chrome·Safari 주소창에 붙여 넣어도 돼요.</p>';
+    } else if (ios) {
+      s += '<ol class="gl"><li>화면 아래 가운데 <b>공유 버튼(□↑)</b> 누르기<br><span class="gs">버튼이 안 보이면 화면을 살짝 위로 올려 보세요</span></li><li>목록을 올려서 <b>「홈 화면에 추가」</b> 누르기</li><li>오른쪽 위 <b>「추가」</b> 누르면 끝!</li></ol>';
+    } else if (samsung) {
+      s += '<ol class="gl"><li>화면 아래 <b>≡ (메뉴)</b> 누르기</li><li><b>「현재 페이지 추가」</b> → <b>「홈 화면」</b></li><li><b>「추가」</b> 누르면 끝!</li></ol>';
+    } else {
+      s += '<ol class="gl"><li>오른쪽 위 <b>⋮</b> 누르기</li><li><b>「홈 화면에 추가」</b> 또는 <b>「앱 설치」</b> 누르기</li><li><b>「추가」</b>(설치) 누르면 끝!</li></ol>';
+    }
+    s += '<p class="gn">저장하면 홈 화면에 <b>' + C.short + '</b> 아이콘이 생겨요. 새 책이 나오면 책장에 저절로 늘어나요.</p><button class="gclose" type="button">닫기</button>';
+    return s;
+  }
+  function openGuide(){
+    hit('savebtn');
+    if (deferred && !inapp) { var d = deferred; deferred = null; d.prompt(); d.userChoice.then(function(r){ if (r.outcome === 'accepted') hit('installed'); }); return; }
+    var m = document.getElementById('guide');
+    m.querySelector('.gbox').innerHTML = guideHTML(); m.classList.add('on');
+    var cp = m.querySelector('.gcopy');
+    if (cp) cp.onclick = function(){ (navigator.clipboard ? navigator.clipboard.writeText(here) : Promise.reject()).then(function(){ cp.textContent = '복사됐어요 ✓'; }, function(){ prompt('이 주소를 복사하세요', here); }); };
+    m.querySelector('.gclose').onclick = function(){ m.classList.remove('on'); };
+  }
+  document.getElementById('guide').addEventListener('click', function(e){ if (e.target.id === 'guide') this.classList.remove('on'); });
+  document.querySelectorAll('[data-save]').forEach(function(b){ b.addEventListener('click', function(e){ e.preventDefault(); openGuide(); }); });
+  document.querySelectorAll('a[data-hit]').forEach(function(a){ a.addEventListener('click', function(){ hit(a.dataset.hit); }); });
+  if (inapp && !standalone) {
+    var b = document.createElement('div'); b.className = 'inapp';
+    b.innerHTML = '📌 홈 화면에 저장하려면 <b>' + (ios ? 'Safari로' : 'Chrome으로') + ' 열기</b>가 필요해요 <a href="#" data-save>방법</a>';
+    document.body.insertBefore(b, document.body.firstChild);
+    b.querySelector('a').addEventListener('click', function(e){ e.preventDefault(); openGuide(); });
+  }
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function(){});
+
+  // 체크 칸 저장 · 모두 펼치기 (책 쪽)
+  var key = 'ebook_' + (document.body.dataset.key || 'shelf'), saved = {};
+  try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch(e) {}
+  document.querySelectorAll('label.ck input').forEach(function(box, i){
+    box.checked = !!saved[i];
+    box.addEventListener('change', function(){ saved[i] = box.checked; localStorage.setItem(key, JSON.stringify(saved)); });
+  });
+  var all = document.getElementById('openall');
+  if (all) all.addEventListener('click', function(e){ e.preventDefault();
+    var items = document.querySelectorAll('details.item'); var open = !items[0].open;
+    items.forEach(function(d){ d.open = open; }); all.textContent = open ? '모두 접기' : '모두 펼치기'; });
+  // 마지막으로 본 책 기억
+  if (page === 'book') localStorage.setItem('sh_last', JSON.stringify({k: document.body.dataset.key, t: document.title}));
+  var last = document.getElementById('last');
+  if (last) { try { var l = JSON.parse(localStorage.getItem('sh_last')); var a = document.querySelector('.book[data-k="' + l.k + '"]');
+    if (a) { last.innerHTML = '📖 이어 읽기 · <a href="' + a.getAttribute('href') + '">' + a.querySelector('.bt').textContent + '</a>'; last.hidden = false; } } catch(e) {} }
+})();
+</script></body></html>

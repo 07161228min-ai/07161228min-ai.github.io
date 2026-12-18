@@ -1,0 +1,523 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>기저귀 속 똥 색깔이 알려주는 것 · 아기 변, 소변, 구토로 보는 건강 신호 _ 맘들의 정보터</title><meta name="theme-color" content="#6a4a9c"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="정보터 책장"><style>
+  @page { size: A4; margin: 20mm 17mm 18mm; }
+  :root {
+    --purple: #6a4a9c; --purple-d: #4e3578; --purple-l: #f1ecf8;
+    --green: #3d8a68; --green-l: #eef7f2; --coral: #e2736c; --red: #d64545;
+    --text: #232323; --gray: #6b6b6b; --line: #e3e0e8;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body { font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; color: var(--text); font-size: 10.6pt; line-height: 1.75; word-break: keep-all; }
+  p { margin: 0 0 9pt; }
+  b, strong { font-weight: 700; }
+  .pb { break-before: page; }
+  .nobreak { break-inside: avoid; }
+
+  /* cover */
+  .cover { height: 257mm; display: flex; flex-direction: column; padding-top: 18mm; }
+  .series { color: var(--green); font-weight: 700; font-size: 11pt; margin-bottom: 14mm; }
+  .keyword { color: var(--purple); font-size: 56pt; font-weight: 900; line-height: 1.1; margin-bottom: 4mm; letter-spacing: -1px; }
+  .title { font-size: 25pt; font-weight: 800; line-height: 1.38; margin-bottom: 7mm; }
+  .hook { color: var(--gray); font-size: 12.5pt; line-height: 1.7; margin-bottom: 6mm; }
+  .tags span { display: inline-block; border: 1px solid #d9d6de; border-radius: 20px; padding: 1px 11px; font-size: 8.8pt; color: #555; margin: 0 5px 5px 0; }
+  .cover-foot { margin-top: auto; font-size: 10pt; line-height: 1.9; border-bottom: 1px solid var(--line); padding-bottom: 5mm; }
+  .cover-foot b { color: var(--purple); }
+  .cover-foot .muted { color: var(--gray); font-size: 9pt; }
+
+  /* toc */
+  h1.sec { font-size: 15pt; font-weight: 800; margin: 0 0 6mm; padding-bottom: 3mm; border-bottom: 2px solid var(--text); }
+  table.toc { width: 100%; border-collapse: collapse; margin-bottom: 7mm; }
+  table.toc td { padding: 7px 4px; border-bottom: 1px solid var(--line); font-size: 10.4pt; vertical-align: top; }
+  table.toc td.k { width: 14mm; color: var(--purple); font-weight: 800; }
+  .notice { background: #f7f6f9; border: 1px solid var(--line); border-radius: 6px; padding: 10px 14px; font-size: 9.4pt; color: #555; line-height: 1.7; }
+  .notice.red { background: #fdf2f1; border-color: #f0c8c4; color: #8a2f2a; }
+
+  /* section titles */
+  h2.pt { font-size: 15pt; font-weight: 800; margin: 0 0 5mm; }
+  h3 { font-size: 12.4pt; color: var(--purple); font-weight: 800; margin: 7mm 0 3mm; }
+  h4 { font-size: 11pt; font-weight: 800; margin: 5mm 0 2mm; }
+  h3, h4 { break-after: avoid; page-break-after: avoid; }
+
+  .mentor { background: var(--purple-l); border-left: 4px solid var(--purple); border-radius: 0 6px 6px 0; padding: 10px 15px; margin: 5mm 0; break-inside: avoid; }
+  .mentor .lb { font-size: 8.8pt; color: var(--purple); font-weight: 800; margin-bottom: 2px; }
+  .mentor p { margin: 0; }
+
+  ol.use, ul.dot { padding-left: 18px; margin: 0 0 9pt; }
+  ol.use li, ul.dot li { margin-bottom: 4px; }
+
+  /* banners */
+  .banners { border: 1.5px solid #e8a9a2; background: #fdf7f5; border-radius: 4px; padding: 14px 26px; margin: 0 0 9mm; break-inside: avoid; }
+  .banners a { display: block; text-align: center; color: #fff; text-decoration: none; font-weight: 700; font-size: 10.4pt; padding: 10px 6px; margin: 9px 0; border-radius: 3px; box-shadow: 3px 3px 0 rgba(0,0,0,.18); }
+  .b1 { background: #e7756f; } .b2 { background: #4fa486; } .b3 { background: #9b7bc6; }
+
+  /* chapter head */
+  .ch-head { border-top: 3px solid var(--purple); padding-top: 4mm; margin-bottom: 6mm; break-inside: avoid; }
+  .ch-head .lab { color: var(--green); font-size: 9.4pt; font-weight: 700; }
+  .ch-head .big { color: var(--purple); font-size: 27pt; font-weight: 900; line-height: 1.25; margin: 1mm 0 1mm; }
+  .ch-head .sub { font-size: 14pt; font-weight: 800; line-height: 1.4; margin-bottom: 2mm; }
+  .ch-head .desc { color: var(--gray); font-size: 10pt; }
+  .ch-head.compact .big { font-size: 21pt; }
+  .ch-head.compact { margin-bottom: 3mm; }
+
+  /* tables */
+  table.t { width: 100%; border-collapse: collapse; margin: 2mm 0 6mm; font-size: 9.4pt; line-height: 1.55; break-inside: avoid; }
+  table.t th { background: var(--purple-l); color: var(--purple-d); text-align: left; padding: 5px 8px; font-weight: 800; border-bottom: 1.5px solid #cfc2e4; }
+  table.t td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.t td:first-child { font-weight: 700; }
+  .tl td.g { background: #e6f5ea; font-weight: 800; color: #1d6b37; }
+  .tl td.y { background: #fff6d9; font-weight: 800; color: #8a6200; }
+  .tl td.r { background: #fde7e5; font-weight: 800; color: #a12a22; }
+
+  /* summary */
+  .sum { background: var(--green-l); border: 1.5px solid #b9dcc9; border-radius: 6px; padding: 11px 16px; margin: 6mm 0 8mm; break-inside: avoid; }
+  .sum .lb { color: var(--green); font-weight: 800; font-size: 9.4pt; margin-bottom: 3px; }
+  .sum p { margin: 0; font-size: 10.6pt; }
+
+  /* steps */
+  .step { border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; margin: 0 0 3mm; break-inside: avoid; }
+  .step .n { display: inline-block; background: var(--purple); color: #fff; font-weight: 800; font-size: 9pt; padding: 1px 9px; border-radius: 10px; margin-right: 6px; }
+  .step .h { font-weight: 800; font-size: 11pt; }
+  .step p { margin: 4px 0 0; font-size: 10pt; }
+  .step .say { color: var(--purple-d); font-weight: 700; }
+
+  /* items */
+  .grp { display: block; width: fit-content; background: var(--purple); color: #fff; font-weight: 800; font-size: 10pt; padding: 3px 12px; border-radius: 4px; margin: 3mm 0 3mm; break-after: avoid; page-break-after: avoid; }
+  .item { border: 1px solid var(--line); border-radius: 8px; padding: 5px 12px 4px; margin: 0 0 2mm; break-inside: avoid; }
+  .item .hd { font-weight: 800; font-size: 10.4pt; margin-bottom: 2px; }
+  .item .hd .no { color: #9a9a9a; margin-right: 6px; }
+  .item .x { color: #444; font-size: 9.2pt; margin-bottom: 2px; }
+  .item .x::before { content: "✕"; color: var(--red); font-weight: 900; margin-right: 6px; }
+  .item .o { background: var(--purple-l); border-left: 4px solid var(--purple); padding: 3px 9px; font-weight: 700; font-size: 9.4pt; line-height: 1.5; margin-bottom: 3px; }
+  .item .o::before { content: "✓"; display: inline-block; background: var(--green); color: #fff; width: 15px; height: 15px; line-height: 15px; text-align: center; border-radius: 3px; font-size: 9pt; margin-right: 6px; }
+  .item .tip { color: var(--gray); font-size: 8.6pt; line-height: 1.45; }
+  .item .tip::before { content: "💡 "; }
+  .item .sos { color: var(--red); font-size: 8.6pt; font-weight: 700; line-height: 1.45; margin-top: 2px; }
+  .item .sos::before { content: "🚨 "; }
+
+  /* card */
+  .card { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; break-inside: avoid; }
+  .card .ct { text-align: center; font-size: 14pt; font-weight: 900; color: var(--purple-d); }
+  .card .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 9px; }
+  .cols { display: flex; gap: 14px; }
+  .cols > div { flex: 1; }
+  .cg { margin-bottom: 8px; }
+  .cg .gh { display: inline-block; background: var(--green); color: #fff; font-size: 8.6pt; font-weight: 800; padding: 1px 9px; border-radius: 3px; margin-bottom: 3px; }
+  .cg ol { margin: 0; padding-left: 0; list-style: none; font-size: 8.9pt; line-height: 1.6; }
+  .cg ol li { display: flex; gap: 6px; }
+  .cg ol li .i { color: var(--purple); font-weight: 800; min-width: 15px; }
+  .call { background: #fdf2f1; border: 1.5px dashed #e39a93; border-radius: 8px; padding: 8px 12px; font-size: 9pt; line-height: 1.65; margin-top: 4px; }
+  .call b { color: var(--red); }
+
+  /* flow chart */
+  .flow { display: flex; flex-direction: column; gap: 0; }
+  .flow .fs { display: flex; align-items: center; gap: 10px; border: 1.5px solid #cfc2e4; border-radius: 8px; padding: 6px 12px; background: #fff; }
+  .flow .fs .tm { flex: 0 0 22mm; color: var(--purple); font-weight: 900; font-size: 9.6pt; }
+  .flow .fs .qq { flex: 1; font-weight: 700; font-size: 9.8pt; }
+  .flow .fs .aa { flex: 0 0 52mm; font-size: 9pt; color: var(--green); font-weight: 700; }
+  .flow .ar { text-align: center; color: #b3a3d1; font-size: 9pt; line-height: 1.2; }
+  .flow .fs.red { border-color: #e9a29c; background: #fdf2f1; }
+  .flow .fs.red .tm, .flow .fs.red .aa { color: var(--red); }
+
+  /* checklist */
+  .chk { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; }
+  .chk .ct { text-align: center; font-size: 13pt; font-weight: 900; color: var(--purple-d); }
+  .chk .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 8px; }
+  .chk ul { list-style: none; padding: 0; margin: 2px 0 8px; font-size: 9.4pt; line-height: 1.55; }
+  .chk ul li { padding: 3px 0; border-bottom: 1px dotted #ddd; }
+  .chk ul li::before { content: "☐"; margin-right: 7px; color: var(--purple); }
+  .fill { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; table-layout: fixed; }
+  .fill td { border: 1px solid #ddd; padding: 6px 8px; }
+  .fill td:nth-child(odd) { background: var(--purple-l); font-weight: 700; width: 20%; }
+  .fill td:nth-child(even) { width: 30%; }
+  .small { font-size: 8.6pt; color: var(--gray); line-height: 1.6; }
+
+  table.q { width: 100%; border-collapse: collapse; font-size: 9.6pt; margin: 2mm 0 4mm; }
+  table.q td { border-bottom: 1px solid var(--line); padding: 3.5px 6px; vertical-align: middle; }
+  table.q td.n { width: 8mm; color: var(--purple); font-weight: 800; }
+  table.q td.b { width: 16mm; text-align: center; color: var(--purple); font-weight: 700; white-space: nowrap; }
+  table.q tr.hot td.n::after { content: "★"; color: #e85d4a; margin-left: 1px; }
+
+  table.log { width: 100%; border-collapse: collapse; font-size: 9pt; margin: 2mm 0 4mm; }
+  table.log th { background: var(--purple-l); color: var(--purple-d); padding: 5px 4px; border: 1px solid #d8cdea; font-weight: 800; }
+  table.log td { border: 1px solid #e0d8ec; padding: 9px 5px; text-align: center; }
+  table.log td:first-child { font-weight: 700; background: #faf8fd; }
+
+  table.memo { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; }
+  table.memo td { border: 1px solid #ddd3ea; padding: 7px 8px; vertical-align: top; }
+  table.memo td.lbl { background: var(--purple-l); font-weight: 700; width: 24%; }
+  .lines { height: 9mm; border-bottom: 1px dotted #aaa; }
+
+  .faq .q { font-weight: 800; margin-top: 4mm; }
+  .faq .a { margin: 1mm 0 0; }
+
+  ol.guide { padding-left: 18px; font-size: 9.2pt; line-height: 1.6; }
+  ol.guide li { margin-bottom: 3px; }
+  .disc { border: 2px solid #333; border-radius: 4px; padding: 10px 14px; margin: 4mm 0; font-size: 9.3pt; line-height: 1.65; break-inside: avoid; }
+  .disc .dh { font-weight: 900; font-size: 11pt; margin-bottom: 4px; }
+  .disc p { margin: 0 0 6px; }
+  .colophon { margin-top: 5mm; padding-top: 4mm; border-top: 1px solid var(--line); text-align: center; font-size: 9.6pt; line-height: 1.7; color: #444; }
+  .colophon .bt { font-size: 12pt; font-weight: 900; color: var(--text); }
+
+
+[id] { scroll-margin-top: 60px; }
+p.pic { text-align: center; margin: 14px 0; }
+p.pic img { max-width: 100%; height: auto; border-radius: 12px; }
+.mentor, .sum { margin: 14px 0; }
+.item .say { color: var(--purple-d); font-weight: 700; background: var(--purple-l); border-radius: 8px; padding: 6px 10px; margin: 6px 0; }
+
+
+@page { size: auto; }
+html { background: #efedf3; }
+body { max-width: 640px; margin: 0 auto; background: #fff; font-size: 17px; line-height: 1.75; padding: 0 0 90px; }
+section { padding: 26px 20px 10px; scroll-margin-top: 56px; }
+.pb { break-before: auto; border-top: 10px solid #efedf3; }
+p { margin: 0 0 12px; }
+.cover { height: auto; min-height: 78vh; padding-top: 40px; }
+.series { font-size: 15px; margin-bottom: 28px; }
+.keyword { font-size: 40px; }
+.title { font-size: 24px; }
+.hook { font-size: 16px; }
+.tags span { font-size: 13px; }
+.cover-foot { font-size: 15px; margin-top: 30px; }
+.cover-foot .muted { font-size: 13px; }
+h1.sec, h2.pt { font-size: 22px; }
+h3 { font-size: 19px; margin: 26px 0 10px; }
+h4 { font-size: 17px; }
+table.toc td { font-size: 16px; padding: 13px 4px; }
+table.toc td.k { width: 52px; }
+table.toc a { color: inherit; text-decoration: none; display: block; }
+table.toc a::after { content: " ›"; color: var(--purple); font-weight: 800; }
+table.t { display: block; overflow-x: auto; }
+table.t th, table.t td { font-size: 15px; padding: 7px 8px; line-height: 1.55; }
+.notice { font-size: 15px; }
+.small, .muted { font-size: 14px; }
+.ch-head .big { font-size: 34px !important; }
+.ch-head .lab, .ch-head .sub, .ch-head .desc { font-size: 15px !important; }
+.mentor p, .sum p { font-size: 16px; }
+.grp { font-size: 16px; margin: 18px 0 8px !important; }
+.cols { display: block !important; }
+.chk .ct, .card .ct { font-size: 19px; }
+.chk .cs, .card .cs { font-size: 14px; }
+.chk td, .card li, .card td { font-size: 15px; }
+.faq .q { font-size: 17px; } .faq .a { font-size: 16px; }
+.guide li, .disc p { font-size: 14px; }
+.colophon { font-size: 14px; }
+/* 누르면 펼치는 항목 */
+details.item { border: 1px solid var(--line); border-radius: 12px; margin: 0 0 10px !important; padding: 0 !important; background: #fff; }
+details.item summary { list-style: none; cursor: pointer; padding: 12px 14px; display: flex; gap: 10px; align-items: flex-start; }
+details.item summary::-webkit-details-marker { display: none; }
+details.item .no { min-width: 30px; height: 26px; border-radius: 13px; background: var(--purple); color: #fff !important;
+  font-size: 13px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin: 1px 0 0 !important; }
+details.item .st { flex: 1; }
+details.item .st b.h { display: block; font-size: 17px; font-weight: 800; line-height: 1.45; }
+details.item .st .x { font-size: 14.5px !important; color: #555; margin: 3px 0 0 !important; font-weight: 400; }
+details.item .ar { color: var(--purple); font-size: 18px; transition: transform .2s; margin-top: 1px; }
+details.item[open] .ar { transform: rotate(90deg); }
+details.item[open] summary { background: var(--purple-l); border-radius: 12px 12px 0 0; }
+details.item .bd { padding: 10px 14px 12px 14px; }
+.blank { display: inline-block; width: 64px; border-bottom: 1.5px solid #999; margin: 0 3px; }
+table.memo, table.memo tbody { display: block; width: 100%; } table.memo tr { display: flex; } table.memo td { font-size: 15px; } table.memo td.lbl { flex: 0 0 74px; }
+* { overflow-wrap: anywhere; }
+details.item .o { font-size: 16px !important; line-height: 1.6 !important; }
+details.item .tip, details.item .sos { font-size: 14.5px !important; margin-top: 6px; }
+.hint { font-size: 14px; color: var(--gray); text-align: center; margin: 0 0 12px; }
+/* 체크 칸 */
+label.ck { display: inline-flex; align-items: center; gap: 3px; cursor: pointer; margin: 2px 10px 2px 0; }
+label.ck input { width: 19px; height: 19px; accent-color: var(--purple); margin: 0 2px 0 0; }
+/* 위쪽 막대·버튼 */
+.bar { position: sticky; top: 0; z-index: 9; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line);
+  display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; font-size: 14px; font-weight: 800; color: var(--purple-d); }
+.bar a { background: var(--purple); color: #fff; text-decoration: none; border-radius: 18px; padding: 6px 14px; font-size: 14px; }
+.cta { margin: 22px 0; }
+.cta .ch { text-align: center; font-weight: 800; font-size: 17px; margin-bottom: 10px; }
+.cta a { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); border: 2px solid var(--purple);
+  border-radius: 14px; padding: 12px 14px; margin-bottom: 10px; background: #fff; }
+.cta a .ic { font-size: 26px; }
+.cta a b { display: block; font-size: 17px; color: var(--purple-d); }
+.cta a small { display: block; font-size: 13.5px; color: var(--gray); }
+.cta a .ar { margin-left: auto; color: var(--purple); font-weight: 900; font-size: 22px; }
+.navtop { display: none; }
+
+
+.bar { gap: 8px; }
+.bar > span:nth-child(2) { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar > span:last-child { display: flex; gap: 6px; flex: 0 0 auto; }
+.bar a { white-space: nowrap; flex: 0 0 auto; }
+.bar .back { background: #fff !important; color: var(--purple) !important; border: 1.5px solid var(--purple); }
+.cta .ch { font-size: 17px; }
+.more { text-align: center; font-size: 13.5px; color: #888; margin: 4px 0 18px; line-height: 1.9; }
+.more a { color: #666; }
+
+
+:root { --purple: #6a4a9c; --purple-d: #4e3578; --purple-l: #f1ecf8; }
+.inapp { background: #fff7d6; color: #5a4600; font-size: 14px; padding: 10px 14px; line-height: 1.5; border-bottom: 1px solid #ecd98f; }
+.inapp a { color: var(--purple-d); font-weight: 800; margin-left: 6px; }
+#guide { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: none; align-items: flex-end; justify-content: center; z-index: 99; }
+#guide.on { display: flex; }
+.gbox { background: #fff; width: 100%; max-width: 520px; border-radius: 20px 20px 0 0; padding: 22px 22px 28px; font-size: 16px; line-height: 1.65; color: #222; }
+.gt { display: block; font-size: 20px; margin-bottom: 10px; color: var(--purple-d); }
+.gl { padding-left: 22px; margin: 8px 0; } .gl li { margin: 8px 0; }
+.gw { background: var(--purple-l); border-radius: 10px; padding: 10px 12px; font-size: 15px; }
+.gs { color: #777; font-size: 13.5px; }
+.gn { font-size: 14.5px; color: #555; border-top: 1px dashed #ddd; padding-top: 10px; margin-top: 12px; }
+.gbtn, .gclose, .gcopy { display: block; width: 100%; text-align: center; border-radius: 12px; padding: 13px; font-size: 16px; font-weight: 800; margin-top: 10px; border: 0; text-decoration: none; font-family: inherit; }
+.gbtn { background: var(--purple); color: #fff; }
+.gcopy { background: #fff; color: var(--purple-d); border: 1.5px solid var(--purple); }
+.gclose { background: #eee; color: #444; }
+.standalone [data-save] { display: none !important; }
+</style></head><body data-page="book" data-key="poop"><div class="bar"><a class="back" href="./">‹ 책장</a><span>기저귀 속 똥 색깔이 알려주는 것</span><span><a href="#toc">목차</a> <a href="#" id="openall" style="background:#fff;color:var(--purple);border:1.5px solid var(--purple)">펼치기</a></span></div>
+<section class="cover" id="cover"><div class="series">맘들의 정보터 우리 아기 성장 가이드</div>
+<div class="keyword">이 색, 괜찮아요?</div>
+<div class="title">기저귀 속 똥 색깔이 알려 주는 것<br>아기 변·소변·구토로 보는 건강 신호</div>
+<div class="hook">&quot;기저귀 열 때마다 사진 찍어서 물어봤어요.&quot;<br>0~12개월 아기의 변·소변·구토, 괜찮은 것과<br>병원에 가야 할 신호 30가지</div>
+<div class="tags"><span>육아</span><span>0-12개월</span><span>아기 변</span><span>구토·설사</span><span>건강 신호</span></div>
+<div class="cover-foot">지은이 <b>건강마컨</b><br>펴낸곳 <b>맘들의 정보터</b><br><span class="muted">2026년 10월 기준</span></div>
+</section>
+<section class="pb" id="toc"><h1 class="sec">목차</h1><table class="toc"><tr><td class="k"><a href="#start">시작</a></td><td><a href="#start">프롤로그 · 기저귀 사진을 휴대폰 앨범 가득 모은 엄마 아빠에게</a></td></tr><tr><td class="k"><a href="#ch1">1장</a></td><td><a href="#ch1">변 이해하기 · 태변부터 이유식 변까지, 아기 변은 이렇게 변해요</a></td></tr><tr><td class="k"><a href="#ch2">2장</a></td><td><a href="#ch2">관찰 원칙 · 부모의 3대 착각 vs 3단계 관찰 공식</a></td></tr><tr><td class="k"><a href="#ch3">3장</a></td><td><a href="#ch3">실전 처방 1 기저귀 속 변 (상황 1~15)</a></td></tr><tr><td class="k"><a href="#ch4">4장</a></td><td><a href="#ch4">실전 처방 2 소변·구토·탈수 (상황 16~30)</a></td></tr><tr><td class="k"><a href="#f90853">5장</a></td><td><a href="#f90853">부록 · 기저귀 색깔 신호등 카드 &amp; 변·소변·구토 기록표</a></td></tr><tr><td class="k"><a href="#end">끝</a></td><td><a href="#end">에필로그 · 자주 묻는 질문 · 이용 안내 · 면책조항 · 판권</a></td></tr></table><div class="notice red"><b>이럴 땐 바로 응급실 또는 119!</b> 초록색(담즙색) 구토, 피를 토함, 딸기잼 같은 피 섞인 변과 심하게 우는 것을 반복, 축 처지고 잘 깨지 않음, 탈수 신호(소변이 거의 없음, 눈물 없이 울기), 생후 3개월 미만 아기의 38℃ 이상 발열이 있으면 지체하지 말고 진료를 받으세요.</div><p></p><div class="notice">이 책은 건강하게 태어난 아기를 기준으로 한 일반적인 정보이며, 진단 도구가 아닙니다. 색깔은 조명과 화면에 따라 다르게 보일 수 있어요. 조금이라도 걱정되면 기저귀 사진을 들고 소아청소년과 진료를 받으세요. 자세한 이용 안내와 면책조항은 책 마지막에 있습니다.</div><p></p></section>
+<section class="pb" id="start">
+<h2 class="pt">프롤로그 · 기저귀 사진을 휴대폰 앨범 가득 모은 엄마 아빠에게</h2>
+<p>새벽 3시, 기저귀를 열었는데 처음 보는 초록색 변이 있어요. 휴대폰 불빛에 비춰 보고, 사진을 찍고, 육아 커뮤니티에 &quot;이 색 괜찮은 건가요?&quot; 하고 올리죠. 댓글은 &quot;우리 애도 그랬어요&quot;와 &quot;병원 가 보세요&quot;로 반반 나뉘고, 마음은 더 복잡해져요.</p>
+<p>아기 휴대폰 앨범의 절반이 기저귀 사진이라는 부모, 생각보다 많아요. 그건 유난이 아니라 <b>사랑이고 관찰력</b>이에요. 말을 못 하는 아기가 몸 상태를 알려 주는 몇 안 되는 방법이 바로 기저귀거든요.</p>
+<p>다행히 아기 변은 색깔도, 묽기도, 횟수도 <b>정상 범위가 생각보다 넓어요</b>. 초록색도, 묽은 것도, 며칠에 한 번 보는 것도 괜찮은 경우가 많아요. 반대로 흔하지는 않지만 <b>절대 놓치면 안 되는 색과 신호</b>도 분명히 있어요.</p>
+<p>이 책은 그 둘을 구분하는 눈을 드리려고 해요. &quot;괜찮아요, 지켜보세요&quot;와 &quot;지금 바로 병원에 가세요&quot;를요.</p>
+<div class="mentor"><div class="lb">멘토의 따뜻한 조언</div><p>기저귀를 볼 때 색깔만 보지 말고 <b>아기 얼굴</b>도 함께 보세요. 잘 먹고, 잘 자고, 잘 놀고, 소변을 충분히 보는 아기라면 변 색깔이 조금 달라도 대부분 괜찮아요. 변보다 아기의 전체 모습이 더 많은 걸 말해 줍니다.</p></div>
+<h3>이 책 사용법</h3>
+<p>1. 1~2장에서 시기별 정상 변과 관찰 순서를 먼저 익힙니다.</p>
+<p>2. 궁금한 변·소변·구토가 생기면 3~4장에서 해당 상황을 찾아보세요.</p>
+<p>3. 5장의 신호등 카드는 기저귀 갈이대 옆에 붙여 두고, 이상할 때는 기록표에 적어 진료 때 보여 주세요.</p>
+<p>4. 특히 <b>흰색·회색 변</b>, <b>초록색 구토</b>, <b>딸기잼 변</b> 세 가지는 꼭 기억해 두세요.</p>
+<div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_poop_shelf" data-hit="shop-poop" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1FjOAr7WwQT2MB46Nkq8ZfqP-saIx1Khh/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+</section>
+<section class="pb" id="ch1">
+<div class="ch-head compact"><div class="lab">제1장 · 변 이해하기</div><div class="big">이게 정상이에요?</div><div class="sub">태변부터 이유식 변까지, 아기 변은 이렇게 변해요</div><div class="desc">아기 변은 무엇을 먹는지, 몇 개월인지에 따라 계속 바뀌어요.</div></div>
+<h3>시기별 아기 변의 변화</h3>
+<table class="t"><tr><th>시기</th><th>모양과 색</th><th>알아 둘 점</th></tr><tr><td>태변 (생후 1~2일)</td><td>검은 녹색, 타르처럼 끈적함</td><td>배 속에서 만들어진 변. 대개 생후 첫날 안에 처음 봐요</td></tr><tr><td>이행변 (생후 2~5일)</td><td>녹갈색, 조금 덜 끈적함</td><td>수유를 시작하면서 태변이 빠져나가는 중이에요</td></tr><tr><td>모유 먹는 아기</td><td>노란 겨자색, 묽고 작은 알갱이</td><td>시큼한 냄새, 횟수가 많을 수도 있고 몇 주 지나면 며칠에 한 번 보기도 해요</td></tr><tr><td>분유 먹는 아기</td><td>황갈색~연두색, 조금 더 되직함</td><td>모유 변보다 냄새가 강하고 횟수는 대개 조금 적어요</td></tr><tr><td>이유식 시작 후</td><td>갈색, 먹은 음식에 따라 다양</td><td>더 되직해지고 냄새도 어른 변에 가까워져요</td></tr></table>
+<h3>한눈에 보는 변 색깔 신호등</h3>
+<table class="t"><tr><th>신호</th><th>색깔</th><th>어떻게 할까?</th><th></th><th></th><th></th></tr><tr><td>대부분 괜찮아요</td><td>노랑</td><td>황갈</td><td>갈색</td><td>초록</td><td>아기가 잘 먹고 잘 놀면 지켜봐요</td></tr><tr><td>진료 받아 보세요</td><td>붉은 줄·점</td><td>검은색(태변 이후)</td><td>점액</td><td>사진을 찍고 소아청소년과 진료</td><td></td></tr></table>
+<p>많음</p>
+<table class="t"><tr><td>빨리 진료하세요</td><td>흰색</td><td>회색</td><td>아주 연한 크림색</td><td>지체하지 말고 진료 (상황 10, 15 참고)</td></tr></table>
+<p>딸기잼 같은 피 변</p>
+<p class="small">※ 신호등은 쉽게 기억하기 위한 일반적인 분류예요. 같은 색이라도 아기의 상태에 따라 판단이 달라질 수 있어요. 산모수첩 등에 들어 있는 &#x27;대변 색깔 카드&#x27;가 있다면 함께 비교해 보세요.</p>
+<h3>얼마나 자주 보면 정상일까?</h3>
+<p>아기 변 횟수는 정말 다양해요. 신생아 시기 모유 먹는 아기는 하루 여러 번 보기도 하고, 생후 몇 주가 지나면 <b>며칠에 한 번</b> 보는 아기도 있어요. 중요한 건 <b>횟수보다 굳기와 아기 상태</b>예요. 며칠 만에 봐도 변이 부드럽고, 아기가 잘 먹고 편안하다면 대부분 괜찮아요.</p>
+<div class="sum"><div class="lb">요약 &amp; 오늘 바로 해 볼 Action Step</div><p>오늘 기저귀를 갈 때 색·묽기·양을 한 번 유심히 보고, 우리 아기의 &#x27;평소 변&#x27;을 사진 한 장으로 남겨 두세요. 평소를 알아야 달라진 것이 보여요.</p></div>
+</section>
+<section class="pb" id="ch2">
+<div class="ch-head compact"><div class="lab">제2장 · 관찰 원칙</div><div class="big">착각 → 공식</div><div class="sub">부모의 3대 착각 vs 3단계 관찰 공식</div><div class="desc">불안할수록 한 가지만 보게 돼요. 관찰에도 순서가 있어요.</div></div>
+<h3>부모를 불안하게 만드는 3대 착각</h3>
+<table class="t"><tr><td>✕<b> 착각</b></td><td>실제로는</td><td>✓ 이렇게 바꿔요</td></tr><tr><td>&quot;변은 매일 봐야 정상&quot;</td><td>특히 모유 먹는 아기는 며칠에 한 번 봐도 부드러우면 괜찮은 경우가 많아요</td><td>&quot;횟수보다 굳기와 아기 상태를 본다&quot;</td></tr><tr><td>&quot;초록색 변은 배탈 났다는 뜻&quot;</td><td>초록색 변은 아주 흔하고 대부분 정상이에요</td><td>&quot;초록색보다 흰색·회색·검은색·피를</td></tr></table>
+<p>조심한다&quot;</p>
+<table class="t"><tr><td>&quot;먹고 토하면 다 문제&quot;</td><td>먹은 뒤 조금씩 게우는 건 많은 아기에게 흔한 일이에요</td><td>&quot;게움과 분수토, 초록색 구토를 구분한다&quot;</td></tr></table>
+<h3>기저귀를 열었을 때 3단계 관찰 공식</h3>
+<p>1단계 · 색·묽기·양 보기</p>
+<p>기저귀를 열면 먼저 <b>색깔</b>, <b>묽기</b>(물처럼? 죽처럼? 딱딱?), <b>양과 횟수</b>를 봐요. 피, 점액, 하얀 알갱이 같은 특이한 것이 섞여 있는지도 확인해요.</p>
+<p>2단계 · 아기 얼굴 보기 — 먹고, 자고, 놀고, 쉬하는지</p>
+<p>변보다 더 중요한 단계예요. 평소처럼 잘 먹는지, 잘 자고 깨어 있을 때 잘 노는지, 소변을 충분히 보는지, 열은 없는지 봐요. 아기가 평소와 같다면 변이 조금 달라도 대개 지켜볼 수 있어요.</p>
+<p>3단계 · 사진 찍고, 기록하고, 신호등으로 판단</p>
+<p>이상하다 싶으면 <b>밝은 자연광에서 기저귀 사진</b>을 찍고, 시간과 횟수를 기록해요. 신호등 카드(5장)로 판단하고, 빨간 신호이거나 아기 상태가 나쁘면 바로 진료를 받아요.</p>
+<h3>&quot;사진 + 횟수 + 아기 상태&quot; 이 세 가지만 있으면 진료가 훨씬 정확해져요.</h3>
+<h3>나이·상황별 주의 신호</h3>
+<table class="t"><tr><th>이럴 때</th><th>더 주의해서 보세요</th></tr><tr><td>생후 2~3주가 지났는데 황달이 계속될 때</td><td>변이 연한 노란색·크림색·회색으로 옅어지는지 꼭 확인 (상황 10)</td></tr><tr><td>생후 2개월 전후 먹을 때마다 뿜듯이 토할 때</td><td>분수토가 반복되면 진료 (상황 24)</td></tr><tr><td>생후 6개월~2세 갑자기 자지러지게 울기를 반복할 때</td><td>딸기잼 같은 변, 구토, 처짐이 함께 있는지 (상황 15)</td></tr><tr><td>설사·구토가 계속될 때</td><td>소변 횟수와 눈물, 입안 마름 등 탈수 신호 (상황 27)</td></tr></table>
+<div class="sum"><div class="lb">요약 &amp; 오늘 바로 해 볼 Action Step</div><p>색·묽기·양 → 아기 얼굴 → 사진과 기록. 오늘 휴대폰에 &#x27;아기 기저귀&#x27; 앨범을 하나 만들어 두세요. 진료 때 바로 찾아 보여 줄 수 있어요.</p></div>
+<div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_poop_shelf" data-hit="shop-poop" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1FjOAr7WwQT2MB46Nkq8ZfqP-saIx1Khh/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+</section>
+<section class="pb" id="ch3">
+<div class="ch-head compact"><div class="lab">제3장 · 실전 처방 1</div><div class="big">상황 01 → 15</div><div class="sub">기저귀 속 변 · 색깔, 묽기, 횟수의 모든 것</div><div class="desc">&quot;이거 괜찮아요?&quot; 가장 많이 묻는 질문부터 꼭 알아야 할 위험 신호까지.</div></div>
+<p class="hint">✕ 흔한 모습을 누르면 ✓ 바꾸는 방법이 펼쳐져요</p><div class="grp">[색깔] 상황 1~5</div>
+<details class="item"><summary><span class="no">01</span><span class="st"><b class="h">태어나서 처음 본 변이 새까맣고 끈적할 때</b><div class="x">&quot;피가 섞였나?&quot; 하고 깜짝 놀라기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">그건 태변이에요. 배 속에서 만들어진 변으로 검은 녹색에 끈적한 게 정상이에요. 수유가 잘 되면 며칠에 걸쳐 녹갈색 → 노란색으로 바뀌어요.</div><div class="tip">태변이 끈적해서 잘 닦이지 않을 때는 물티슈보다 미지근한 물을 묻힌 거즈로 살살 닦아 주세요.</div><div class="sos"><b> 생후 첫날이 지나도록 태변을 보지 않거나, 배가 부르고 토하면 의료진에게 바로 알리세요</b></div></div></details>
+<details class="item"><summary><span class="no">02</span><span class="st"><b class="h">노란 변에 하얀 알갱이가 섞여 있을 때</b><div class="x">&quot;소화가 안 돼서 덩어리가 나왔나 봐&quot;</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">모유 먹는 아기의 변은 노란 겨자색에 작은 씨앗 같은 알갱이가 섞인 경우가 많아요. 흔한 정상 변이에요. 분유 먹는 아기도 하얀 덩어리가 보일 수 있어요.</div><div class="tip">아기가 잘 먹고 체중이 잘 늘고 있다면 알갱이 때문에 수유 방법을 바꿀 필요는 없어요.</div></div></details>
+<details class="item"><summary><span class="no">03</span><span class="st"><b class="h">초록색 변을 봤을 때</b><div class="x">&quot;배탈 났다&quot; 하고 분유를 바꾸거나 수유를 줄이기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">초록색 변은 아주 흔하고 대부분 정상이에요. 장을 빨리 지나가거나, 분유 성분, 이유식의 초록 채소 등으로 생길 수 있어요. 아기가 잘 먹고 잘 놀면 지켜봐요.</div><div class="tip">초록색이 계속되면서 체중이 잘 늘지 않거나, 설사·열·처짐이 함께 있다면 진료를 받으세요.</div></div></details>
+<details class="item"><summary><span class="no">04</span><span class="st"><b class="h">분유를 바꾼 뒤 변 색과 횟수가 달라졌을 때</b><div class="x">변이 달라질 때마다 분유를 또 바꾸기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">분유를 바꾸면 변의 색, 냄새, 굳기, 횟수가 달라지는 것은 흔한 일이에요. 아기가 적응할 시간을 주고, 잘 먹고 잘 자는지 지켜봐요.</div><div class="tip">분유를 자주 바꾸면 아기도 적응하기 어려워요. 바꾸고 싶다면 이유를 정리해 소아청소년과 의사와 먼저 상의하세요.</div></div></details>
+<details class="item"><summary><span class="no">05</span><span class="st"><b class="h">철분제를 먹인 뒤 변이 거무스름해졌을 때</b><div class="x">&quot;피가 섞인 검은 변인가?&quot; 하고 혼자 걱정만 하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">철분제나 철분 강화 분유를 먹으면 변이 진한 초록색~검은 녹색으로 보일 수 있어요. 철분제를 먹지 않는데 태변 이후에 새까만 변이 나오면 진료를 받아요(상황 09).</div><div class="tip">헷갈릴 땐 하얀 휴지에 변을 살짝 문질러 보세요. 진한 초록빛이 보이면 철분 때문인 경우가 많아요. 그래도 걱정되면 사진을 들고 진료받으세요.</div></div></details>
+<div class="grp">[주의가 필요한 변] 상황 6~10</div>
+<details class="item"><summary><span class="no">06</span><span class="st"><b class="h">물처럼 묽은 변을 평소보다 자주 볼 때 (설사)</b><div class="x">&quot;모유 변은 원래 묽으니까&quot; 하고 횟수를 확인하지 않기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">모유 변은 원래 묽지만, 평소보다 갑자기 횟수가 많아지고 물처럼 쏟아지면 설사예요. 수유는 계속하면서 소변 횟수와 탈수 신호를 지켜보고, 진료를 받아요.</div><div class="tip">설사할 때 수유를 멈추거나 물만 먹이지 마세요. 먹일 것과 방법은 의사와 상의하세요. 기저귀 발진이 잘 생기니 엉덩이를 자주 씻기고 말려 주세요.</div><div class="sos"><b> 설사와 함께 소변이 줄고, 눈물 없이 울고, 축 처지거나, 피가 섞이면 바로 진료</b></div></div></details>
+<details class="item"><summary><span class="no">07</span><span class="st"><b class="h">콧물 같은 점액이 섞여 나올 때</b><div class="x">한 번 보고 놀라서 수유를 바꾸기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">가끔 점액이 조금 섞이는 건 침을 많이 삼키거나 콧물이 넘어가서 생기기도 해요. 하지만 점액이 계속 많거나 피가 함께 섞이면 진료를 받아요.</div><div class="tip">점액이 보일 때마다 사진을 찍어 두면, 얼마나 자주·많이 나오는지 의사에게 정확하게 보여 줄 수 있어요.</div></div></details>
+<details class="item"><summary><span class="no">08</span><span class="st"><b class="h">변에 빨간 피가 줄처럼 묻어 나올 때</b><div class="x">&quot;좀 지나면 괜찮겠지&quot; 하고 넘기기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">변이 딱딱해서 항문이 살짝 찢어지면 피가 줄처럼 묻을 수 있어요. 하지만 우유 단백질 알레르기, 장염 등 다른 원인도 있으니 피가 보이면 사진을 찍고 진료를 받아요.</div><div class="tip">이유식에서 비트, 토마토, 수박처럼 붉은 음식을 먹으면 변이 붉게 보일 수 있어요. 무엇을 먹었는지도 함께 메모해 가세요.</div></div></details>
+<details class="item"><summary><span class="no">09</span><span class="st"><b class="h">태변이 아닌데 새까만 변을 봤을 때</b><div class="x">&quot;짙은 갈색이겠지&quot; 하고 넘기기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">태변 시기가 지났고, 철분제를 먹지 않는데 타르처럼 새까만 변이 나오면 위장 쪽 출혈일 수 있어요. 기저귀 사진을 들고 진료를 받아요.</div><div class="tip">모유 수유 중 엄마 젖꼭지에 상처가 있어 아기가 피를 삼킨 경우에도 검은 변이 나올 수 있어요. 이것도 진료 때 알려 주세요.</div></div></details>
+<details class="item"><summary><span class="no">10</span><span class="st"><b class="h">변이 흰색·회색·아주 연한 크림색일 때</b><div class="x">&quot;노란색이 좀 옅어졌네&quot; 하고 지켜보기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">흰색·회색·연한 크림색 변은 담즙이 장으로 잘 내려오지 못하는 담도 질환의 신호일 수 있어요. 흔하지 않지만 빨리 발견해 치료할수록 좋은 질환이 있으니 지체하지 말고 진료를 받아요.</div><div class="tip">특히 생후 2~3주가 지나도 황달(눈 흰자·피부가 노람)이 계속되면서 변 색깔이 옅어지면 더 서둘러야 해요. 산모수첩의 대변 색깔 카드와 비교해 보세요.</div><div class="sos"><b> 흰색·회색·연한 크림색 변 + 지속되는 황달 → 바로 소아청소년과 진료</b></div></div></details>
+<div class="grp">[변비·특별한 경우] 상황 11~15</div>
+<details class="item"><summary><span class="no">11</span><span class="st"><b class="h">토끼똥처럼 딱딱하고 동글동글할 때</b><div class="x">&quot;변비엔 관장&quot; 하고 집에서 관장하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">딱딱하고 작은 덩어리 변이나 힘들게 보는 변은 변비일 수 있어요. 분유를 정확한 비율로 타는지 확인하고, 이유식 중이라면 수분과 식이섬유를 늘려요. 배를 시계 방향으로 마사지하고 다리 자전거 운동을 해 줘요.</div><div class="tip">관장이나 변비약, 설탕물 같은 민간요법은 의사와 상의 없이 하지 마세요. 분유를 진하게 타면 변비가 생길 수 있어요.</div><div class="sos"><b> 변비와 함께 배가 빵빵하게 부르고 토하거나, 변에 피가 많이 묻거나, 잘 먹지 않으면 진료</b></div></div></details>
+<details class="item"><summary><span class="no">12</span><span class="st"><b class="h">얼굴이 빨개지도록 끙끙 힘주는데 변은 부드러울 때</b><div class="x">&quot;변비인가 봐&quot; 하고 매번 면봉으로 항문을 자극하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">어린 아기는 배에 힘을 주는 것과 항문을 푸는 것을 동시에 하는 법을 아직 배우는 중이라, 끙끙대고 얼굴이 빨개질 수 있어요. 변이 부드럽게 나온다면 변비가 아닌 경우가 많아요.</div><div class="tip">다리를 배 쪽으로 살짝 굽혀 주거나 배를 부드럽게 마사지해 주세요. 시간이 지나면 대부분 스스로 익숙해져요. 면봉 자극을 습관적으로 하는 것은 피하세요.</div></div></details>
+<details class="item"><summary><span class="no">13</span><span class="st"><b class="h">모유 먹는 아기가 며칠째 변을 안 볼 때</b><div class="x">&quot;사흘이나 안 봤으니 변비&quot; 하고 바로 걱정하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">생후 몇 주가 지난 모유 먹는 아기는 며칠에 한 번 보는 경우도 있어요. 보는 날 변이 부드럽고, 잘 먹고, 소변을 잘 보고, 배가 부르지 않다면 대부분 괜찮아요.</div><div class="tip">생후 첫 몇 주 동안 변 횟수가 적은 것은 수유량이 부족하다는 신호일 수 있어요. 신생아 시기에는 변과 소변 횟수, 체중 증가를 꼭 함께 확인하세요.</div></div></details>
+<details class="item"><summary><span class="no">14</span><span class="st"><b class="h">거품이 섞인 변, 냄새가 시큼할 때</b><div class="x">한두 번 보고 &quot;유당불내증&quot;이라고 스스로 판단하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">가끔 거품이 섞이는 것은 흔하고, 아기가 잘 먹고 체중이 잘 늘면 대개 지켜봐도 괜찮아요. 거품 변이 계속되면서 기저귀 발진이 심하거나 체중이 잘 늘지 않으면 진료를 받아요.</div><div class="tip">수유 방법이나 분유를 스스로 바꾸기 전에 아기 상태를 기록해서 의사와 상의하세요.</div></div></details>
+<details class="item"><summary><span class="no">15</span><span class="st"><b class="h">자지러지게 울다 멈추기를 반복하고, 딸기잼 같은 변을 볼 때</b><div class="x">&quot;배앓이인가 봐&quot; 하고 밤새 달래기만 하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">특히 생후 6개월~2세 아기가 갑자기 심하게 울며 다리를 배로 끌어당기다가 괜찮아지기를 반복하고, 구토나 피·점액이 섞인 딸기잼 같은 변을 보면 장이 겹쳐 들어가는 장중첩증일 수 있어요. 응급실로 가요.</div><div class="tip">처음에는 우는 사이사이 멀쩡해 보여서 놓치기 쉬워요. 우는 간격과 시간을 기록해 두면 진료에 도움이 돼요.</div><div class="sos"><b> 반복되는 심한 울음 + 구토 또는 딸기잼 변 또는 처짐 → 즉시 응급실·119</b></div><div class="say">요약 &amp; 오늘 바로 해 볼 Action Step</div><div class="say">초록은 대부분 괜찮고, 흰색·회색·검은색·피는 진료. 오늘 산모수첩의 대변 색깔 카드를 찾아 기저귀 갈이대 옆에 붙여 두세요. 없다면 부록의 신호등 카드를 인쇄하세요.</div></div></details>
+<div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_poop_shelf" data-hit="shop-poop" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1FjOAr7WwQT2MB46Nkq8ZfqP-saIx1Khh/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+</section>
+<section class="pb" id="ch4">
+<div class="ch-head compact"><div class="lab">제4장 · 실전 처방 2</div><div class="big">상황 16 → 30</div><div class="sub">소변·구토·탈수 · 젖은 기저귀와 게움이 말해 주는 것</div><div class="desc">소변은 &#x27;충분히 먹고 있는지&#x27;, 구토는 &#x27;어떤 모양인지&#x27;가 핵심이에요.</div></div>
+<div class="grp">[소변] 상황 16~21</div>
+<details class="item"><summary><span class="no">16</span><span class="st"><b class="h">젖은 기저귀, 하루에 몇 개면 될까?</b><div class="x">기저귀 개수를 전혀 세지 않기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">생후 첫 며칠은 젖은 기저귀가 적다가 점점 늘어나요. 생후 일주일 무렵부터는 대개 하루 6개 이상 무겁게 젖은 기저귀가 나오면 충분히 먹고 있다는 신호예요.</div><div class="tip">요즘 기저귀는 흡수력이 좋아서 젖은 걸 알기 어려워요. 새 기저귀와 무게를 손으로 비교해 보거나, 소변 표시줄이 있는 기저귀를 활용하세요.</div><div class="sos"><b> 젖은 기저귀가 눈에 띄게 줄거나, 반나절 가까이 소변이 없으면 진료</b></div></div></details>
+<details class="item"><summary><span class="no">17</span><span class="st"><b class="h">기저귀에 주황색·분홍색 가루 같은 얼룩이 있을 때</b><div class="x">&quot;피가 나왔다!&quot; 하고 놀라기만 하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">생후 첫 며칠 동안 기저귀에 주황·분홍빛 가루 얼룩이 보이는 것은 소변 속 성분(요산염)이 뭉친 것으로 흔한 일이에요. 다만 며칠이 지나도 계속 보이면 수유량이 부족하다는 신호일 수 있어요.</div><div class="tip">생후 일주일이 지나서도 이런 얼룩이 계속되면 수유량과 체중을 확인하러 진료를 받으세요.</div></div></details>
+<details class="item"><summary><span class="no">18</span><span class="st"><b class="h">소변 색이 진하고 냄새가 강할 때</b><div class="x">&quot;원래 아침 소변은 진하니까&quot; 하고 하루 종일 지켜만 보기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">아기 소변은 대개 연한 노란색이에요. 진한 노란색·갈색에 양이 적다면 수분이 부족할 수 있어요. 수유를 자주 하고 소변 횟수를 확인해요.</div><div class="tip">더운 날, 열이 날 때, 설사·구토할 때는 수분이 더 필요해요. 6개월 전 아기에게 물을 따로 먹이기보다 수유를 더 자주 해 주세요.</div></div></details>
+<details class="item"><summary><span class="no">19</span><span class="st"><b class="h">여자 아기 기저귀에 하얀 분비물이나 피가 살짝 묻었을 때</b><div class="x">&quot;어디 다쳤나?&quot; 하고 세게 닦아 내기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">생후 첫 1~2주 여자 아기는 엄마 호르몬의 영향으로 하얀 분비물이나 아주 적은 양의 피가 보일 수 있어요. 대개 저절로 사라지는 정상적인 현상이에요.</div><div class="tip">앞에서 뒤로 부드럽게 닦아 주세요. 피의 양이 많거나, 생후 몇 주가 지나서도 계속되면 진료를 받으세요.</div></div></details>
+<details class="item"><summary><span class="no">20</span><span class="st"><b class="h">소변 볼 때마다 울고, 열이 날 때</b><div class="x">&quot;이가 나서 그런가?&quot; 하고 해열제만 먹이기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">아기의 열은 감기 증상 없이 요로감염 때문일 수도 있어요. 감기 증상 없이 열이 나거나, 소변 냄새가 유난히 독하거나, 소변 볼 때 보채면 진료 때 꼭 이야기해요.</div><div class="tip">어린 아기는 소변 검사가 필요할 수 있어요. 열이 언제부터, 몇 도까지 났는지 기록해 가세요.</div><div class="sos"><b> 생후 3개월 미만 아기가 38℃ 이상 열이 나면 다른 증상이 없어도 바로 진료</b></div></div></details>
+<details class="item"><summary><span class="no">21</span><span class="st"><b class="h">기저귀 발진이 심해서 소변 볼 때 아파할 때</b><div class="x">물티슈로 박박 닦고 파우더를 듬뿍 뿌리기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">기저귀를 자주 갈고, 미지근한 물로 씻긴 뒤 완전히 말리고 보호 연고를 얇게 발라요. 잠깐씩 기저귀를 벗겨 두는 시간도 도움이 돼요.</div><div class="tip">파우더는 아기가 들이마실 수 있어 권하지 않아요. 붉은 반점이 퍼지거나, 진물·물집이 생기거나, 며칠간 좋아지지 않으면 진료를 받으세요.</div></div></details>
+<div class="grp">[구토·탈수] 상황 22~29</div>
+<details class="item"><summary><span class="no">22</span><span class="st"><b class="h">먹고 나면 입가로 주르륵 게울 때</b><div class="x">&quot;토했다!&quot; 하고 놀라서 다시 잔뜩 먹이기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">먹은 뒤 입가로 조금씩 흘러나오는 게움(역류)은 위 입구 근육이 아직 미숙해서 생기는 흔한 일이에요. 아기가 잘 먹고 체중이 잘 늘면 대개 자라면서 좋아져요.</div><div class="tip">수유 중간중간 트림을 시키고, 먹은 직후 배를 누르거나 심하게 흔들지 마세요. 재울 때는 등을 대고 바로 눕히는 것이 안전해요.</div><div class="sos"><b> 게움과 함께 체중이 늘지 않거나, 먹을 때마다 심하게 울며 거부하면 진료</b></div></div></details>
+<details class="item"><summary><span class="no">23</span><span class="st"><b class="h">트림을 안 했는데 재워도 될까?</b><div class="x">트림이 나올 때까지 30분이고 1시간이고 안고 두드리기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">몇 분간 세워 안고 등을 부드럽게 쓸어 주거나 토닥여도 트림이 안 나오면, 그대로 바로 눕혀 재워도 괜찮은 경우가 많아요.</div><div class="tip">모유 먹는 아기는 공기를 덜 삼켜 트림을 잘 안 하기도 해요. 게움이 걱정된다고 아기를 엎드려 재우거나 베개로 높여 재우는 것은 피하세요.</div></div></details>
+<details class="item"><summary><span class="no">24</span><span class="st"><b class="h">먹을 때마다 분수처럼 뿜듯이 토할 때</b><div class="x">&quot;양이 많았나 봐&quot; 하고 계속 지켜만 보기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">특히 생후 2~8주 무렵 아기가 먹고 나서 분수처럼 멀리 뿜는 구토를 반복하고, 토한 뒤 금방 또 배고파한다면 위 출구가 좁아지는 질환일 수 있어요. 진료를 받아요.</div><div class="tip">한두 번 뿜듯 토하는 건 있을 수 있지만, 반복되면서 체중이 줄거나 소변이 줄면 서둘러야 해요.</div><div class="sos"><b> 반복되는 분수토 + 체중 감소 또는 소변 감소 → 빨리 진료</b></div></div></details>
+<details class="item"><summary><span class="no">25</span><span class="st"><b class="h">초록색(담즙색) 토를 했을 때</b><div class="x">&quot;먹은 게 초록색이었나?&quot; 하고 넘기기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">초록색이나 진한 연두색 구토는 장이 막혔다는 신호일 수 있어 응급이에요. 특히 신생아라면 지체하지 말고 응급실로 가요.</div><div class="tip">토한 것의 사진을 찍어 가면 의료진이 판단하는 데 도움이 돼요.</div><div class="sos"><b> 초록색 구토 → 즉시 응급실·119</b></div></div></details>
+<details class="item"><summary><span class="no">26</span><span class="st"><b class="h">토한 것에 피가 섞이거나 커피색일 때</b><div class="x">&quot;목이 긁혔나 봐&quot; 하고 넘기기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">토한 것에 빨간 피가 섞이거나 커피 찌꺼기 같은 색이 보이면 진료를 받아요. 모유 수유 중 엄마 젖꼭지 상처에서 나온 피를 삼킨 경우도 있으니 그 여부도 함께 알려요.</div><div class="sos"><b> 피를 많이 토하거나, 축 처지고 창백하면 즉시 119</b></div></div></details>
+<details class="item"><summary><span class="no">27</span><span class="st"><b class="h">설사와 구토가 계속될 때, 탈수 신호</b><div class="x">토할까 봐 아무것도 먹이지 않거나, 한 번에 많이 먹이기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">수유를 멈추지 말고 조금씩 자주 먹여요. 소변 횟수, 눈물, 입안이 마르는지, 대천문(정수리)이 꺼지는지, 처지는지 탈수 신호를 계속 확인해요.</div><div class="tip">경구 수액(전해질 용액)이 필요한지, 얼마나 먹일지는 의사에게 물어보세요. 이온 음료나 주스는 아기에게 맞지 않아요.</div><div class="sos"><b> 반나절 가까이 소변 없음, 눈물 없이 울기, 입이 바짝 마름, 대천문 꺼짐, 축 처짐 → 즉시 진료·응급실</b></div></div></details>
+<details class="item"><summary><span class="no">28</span><span class="st"><b class="h">기침하다가, 심하게 울다가 토할 때</b><div class="x">&quot;구토가 심하다&quot; 하고 장염으로 걱정하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">심하게 기침하거나 울다가 위 내용물이 올라오는 경우도 흔해요. 토한 뒤 편안해지고 다시 잘 먹는다면 대개 기침이나 울음의 원인을 살피면 돼요.</div><div class="tip">기침이 심해 숨쉬기 힘들어하거나, 숨을 들이쉴 때 이상한 소리가 나거나, 입술이 파래지면 바로 진료를 받으세요.</div></div></details>
+<details class="item"><summary><span class="no">29</span><span class="st"><b class="h">떨어지거나 머리를 부딪힌 뒤 토할 때</b><div class="x">&quot;놀라서 토했나 봐&quot; 하고 재우기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">머리를 부딪힌 뒤 반복해서 토하거나, 평소와 달리 처지고 잘 깨지 않으면 머리 손상 신호일 수 있어요. 바로 진료를 받아요.</div><div class="tip">낙상 후 관찰 방법은 맘들의 정보터 「119 오기 전 3분」 전자책도 함께 참고하세요.</div><div class="sos"><b> 낙상 후 2회 이상 구토, 경련, 처짐, 대천문이 볼록 솟음 → 즉시 119·응급실</b></div></div></details>
+<details class="item"><summary><span class="no">30</span><span class="st"><b class="h">진료 갈 때, 무엇을 준비할까?</b><div class="x">빈손으로 가서 &quot;그냥 이상해요&quot;라고만 말하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">① 밝은 곳에서 찍은 기저귀·토사물 사진 ② 변·소변·구토 횟수와 시간 ③ 최근 먹은 것(수유량, 분유 종류, 이유식 재료) ④ 열, 처짐 등 다른 증상 ⑤ 먹고 있는 약을 준비해요.</div><div class="tip">필요하면 기저귀를 비닐 팩에 밀봉해 가져가도 돼요. 부록의 기록표를 쓰면 진료가 훨씬 빠르고 정확해져요.</div></div></details>
+<h3>상황별 건강 신호 30선 요약표</h3>
+<table class="t"><tr><th>영역</th><th>핵심 한마디</th></tr><tr><td>색깔 (1~5)</td><td>&quot;태변은 검은 게 정상&quot; / &quot;초록색은 대부분 괜찮아&quot;</td></tr><tr><td>주의할 변 (6~10)</td><td>&quot;피·검은 변은 사진 찍고 진료&quot; / &quot;흰색·회색·크림색은 지체 없이&quot;</td></tr><tr><td>변비·특별한 경우 (11~15)</td><td>&quot;횟수보다 굳기&quot; / &quot;반복되는 심한 울음 + 딸기잼 변은 응급실&quot;</td></tr><tr><td>소변 (16~21)</td><td>&quot;하루 6개 이상 젖은 기저귀&quot; / &quot;열 + 소변 이상은 요로감염 확인&quot;</td></tr><tr><td>구토·탈수 (22~30)</td><td>&quot;게움은 흔해, 분수토·초록색 구토는 진료&quot; / &quot;탈수 신호는 바로&quot;</td></tr></table>
+<div class="sum"><div class="lb">요약 &amp; 오늘 바로 해 볼 Action Step</div><p>오늘 하루 우리 아기의 젖은 기저귀 개수를 세어 보세요. 충분히 먹고 있는지 알려 주는 가장 간단하고 확실한 숫자예요.</p></div>
+<p>기저귀 갈이대 옆에 붙이는 건강 신호등 20</p>
+<p class="small">건강마컨 · 맘들의 정보터 · 색깔은 조명에 따라 다르게 보일 수 있어요. 걱정되면 사진을 들고 진료받으세요</p>
+<div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_poop_shelf" data-hit="shop-poop" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1FjOAr7WwQT2MB46Nkq8ZfqP-saIx1Khh/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+<div class="grp">초록불 · 대부분 괜찮아요</div>
+<p class="numl"><b>01</b> 생후 1~2일 검고 끈적한 태변</p>
+<p class="numl"><b>02</b> 노란 겨자색 + 하얀 알갱이 (모유)</p>
+<p class="numl"><b>03</b> 황갈색, 조금 되직함 (분유)</p>
+<p class="numl"><b>04</b> 초록색 변 (잘 먹고 잘 놀면)</p>
+<p class="numl"><b>05</b> 며칠에 한 번이어도 부드러운 변</p>
+<p class="numl"><b>06</b> 먹고 입가로 조금씩 게움</p>
+<p class="numl"><b>07</b> 생후 첫 며칠 주황색 가루 얼룩</p>
+<div class="grp">노란불 · 진료 받아 보세요</div>
+<p class="numl"><b>08</b> 변에 피가 줄·점처럼 묻음</p>
+<p class="numl"><b>09</b> 태변 이후 새까만 변 (철분제 아님)</p>
+<p class="numl"><b>10</b> 점액이 계속 많이 섞임</p>
+<p class="numl"><b>11</b> 토끼똥 변비 + 힘들어함</p>
+<p class="numl"><b>12</b> 갑자기 늘어난 물 설사</p>
+<p class="numl"><b>13</b> 열 + 소변 냄새·보챔</p>
+<div class="grp">빨간불 · 빨리 진료·응급실</div>
+<p class="numl"><b>14</b> 흰색·회색·연한 크림색 변</p>
+<p class="numl"><b>15</b> 딸기잼 변 + 반복되는 심한 울음</p>
+<p class="numl"><b>16</b> 초록색(담즙색) 구토</p>
+<p class="numl"><b>17</b> 반복되는 분수토 + 체중·소변 감소</p>
+<p class="numl"><b>18</b> 피를 토하거나 커피색 구토</p>
+<p class="numl"><b>19</b> 탈수: 소변 거의 없음, 눈물 없음, 처짐</p>
+<details class="item"><summary><span class="no">20</span><span class="st"><b class="h">3개월 미만 38℃ 이상 발열</b></span><span class="ar">›</span></summary><div class="bd"><div class="say">📸<b> 진료 준비</b> 밝은 곳 기저귀 사진 · 횟수와 시간 · 먹은 것 · 다른 증상</div></div></details>
+<p class="small">🚨<b> 119</b> 축 처지고 잘 깨지 않음, 숨쉬기 힘듦, 경련 단골 소아과: <span class="blank"></span> 가까운 응급실: <span class="blank"></span></p>
+<p id="f90853">변·소변·구토 기록표</p>
+<p class="small">걱정되는 날부터 적어 두세요 · 진료 때 이 표와 사진을 함께 보여 주세요</p>
+<table class="t"><tr><td>날짜·시간</td><td>구분</td><td>색·묽기·양</td><td>아기 상태 (먹기·잠·열)</td><td>메모 (먹은 것·약 등)</td></tr></table>
+<p>변·쉬·토 변·쉬·토 변·쉬·토 변·쉬·토 변·쉬·토 변·쉬·토 변·쉬·토 변·쉬·토 변·쉬·토 변·쉬·토 변·쉬·토 변·쉬·토</p>
+<h3>탈수 신호 체크 (설사·구토·열이 있을 때)</h3>
+<p><label class="ck"><input type="checkbox">젖은 기저귀가 평소보다 눈에 띄게 줄었다</label></p>
+<p><label class="ck"><input type="checkbox">소변 색이 진하고 양이 적다</label></p>
+<p><label class="ck"><input type="checkbox">울 때 눈물이 거의 나오지 않는다</label></p>
+<p><label class="ck"><input type="checkbox">입술과 입안이 바짝 말라 있다</label></p>
+<p><label class="ck"><input type="checkbox">정수리(대천문)가 평소보다 쑥 꺼져 보인다</label></p>
+<p><label class="ck"><input type="checkbox">축 처지고, 잘 놀지 않고, 깨우기 어렵다</label></p>
+<p class="small">※ 이 기록표와 체크리스트는 진단 도구가 아니라 아기의 상태를 정리해 의료진에게 전달하기 위한 참고용입니다. 탈수 신호가 하나라도 있거나 아기 상태가 걱정되면 바로 진료를 받으세요.</p>
+</section>
+<section class="pb" id="end">
+<h2 class="pt">에필로그 · 기저귀를 들여다보는 당신은 이미 좋은 부모예요</h2>
+<p>기저귀 하나에 일희일비하는 내가 너무 예민한 건 아닐까, 생각하신 적 있으시죠? 아니에요. 말 못 하는 아기의 작은 변화를 알아차리려는 그 마음이 아기를 지키는 가장 첫 번째 안전장치예요.</p>
+<p>이 책을 읽고 나면 기저귀를 열 때 조금은 덜 불안하실 거예요. 대부분은 &quot;괜찮구나&quot; 하고 넘기고, 정말 중요한 몇 가지 신호만큼은 놓치지 않게 될 테니까요.</p>
+<div class="mentor"><div class="lb">멘토의 마지막 한마디</div><p>모든 걸 혼자 판단하지 않아도 돼요. <b>&quot;괜찮은지 확인받으러 왔어요&quot;</b>는 진료실에서 가장 환영받는 말이에요. 걱정될 땐 사진 한 장 들고 소아과에 가세요. 그게 유난이 아니라 현명함이에요.</p></div>
+</section>
+<section class="pb" id="s8">
+<h2 class="pt">자주 묻는 질문</h2>
+<h3>Q. 기저귀 사진을 찍어 커뮤니티에 물어봐도 될까요?</h3>
+<div class="faq"><p class="a">A. 다른 부모의 경험은 위로가 되지만, 화면과 조명에 따라 색이 다르게 보이고 아기 상태까지는 알 수 없어요. 판단은 아기를 직접 보는 의사에게 맡기고, 커뮤니티는 마음을 나누는 곳으로 활용하세요.</p></div>
+<h3>Q. 유산균을 먹이면 변이 좋아지나요?</h3>
+<div class="faq"><p class="a">A. 아기에게 유산균이 필요한지, 어떤 제품이 맞는지는 아기 상태에 따라 달라요. 먹이기 전에 소아청소년과 의사와 상의하세요.</p></div>
+<h3>Q. 변 색깔이 하루에도 여러 번 바뀌어요.</h3>
+<div class="faq"><p class="a">A. 먹은 양, 장을 지나가는 속도에 따라 노랑, 초록, 갈색이 섞여 나오는 건 흔한 일이에요. 흰색·회색·검은색·피 같은 신호가 없고 아기가 잘 지내면 대개 괜찮아요.</p></div>
+<h3>Q. 밤에 이상한 변을 봤는데 응급실에 가야 할까요?</h3>
+<div class="faq"><p class="a">A. 빨간불 신호(초록색 구토, 딸기잼 변과 심한 울음, 탈수, 처짐, 3개월 미만 발열)가 있으면 밤이라도 응급실로 가세요. 판단이 어렵다면 119에 전화해 응급의료 상담을 받을 수 있어요. 아기 상태가 좋고 노란불 정도라면 사진을 찍어 두고 다음 날 진료를 받아도 되는 경우가 많아요.</p></div>
+</section>
+<section class="pb" id="s9">
+<h2 class="pt">이용 안내</h2>
+<p>1. 이 책은 2026년 10월 기준으로 널리 알려진 영유아 배변·배뇨·구토 관련 일반 의학 정보를 바탕으로, 0~12개월 아기를 키우는 보호자가 관찰과 진료 판단에 참고할 수 있도록 정리한 교육 참고 자료입니다.</p>
+<p>2. 이 책의 색 견본과 신호등 분류는 이해를 돕기 위한 예시입니다. 인쇄물이나 화면, 조명에 따라 실제 색과 다르게 보일 수 있으므로 색만으로 판단하지 마십시오.</p>
+<p>3. 이 책에 적힌 시기와 횟수(예: 젖은 기저귀 개수)는 일반적인 기준을 쉽게 전달하기 위한 것이며, 아기의 나이, 수유 방법, 건강 상태에 따라 달라질 수 있습니다.</p>
+<p>4. 이 책은 증상을 진단하거나 치료 방법을 결정하기 위한 것이 아닙니다. 아기의 상태가 조금이라도 걱정된다면 &#x27;괜찮아요&#x27;로 분류된 경우라도 망설이지 말고 진료를 받으십시오.</p>
+<p>5. 이른둥이, 기저질환이 있는 아기, 체중 증가가 걱정되는 아기는 담당 의사의 안내를 우선하십시오.</p>
+<p>6. 부록의 기록표와 체크리스트는 진단 도구가 아니라 의료진에게 정보를 정확하게 전달하기 위한 참고용입니다.</p>
+<p>[면책조항 및 안내 고지]</p>
+<p>본 전자책은 2026년 10월 기준 공개된 영유아 건강 관련 일반 정보를 바탕으로, 보호자가 아기의 변·소변·구토 변화를 이해하고 적절한 시기에 진료를 받도록 돕기 위해 작성된 <b>일반 교육용 참고 자료</b>입니다. 본서의 내용은 소아청소년과 전문의 등 의료 전문가의 진찰, 진단, 치료를 <b>대신할 수 없습니다</b>. 같은 증상이라도 아기의 나이, 건강 상태, 동반 증상에 따라 의미가 다를 수 있으며, 본서의 분류나 설명이 모든 아기에게 들어맞는다고 <b>보장하지 않습니다</b>. 아기가 초록색 구토, 피를 토함, 피 섞인 변과 반복되는 심한 울음, 탈수 증상, 축 처짐, 호흡 곤란, 경련, 생후 3개월 미만의 발열 등을 보이면 <b>본서를 참고하기에 앞서 즉시 응급실을 방문하거나 119에 신고</b>하고 의료진의 지시에 따르십시오. 본서에 소개된 정보는 작성 시점 기준이며 이후 변경될 수 있습니다.</p>
+</section>
+<section class="pb" id="s10">
+<h2 class="pt">책임 및 저작권 안내</h2>
+<p>1. 저자와 출판 레이블은 정보의 정확성을 위해 노력하였으나, 이 책의 내용을 근거로 한 개인의 판단과 조치, 그리고 그로 인해 발생한 결과에 대해 법적 책임을 지지 않습니다. 아기의 건강에 관한 판단이 필요한 경우 반드시 의료 전문가와 상담하십시오.</p>
+<p>2. 책 속의 배너와 링크는 저자가 운영하는 채널 및 판매처로 연결되며, 링크 이동 후의 상품 정보·가격·구매 조건은 각 판매 페이지의 안내가 우선합니다. 이 책의 본문 내용은 특정 상품의 효능이나 효과를 보증하지 않습니다.</p>
+<p>3. 이 책의 저작권은 건강마컨에게 있으며, 개인적 이용(가정 내 인쇄 및 카드·기록표 인쇄 포함)을 제외한 무단 복제·배포· 재판매·공중송신·2차 가공을 금합니다.</p>
+<p>4. 내용 오류나 개선 의견이 있으시면 맘들의 정보터 채널로 알려주십시오. 확인 후 개정판에 반영하겠습니다.</p>
+<p>《기저귀 속 똥 색깔이 알려 주는 것》</p>
+<p>&quot;기저귀 열 때마다 사진 찍어서 물어봤어요.&quot; 아기 변·소변·구토 건강 신호 30가지 지은이 건강마컨 · 펴낸곳 맘들의 정보터 2026년 10월 기준 초판 ⓒ 건강마컨. All rights reserved.</p>
+</section>
+<div id="guide"><div class="gbox"></div></div><script>window.SHELF={"ch": "jungbo", "short": "정보터 책장"};</script><script>
+(function(){
+  var C = window.SHELF, NS = /localhost|127\.0\.0\.1|^$/.test(location.hostname) ? 'oxy-books-test' : 'oxy-books';
+  function hit(k){ try { fetch('https://abacus.jasoncameron.dev/hit/' + NS + '/' + C.ch + '-' + k, {mode:'cors', keepalive:true}).catch(function(){}); } catch(e){} }
+  window.shelfHit = hit;
+  var ua = navigator.userAgent;
+  var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  var android = /Android/i.test(ua), ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var kakao = /KAKAOTALK/i.test(ua);
+  var inapp = kakao || /Instagram|FBAN|FBAV|FB_IAB|NAVER\(|NAVER|Line\/|DaumApps|Threads|BAND\//i.test(ua);
+  var samsung = /SamsungBrowser/i.test(ua);
+  if (standalone) document.documentElement.classList.add('standalone');
+  var page = document.body.dataset.page;
+  var first = !sessionStorage.getItem('sh_seen'); sessionStorage.setItem('sh_seen', '1');
+  if (page === 'shelf') { hit('open'); if (first && (standalone || /from=home/.test(location.search))) hit('home'); }
+  else { hit('book-' + document.body.dataset.key); if (first && standalone) hit('home'); }
+
+  var deferred = null;
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred = e; });
+  window.addEventListener('appinstalled', function(){ hit('installed'); });
+
+  var here = location.href.split('#')[0];
+  function chromeIntent(){ return 'intent://' + location.host + location.pathname + location.search + '#Intent;scheme=https;package=com.android.chrome;end'; }
+  function guideHTML(){
+    var s = '<b class="gt">📌 홈 화면에 책장 저장하기</b>';
+    if (inapp) {
+      s += '<p class="gw">지금은 인스타·카톡·네이버 같은 <b>앱 안 화면</b>이라 바로 저장이 안 돼요. 먼저 Chrome이나 Safari로 열어 주세요.</p>';
+      if (kakao) s += '<a class="gbtn" href="kakaotalk://web/openExternal?url=' + encodeURIComponent(here) + '">기본 브라우저로 열기</a>';
+      else if (android) s += '<a class="gbtn" href="' + chromeIntent() + '">Chrome으로 열기</a><p class="gs">안 열리면: 오른쪽 위 <b>⋮</b> → <b>다른 브라우저로 열기</b>(또는 Chrome에서 열기)</p>';
+      else s += '<ol class="gl"><li>오른쪽 위(또는 아래) <b>···</b> 누르기</li><li><b>Safari로 열기</b>(외부 브라우저로 열기) 누르기</li><li>Safari에서 이 버튼을 한 번 더 누르면 저장 방법이 나와요</li></ol>';
+      s += '<button class="gcopy" type="button">주소 복사하기</button><p class="gs">주소를 복사해 Chrome·Safari 주소창에 붙여 넣어도 돼요.</p>';
+    } else if (ios) {
+      s += '<ol class="gl"><li>화면 아래 가운데 <b>공유 버튼(□↑)</b> 누르기<br><span class="gs">버튼이 안 보이면 화면을 살짝 위로 올려 보세요</span></li><li>목록을 올려서 <b>「홈 화면에 추가」</b> 누르기</li><li>오른쪽 위 <b>「추가」</b> 누르면 끝!</li></ol>';
+    } else if (samsung) {
+      s += '<ol class="gl"><li>화면 아래 <b>≡ (메뉴)</b> 누르기</li><li><b>「현재 페이지 추가」</b> → <b>「홈 화면」</b></li><li><b>「추가」</b> 누르면 끝!</li></ol>';
+    } else {
+      s += '<ol class="gl"><li>오른쪽 위 <b>⋮</b> 누르기</li><li><b>「홈 화면에 추가」</b> 또는 <b>「앱 설치」</b> 누르기</li><li><b>「추가」</b>(설치) 누르면 끝!</li></ol>';
+    }
+    s += '<p class="gn">저장하면 홈 화면에 <b>' + C.short + '</b> 아이콘이 생겨요. 새 책이 나오면 책장에 저절로 늘어나요.</p><button class="gclose" type="button">닫기</button>';
+    return s;
+  }
+  function openGuide(){
+    hit('savebtn');
+    if (deferred && !inapp) { var d = deferred; deferred = null; d.prompt(); d.userChoice.then(function(r){ if (r.outcome === 'accepted') hit('installed'); }); return; }
+    var m = document.getElementById('guide');
+    m.querySelector('.gbox').innerHTML = guideHTML(); m.classList.add('on');
+    var cp = m.querySelector('.gcopy');
+    if (cp) cp.onclick = function(){ (navigator.clipboard ? navigator.clipboard.writeText(here) : Promise.reject()).then(function(){ cp.textContent = '복사됐어요 ✓'; }, function(){ prompt('이 주소를 복사하세요', here); }); };
+    m.querySelector('.gclose').onclick = function(){ m.classList.remove('on'); };
+  }
+  document.getElementById('guide').addEventListener('click', function(e){ if (e.target.id === 'guide') this.classList.remove('on'); });
+  document.querySelectorAll('[data-save]').forEach(function(b){ b.addEventListener('click', function(e){ e.preventDefault(); openGuide(); }); });
+  document.querySelectorAll('a[data-hit]').forEach(function(a){ a.addEventListener('click', function(){ hit(a.dataset.hit); }); });
+  if (inapp && !standalone) {
+    var b = document.createElement('div'); b.className = 'inapp';
+    b.innerHTML = '📌 홈 화면에 저장하려면 <b>' + (ios ? 'Safari로' : 'Chrome으로') + ' 열기</b>가 필요해요 <a href="#" data-save>방법</a>';
+    document.body.insertBefore(b, document.body.firstChild);
+    b.querySelector('a').addEventListener('click', function(e){ e.preventDefault(); openGuide(); });
+  }
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function(){});
+
+  // 체크 칸 저장 · 모두 펼치기 (책 쪽)
+  var key = 'ebook_' + (document.body.dataset.key || 'shelf'), saved = {};
+  try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch(e) {}
+  document.querySelectorAll('label.ck input').forEach(function(box, i){
+    box.checked = !!saved[i];
+    box.addEventListener('change', function(){ saved[i] = box.checked; localStorage.setItem(key, JSON.stringify(saved)); });
+  });
+  var all = document.getElementById('openall');
+  if (all) all.addEventListener('click', function(e){ e.preventDefault();
+    var items = document.querySelectorAll('details.item'); var open = !items[0].open;
+    items.forEach(function(d){ d.open = open; }); all.textContent = open ? '모두 접기' : '모두 펼치기'; });
+  // 마지막으로 본 책 기억
+  if (page === 'book') localStorage.setItem('sh_last', JSON.stringify({k: document.body.dataset.key, t: document.title}));
+  var last = document.getElementById('last');
+  if (last) { try { var l = JSON.parse(localStorage.getItem('sh_last')); var a = document.querySelector('.book[data-k="' + l.k + '"]');
+    if (a) { last.innerHTML = '📖 이어 읽기 · <a href="' + a.getAttribute('href') + '">' + a.querySelector('.bt').textContent + '</a>'; last.hidden = false; } } catch(e) {} }
+})();
+</script></body></html>

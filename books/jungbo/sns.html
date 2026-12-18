@@ -1,0 +1,536 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>우리 아이 SNS·게임 속 낯선 어른 · 온라인 그루밍 예방 가이드 _ 맘들의 정보터</title><meta name="theme-color" content="#6a4a9c"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="정보터 책장"><style>
+  @page { size: A4; margin: 20mm 17mm 18mm; }
+  :root {
+    --purple: #6a4a9c; --purple-d: #4e3578; --purple-l: #f1ecf8;
+    --green: #3d8a68; --green-l: #eef7f2; --coral: #e2736c; --red: #d64545;
+    --text: #232323; --gray: #6b6b6b; --line: #e3e0e8;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body { font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; color: var(--text); font-size: 10.6pt; line-height: 1.75; word-break: keep-all; }
+  p { margin: 0 0 9pt; }
+  b, strong { font-weight: 700; }
+  .pb { break-before: page; }
+  .nobreak { break-inside: avoid; }
+
+  /* cover */
+  .cover { height: 257mm; display: flex; flex-direction: column; padding-top: 18mm; }
+  .series { color: var(--green); font-weight: 700; font-size: 11pt; margin-bottom: 14mm; }
+  .keyword { color: var(--purple); font-size: 56pt; font-weight: 900; line-height: 1.1; margin-bottom: 4mm; letter-spacing: -1px; }
+  .title { font-size: 25pt; font-weight: 800; line-height: 1.38; margin-bottom: 7mm; }
+  .hook { color: var(--gray); font-size: 12.5pt; line-height: 1.7; margin-bottom: 6mm; }
+  .tags span { display: inline-block; border: 1px solid #d9d6de; border-radius: 20px; padding: 1px 11px; font-size: 8.8pt; color: #555; margin: 0 5px 5px 0; }
+  .cover-foot { margin-top: auto; font-size: 10pt; line-height: 1.9; border-bottom: 1px solid var(--line); padding-bottom: 5mm; }
+  .cover-foot b { color: var(--purple); }
+  .cover-foot .muted { color: var(--gray); font-size: 9pt; }
+
+  /* toc */
+  h1.sec { font-size: 15pt; font-weight: 800; margin: 0 0 6mm; padding-bottom: 3mm; border-bottom: 2px solid var(--text); }
+  table.toc { width: 100%; border-collapse: collapse; margin-bottom: 7mm; }
+  table.toc td { padding: 7px 4px; border-bottom: 1px solid var(--line); font-size: 10.4pt; vertical-align: top; }
+  table.toc td.k { width: 14mm; color: var(--purple); font-weight: 800; }
+  .notice { background: #f7f6f9; border: 1px solid var(--line); border-radius: 6px; padding: 10px 14px; font-size: 9.4pt; color: #555; line-height: 1.7; }
+  .notice.red { background: #fdf2f1; border-color: #f0c8c4; color: #8a2f2a; }
+
+  /* section titles */
+  h2.pt { font-size: 15pt; font-weight: 800; margin: 0 0 5mm; }
+  h3 { font-size: 12.4pt; color: var(--purple); font-weight: 800; margin: 7mm 0 3mm; }
+  h4 { font-size: 11pt; font-weight: 800; margin: 5mm 0 2mm; }
+  h3, h4 { break-after: avoid; page-break-after: avoid; }
+
+  .mentor { background: var(--purple-l); border-left: 4px solid var(--purple); border-radius: 0 6px 6px 0; padding: 10px 15px; margin: 5mm 0; break-inside: avoid; }
+  .mentor .lb { font-size: 8.8pt; color: var(--purple); font-weight: 800; margin-bottom: 2px; }
+  .mentor p { margin: 0; }
+
+  ol.use, ul.dot { padding-left: 18px; margin: 0 0 9pt; }
+  ol.use li, ul.dot li { margin-bottom: 4px; }
+
+  /* banners */
+  .banners { border: 1.5px solid #e8a9a2; background: #fdf7f5; border-radius: 4px; padding: 14px 26px; margin: 0 0 9mm; break-inside: avoid; }
+  .banners a { display: block; text-align: center; color: #fff; text-decoration: none; font-weight: 700; font-size: 10.4pt; padding: 10px 6px; margin: 9px 0; border-radius: 3px; box-shadow: 3px 3px 0 rgba(0,0,0,.18); }
+  .b1 { background: #e7756f; } .b2 { background: #4fa486; } .b3 { background: #9b7bc6; }
+
+  /* chapter head */
+  .ch-head { border-top: 3px solid var(--purple); padding-top: 4mm; margin-bottom: 6mm; break-inside: avoid; }
+  .ch-head .lab { color: var(--green); font-size: 9.4pt; font-weight: 700; }
+  .ch-head .big { color: var(--purple); font-size: 27pt; font-weight: 900; line-height: 1.25; margin: 1mm 0 1mm; }
+  .ch-head .sub { font-size: 14pt; font-weight: 800; line-height: 1.4; margin-bottom: 2mm; }
+  .ch-head .desc { color: var(--gray); font-size: 10pt; }
+  .ch-head.compact .big { font-size: 21pt; }
+  .ch-head.compact { margin-bottom: 3mm; }
+
+  /* tables */
+  table.t { width: 100%; border-collapse: collapse; margin: 2mm 0 6mm; font-size: 9.4pt; line-height: 1.55; break-inside: avoid; }
+  table.t th { background: var(--purple-l); color: var(--purple-d); text-align: left; padding: 5px 8px; font-weight: 800; border-bottom: 1.5px solid #cfc2e4; }
+  table.t td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.t td:first-child { font-weight: 700; }
+  .tl td.g { background: #e6f5ea; font-weight: 800; color: #1d6b37; }
+  .tl td.y { background: #fff6d9; font-weight: 800; color: #8a6200; }
+  .tl td.r { background: #fde7e5; font-weight: 800; color: #a12a22; }
+
+  /* summary */
+  .sum { background: var(--green-l); border: 1.5px solid #b9dcc9; border-radius: 6px; padding: 11px 16px; margin: 6mm 0 8mm; break-inside: avoid; }
+  .sum .lb { color: var(--green); font-weight: 800; font-size: 9.4pt; margin-bottom: 3px; }
+  .sum p { margin: 0; font-size: 10.6pt; }
+
+  /* steps */
+  .step { border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; margin: 0 0 3mm; break-inside: avoid; }
+  .step .n { display: inline-block; background: var(--purple); color: #fff; font-weight: 800; font-size: 9pt; padding: 1px 9px; border-radius: 10px; margin-right: 6px; }
+  .step .h { font-weight: 800; font-size: 11pt; }
+  .step p { margin: 4px 0 0; font-size: 10pt; }
+  .step .say { color: var(--purple-d); font-weight: 700; }
+
+  /* items */
+  .grp { display: block; width: fit-content; background: var(--purple); color: #fff; font-weight: 800; font-size: 10pt; padding: 3px 12px; border-radius: 4px; margin: 3mm 0 3mm; break-after: avoid; page-break-after: avoid; }
+  .item { border: 1px solid var(--line); border-radius: 8px; padding: 5px 12px 4px; margin: 0 0 2mm; break-inside: avoid; }
+  .item .hd { font-weight: 800; font-size: 10.4pt; margin-bottom: 2px; }
+  .item .hd .no { color: #9a9a9a; margin-right: 6px; }
+  .item .x { color: #444; font-size: 9.2pt; margin-bottom: 2px; }
+  .item .x::before { content: "✕"; color: var(--red); font-weight: 900; margin-right: 6px; }
+  .item .o { background: var(--purple-l); border-left: 4px solid var(--purple); padding: 3px 9px; font-weight: 700; font-size: 9.4pt; line-height: 1.5; margin-bottom: 3px; }
+  .item .o::before { content: "✓"; display: inline-block; background: var(--green); color: #fff; width: 15px; height: 15px; line-height: 15px; text-align: center; border-radius: 3px; font-size: 9pt; margin-right: 6px; }
+  .item .tip { color: var(--gray); font-size: 8.6pt; line-height: 1.45; }
+  .item .tip::before { content: "💡 "; }
+  .item .sos { color: var(--red); font-size: 8.6pt; font-weight: 700; line-height: 1.45; margin-top: 2px; }
+  .item .sos::before { content: "🚨 "; }
+
+  /* card */
+  .card { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; break-inside: avoid; }
+  .card .ct { text-align: center; font-size: 14pt; font-weight: 900; color: var(--purple-d); }
+  .card .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 9px; }
+  .cols { display: flex; gap: 14px; }
+  .cols > div { flex: 1; }
+  .cg { margin-bottom: 8px; }
+  .cg .gh { display: inline-block; background: var(--green); color: #fff; font-size: 8.6pt; font-weight: 800; padding: 1px 9px; border-radius: 3px; margin-bottom: 3px; }
+  .cg ol { margin: 0; padding-left: 0; list-style: none; font-size: 8.9pt; line-height: 1.6; }
+  .cg ol li { display: flex; gap: 6px; }
+  .cg ol li .i { color: var(--purple); font-weight: 800; min-width: 15px; }
+  .call { background: #fdf2f1; border: 1.5px dashed #e39a93; border-radius: 8px; padding: 8px 12px; font-size: 9pt; line-height: 1.65; margin-top: 4px; }
+  .call b { color: var(--red); }
+
+  /* flow chart */
+  .flow { display: flex; flex-direction: column; gap: 0; }
+  .flow .fs { display: flex; align-items: center; gap: 10px; border: 1.5px solid #cfc2e4; border-radius: 8px; padding: 6px 12px; background: #fff; }
+  .flow .fs .tm { flex: 0 0 22mm; color: var(--purple); font-weight: 900; font-size: 9.6pt; }
+  .flow .fs .qq { flex: 1; font-weight: 700; font-size: 9.8pt; }
+  .flow .fs .aa { flex: 0 0 52mm; font-size: 9pt; color: var(--green); font-weight: 700; }
+  .flow .ar { text-align: center; color: #b3a3d1; font-size: 9pt; line-height: 1.2; }
+  .flow .fs.red { border-color: #e9a29c; background: #fdf2f1; }
+  .flow .fs.red .tm, .flow .fs.red .aa { color: var(--red); }
+
+  /* checklist */
+  .chk { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; }
+  .chk .ct { text-align: center; font-size: 13pt; font-weight: 900; color: var(--purple-d); }
+  .chk .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 8px; }
+  .chk ul { list-style: none; padding: 0; margin: 2px 0 8px; font-size: 9.4pt; line-height: 1.55; }
+  .chk ul li { padding: 3px 0; border-bottom: 1px dotted #ddd; }
+  .chk ul li::before { content: "☐"; margin-right: 7px; color: var(--purple); }
+  .fill { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; table-layout: fixed; }
+  .fill td { border: 1px solid #ddd; padding: 6px 8px; }
+  .fill td:nth-child(odd) { background: var(--purple-l); font-weight: 700; width: 20%; }
+  .fill td:nth-child(even) { width: 30%; }
+  .small { font-size: 8.6pt; color: var(--gray); line-height: 1.6; }
+
+  table.q { width: 100%; border-collapse: collapse; font-size: 9.6pt; margin: 2mm 0 4mm; }
+  table.q td { border-bottom: 1px solid var(--line); padding: 3.5px 6px; vertical-align: middle; }
+  table.q td.n { width: 8mm; color: var(--purple); font-weight: 800; }
+  table.q td.b { width: 16mm; text-align: center; color: var(--purple); font-weight: 700; white-space: nowrap; }
+  table.q tr.hot td.n::after { content: "★"; color: #e85d4a; margin-left: 1px; }
+
+  table.log { width: 100%; border-collapse: collapse; font-size: 9pt; margin: 2mm 0 4mm; }
+  table.log th { background: var(--purple-l); color: var(--purple-d); padding: 5px 4px; border: 1px solid #d8cdea; font-weight: 800; }
+  table.log td { border: 1px solid #e0d8ec; padding: 9px 5px; text-align: center; }
+  table.log td:first-child { font-weight: 700; background: #faf8fd; }
+
+  table.memo { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; }
+  table.memo td { border: 1px solid #ddd3ea; padding: 7px 8px; vertical-align: top; }
+  table.memo td.lbl { background: var(--purple-l); font-weight: 700; width: 24%; }
+  .lines { height: 9mm; border-bottom: 1px dotted #aaa; }
+
+  .faq .q { font-weight: 800; margin-top: 4mm; }
+  .faq .a { margin: 1mm 0 0; }
+
+  ol.guide { padding-left: 18px; font-size: 9.2pt; line-height: 1.6; }
+  ol.guide li { margin-bottom: 3px; }
+  .disc { border: 2px solid #333; border-radius: 4px; padding: 10px 14px; margin: 4mm 0; font-size: 9.3pt; line-height: 1.65; break-inside: avoid; }
+  .disc .dh { font-weight: 900; font-size: 11pt; margin-bottom: 4px; }
+  .disc p { margin: 0 0 6px; }
+  .colophon { margin-top: 5mm; padding-top: 4mm; border-top: 1px solid var(--line); text-align: center; font-size: 9.6pt; line-height: 1.7; color: #444; }
+  .colophon .bt { font-size: 12pt; font-weight: 900; color: var(--text); }
+
+
+[id] { scroll-margin-top: 60px; }
+p.pic { text-align: center; margin: 14px 0; }
+p.pic img { max-width: 100%; height: auto; border-radius: 12px; }
+.mentor, .sum { margin: 14px 0; }
+.item .say { color: var(--purple-d); font-weight: 700; background: var(--purple-l); border-radius: 8px; padding: 6px 10px; margin: 6px 0; }
+
+
+@page { size: auto; }
+html { background: #efedf3; }
+body { max-width: 640px; margin: 0 auto; background: #fff; font-size: 17px; line-height: 1.75; padding: 0 0 90px; }
+section { padding: 26px 20px 10px; scroll-margin-top: 56px; }
+.pb { break-before: auto; border-top: 10px solid #efedf3; }
+p { margin: 0 0 12px; }
+.cover { height: auto; min-height: 78vh; padding-top: 40px; }
+.series { font-size: 15px; margin-bottom: 28px; }
+.keyword { font-size: 40px; }
+.title { font-size: 24px; }
+.hook { font-size: 16px; }
+.tags span { font-size: 13px; }
+.cover-foot { font-size: 15px; margin-top: 30px; }
+.cover-foot .muted { font-size: 13px; }
+h1.sec, h2.pt { font-size: 22px; }
+h3 { font-size: 19px; margin: 26px 0 10px; }
+h4 { font-size: 17px; }
+table.toc td { font-size: 16px; padding: 13px 4px; }
+table.toc td.k { width: 52px; }
+table.toc a { color: inherit; text-decoration: none; display: block; }
+table.toc a::after { content: " ›"; color: var(--purple); font-weight: 800; }
+table.t { display: block; overflow-x: auto; }
+table.t th, table.t td { font-size: 15px; padding: 7px 8px; line-height: 1.55; }
+.notice { font-size: 15px; }
+.small, .muted { font-size: 14px; }
+.ch-head .big { font-size: 34px !important; }
+.ch-head .lab, .ch-head .sub, .ch-head .desc { font-size: 15px !important; }
+.mentor p, .sum p { font-size: 16px; }
+.grp { font-size: 16px; margin: 18px 0 8px !important; }
+.cols { display: block !important; }
+.chk .ct, .card .ct { font-size: 19px; }
+.chk .cs, .card .cs { font-size: 14px; }
+.chk td, .card li, .card td { font-size: 15px; }
+.faq .q { font-size: 17px; } .faq .a { font-size: 16px; }
+.guide li, .disc p { font-size: 14px; }
+.colophon { font-size: 14px; }
+/* 누르면 펼치는 항목 */
+details.item { border: 1px solid var(--line); border-radius: 12px; margin: 0 0 10px !important; padding: 0 !important; background: #fff; }
+details.item summary { list-style: none; cursor: pointer; padding: 12px 14px; display: flex; gap: 10px; align-items: flex-start; }
+details.item summary::-webkit-details-marker { display: none; }
+details.item .no { min-width: 30px; height: 26px; border-radius: 13px; background: var(--purple); color: #fff !important;
+  font-size: 13px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin: 1px 0 0 !important; }
+details.item .st { flex: 1; }
+details.item .st b.h { display: block; font-size: 17px; font-weight: 800; line-height: 1.45; }
+details.item .st .x { font-size: 14.5px !important; color: #555; margin: 3px 0 0 !important; font-weight: 400; }
+details.item .ar { color: var(--purple); font-size: 18px; transition: transform .2s; margin-top: 1px; }
+details.item[open] .ar { transform: rotate(90deg); }
+details.item[open] summary { background: var(--purple-l); border-radius: 12px 12px 0 0; }
+details.item .bd { padding: 10px 14px 12px 14px; }
+.blank { display: inline-block; width: 64px; border-bottom: 1.5px solid #999; margin: 0 3px; }
+table.memo, table.memo tbody { display: block; width: 100%; } table.memo tr { display: flex; } table.memo td { font-size: 15px; } table.memo td.lbl { flex: 0 0 74px; }
+* { overflow-wrap: anywhere; }
+details.item .o { font-size: 16px !important; line-height: 1.6 !important; }
+details.item .tip, details.item .sos { font-size: 14.5px !important; margin-top: 6px; }
+.hint { font-size: 14px; color: var(--gray); text-align: center; margin: 0 0 12px; }
+/* 체크 칸 */
+label.ck { display: inline-flex; align-items: center; gap: 3px; cursor: pointer; margin: 2px 10px 2px 0; }
+label.ck input { width: 19px; height: 19px; accent-color: var(--purple); margin: 0 2px 0 0; }
+/* 위쪽 막대·버튼 */
+.bar { position: sticky; top: 0; z-index: 9; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line);
+  display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; font-size: 14px; font-weight: 800; color: var(--purple-d); }
+.bar a { background: var(--purple); color: #fff; text-decoration: none; border-radius: 18px; padding: 6px 14px; font-size: 14px; }
+.cta { margin: 22px 0; }
+.cta .ch { text-align: center; font-weight: 800; font-size: 17px; margin-bottom: 10px; }
+.cta a { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); border: 2px solid var(--purple);
+  border-radius: 14px; padding: 12px 14px; margin-bottom: 10px; background: #fff; }
+.cta a .ic { font-size: 26px; }
+.cta a b { display: block; font-size: 17px; color: var(--purple-d); }
+.cta a small { display: block; font-size: 13.5px; color: var(--gray); }
+.cta a .ar { margin-left: auto; color: var(--purple); font-weight: 900; font-size: 22px; }
+.navtop { display: none; }
+
+
+.bar { gap: 8px; }
+.bar > span:nth-child(2) { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar > span:last-child { display: flex; gap: 6px; flex: 0 0 auto; }
+.bar a { white-space: nowrap; flex: 0 0 auto; }
+.bar .back { background: #fff !important; color: var(--purple) !important; border: 1.5px solid var(--purple); }
+.cta .ch { font-size: 17px; }
+.more { text-align: center; font-size: 13.5px; color: #888; margin: 4px 0 18px; line-height: 1.9; }
+.more a { color: #666; }
+
+
+:root { --purple: #6a4a9c; --purple-d: #4e3578; --purple-l: #f1ecf8; }
+.inapp { background: #fff7d6; color: #5a4600; font-size: 14px; padding: 10px 14px; line-height: 1.5; border-bottom: 1px solid #ecd98f; }
+.inapp a { color: var(--purple-d); font-weight: 800; margin-left: 6px; }
+#guide { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: none; align-items: flex-end; justify-content: center; z-index: 99; }
+#guide.on { display: flex; }
+.gbox { background: #fff; width: 100%; max-width: 520px; border-radius: 20px 20px 0 0; padding: 22px 22px 28px; font-size: 16px; line-height: 1.65; color: #222; }
+.gt { display: block; font-size: 20px; margin-bottom: 10px; color: var(--purple-d); }
+.gl { padding-left: 22px; margin: 8px 0; } .gl li { margin: 8px 0; }
+.gw { background: var(--purple-l); border-radius: 10px; padding: 10px 12px; font-size: 15px; }
+.gs { color: #777; font-size: 13.5px; }
+.gn { font-size: 14.5px; color: #555; border-top: 1px dashed #ddd; padding-top: 10px; margin-top: 12px; }
+.gbtn, .gclose, .gcopy { display: block; width: 100%; text-align: center; border-radius: 12px; padding: 13px; font-size: 16px; font-weight: 800; margin-top: 10px; border: 0; text-decoration: none; font-family: inherit; }
+.gbtn { background: var(--purple); color: #fff; }
+.gcopy { background: #fff; color: var(--purple-d); border: 1.5px solid var(--purple); }
+.gclose { background: #eee; color: #444; }
+.standalone [data-save] { display: none !important; }
+</style></head><body data-page="book" data-key="sns"><div class="bar"><a class="back" href="./">‹ 책장</a><span>우리 아이 SNS</span><span><a href="#toc">목차</a> <a href="#" id="openall" style="background:#fff;color:var(--purple);border:1.5px solid var(--purple)">펼치기</a></span></div>
+<section class="cover" id="cover"><div class="series">맘들의 정보터 우리 아이 안전 가이드</div>
+<div class="keyword">그 친구, 누구야?</div>
+<div class="title">우리 아이 SNS·게임 속 낯선 어른<br>온라인 그루밍 예방 부모 가이드</div>
+<div class="hook">&quot;게임에서 만난 형이 기프티콘 준대.&quot;<br>8~16세 온라인 그루밍·디지털 성범죄,<br>부모가 알아야 할 신호와 대화법 30가지</div>
+<div class="tags"><span>육아</span><span>사고예방</span><span>온라인 그루밍</span><span>디지털 안전</span><span>초등·중등</span></div>
+<div class="cover-foot">지은이 <b>건강마컨</b><br>펴낸곳 <b>맘들의 정보터</b><br><span class="muted">2026년 10월 기준</span></div>
+</section>
+<section class="pb" id="toc"><h1 class="sec">목차</h1><table class="toc"><tr><td class="k"><a href="#start">시작</a></td><td><a href="#start">프롤로그 · 닫힌 방문 너머 휴대폰 불빛이 불안했던 엄마 아빠에게</a></td></tr><tr><td class="k"><a href="#ch1">1장</a></td><td><a href="#ch1">그루밍 이해하기 · 낯선 어른은 어떻게 아이의 &#x27;가장 친한 친구&#x27;가 될까?</a></td></tr><tr><td class="k"><a href="#ch2">2장</a></td><td><a href="#ch2">대화 원칙 · 3대 금기어 vs 3단계 보호 공식</a></td></tr><tr><td class="k"><a href="#ch3">3장</a></td><td><a href="#ch3">실전 처방 1 아이에게 가르칠 대처법 (대화 1~15)</a></td></tr><tr><td class="k"><a href="#ch4">4장</a></td><td><a href="#ch4">실전 처방 2 부모가 할 예방과 대응 (대화 16~30)</a></td></tr><tr><td class="k"><a href="#a31549">5장</a></td><td><a href="#a31549">부록 · 우리 가족 온라인 안전 약속 20 &amp; 위험 신호·대응 체크리스트</a></td></tr><tr><td class="k"><a href="#end">끝</a></td><td><a href="#end">에필로그 · 자주 묻는 질문 · 이용 안내 · 면책조항 · 판권</a></td></tr></table><div class="notice red"><b>지금 아이가 협박을 받고 있나요?</b> 상대에게 돈이나 추가 사진을 보내지 말고, 대화 내용을 지우지 말고, <b>즉시 112에 신고</b>하세요. 아이를 혼내기보다 &quot;네 잘못이 아니야, 함께 해결하자&quot;는 말이 먼저입니다.</div><p></p><div class="notice">이 책은 아이가 피해를 입기 <b>전에</b> 부모가 미리 알고 대화하기 위한 책입니다. 대화 예시는 8~16세 아이의 일반적인 이해 수준을 전제로 하며, 아이의 나이와 성향에 맞게 말을 바꿔 쓰세요. 자세한 이용 안내와 면책조항은 책 마지막에 있습니다.</div><p></p></section>
+<section class="pb" id="start">
+<h2 class="pt">프롤로그 · 닫힌 방문 너머 휴대폰 불빛이 불안했던 엄마 아빠에게</h2>
+<p>밤 11시, 아이 방 문틈으로 휴대폰 불빛이 새어 나와요. &quot;누구랑 얘기해?&quot; 물으면 &quot;아무도 아니야&quot; 하며 화면을 휙 뒤집죠. 예전엔 뭐든 조잘조잘 말하던 아이가 언제부터인가 휴대폰 속 세상에 대해서는 입을 닫았어요.</p>
+<p>뉴스에서 &#x27;온라인 그루밍&#x27;, &#x27;몸캠 피싱&#x27;, &#x27;딥페이크&#x27; 같은 단어를 들을 때마다 가슴이 철렁하지만, 막상 아이에게 뭐라고 말해야 할지 모르겠고 <b>&quot;설마 우리 애가&quot;</b> 하고 넘기게 됩니다.</p>
+<p>온라인 그루밍이 무서운 이유는 <b>아이 스스로도 피해를 당하고 있다는 사실을 모른다</b>는 데 있어요. 상대는 처음부터 위험한 얼굴로 다가오지 않아요. 게임을 같이 해 주고, 고민을 들어 주고, 아이템을 선물해 주는 <b>&#x27;나를 가장 잘 이해해 주는 친구&#x27;</b>의 모습으로 다가옵니다.</p>
+<p>그래서 이 문제는 아이를 탓할 일도, 휴대폰을 빼앗는다고 해결될 일도 아니에요. 아이가 <b>위험 신호를 알아차리는 눈</b>을 갖고, 무슨 일이 생겼을 때 <b>부모에게 말할 수 있는 길</b>이 열려 있는 것. 그것이 가장 강력한 예방입니다.</p>
+<div class="mentor"><div class="lb">멘토의 따뜻한 조언</div><p>아이가 위험한 사람을 만났을 때 부모에게 말할지 말지는 그 순간이 아니라 <b>평소의 대화</b>에서 결정돼요. &quot;엄마한테 말하면 혼나&quot;가 아니라 &quot;엄마한테 말하면 해결돼&quot;라는 경험을 지금부터 쌓아 주세요.</p></div>
+<h4>이 책 사용법</h4>
+<p>1. 1~2장에서 그루밍이 어떻게 진행되는지, 어떤 대화가 아이의 마음을 여는지 먼저 이해합니다.</p>
+<p>2. 3장은 아이와 함께 읽어도 좋아요. &quot;이런 메시지가 오면 어떻게 할까?&quot; 퀴즈처럼 이야기 나눠 보세요.</p>
+<p>3. 4장은 부모가 미리 해 둘 설정과, 일이 생겼을 때의 대응 순서입니다. 꼭 끝까지 읽어 두세요.</p>
+<p>4. 부록의 온라인 안전 약속은 아이와 함께 고쳐 쓰고 서명해서 붙여 두세요.</p>
+<div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_sns_shelf" data-hit="shop-sns" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/118XKOntroE-V3-GYa7QGYUSnZIdDGHzE/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+</section>
+<section class="pb" id="ch1">
+<div class="ch-head compact"><div class="lab">제1장 · 그루밍 이해하기</div><div class="big">어떻게 다가올까?</div><div class="sub">낯선 어른은 어떻게 아이의 &#x27;가장 친한 친구&#x27;가 될까?</div><div class="desc">과정을 알면, 아이가 왜 빠져드는지 그리고 어디서 멈출 수 있는지가 보여요.</div></div>
+<h3>그루밍(Grooming)이란?</h3>
+<p>&#x27;길들이기&#x27;라는 뜻으로, 가해자가 아이와 <b>신뢰 관계를 먼저 쌓은 뒤</b> 그 관계를 이용해 성적으로 착취하는 것을 말해요. 온라인 그루밍은 게임, SNS, 오픈채팅, 메신저 등 온라인 공간에서 이루어집니다. 우리나라도 2021년부터 아동·청소년을 대상으로 한 온라인 그루밍 행위를 처벌하는 법 규정이 시행되고 있어요.</p>
+<h3>온라인 그루밍의 5단계</h3>
+<table class="t"><tr><th>단계</th><th>이렇게 진행돼요</th><th>아이가 느끼는 것</th></tr><tr><td>① 접근</td><td>게임, SNS 댓글, 오픈채팅에서 외롭거나 고민 있어 보이는 아이에게 말을 걺</td><td>&quot;나랑 잘 맞는 사람이네&quot;</td></tr><tr><td>② 신뢰 쌓기</td><td>칭찬, 고민 상담, 게임 아이템·기프티콘 선물, 매일 연락</td><td>&quot;이 사람은 나를 진짜 이해해 줘&quot;</td></tr><tr><td>③ 고립시키기</td><td>&quot;부모님은 이해 못 해&quot;, &quot;우리 둘만의 비밀&quot;, 다른 메신저로 옮기기</td><td>&quot;엄마한텐 말 못 하지만 이 사람은 내 편&quot;</td></tr><tr><td>④ 성적 대화로 전환</td><td>장난처럼 수위를 조금씩 높이고, 사진·영상통화를 요구</td><td>&quot;싫은데… 거절하면 관계가 끝날까 봐&quot;</td></tr><tr><td>⑤ 통제·협박</td><td>받은 사진을 퍼뜨리겠다며 추가 사진, 돈, 만남을 요구</td><td>&quot;내 잘못이야, 아무한테도 말 못 해&quot;</td></tr></table>
+<p>가장 중요한 점은 <b>②~③단계에서 멈출수록 피해가 작다</b>는 거예요. 그리고 ⑤단계에 이르면 아이는 수치심과 죄책감 때문에 더더욱 말하지 못하게 됩니다. 부모가 그 침묵을 깨 줄 수 있어야 해요.</p>
+<h3>이런 변화가 보이면 관심을 가져 주세요</h3>
+<table class="t"><tr><th>아이의 변화</th><th>숨어 있을 수 있는 신호</th></tr><tr><td>휴대폰을 숨기거나 부모가 오면 화면을 끔</td><td>들키면 안 된다고 누군가 말했을 수 있음</td></tr><tr><td>출처를 모르는 아이템, 기프티콘, 선물</td><td>신뢰를 사기 위한 &#x27;선물 공세&#x27;일 수 있음</td></tr><tr><td>부모가 모르는 &#x27;나이 많은 친구&#x27; 이야기</td><td>온라인에서 만난 어른일 수 있음</td></tr><tr><td>새벽까지 접속, 처음 보는 메신저 앱 설치</td><td>상대가 대화 장소를 옮기도록 유도했을 수 있음</td></tr><tr><td>갑자기 불안·짜증, 휴대폰 알림에 깜짝 놀람</td><td>협박이나 압박을 받고 있을 수 있음</td></tr></table>
+<p class="small">※ 이 변화들은 사춘기의 자연스러운 모습일 수도 있어요. 하나만으로 단정하지 말고, 여러 신호가 겹치거나 갑자기 나타날 때 차분하게 대화를 시작하세요.</p>
+<div class="sum"><div class="lb">요약 &amp; 오늘 바로 해 볼 Action Step</div><p>오늘 아이에게 &quot;요즘 제일 많이 하는 게임(앱)이 뭐야? 엄마도 알려 줘&quot; 하고 물어보세요. 감시가 아니라 관심으로 시작하는 한마디가 모든 대화의 문을 엽니다.</p></div>
+</section>
+<section class="pb" id="ch2">
+<div class="ch-head compact"><div class="lab">제2장 · 대화 원칙</div><div class="big">금기어 → 공식</div><div class="sub">3대 금기어 vs 3단계 보호 공식</div><div class="desc">걱정이 클수록 말이 날카로워지기 쉬워요. 하지만 그 말이 아이의 입을 닫게 합니다.</div></div>
+<h3>부모가 무심코 하는 3대 금기어</h3>
+<table class="t"><tr><td>✕<b> 금기어</b></td><td>아이에게 들리는 말</td><td>✓ 이렇게 바꿔요</td></tr><tr><td>&quot;당장 휴대폰 압수야!&quot;</td><td>&quot;말하면 휴대폰을 뺏긴다&quot; → 다음엔 숨김</td><td>&quot;말해 줘서 고마워. 휴대폰 뺏으려는 게 아니라</td></tr></table>
+<p>같이 해결하려는 거야&quot;</p>
+<table class="t"><tr><td>&quot;그러게 왜 모르는 사람이랑 얘기했어!&quot;</td><td>&quot;이건 내 잘못이야&quot; → 수치심, 침묵</td><td>&quot;나쁜 건 너를 속인 어른이야. 너는 잘못한 게</td></tr></table>
+<p>없어&quot;</p>
+<table class="t"><tr><td>&quot;우리 애는 그런 애 아니야&quot; (무관심) / 몰래 감시만 하기</td><td>&quot;엄마는 내 세상을 몰라&quot; / &quot;엄마는 나를 못 믿어&quot;</td><td>&quot;요즘 온라인에서 어떤 일들이 있는지 같이 알아보자&quot;</td></tr></table>
+<p>연구와 상담 현장에서 반복해서 나오는 이야기가 있어요. 피해 아이들이 부모에게 말하지 못한 가장 큰 이유는 <b>&quot;혼날까 봐&quot;, &quot;휴대폰을 뺏길까 봐&quot;</b>였다는 거예요. 처벌이 두려운 아이는 위험보다 비밀을 택합니다.</p>
+<h3>아이를 지키는 3단계 보호 공식</h3>
+<p>1단계 · 관심 — 아이의 온라인 세상에 함께 들어가기</p>
+<p>어떤 게임을 하는지, 누구와 노는지, 요즘 유행하는 앱은 뭔지 <b>궁금해하는 태도</b>로 물어봐요. 직접 같이 해 보면 더 좋아요. 부모가 아는 세상이어야 이상한 점도 보여요.</p>
+<h4>&quot;이 게임 어떻게 하는 거야? 엄마한테 한 판만 알려 줄래?&quot;</h4>
+<p>2단계 · 규칙 — 일방적 금지가 아니라 함께 정하기</p>
+<p>휴대폰 사용 시간, 잠자기 전 거실 충전, 개인정보 올리지 않기, 처음 만난 사람과 따로 대화하지 않기 등을 <b>아이와 함께</b> 정해요. 스스로 만든 규칙은 훨씬 잘 지켜요.</p>
+<p>3단계 · 탈출구 — &quot;무슨 일이 있어도 말하면 함께 해결해&quot;</p>
+<p>가장 중요한 단계예요. 아이가 실수했더라도, 규칙을 어겼더라도 <b>위험한 일을 말해 주면 혼내지 않는다</b>는 약속을 미리 분명하게 해 두세요. 이 약속이 아이를 최악의 상황에서 꺼내 주는 비상구가 됩니다.</p>
+<p>&quot;네가 규칙을 어겼더라도, 무서운 일이 생기면 엄마한테 꼭 말해 줘. 그땐 절대 혼내지 않고 같이 해결할게.&quot;</p>
+<h3>나이별로 이렇게 이야기해요</h3>
+<table class="t"><tr><th>나이</th><th>이 시기 특징</th><th>대화의 초점</th></tr><tr><td>8~10세</td><td>게임·유튜브 시작, 온라인 친구 개념이 막 생김</td><td>&quot;모르는 사람과는 채팅하지 않아&quot;, &quot;이상한 메시지는 바로 엄마에게&quot;</td></tr><tr><td>11~13세</td><td>SNS·단톡방 활발, 외모·인정 욕구 커짐</td><td>&quot;칭찬과 선물 뒤의 목적&quot;, &quot;사진은 한 번 보내면 되돌릴 수 없어&quot;</td></tr><tr><td>14~16세</td><td>사생활 존중 욕구, 이성 관계 관심, 독립성</td><td>&quot;건강한 관계와 통제하는 관계의 차이&quot;, &quot;협박당해도 네 잘못이 아니야&quot;</td></tr></table>
+<div class="sum"><div class="lb">요약 &amp; 오늘 바로 해 볼 Action Step</div><p>관심 → 함께 정한 규칙 → 비상구 약속. 오늘 아이에게 3단계의 그 문장, &quot;무서운 일이 생기면 말해 줘. 절대 혼내지 않을게&quot;를 꼭 한 번 소리 내어 말해 주세요.</p></div>
+<div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_sns_shelf" data-hit="shop-sns" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/118XKOntroE-V3-GYa7QGYUSnZIdDGHzE/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+</section>
+<section class="pb" id="ch3">
+<div class="ch-head compact"><div class="lab">제3장 · 실전 처방 1</div><div class="big">대화 01 → 15</div><div class="sub">아이에게 가르칠 대처법 · 이런 메시지가 오면</div><div class="desc">아이와 함께 &quot;이런 메시지가 오면 어떻게 할까?&quot; 퀴즈처럼 읽어 보세요.</div></div>
+<h3>평소에 기억할 &#x27;온라인 안전 3원칙&#x27;</h3>
+<p><b>온라인에서 만난 사람은 실제로 누구인지 알 수 없다</b> — 프로필 사진, 나이, 성별은 얼마든지 꾸밀 수 있어요. <b>한 번 보낸 사진은 되돌릴 수 없다</b> — 상대 휴대폰에 저장되는 순간 내 손을 떠나요. <b>이상하면 멈추고, 캡처하고, 어른에게</b> — 혼자 해결하려 하지 않는 것이 가장 똑똑한 방법이에요.</p>
+<h4>실제로 이렇게 다가와요 (예시)</h4>
+<p>너 게임 진짜 잘한다 ㅋㅋ 나랑 팀 할래? <b>1일차</b></p>
+<p>요즘 무슨 고민 있어? 형한테는 다 말해도 돼 <b>5일차</b></p>
+<p>스킨 하나 사 줄게. 대신 부모님한텐 비밀~ <b>10일차</b></p>
+<p>여기 말고 ○○(다른 앱)에서 얘기하자. 거기가 편해 <b>14일차</b></p>
+<p>우리 친한데 사진 한 장만 보내 주면 안 돼? <b>20일차</b></p>
+<p class="hint">✕ 흔한 모습을 누르면 ✓ 바꾸는 방법이 펼쳐져요</p><div class="grp">[수상한 메시지] 대화 1~8</div>
+<details class="item"><summary><span class="no">01</span><span class="st"><b class="h">게임에서 만난 사람이 &quot;아이템(기프티콘) 줄게&quot;</b><div class="x">&quot;공짜면 좋지 뭐.&quot; / &quot;모르는 사람이랑 게임하지 마!&quot; (무조건 금지)</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">&quot;게임에서 이유 없이 비싼 걸 주는 사람은 대가를 바라는 경우가 많아. 선물을 받으면 갚아야 할 것 같은 마음이 들거든. 받기 전에 엄마한테 먼저 말해 줘.&quot;</div><div class="tip">&#x27;공짜 선물에는 이유가 있다&#x27;는 걸 경제 원리처럼 설명해 주면 아이가 쉽게 이해해요.</div></div></details>
+<details class="item"><summary><span class="no">02</span><span class="st"><b class="h">&quot;너 진짜 예쁘다(멋지다), 나이보다 성숙해&quot;</b><div class="x">&quot;칭찬받았으면 좋은 거지.&quot;</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">&quot;만난 적도 없는 어른이 외모나 &#x27;성숙하다&#x27;는 칭찬을 계속하는 건 좋은 신호가 아니야. 진짜 어른은 아이에게 그런 식으로 다가오지 않아.&quot;</div><div class="tip">평소 집에서 아이의 노력과 장점을 충분히 인정해 주세요. 인정 욕구가 채워진 아이는 낯선 사람의 칭찬에 덜 흔들려요.</div></div></details>
+<details class="item"><summary><span class="no">03</span><span class="st"><b class="h">&quot;우리 다른 앱으로 옮겨서 얘기하자&quot;</b><div class="x">&quot;어디서 얘기하든 똑같지.&quot;</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">&quot;대화 장소를 옮기자는 건 다른 사람 눈을 피하려는 거야. 특히 대화가 사라지는 앱이나 비밀 채팅으로 옮기자고 하면 바로 대화를 멈추고 엄마한테 알려 줘.&quot;</div><div class="tip">그루밍에서 가장 자주 나타나는 신호 중 하나예요. 아이 휴대폰에 처음 보는 메신저가 생겼다면 다그치지 말고 &quot;이건 어떤 앱이야?&quot; 하고 자연스럽게 물어보세요.</div></div></details>
+<details class="item"><summary><span class="no">04</span><span class="st"><b class="h">&quot;몇 살이야? 어디 살아? 학교 어디야?&quot;</b><div class="x">&quot;친해지려고 물어보는 거겠지.&quot;</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">&quot;이름, 학교, 사는 동네, 학원, 전화번호는 온라인에서 절대 알려 주지 않아. 교복 입은 사진이나 집 근처 사진도 위치를 알려 줄 수 있어.&quot;</div><div class="tip">아이와 함께 SNS 프로필을 살펴보며 학교 이름, 교복, 위치 태그가 노출돼 있지 않은지 점검해 보세요(대화 18).</div></div></details>
+<details class="item"><summary><span class="no">05</span><span class="st"><b class="h">&quot;부모님한텐 비밀로 하자. 어른들은 이해 못 해&quot;</b><div class="x">&quot;사춘기니까 비밀 하나쯤은 있을 수 있지.&quot;</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">&quot;너와 부모 사이를 떼어 놓으려는 사람은 너를 위하는 사람이 아니야. &#x27;비밀로 하자&#x27;는 말이 나오면 그때가 엄마한테 말해야 할 때야.&quot;</div><div class="tip">&quot;엄마는 이해 못 해&quot;라는 말에 아이가 공감하지 않도록, 평소 아이의 고민을 판단 없이 들어 주는 시간을 가져 주세요.</div></div></details>
+<details class="item"><summary><span class="no">06</span><span class="st"><b class="h">&quot;얼굴 사진 보내 줘&quot; / &quot;영상통화 하자&quot;</b><div class="x">&quot;얼굴 정도는 괜찮지 않아?&quot;</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">&quot;온라인에서만 아는 사람에게는 얼굴 사진도, 영상통화도 하지 않아. 영상통화는 상대가 몰래 녹화할 수 있어.&quot;</div><div class="tip">영상통화를 녹화해 협박하는 이른바 &#x27;몸캠 피싱&#x27;은 남자아이들도 많이 피해를 입어요. 성별과 관계없이 꼭 알려 주세요.</div></div></details>
+<details class="item"><summary><span class="no">07</span><span class="st"><b class="h">&quot;만나서 맛있는 거 사 줄게&quot;</b><div class="x">&quot;친구랑 같이 가면 괜찮겠지.&quot;</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">&quot;온라인에서 만난 사람을 실제로 만나는 건 절대 혼자, 몰래 하지 않아. 만나자는 말이 나오면 바로 엄마한테 말해 줘.&quot;</div><div class="sos"><b> 아이가 이미 만나러 나갔거나, 만남 약속을 했다는 것을 알게 되면 바로 112에 신고하세요</b></div></div></details>
+<details class="item"><summary><span class="no">08</span><span class="st"><b class="h">&quot;모델(연습생) 해 볼래? 프로필 사진 보내 봐&quot;</b><div class="x">&quot;기회일 수도 있잖아!&quot;</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">&quot;진짜 기획사는 DM으로 아이에게 몰래 사진을 요구하지 않아. 부모와 함께 공식적인 방법으로 연락해. 이런 제안은 무조건 엄마와 먼저 확인하자.&quot;</div><div class="tip">외모와 꿈에 관심이 많은 시기를 노리는 수법이에요. 아이의 꿈을 무시하지 말고 &quot;진짜인지 같이 확인해 보자&quot;며 편이 되어 주세요.</div></div></details>
+<div class="grp">[이미 일이 생겼을 때] 대화 9~15</div>
+<details class="item"><summary><span class="no">09</span><span class="st"><b class="h">몸 사진(신체 사진)을 보내 달라고 할 때</b><div class="x">&quot;싫다고 하면 친구 관계가 끝날 텐데…&quot; 하며 아이 혼자 고민하게 두기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">&quot;그런 요구는 무조건 거절해. 대답하지 말고 대화 화면을 캡처한 다음 바로 엄마한테 보여 줘. 너를 진짜 좋아하는 사람은 그런 걸 요구하지 않아.&quot;</div><div class="tip">아동·청소년에게 성적인 사진을 요구하는 것 자체가 범죄가 될 수 있어요. 아이에게 &quot;거절해도 너는 아무 잘못이 없다&quot;는 것을 분명히 알려 주세요.</div></div></details>
+<details class="item"><summary><span class="no">10</span><span class="st"><b class="h">이미 보낸 사진을 퍼뜨리겠다고 협박할 때</b><div class="x">&quot;그러게 왜 보냈어!&quot;</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">&quot;네 잘못이 아니야. 나쁜 건 협박하는 사람이야. 돈이나 사진을 더 보내지 말고, 대화를 지우지 말고, 지금 바로 엄마랑 신고하자. 엄마가 끝까지 함께할게.&quot;</div><div class="tip">요구를 들어줘도 협박은 끝나지 않고 더 커지는 경우가 많아요. 혼자 해결하려다 피해가 커지기 전에 어른과 경찰이 나서야 해요.</div><div class="sos"><b> 즉시 112 신고. 대화를 지우거나 계정을 탈퇴하기 전에 반드시 증거부터 남기기(대화 25)</b></div></div></details>
+<details class="item"><summary><span class="no">11</span><span class="st"><b class="h">단톡방에 누군가의 사진·영상이 올라왔을 때</b><div class="x">&quot;재미로 보는 건데 뭐 어때.&quot; / 보고만 있기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">&quot;그런 사진은 저장하지도, 다른 사람에게 보내지도 않아. 퍼뜨리는 것도 범죄가 될 수 있어. 대신 선생님이나 엄마에게 알려서 그 친구를 도와주자.&quot;</div><div class="tip">&quot;나만 안 하면 되지&quot;가 아니라 &quot;알리는 것이 친구를 돕는 것&quot;이라는 걸 알려 주세요. 알린 아이가 보복당하지 않도록 학교와 신중하게 소통하세요.</div></div></details>
+<details class="item"><summary><span class="no">12</span><span class="st"><b class="h">친구 얼굴을 합성한 사진(딥페이크)을 봤을 때</b><div class="x">&quot;진짜도 아닌데 장난이지.&quot;</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">&quot;합성 사진도 진짜 사진과 똑같이 친구에게 큰 상처를 줘. 만들거나 퍼뜨리는 건 물론이고, 갖고 있거나 보는 것도 처벌받을 수 있는 범죄야. 절대 저장하지 말고 어른에게 알려.&quot;</div><div class="tip">우리나라는 성적 허위영상물에 대한 처벌을 계속 강화해 왔어요. &quot;장난&quot;이라는 말로 넘어가지 않도록 분명하게 알려 주세요.</div></div></details>
+<details class="item"><summary><span class="no">13</span><span class="st"><b class="h">또래가 &quot;장난이야&quot; 하며 성적인 말이나 사진을 보낼 때</b><div class="x">&quot;친구끼리 장난인데 예민하게 굴지 마.&quot;</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">&quot;내가 불편하면 그건 장난이 아니야. &#x27;그런 거 보내지 마&#x27;라고 분명히 말하고, 계속되면 캡처해서 엄마나 선생님께 알려도 돼.&quot;</div><div class="tip">또래 사이의 일도 학교폭력이나 범죄가 될 수 있어요. 학교폭력 관련 상담·신고는 117로도 할 수 있어요.</div></div></details>
+<details class="item"><summary><span class="no">14</span><span class="st"><b class="h">라이브 방송 중 이상한 요청이나 후원을 받을 때</b><div class="x">&quot;후원받으면 좋은 거 아니야?&quot;</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">&quot;방송 중에 옷이나 자세, 특정 행동을 요구하면서 후원하는 사람이 있으면 바로 방송을 끄고 엄마한테 말해 줘. 돈을 준다고 해도 따르지 않아.&quot;</div><div class="tip">아이가 라이브 방송을 한다면 연령 제한과 공개 범위를 함께 확인하고, 처음에는 부모가 옆에서 지켜봐 주세요.</div></div></details>
+<details class="item"><summary><span class="no">15</span><span class="st"><b class="h">친구가 온라인에서 만난 사람을 만나러 간다고 할 때</b><div class="x">&quot;친구 일이니까 모른 척해야지.&quot;</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">&quot;친구가 위험할 수 있으니까 말리는 게 진짜 친구야. 말려도 간다면 어른에게 알리는 건 고자질이 아니라 친구를 지키는 일이야.&quot;</div><div class="tip">&#x27;고자질&#x27;과 &#x27;도움 요청&#x27;의 차이를 알려 주세요. 누군가 다칠 수 있는 일을 알리는 건 용기 있는 행동이에요.</div><div class="say">요약 &amp; 오늘 바로 해 볼 Action Step</div><div class="say">&quot;멈추고, 캡처하고, 어른에게.&quot; 오늘 아이와 함께 휴대폰 화면 캡처하는 방법을 확인하고, 이상한 메시지가 오면 이 세 단계를 하자고 약속해 보세요.</div></div></details>
+<div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_sns_shelf" data-hit="shop-sns" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/118XKOntroE-V3-GYa7QGYUSnZIdDGHzE/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+</section>
+<section class="pb" id="ch4">
+<div class="ch-head compact"><div class="lab">제4장 · 실전 처방 2</div><div class="big">대화 16 → 30</div><div class="sub">부모가 할 예방과 대응 · 미리 하고, 침착하게</div><div class="desc">평소의 작은 습관이 예방이 되고, 그 순간의 첫마디가 아이를 지킵니다.</div></div>
+<div class="grp">[평소 예방] 대화 16~23</div>
+<details class="item"><summary><span class="no">16</span><span class="st"><b class="h">아이가 하는 게임·앱, 부모도 한 번 해 보기</b><div class="x">&quot;그런 건 애들이나 하는 거지.&quot; 하고 관심 두지 않기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">&quot;이 게임 채팅은 어떻게 하는 거야? 모르는 사람이랑도 얘기할 수 있어?&quot; 아이에게 배우는 자세로 직접 해 보세요.</div><div class="tip">채팅 기능, 친구 추가 방식, 선물 기능을 알면 어디서 위험이 생길 수 있는지 보여요. 아이도 부모가 자기 세상에 관심 갖는 걸 생각보다 좋아해요.</div></div></details>
+<details class="item"><summary><span class="no">17</span><span class="st"><b class="h">가족 디지털 약속 함께 만들기</b><div class="x">&quot;오늘부터 휴대폰 하루 1시간만!&quot; (일방적 통보)</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">&quot;우리 가족 휴대폰 규칙을 같이 정해 보자. 엄마 아빠도 지킬게.&quot; 잠자기 전 거실 충전, 식사 중 휴대폰 내려놓기, 새 앱은 함께 확인하기 등을 정해요.</div><div class="tip">밤늦은 시간은 그루밍 대화가 깊어지기 쉬운 시간이에요. &#x27;잠잘 땐 휴대폰은 거실에서 충전&#x27;은 가장 효과적인 규칙 중 하나예요. 부모도 함께 지켜야 아이가 따라요.</div></div></details>
+<details class="item"><summary><span class="no">18</span><span class="st"><b class="h">SNS 프로필, 아이와 함께 점검하기</b><div class="x">아이 몰래 계정을 뒤져 보기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">&quot;네 계정이 다른 사람에게 어떻게 보이는지 같이 확인해 볼까?&quot; 비공개 설정, 위치 정보 끄기, 학교·교복· 실명 노출, 모르는 팔로워를 함께 점검해요.</div><div class="tip">부모 계정으로 아이 프로필을 &#x27;남이 보는 화면&#x27;으로 확인해 보면 아이도 위험성을 실감해요.</div></div></details>
+<details class="item"><summary><span class="no">19</span><span class="st"><b class="h">자녀 보호 기능, 몰래가 아니라 합의해서</b><div class="x">아이 모르게 감시 앱을 설치하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">휴대폰과 게임에 있는 연령 제한, 채팅 제한, 앱 설치 승인 같은 자녀 보호 기능을 나이에 맞게, 아이에게 이유를 설명하고 설정해요.</div><div class="tip">몰래 감시하다 들키면 신뢰가 무너지고, 아이는 더 교묘하게 숨기게 돼요. 나이가 들수록 제한을 하나씩 풀어 주며 &quot;네가 잘 지켜서 믿고 풀어 주는 거야&quot;라고 말해 주세요.</div></div></details>
+<details class="item"><summary><span class="no">20</span><span class="st"><b class="h">&quot;오늘 온라인에서 재밌었던 일 있어?&quot; 대화 습관</b><div class="x">&quot;휴대폰 그만해!&quot;만 반복하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">학교 이야기 묻듯이 온라인 이야기도 물어봐 주세요. &quot;오늘 게임에서 재밌는 일 있었어?&quot;, &quot;요즘 유행하는 영상 뭐야?&quot;</div><div class="tip">평소에 사소한 온라인 이야기를 나누던 아이가 이상한 일이 생겼을 때도 말해요. 대화의 길은 위기 전에 닦아 두어야 해요.</div></div></details>
+<details class="item"><summary><span class="no">21</span><span class="st"><b class="h">아이가 &#x27;온라인 친구&#x27; 이야기를 할 때</b><div class="x">&quot;그 사람 위험해! 당장 차단해!&quot;</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">&quot;그 친구는 어떻게 알게 됐어? 몇 살이래? 무슨 얘기를 주로 해?&quot; 판단을 잠시 미루고 궁금해하며 들어요.</div><div class="tip">처음부터 반대하면 아이는 그 친구를 감추게 돼요. 이야기를 들으며 대화 1~8의 신호(선물, 비밀, 앱 이동, 사진 요구)가 있는지 살펴보세요.</div></div></details>
+<details class="item"><summary><span class="no">22</span><span class="st"><b class="h">게임 아이템·기프티콘 주고받는 규칙</b><div class="x">&quot;네 돈이니까 알아서 해.&quot;</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">&quot;모르는 사람에게 선물을 받거나 주기 전에는 꼭 엄마한테 먼저 말하기&quot;를 가족 규칙으로 정해요.</div><div class="tip">선물은 그루밍의 대표적인 &#x27;신뢰 쌓기&#x27; 도구예요. 아이 계정에 출처 모를 아이템이 생겼다면 혼내지 말고 &quot;이건 누가 준 거야?&quot; 하고 물어보세요.</div></div></details>
+<details class="item"><summary><span class="no">23</span><span class="st"><b class="h">아이가 휴대폰을 숨기기 시작할 때</b><div class="x">휴대폰을 빼앗아 메시지를 다 읽어 보기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">&quot;요즘 휴대폰 볼 때 좀 긴장한 것 같던데, 혹시 신경 쓰이는 일 있어? 엄마는 혼내려는 게 아니라 걱정돼서 그래.&quot;</div><div class="tip">사춘기의 사생활 욕구일 수도 있고, 누군가의 압박일 수도 있어요. 다른 신호(1장 표)가 함께 보인다면 차분히 대화를 시도하고, 위험이 의심되면 전문 상담을 받아 보세요.</div></div></details>
+<div class="grp">[일이 생겼을 때] 대화 24~30</div>
+<details class="item"><summary><span class="no">24</span><span class="st"><b class="h">아이가 털어놓았을 때, 부모의 첫마디</b><div class="x">&quot;어떻게 그럴 수가 있어!&quot; / &quot;왜 이제 말해!&quot; (놀람과 분노를 그대로 쏟기)</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">&quot;말해 줘서 정말 고마워. 많이 무서웠지. 네 잘못이 아니야. 이제부터는 엄마 아빠가 함께 해결할게.&quot;</div><div class="tip">부모의 첫 반응이 아이가 나머지 이야기를 할지 결정해요. 속이 타들어 가도 숨을 한 번 고르고, 질문보다 안심시키는 말을 먼저 해 주세요.</div></div></details>
+<details class="item"><summary><span class="no">25</span><span class="st"><b class="h">증거부터 남기기</b><div class="x">화가 나서 대화를 지우고, 앱을 삭제하고, 계정을 탈퇴하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">대화 내용 전체, 상대의 아이디·닉네임·프로필 화면, 프로필 주소(URL), 주고받은 날짜와 시간, 송금 내역을 캡처하고 저장해요. 그 다음에 차단·신고합니다.</div><div class="tip">증거가 사라지면 수사와 삭제 지원이 어려워져요. 아이 휴대폰 화면을 다른 휴대폰으로 촬영해 두는 것도 방법이에요. 다만 아이의 성적인 사진 자체를 부모가 따로 복사·전송하지는 말고, 경찰에 안내를 받으세요.</div></div></details>
+<details class="item"><summary><span class="no">26</span><span class="st"><b class="h">가해자에게 직접 따지거나 돈을 보내지 않기</b><div class="x">&quot;내가 부모다, 너 가만 안 둬!&quot; 메시지 보내기 / 협박 금액을 대신 송금하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">가해자와 직접 연락하지 말고, 요구에 응하지 말고, 바로 경찰의 도움을 받아요.</div><div class="tip">직접 연락하면 가해자가 증거를 지우고 사라지거나, 협박이 더 거세질 수 있어요. 돈을 보내도 유포를 막는다는 보장이 없고 추가 요구로 이어지는 경우가 많아요.</div></div></details>
+<details class="item"><summary><span class="no">27</span><span class="st"><b class="h">신고하기</b><div class="x">&quot;소문날까 봐&quot; 신고를 미루기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">긴급하면 112에 바로 신고하고, 경찰청 사이버범죄 신고 시스템을 이용할 수도 있어요. 학교 친구와 관련된 일이라면 학교와 117(학교폭력 신고·상담)에도 알릴 수 있어요.</div><div class="tip">아동·청소년 대상 성범죄 수사는 피해자 보호를 위한 절차가 있어요. 신고할 때 아이의 신원 보호에 대해 궁금한 점을 함께 물어보세요.</div></div></details>
+<details class="item"><summary><span class="no">28</span><span class="st"><b class="h">퍼진 사진·영상, 삭제 지원 받기</b><div class="x">부모가 혼자 사이트마다 찾아다니며 지우려 하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">한국여성인권진흥원의 디지털성범죄피해자지원센터는 피해 촬영물 삭제 지원과 상담을 하고 있어요. 방송통신심의위원회에도 불법 촬영물 삭제·차단 요청을 할 수 있어요.</div><div class="tip">부모가 직접 영상을 찾아보는 과정 자체가 큰 상처가 될 수 있어요. 전문기관에 맡기세요. 지원 내용과 연락처는 각 기관 누리집에서 최신 정보를 확인하세요.</div></div></details>
+<details class="item"><summary><span class="no">29</span><span class="st"><b class="h">사건 이후, 아이 마음 돌보기</b><div class="x">&quot;이제 다 끝났으니 잊어.&quot; / 벌로 휴대폰을 오래 빼앗기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">&quot;힘든 일 겪고도 말해 준 너는 정말 용기 있는 사람이야. 마음이 힘들면 언제든 이야기해 줘.&quot; 평소처럼 대하되 아이의 감정 변화를 세심하게 살펴요.</div><div class="tip">불면, 등교 거부, 자책, 우울이 이어지면 청소년상담 <b>1388</b>, 지역 청소년상담복지센터, 소아청소년정신건강의학과의 도움을 받으세요.</div><div class="sos"><b> 아이가 &quot;죽고 싶다&quot;고 하거나 자해 신호를 보이면 즉시 112·119 또는 전문가의 도움을 받으세요</b></div></div></details>
+<details class="item"><summary><span class="no">30</span><span class="st"><b class="h">우리 아이가 공유하거나 합성한 쪽이라면</b><div class="x">&quot;애들 장난인데 뭘 그렇게까지.&quot; / 덮고 넘어가기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">&quot;네가 한 행동이 친구에게 얼마나 큰 상처인지, 그리고 범죄가 될 수 있다는 걸 알아야 해. 엄마도 같이 책임지고 바로잡을게.&quot;</div><div class="tip">덮어 주는 것이 아이를 지키는 게 아니에요. 잘못을 인정하고, 피해 회복에 협조하고, 필요하면 전문 교육과 상담을 받게 하는 것이 아이의 미래를 지키는 길이에요.</div></div></details>
+<h3>상황별 대화법 30선 요약표</h3>
+<table class="t"><tr><th>영역</th><th>핵심 한마디</th></tr><tr><td>수상한 메시지 (1~8)</td><td>&quot;공짜 선물엔 이유가 있어&quot; / &quot;비밀로 하자, 앱 옮기자는 순간이 말할 때야&quot;</td></tr><tr><td>일이 생겼을 때 (9~15)</td><td>&quot;멈추고, 캡처하고, 어른에게&quot; / &quot;협박당해도 네 잘못이 아니야&quot;</td></tr><tr><td>평소 예방 (16~23)</td><td>&quot;감시 말고 관심&quot; / &quot;규칙은 함께, 잠잘 땐 거실 충전&quot;</td></tr><tr><td>부모의 대응 (24~30)</td><td>&quot;말해 줘서 고마워&quot; / &quot;증거 먼저, 직접 연락·송금 금지, 바로 신고&quot;</td></tr></table>
+<div class="sum"><div class="lb">요약 &amp; 오늘 바로 해 볼 Action Step</div><p>오늘 저녁, 가족 모두 잠자기 전 휴대폰을 거실에서 충전하는 것부터 시작해 보세요. 엄마 아빠가 먼저 내려놓는 모습이 가장 좋은 규칙이 됩니다.</p></div>
+<div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_sns_shelf" data-hit="shop-sns" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/118XKOntroE-V3-GYa7QGYUSnZIdDGHzE/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+<p id="a31549">우리 가족 온라인 안전 약속 20</p>
+<p class="small">건강마컨 · 맘들의 정보터 · 아이와 함께 고쳐 쓰고, 서명해서 붙여 두세요</p>
+<div class="grp">내 정보 지키기</div>
+<p class="numl"><b>01</b> 이름·학교·주소·전화번호는 알려 주지 않아요.</p>
+<p class="numl"><b>02</b> 교복·집 근처 사진, 위치 태그는 올리지 않아요.</p>
+<p class="numl"><b>03</b> 내 계정은 비공개로, 아는 사람만 친구로 해요.</p>
+<p class="numl"><b>04</b> 비밀번호는 가족 외에 누구에게도 알려 주지 않아요.</p>
+<div class="grp">수상한 신호 알아채기</div>
+<p class="numl"><b>05</b> 이유 없는 선물·아이템은 받기 전에 말해요.</p>
+<p class="numl"><b>06</b> &quot;비밀로 하자&quot;는 말이 나오면 바로 말해요.</p>
+<p class="numl"><b>07</b> 다른 앱으로 옮기자고 하면 대화를 멈춰요.</p>
+<p class="numl"><b>08</b> 외모 칭찬, 사진 요구는 위험 신호예요.</p>
+<p class="numl"><b>09</b> 온라인 친구를 몰래 만나지 않아요.</p>
+<div class="grp">사진과 영상</div>
+<p class="numl"><b>10</b> 한 번 보낸 사진은 되돌릴 수 없어요.</p>
+<p class="numl"><b>11</b> 모르는 사람과는 영상통화를 하지 않아요.</p>
+<div class="grp">친구를 지키기</div>
+<p class="numl"><b>12</b> 다른 사람 사진은 허락 없이 올리거나 보내지 않아요.</p>
+<p class="numl"><b>13</b> 합성·불법 사진은 저장도, 공유도 하지 않아요.</p>
+<p class="numl"><b>14</b> 친구가 위험하면 어른에게 알리는 게 진짜 우정이에요.</p>
+<div class="grp">무슨 일이 생기면</div>
+<p class="numl"><b>15</b> 멈추고, 캡처하고, 어른에게!</p>
+<p class="numl"><b>16</b> 협박받아도 돈·사진을 보내지 않아요.</p>
+<p class="numl"><b>17</b> 대화를 지우기 전에 엄마 아빠에게 보여 줘요.</p>
+<p class="numl"><b>18</b> 무슨 일이 있어도 네 잘못이 아니야.</p>
+<div class="grp">엄마 아빠의 약속</div>
+<p class="numl"><b>19</b> 말해 주면 혼내지 않고 함께 해결할게.</p>
+<p class="numl"><b>20</b> 엄마 아빠도 가족 규칙을 함께 지킬게.</p>
+<p class="small">🚨<b> 112</b> 긴급 신고 · <b>117</b> 학교폭력 신고·상담 📞<b> 1388</b> 청소년 고민 상담 아이 서명 <span class="blank"></span> · 부모 서명 <span class="blank"></span></p>
+<p>위험 신호 &amp; 대응 체크리스트</p>
+<p class="small">한 달에 한 번, 최근 2주를 떠올리며 확인해 보세요 · 확인한 날 <span class="blank"></span></p>
+<h4>① 아이에게 이런 변화가 있나요? (여러 개가 겹치면 대화를 시작하세요)</h4>
+<p><label class="ck"><input type="checkbox">부모가 다가가면 휴대폰 화면을 끄거나 숨긴다</label></p>
+<p><label class="ck"><input type="checkbox">출처를 모르는 아이템, 기프티콘, 선물, 돈이 생겼다</label></p>
+<p><label class="ck"><input type="checkbox">부모가 모르는 &#x27;나이 많은 친구&#x27; 이야기를 한다</label></p>
+<p><label class="ck"><input type="checkbox">처음 보는 메신저나 대화가 사라지는 앱을 설치했다</label></p>
+<p><label class="ck"><input type="checkbox">밤늦게까지 몰래 휴대폰을 한다</label></p>
+<p><label class="ck"><input type="checkbox">휴대폰 알림에 유난히 놀라거나 불안해한다</label></p>
+<p><label class="ck"><input type="checkbox">갑자기 우울하거나 짜증이 늘고, 친구</label>·가족을 피한다</p>
+<p><label class="ck"><input type="checkbox">&quot;나 같은 건…&quot; 하며 자책하는 말이 늘었다</label></p>
+<h4>② 우리 집 예방 준비</h4>
+<p><label class="ck"><input type="checkbox">아이가 주로 쓰는 게임</label>·앱과 그 채팅 기능을 알고 있다</p>
+<p><label class="ck"><input type="checkbox">아이와 함께 정한 가족 디지털 약속이 있다</label></p>
+<p><label class="ck"><input type="checkbox">아이 SNS가 비공개이고 위치</label>·학교 정보가 노출되지 않는다</p>
+<p><label class="ck"><input type="checkbox">나이에 맞는 자녀 보호 기능을 아이와 합의해 설정했다</label></p>
+<p><label class="ck"><input type="checkbox">&quot;말하면 혼내지 않는다&quot;는 약속을 아이에게 분명히 했다</label></p>
+<h4>③ 일이 생겼을 때 대응 순서</h4>
+<table class="t"><tr><th>1</th><th>아이 안심시키기 — &quot;말해 줘서 고마워, 네 잘못이 아니야&quot;</th></tr><tr><td>2</td><td>증거 남기기 — 대화 전체, 상대 아이디·프로필·URL, 날짜·시간, 송금 내역 캡처</td></tr><tr><td>3</td><td>가해자와 직접 연락하지 않기, 돈·사진 요구에 응하지 않기</td></tr><tr><td>4</td><td>112 신고 (학교 관련이면 학교·117에도 알리기)</td></tr><tr><td>5</td><td>유포 우려 시 디지털성범죄피해자지원센터 등 전문기관에 삭제 지원 요청</td></tr><tr><td>6</td><td>아이 마음 돌보기 — 1388, 청소년상담복지센터, 전문의 상담</td></tr></table>
+<p class="small">※ 이 체크리스트는 진단 도구가 아니라 아이의 온라인 안전을 돌아보기 위한 참고용입니다. 신호가 있다고 해서 피해를 단정하지 말고, 아이를 의심하거나 추궁하는 데 사용하지 마세요. 위험이 의심되면 경찰과 전문기관의 도움을 받으세요.</p>
+</section>
+<section class="pb" id="end">
+<h2 class="pt">에필로그 · 휴대폰을 빼앗는 대신, 마음의 문을 열어 두세요</h2>
+<p>이 책을 덮으며 아이의 휴대폰을 당장 빼앗고 싶은 마음이 드셨을지도 몰라요. 그 마음, 충분히 이해해요.</p>
+<p>하지만 아이들이 살아갈 세상에서 온라인은 피할 수 없는 공간이에요. 우리가 할 수 있는 건 그 세상을 없애는 게 아니라, 아이가 <b>위험을 알아보는 눈</b>과 <b>도움을 청할 수 있는 어른</b>을 갖게 해 주는 거예요.</p>
+<div class="mentor"><div class="lb">멘토의 마지막 한마디</div><p>그루밍 가해자가 가장 먼저 끊으려는 것은 <b>아이와 부모 사이의 연결</b>이에요. 그러니 부모가 할 수 있는 가장 강력한 예방은 그 연결을 단단하게 지키는 것입니다. 오늘 아이에게 건네는 &quot;요즘 뭐가 재밌어?&quot; 한마디가 그 시작이에요.</p></div>
+</section>
+<section class="pb" id="s8">
+<h2 class="pt">자주 묻는 질문</h2>
+<div class="faq"><div class="q">Q. 아이 휴대폰을 몰래 봐도 될까요?</div><p class="a">A. 생명이나 안전이 걸린 긴급한 상황이라면 확인이 필요할 수 있어요. 하지만 평소에 몰래 보는 것은 신뢰를 무너뜨리고 아이를 더 숨게 만들 수 있어요. 나이가 어릴수록 &quot;엄마가 가끔 같이 볼 거야&quot;라고 미리 알리고, 나이가 들수록 대화 중심으로 바꿔 가는 것을 권해요.</p><div class="q">Q. 남자아이도 피해를 입나요?</div><p class="a">A. 네. 영상통화를 녹화해 협박하는 수법 등은 남자아이들도 많이 피해를 입는 것으로 알려져 있어요. &quot;남자애니까 괜찮겠지&quot;라는 생각은 아이를 더 말하기 어렵게 만들어요. 성별과 관계없이 똑같이 알려 주세요.</p><div class="q">Q. 이런 이야기를 꺼내면 아이가 &quot;엄마 이상해&quot;라며 피해요.</div><p class="a">A. 정면으로 꺼내기보다 뉴스, 드라마, 친구 이야기를 계기로 &quot;만약 너라면 어떻게 할 것 같아?&quot; 하고 가볍게 물어보세요. 한 번에 다 하려 하지 말고, 짧은 대화를 여러 번 나누는 것이 효과적이에요.</p><div class="q">Q. 몇 살부터 SNS를 허락해야 할까요?</div><p class="a">A. 각 서비스마다 가입 가능 연령이 정해져 있으니 먼저 확인하세요. 나이보다 중요한 건 아이가 이 책의 안전 약속을 이해하고 지킬 수 있는지예요. 처음에는 비공개 계정, 부모와 함께 설정하기 등 단계적으로 시작해 보세요.</p></div>
+</section>
+<section class="pb" id="s9">
+<h2 class="pt">이용 안내</h2>
+<p>1. 이 책은 2026년 10월 기준으로 널리 알려진 아동·청소년 디지털 안전교육 원칙과 공공기관의 디지털 성범죄 예방 안내를 바탕으로, 8~16세 자녀를 둔 부모가 가정에서 활용할 수 있는 대화법과 대응 방법을 정리한 교육 참고 자료입니다.</p>
+<p>2. 대화 예시는 한 가지 방법을 보여 주기 위한 것이며, 아이의 나이, 성숙도, 성향, 가정 상황에 맞게 자유롭게 바꿔 쓰십시오.</p>
+<p>3. 이 책에서 언급한 법령, 처벌 규정, 신고·상담 기관과 번호, 앱·서비스 기능은 작성 시점 기준이며 이후 변경될 수 있습니다. 이용 전 경찰청, 관련 기관 누리집 등 공식 채널에서 최신 내용을 확인하십시오.</p>
+<p>4. 이 책은 법률 자문이 아닙니다. 구체적인 사건의 법적 판단이나 대응은 경찰, 변호사 등 전문가와 상의하십시오.</p>
+<p>5. 부록의 체크리스트는 진단 도구가 아니며, 아이를 의심하거나 추궁하는 데 사용하지 마십시오.</p>
+<p>6. 피해가 의심되거나 아이가 불안·우울·자해 등 마음의 어려움을 보인다면, 경찰 신고와 함께 청소년 상담기관이나 소아청소년정신건강의학과 등 전문가의 도움을 받으십시오.</p>
+<p>[면책조항 및 안내 고지]</p>
+<p>본 전자책은 2026년 10월 기준 공개된 아동·청소년 디지털 안전교육 원칙과 온라인 그루밍·디지털 성범죄 예방 관련 일반 정보를 바탕으로, 보호자의 이해와 가정 내 예방 교육을 돕기 위해 작성된 <b>일반 교육용 참고 자료</b>입니다. 본서의 내용은 경찰의 수사, 변호사의 법률 상담, 피해자 지원기관의 전문 지원, 아동·청소년 심리 전문가의 평가와 치료를 <b>대신할 수 없습니다</b>. 아이의 나이, 성향, 환경에 따라 효과는 다르게 나타날 수 있으며, 본서의 방법이 범죄 피해를 예방한다고 <b>보장하지 않습니다</b>. 아이가 협박, 성적 착취, 만남 요구 등 위험에 처해 있거나 그렇게 의심되는 경우, <b>본서를 참고하기에 앞서 즉시 112에 신고</b>하고 경찰 및 관계 기관의 안내에 따르십시오. 아이에게 자해나 극단적 선택의 위험이 보이는 경우 즉시 112·119 등 긴급 도움을 요청하십시오. 본서에 소개된 법령, 기관, 연락처, 서비스 명칭과 기능은 작성 시점 기준이며 이후 변경될 수 있습니다.</p>
+</section>
+<section class="pb" id="s10">
+<h2 class="pt">책임 및 저작권 안내</h2>
+<p>1. 저자와 출판 레이블은 정보의 정확성을 위해 노력하였으나, 이 책의 내용을 근거로 한 개인의 판단과 교육·대응 방식, 그리고 그로 인해 발생한 결과에 대해 법적 책임을 지지 않습니다. 아이의 안전과 관련한 판단이 필요한 경우 반드시 경찰 및 전문기관과 상담하십시오.</p>
+<p>2. 책 속의 배너와 링크는 저자가 운영하는 채널 및 판매처로 연결되며, 링크 이동 후의 상품 정보·가격·구매 조건은 각 판매 페이지의 안내가 우선합니다. 이 책의 본문 내용은 특정 상품의 효능이나 효과를 보증하지 않으며, 어떤 상품이나 앱도 보호자의 관심과 안전교육을 대신하지 않습니다.</p>
+<p>3. 이 책의 저작권은 건강마컨에게 있으며, 개인적 이용(가정 내 인쇄 및 안전 약속 카드 인쇄 포함)을 제외한 무단 복제·배포· 재판매·공중송신·2차 가공을 금합니다.</p>
+<p>4. 내용 오류나 개선 의견이 있으시면 맘들의 정보터 채널로 알려주십시오. 확인 후 개정판에 반영하겠습니다.</p>
+<p>《우리 아이 SNS·게임 속 낯선 어른》</p>
+<p>&quot;게임에서 만난 형이 기프티콘 준대.&quot; 온라인 그루밍 예방 부모 가이드 30가지 지은이 건강마컨 · 펴낸곳 맘들의 정보터 2026년 10월 기준 초판 ⓒ 건강마컨. All rights reserved.</p>
+</section>
+<div id="guide"><div class="gbox"></div></div><script>window.SHELF={"ch": "jungbo", "short": "정보터 책장"};</script><script>
+(function(){
+  var C = window.SHELF, NS = /localhost|127\.0\.0\.1|^$/.test(location.hostname) ? 'oxy-books-test' : 'oxy-books';
+  function hit(k){ try { fetch('https://abacus.jasoncameron.dev/hit/' + NS + '/' + C.ch + '-' + k, {mode:'cors', keepalive:true}).catch(function(){}); } catch(e){} }
+  window.shelfHit = hit;
+  var ua = navigator.userAgent;
+  var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  var android = /Android/i.test(ua), ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var kakao = /KAKAOTALK/i.test(ua);
+  var inapp = kakao || /Instagram|FBAN|FBAV|FB_IAB|NAVER\(|NAVER|Line\/|DaumApps|Threads|BAND\//i.test(ua);
+  var samsung = /SamsungBrowser/i.test(ua);
+  if (standalone) document.documentElement.classList.add('standalone');
+  var page = document.body.dataset.page;
+  var first = !sessionStorage.getItem('sh_seen'); sessionStorage.setItem('sh_seen', '1');
+  if (page === 'shelf') { hit('open'); if (first && (standalone || /from=home/.test(location.search))) hit('home'); }
+  else { hit('book-' + document.body.dataset.key); if (first && standalone) hit('home'); }
+
+  var deferred = null;
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred = e; });
+  window.addEventListener('appinstalled', function(){ hit('installed'); });
+
+  var here = location.href.split('#')[0];
+  function chromeIntent(){ return 'intent://' + location.host + location.pathname + location.search + '#Intent;scheme=https;package=com.android.chrome;end'; }
+  function guideHTML(){
+    var s = '<b class="gt">📌 홈 화면에 책장 저장하기</b>';
+    if (inapp) {
+      s += '<p class="gw">지금은 인스타·카톡·네이버 같은 <b>앱 안 화면</b>이라 바로 저장이 안 돼요. 먼저 Chrome이나 Safari로 열어 주세요.</p>';
+      if (kakao) s += '<a class="gbtn" href="kakaotalk://web/openExternal?url=' + encodeURIComponent(here) + '">기본 브라우저로 열기</a>';
+      else if (android) s += '<a class="gbtn" href="' + chromeIntent() + '">Chrome으로 열기</a><p class="gs">안 열리면: 오른쪽 위 <b>⋮</b> → <b>다른 브라우저로 열기</b>(또는 Chrome에서 열기)</p>';
+      else s += '<ol class="gl"><li>오른쪽 위(또는 아래) <b>···</b> 누르기</li><li><b>Safari로 열기</b>(외부 브라우저로 열기) 누르기</li><li>Safari에서 이 버튼을 한 번 더 누르면 저장 방법이 나와요</li></ol>';
+      s += '<button class="gcopy" type="button">주소 복사하기</button><p class="gs">주소를 복사해 Chrome·Safari 주소창에 붙여 넣어도 돼요.</p>';
+    } else if (ios) {
+      s += '<ol class="gl"><li>화면 아래 가운데 <b>공유 버튼(□↑)</b> 누르기<br><span class="gs">버튼이 안 보이면 화면을 살짝 위로 올려 보세요</span></li><li>목록을 올려서 <b>「홈 화면에 추가」</b> 누르기</li><li>오른쪽 위 <b>「추가」</b> 누르면 끝!</li></ol>';
+    } else if (samsung) {
+      s += '<ol class="gl"><li>화면 아래 <b>≡ (메뉴)</b> 누르기</li><li><b>「현재 페이지 추가」</b> → <b>「홈 화면」</b></li><li><b>「추가」</b> 누르면 끝!</li></ol>';
+    } else {
+      s += '<ol class="gl"><li>오른쪽 위 <b>⋮</b> 누르기</li><li><b>「홈 화면에 추가」</b> 또는 <b>「앱 설치」</b> 누르기</li><li><b>「추가」</b>(설치) 누르면 끝!</li></ol>';
+    }
+    s += '<p class="gn">저장하면 홈 화면에 <b>' + C.short + '</b> 아이콘이 생겨요. 새 책이 나오면 책장에 저절로 늘어나요.</p><button class="gclose" type="button">닫기</button>';
+    return s;
+  }
+  function openGuide(){
+    hit('savebtn');
+    if (deferred && !inapp) { var d = deferred; deferred = null; d.prompt(); d.userChoice.then(function(r){ if (r.outcome === 'accepted') hit('installed'); }); return; }
+    var m = document.getElementById('guide');
+    m.querySelector('.gbox').innerHTML = guideHTML(); m.classList.add('on');
+    var cp = m.querySelector('.gcopy');
+    if (cp) cp.onclick = function(){ (navigator.clipboard ? navigator.clipboard.writeText(here) : Promise.reject()).then(function(){ cp.textContent = '복사됐어요 ✓'; }, function(){ prompt('이 주소를 복사하세요', here); }); };
+    m.querySelector('.gclose').onclick = function(){ m.classList.remove('on'); };
+  }
+  document.getElementById('guide').addEventListener('click', function(e){ if (e.target.id === 'guide') this.classList.remove('on'); });
+  document.querySelectorAll('[data-save]').forEach(function(b){ b.addEventListener('click', function(e){ e.preventDefault(); openGuide(); }); });
+  document.querySelectorAll('a[data-hit]').forEach(function(a){ a.addEventListener('click', function(){ hit(a.dataset.hit); }); });
+  if (inapp && !standalone) {
+    var b = document.createElement('div'); b.className = 'inapp';
+    b.innerHTML = '📌 홈 화면에 저장하려면 <b>' + (ios ? 'Safari로' : 'Chrome으로') + ' 열기</b>가 필요해요 <a href="#" data-save>방법</a>';
+    document.body.insertBefore(b, document.body.firstChild);
+    b.querySelector('a').addEventListener('click', function(e){ e.preventDefault(); openGuide(); });
+  }
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function(){});
+
+  // 체크 칸 저장 · 모두 펼치기 (책 쪽)
+  var key = 'ebook_' + (document.body.dataset.key || 'shelf'), saved = {};
+  try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch(e) {}
+  document.querySelectorAll('label.ck input').forEach(function(box, i){
+    box.checked = !!saved[i];
+    box.addEventListener('change', function(){ saved[i] = box.checked; localStorage.setItem(key, JSON.stringify(saved)); });
+  });
+  var all = document.getElementById('openall');
+  if (all) all.addEventListener('click', function(e){ e.preventDefault();
+    var items = document.querySelectorAll('details.item'); var open = !items[0].open;
+    items.forEach(function(d){ d.open = open; }); all.textContent = open ? '모두 접기' : '모두 펼치기'; });
+  // 마지막으로 본 책 기억
+  if (page === 'book') localStorage.setItem('sh_last', JSON.stringify({k: document.body.dataset.key, t: document.title}));
+  var last = document.getElementById('last');
+  if (last) { try { var l = JSON.parse(localStorage.getItem('sh_last')); var a = document.querySelector('.book[data-k="' + l.k + '"]');
+    if (a) { last.innerHTML = '📖 이어 읽기 · <a href="' + a.getAttribute('href') + '">' + a.querySelector('.bt').textContent + '</a>'; last.hidden = false; } } catch(e) {} }
+})();
+</script></body></html>

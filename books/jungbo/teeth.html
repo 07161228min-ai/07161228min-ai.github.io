@@ -1,0 +1,520 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>첫니가 나기 시작했어요 · 이앓이 달래기와 0-12개월 구강 관리 _ 맘들의 정보터</title><meta name="theme-color" content="#6a4a9c"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="정보터 책장"><style>
+  @page { size: A4; margin: 20mm 17mm 18mm; }
+  :root {
+    --purple: #6a4a9c; --purple-d: #4e3578; --purple-l: #f1ecf8;
+    --green: #3d8a68; --green-l: #eef7f2; --coral: #e2736c; --red: #d64545;
+    --text: #232323; --gray: #6b6b6b; --line: #e3e0e8;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body { font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; color: var(--text); font-size: 10.6pt; line-height: 1.75; word-break: keep-all; }
+  p { margin: 0 0 9pt; }
+  b, strong { font-weight: 700; }
+  .pb { break-before: page; }
+  .nobreak { break-inside: avoid; }
+
+  /* cover */
+  .cover { height: 257mm; display: flex; flex-direction: column; padding-top: 18mm; }
+  .series { color: var(--green); font-weight: 700; font-size: 11pt; margin-bottom: 14mm; }
+  .keyword { color: var(--purple); font-size: 56pt; font-weight: 900; line-height: 1.1; margin-bottom: 4mm; letter-spacing: -1px; }
+  .title { font-size: 25pt; font-weight: 800; line-height: 1.38; margin-bottom: 7mm; }
+  .hook { color: var(--gray); font-size: 12.5pt; line-height: 1.7; margin-bottom: 6mm; }
+  .tags span { display: inline-block; border: 1px solid #d9d6de; border-radius: 20px; padding: 1px 11px; font-size: 8.8pt; color: #555; margin: 0 5px 5px 0; }
+  .cover-foot { margin-top: auto; font-size: 10pt; line-height: 1.9; border-bottom: 1px solid var(--line); padding-bottom: 5mm; }
+  .cover-foot b { color: var(--purple); }
+  .cover-foot .muted { color: var(--gray); font-size: 9pt; }
+
+  /* toc */
+  h1.sec { font-size: 15pt; font-weight: 800; margin: 0 0 6mm; padding-bottom: 3mm; border-bottom: 2px solid var(--text); }
+  table.toc { width: 100%; border-collapse: collapse; margin-bottom: 7mm; }
+  table.toc td { padding: 7px 4px; border-bottom: 1px solid var(--line); font-size: 10.4pt; vertical-align: top; }
+  table.toc td.k { width: 14mm; color: var(--purple); font-weight: 800; }
+  .notice { background: #f7f6f9; border: 1px solid var(--line); border-radius: 6px; padding: 10px 14px; font-size: 9.4pt; color: #555; line-height: 1.7; }
+  .notice.red { background: #fdf2f1; border-color: #f0c8c4; color: #8a2f2a; }
+
+  /* section titles */
+  h2.pt { font-size: 15pt; font-weight: 800; margin: 0 0 5mm; }
+  h3 { font-size: 12.4pt; color: var(--purple); font-weight: 800; margin: 7mm 0 3mm; }
+  h4 { font-size: 11pt; font-weight: 800; margin: 5mm 0 2mm; }
+  h3, h4 { break-after: avoid; page-break-after: avoid; }
+
+  .mentor { background: var(--purple-l); border-left: 4px solid var(--purple); border-radius: 0 6px 6px 0; padding: 10px 15px; margin: 5mm 0; break-inside: avoid; }
+  .mentor .lb { font-size: 8.8pt; color: var(--purple); font-weight: 800; margin-bottom: 2px; }
+  .mentor p { margin: 0; }
+
+  ol.use, ul.dot { padding-left: 18px; margin: 0 0 9pt; }
+  ol.use li, ul.dot li { margin-bottom: 4px; }
+
+  /* banners */
+  .banners { border: 1.5px solid #e8a9a2; background: #fdf7f5; border-radius: 4px; padding: 14px 26px; margin: 0 0 9mm; break-inside: avoid; }
+  .banners a { display: block; text-align: center; color: #fff; text-decoration: none; font-weight: 700; font-size: 10.4pt; padding: 10px 6px; margin: 9px 0; border-radius: 3px; box-shadow: 3px 3px 0 rgba(0,0,0,.18); }
+  .b1 { background: #e7756f; } .b2 { background: #4fa486; } .b3 { background: #9b7bc6; }
+
+  /* chapter head */
+  .ch-head { border-top: 3px solid var(--purple); padding-top: 4mm; margin-bottom: 6mm; break-inside: avoid; }
+  .ch-head .lab { color: var(--green); font-size: 9.4pt; font-weight: 700; }
+  .ch-head .big { color: var(--purple); font-size: 27pt; font-weight: 900; line-height: 1.25; margin: 1mm 0 1mm; }
+  .ch-head .sub { font-size: 14pt; font-weight: 800; line-height: 1.4; margin-bottom: 2mm; }
+  .ch-head .desc { color: var(--gray); font-size: 10pt; }
+  .ch-head.compact .big { font-size: 21pt; }
+  .ch-head.compact { margin-bottom: 3mm; }
+
+  /* tables */
+  table.t { width: 100%; border-collapse: collapse; margin: 2mm 0 6mm; font-size: 9.4pt; line-height: 1.55; break-inside: avoid; }
+  table.t th { background: var(--purple-l); color: var(--purple-d); text-align: left; padding: 5px 8px; font-weight: 800; border-bottom: 1.5px solid #cfc2e4; }
+  table.t td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.t td:first-child { font-weight: 700; }
+  .tl td.g { background: #e6f5ea; font-weight: 800; color: #1d6b37; }
+  .tl td.y { background: #fff6d9; font-weight: 800; color: #8a6200; }
+  .tl td.r { background: #fde7e5; font-weight: 800; color: #a12a22; }
+
+  /* summary */
+  .sum { background: var(--green-l); border: 1.5px solid #b9dcc9; border-radius: 6px; padding: 11px 16px; margin: 6mm 0 8mm; break-inside: avoid; }
+  .sum .lb { color: var(--green); font-weight: 800; font-size: 9.4pt; margin-bottom: 3px; }
+  .sum p { margin: 0; font-size: 10.6pt; }
+
+  /* steps */
+  .step { border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; margin: 0 0 3mm; break-inside: avoid; }
+  .step .n { display: inline-block; background: var(--purple); color: #fff; font-weight: 800; font-size: 9pt; padding: 1px 9px; border-radius: 10px; margin-right: 6px; }
+  .step .h { font-weight: 800; font-size: 11pt; }
+  .step p { margin: 4px 0 0; font-size: 10pt; }
+  .step .say { color: var(--purple-d); font-weight: 700; }
+
+  /* items */
+  .grp { display: block; width: fit-content; background: var(--purple); color: #fff; font-weight: 800; font-size: 10pt; padding: 3px 12px; border-radius: 4px; margin: 3mm 0 3mm; break-after: avoid; page-break-after: avoid; }
+  .item { border: 1px solid var(--line); border-radius: 8px; padding: 5px 12px 4px; margin: 0 0 2mm; break-inside: avoid; }
+  .item .hd { font-weight: 800; font-size: 10.4pt; margin-bottom: 2px; }
+  .item .hd .no { color: #9a9a9a; margin-right: 6px; }
+  .item .x { color: #444; font-size: 9.2pt; margin-bottom: 2px; }
+  .item .x::before { content: "✕"; color: var(--red); font-weight: 900; margin-right: 6px; }
+  .item .o { background: var(--purple-l); border-left: 4px solid var(--purple); padding: 3px 9px; font-weight: 700; font-size: 9.4pt; line-height: 1.5; margin-bottom: 3px; }
+  .item .o::before { content: "✓"; display: inline-block; background: var(--green); color: #fff; width: 15px; height: 15px; line-height: 15px; text-align: center; border-radius: 3px; font-size: 9pt; margin-right: 6px; }
+  .item .tip { color: var(--gray); font-size: 8.6pt; line-height: 1.45; }
+  .item .tip::before { content: "💡 "; }
+  .item .sos { color: var(--red); font-size: 8.6pt; font-weight: 700; line-height: 1.45; margin-top: 2px; }
+  .item .sos::before { content: "🚨 "; }
+
+  /* card */
+  .card { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; break-inside: avoid; }
+  .card .ct { text-align: center; font-size: 14pt; font-weight: 900; color: var(--purple-d); }
+  .card .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 9px; }
+  .cols { display: flex; gap: 14px; }
+  .cols > div { flex: 1; }
+  .cg { margin-bottom: 8px; }
+  .cg .gh { display: inline-block; background: var(--green); color: #fff; font-size: 8.6pt; font-weight: 800; padding: 1px 9px; border-radius: 3px; margin-bottom: 3px; }
+  .cg ol { margin: 0; padding-left: 0; list-style: none; font-size: 8.9pt; line-height: 1.6; }
+  .cg ol li { display: flex; gap: 6px; }
+  .cg ol li .i { color: var(--purple); font-weight: 800; min-width: 15px; }
+  .call { background: #fdf2f1; border: 1.5px dashed #e39a93; border-radius: 8px; padding: 8px 12px; font-size: 9pt; line-height: 1.65; margin-top: 4px; }
+  .call b { color: var(--red); }
+
+  /* flow chart */
+  .flow { display: flex; flex-direction: column; gap: 0; }
+  .flow .fs { display: flex; align-items: center; gap: 10px; border: 1.5px solid #cfc2e4; border-radius: 8px; padding: 6px 12px; background: #fff; }
+  .flow .fs .tm { flex: 0 0 22mm; color: var(--purple); font-weight: 900; font-size: 9.6pt; }
+  .flow .fs .qq { flex: 1; font-weight: 700; font-size: 9.8pt; }
+  .flow .fs .aa { flex: 0 0 52mm; font-size: 9pt; color: var(--green); font-weight: 700; }
+  .flow .ar { text-align: center; color: #b3a3d1; font-size: 9pt; line-height: 1.2; }
+  .flow .fs.red { border-color: #e9a29c; background: #fdf2f1; }
+  .flow .fs.red .tm, .flow .fs.red .aa { color: var(--red); }
+
+  /* checklist */
+  .chk { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; }
+  .chk .ct { text-align: center; font-size: 13pt; font-weight: 900; color: var(--purple-d); }
+  .chk .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 8px; }
+  .chk ul { list-style: none; padding: 0; margin: 2px 0 8px; font-size: 9.4pt; line-height: 1.55; }
+  .chk ul li { padding: 3px 0; border-bottom: 1px dotted #ddd; }
+  .chk ul li::before { content: "☐"; margin-right: 7px; color: var(--purple); }
+  .fill { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; table-layout: fixed; }
+  .fill td { border: 1px solid #ddd; padding: 6px 8px; }
+  .fill td:nth-child(odd) { background: var(--purple-l); font-weight: 700; width: 20%; }
+  .fill td:nth-child(even) { width: 30%; }
+  .small { font-size: 8.6pt; color: var(--gray); line-height: 1.6; }
+
+  table.q { width: 100%; border-collapse: collapse; font-size: 9.6pt; margin: 2mm 0 4mm; }
+  table.q td { border-bottom: 1px solid var(--line); padding: 3.5px 6px; vertical-align: middle; }
+  table.q td.n { width: 8mm; color: var(--purple); font-weight: 800; }
+  table.q td.b { width: 16mm; text-align: center; color: var(--purple); font-weight: 700; white-space: nowrap; }
+  table.q tr.hot td.n::after { content: "★"; color: #e85d4a; margin-left: 1px; }
+
+  table.log { width: 100%; border-collapse: collapse; font-size: 9pt; margin: 2mm 0 4mm; }
+  table.log th { background: var(--purple-l); color: var(--purple-d); padding: 5px 4px; border: 1px solid #d8cdea; font-weight: 800; }
+  table.log td { border: 1px solid #e0d8ec; padding: 9px 5px; text-align: center; }
+  table.log td:first-child { font-weight: 700; background: #faf8fd; }
+
+  table.memo { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; }
+  table.memo td { border: 1px solid #ddd3ea; padding: 7px 8px; vertical-align: top; }
+  table.memo td.lbl { background: var(--purple-l); font-weight: 700; width: 24%; }
+  .lines { height: 9mm; border-bottom: 1px dotted #aaa; }
+
+  .faq .q { font-weight: 800; margin-top: 4mm; }
+  .faq .a { margin: 1mm 0 0; }
+
+  ol.guide { padding-left: 18px; font-size: 9.2pt; line-height: 1.6; }
+  ol.guide li { margin-bottom: 3px; }
+  .disc { border: 2px solid #333; border-radius: 4px; padding: 10px 14px; margin: 4mm 0; font-size: 9.3pt; line-height: 1.65; break-inside: avoid; }
+  .disc .dh { font-weight: 900; font-size: 11pt; margin-bottom: 4px; }
+  .disc p { margin: 0 0 6px; }
+  .colophon { margin-top: 5mm; padding-top: 4mm; border-top: 1px solid var(--line); text-align: center; font-size: 9.6pt; line-height: 1.7; color: #444; }
+  .colophon .bt { font-size: 12pt; font-weight: 900; color: var(--text); }
+
+
+[id] { scroll-margin-top: 60px; }
+p.pic { text-align: center; margin: 14px 0; }
+p.pic img { max-width: 100%; height: auto; border-radius: 12px; }
+.mentor, .sum { margin: 14px 0; }
+.item .say { color: var(--purple-d); font-weight: 700; background: var(--purple-l); border-radius: 8px; padding: 6px 10px; margin: 6px 0; }
+
+
+@page { size: auto; }
+html { background: #efedf3; }
+body { max-width: 640px; margin: 0 auto; background: #fff; font-size: 17px; line-height: 1.75; padding: 0 0 90px; }
+section { padding: 26px 20px 10px; scroll-margin-top: 56px; }
+.pb { break-before: auto; border-top: 10px solid #efedf3; }
+p { margin: 0 0 12px; }
+.cover { height: auto; min-height: 78vh; padding-top: 40px; }
+.series { font-size: 15px; margin-bottom: 28px; }
+.keyword { font-size: 40px; }
+.title { font-size: 24px; }
+.hook { font-size: 16px; }
+.tags span { font-size: 13px; }
+.cover-foot { font-size: 15px; margin-top: 30px; }
+.cover-foot .muted { font-size: 13px; }
+h1.sec, h2.pt { font-size: 22px; }
+h3 { font-size: 19px; margin: 26px 0 10px; }
+h4 { font-size: 17px; }
+table.toc td { font-size: 16px; padding: 13px 4px; }
+table.toc td.k { width: 52px; }
+table.toc a { color: inherit; text-decoration: none; display: block; }
+table.toc a::after { content: " ›"; color: var(--purple); font-weight: 800; }
+table.t { display: block; overflow-x: auto; }
+table.t th, table.t td { font-size: 15px; padding: 7px 8px; line-height: 1.55; }
+.notice { font-size: 15px; }
+.small, .muted { font-size: 14px; }
+.ch-head .big { font-size: 34px !important; }
+.ch-head .lab, .ch-head .sub, .ch-head .desc { font-size: 15px !important; }
+.mentor p, .sum p { font-size: 16px; }
+.grp { font-size: 16px; margin: 18px 0 8px !important; }
+.cols { display: block !important; }
+.chk .ct, .card .ct { font-size: 19px; }
+.chk .cs, .card .cs { font-size: 14px; }
+.chk td, .card li, .card td { font-size: 15px; }
+.faq .q { font-size: 17px; } .faq .a { font-size: 16px; }
+.guide li, .disc p { font-size: 14px; }
+.colophon { font-size: 14px; }
+/* 누르면 펼치는 항목 */
+details.item { border: 1px solid var(--line); border-radius: 12px; margin: 0 0 10px !important; padding: 0 !important; background: #fff; }
+details.item summary { list-style: none; cursor: pointer; padding: 12px 14px; display: flex; gap: 10px; align-items: flex-start; }
+details.item summary::-webkit-details-marker { display: none; }
+details.item .no { min-width: 30px; height: 26px; border-radius: 13px; background: var(--purple); color: #fff !important;
+  font-size: 13px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin: 1px 0 0 !important; }
+details.item .st { flex: 1; }
+details.item .st b.h { display: block; font-size: 17px; font-weight: 800; line-height: 1.45; }
+details.item .st .x { font-size: 14.5px !important; color: #555; margin: 3px 0 0 !important; font-weight: 400; }
+details.item .ar { color: var(--purple); font-size: 18px; transition: transform .2s; margin-top: 1px; }
+details.item[open] .ar { transform: rotate(90deg); }
+details.item[open] summary { background: var(--purple-l); border-radius: 12px 12px 0 0; }
+details.item .bd { padding: 10px 14px 12px 14px; }
+.blank { display: inline-block; width: 64px; border-bottom: 1.5px solid #999; margin: 0 3px; }
+table.memo, table.memo tbody { display: block; width: 100%; } table.memo tr { display: flex; } table.memo td { font-size: 15px; } table.memo td.lbl { flex: 0 0 74px; }
+* { overflow-wrap: anywhere; }
+details.item .o { font-size: 16px !important; line-height: 1.6 !important; }
+details.item .tip, details.item .sos { font-size: 14.5px !important; margin-top: 6px; }
+.hint { font-size: 14px; color: var(--gray); text-align: center; margin: 0 0 12px; }
+/* 체크 칸 */
+label.ck { display: inline-flex; align-items: center; gap: 3px; cursor: pointer; margin: 2px 10px 2px 0; }
+label.ck input { width: 19px; height: 19px; accent-color: var(--purple); margin: 0 2px 0 0; }
+/* 위쪽 막대·버튼 */
+.bar { position: sticky; top: 0; z-index: 9; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line);
+  display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; font-size: 14px; font-weight: 800; color: var(--purple-d); }
+.bar a { background: var(--purple); color: #fff; text-decoration: none; border-radius: 18px; padding: 6px 14px; font-size: 14px; }
+.cta { margin: 22px 0; }
+.cta .ch { text-align: center; font-weight: 800; font-size: 17px; margin-bottom: 10px; }
+.cta a { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); border: 2px solid var(--purple);
+  border-radius: 14px; padding: 12px 14px; margin-bottom: 10px; background: #fff; }
+.cta a .ic { font-size: 26px; }
+.cta a b { display: block; font-size: 17px; color: var(--purple-d); }
+.cta a small { display: block; font-size: 13.5px; color: var(--gray); }
+.cta a .ar { margin-left: auto; color: var(--purple); font-weight: 900; font-size: 22px; }
+.navtop { display: none; }
+
+
+.bar { gap: 8px; }
+.bar > span:nth-child(2) { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar > span:last-child { display: flex; gap: 6px; flex: 0 0 auto; }
+.bar a { white-space: nowrap; flex: 0 0 auto; }
+.bar .back { background: #fff !important; color: var(--purple) !important; border: 1.5px solid var(--purple); }
+.cta .ch { font-size: 17px; }
+.more { text-align: center; font-size: 13.5px; color: #888; margin: 4px 0 18px; line-height: 1.9; }
+.more a { color: #666; }
+
+
+:root { --purple: #6a4a9c; --purple-d: #4e3578; --purple-l: #f1ecf8; }
+.inapp { background: #fff7d6; color: #5a4600; font-size: 14px; padding: 10px 14px; line-height: 1.5; border-bottom: 1px solid #ecd98f; }
+.inapp a { color: var(--purple-d); font-weight: 800; margin-left: 6px; }
+#guide { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: none; align-items: flex-end; justify-content: center; z-index: 99; }
+#guide.on { display: flex; }
+.gbox { background: #fff; width: 100%; max-width: 520px; border-radius: 20px 20px 0 0; padding: 22px 22px 28px; font-size: 16px; line-height: 1.65; color: #222; }
+.gt { display: block; font-size: 20px; margin-bottom: 10px; color: var(--purple-d); }
+.gl { padding-left: 22px; margin: 8px 0; } .gl li { margin: 8px 0; }
+.gw { background: var(--purple-l); border-radius: 10px; padding: 10px 12px; font-size: 15px; }
+.gs { color: #777; font-size: 13.5px; }
+.gn { font-size: 14.5px; color: #555; border-top: 1px dashed #ddd; padding-top: 10px; margin-top: 12px; }
+.gbtn, .gclose, .gcopy { display: block; width: 100%; text-align: center; border-radius: 12px; padding: 13px; font-size: 16px; font-weight: 800; margin-top: 10px; border: 0; text-decoration: none; font-family: inherit; }
+.gbtn { background: var(--purple); color: #fff; }
+.gcopy { background: #fff; color: var(--purple-d); border: 1.5px solid var(--purple); }
+.gclose { background: #eee; color: #444; }
+.standalone [data-save] { display: none !important; }
+</style></head><body data-page="book" data-key="teeth"><div class="bar"><a class="back" href="./">‹ 책장</a><span>첫니가 나기 시작했어요</span><span><a href="#toc">목차</a> <a href="#" id="openall" style="background:#fff;color:var(--purple);border:1.5px solid var(--purple)">펼치기</a></span></div>
+<section class="cover" id="cover"><div class="series">맘들의 정보터 우리 아기 성장 가이드</div>
+<div class="keyword">앙! 첫니</div>
+<div class="title">첫니가 나기 시작했어요<br>이앓이 달래기와 0~12개월 구강 관리</div>
+<div class="hook">&quot;요즘 왜 이렇게 보채고 침을 흘릴까요?&quot;<br>첫니 시기, 이앓이, 첫 양치, 젖병 충치 예방까지<br>초보 부모가 궁금한 30가지</div>
+<div class="tags"><span>육아</span><span>0-12개월</span><span>첫니</span><span>이앓이</span><span>아기 양치</span></div>
+<div class="cover-foot">지은이 <b>건강마컨</b><br>펴낸곳 <b>맘들의 정보터</b><br><span class="muted">2026년 10월 기준</span></div>
+</section>
+<section class="pb" id="toc"><h1 class="sec">목차</h1><table class="toc"><tr><td class="k"><a href="#start">시작</a></td><td><a href="#start">프롤로그 · 밤새 보채는 아기 입속을 들여다본 엄마 아빠에게</a></td></tr><tr><td class="k"><a href="#ch1">1장</a></td><td><a href="#ch1">첫니 이해하기 · 이는 언제, 어떤 순서로 날까?</a></td></tr><tr><td class="k"><a href="#ch2">2장</a></td><td><a href="#ch2">구강 관리 원칙 · 부모의 3대 착각 vs 3단계 치아 지킴 공식</a></td></tr><tr><td class="k"><a href="#ch3">3장</a></td><td><a href="#ch3">실전 처방 1 이앓이 달래기와 첫니 궁금증 (상황 1~15)</a></td></tr><tr><td class="k"><a href="#ch4">4장</a></td><td><a href="#ch4">실전 처방 2 첫 양치와 충치 예방, 첫 치과 (상황 16~30)</a></td></tr><tr><td class="k"><a href="#a96649">5장</a></td><td><a href="#a96649">부록 · 우리 아기 이 나는 순서 기록표 &amp; 구강 관리 핵심 20</a></td></tr><tr><td class="k"><a href="#end">끝</a></td><td><a href="#end">에필로그 · 자주 묻는 질문 · 이용 안내 · 면책조항 · 판권</a></td></tr></table><div class="notice red"><b>이앓이로 넘기지 마세요!</b> 38℃ 이상의 열, 설사, 심한 구토, 축 처짐, 잘 먹지 못하고 소변이 줄어드는 증상은 이가 나서 생기는 증상으로 보기 어렵습니다. 다른 질병일 수 있으니 진료를 받으세요. 생후 3개월 미만 아기의 발열은 바로 진료가 필요합니다.</div><p></p><div class="notice">이 책은 건강한 아기를 기준으로 한 일반적인 구강 관리 정보입니다. 이가 나는 시기와 순서는 아기마다 크게 다릅니다. 진통제나 치약 사용량 등은 소아청소년과·소아치과 의사의 안내를 우선하세요. 자세한 이용 안내와 면책조항은 책 마지막에 있습니다.</div><p></p></section>
+<section class="pb" id="start">
+<h2 class="pt">프롤로그 · 밤새 보채는 아기 입속을 들여다본 엄마 아빠에게</h2>
+<p>잘 자던 아기가 요즘 들어 밤에 자꾸 깨서 울어요. 턱받이는 하루에 몇 번을 갈아도 침으로 흥건하고, 손에 잡히는 건 뭐든 입으로 가져가 앙앙 깨물어요. 엄마 젖꼭지나 아빠 손가락을 깨물어 깜짝 놀라기도 하고요.</p>
+<p>혹시나 하고 아기 입술을 살짝 들춰 보니 아래 잇몸에 하얀 점 같은 게 보여요. &quot;이게 그 첫니?&quot; 반갑기도 하고, 아파하는 아기를 보니 안쓰럽기도 하죠.</p>
+<p>첫니는 아기 성장의 큰 이정표예요. 그리고 동시에 <b>평생 치아 건강의 첫 단추</b>이기도 해요. 유치는 어차피 빠질 이라고 생각하기 쉽지만, 유치가 건강해야 잘 씹고, 말소리를 정확하게 내고, 나중에 나올 영구치도 제자리를 찾을 수 있어요.</p>
+<p>이 책은 이앓이로 힘든 밤을 조금 더 편하게 보내는 방법과, 첫니부터 시작하는 올바른 구강 관리 습관을 쉽게 정리했어요.</p>
+<div class="mentor"><div class="lb">멘토의 따뜻한 조언</div><p>이앓이는 지나가요. 하지만 이 시기에 들인 <b>양치 습관과 젖병 습관</b>은 오래 남아요. 아파하는 아기를 달래 주면서, 하루 두 번 잇몸과 이를 닦아 주는 작은 루틴을 지금부터 시작해 보세요.</p></div>
+<h3>이 책 사용법</h3>
+<p>1. 1~2장에서 이 나는 시기와 순서, 구강 관리 원칙을 먼저 익힙니다.</p>
+<p>2. 아기가 보챌 때는 3장, 양치와 충치 예방이 궁금할 때는 4장을 찾아보세요.</p>
+<p>3. 부록의 이 나는 순서 기록표에 첫니가 난 날을 적어 두세요. 소중한 성장 기록이 돼요.</p>
+<p>4. 구강 관리 핵심 20은 욕실이나 양치 도구 옆에 붙여 두세요.</p>
+<div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_teeth_shelf" data-hit="shop-teeth" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1YXp6sCrJeF2zssrf7ulVFzP3RoaWRegi/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+</section>
+<section class="pb" id="ch1">
+<div class="ch-head compact"><div class="lab">제1장 · 첫니 이해하기</div><div class="big">언제 날까?</div><div class="sub">이는 언제, 어떤 순서로 날까?</div><div class="desc">첫니가 나는 시기는 아기마다 몇 달씩 차이가 나요.</div></div>
+<h3>유치가 중요한 이유</h3>
+<table class="t"><tr><th>유치의 역할</th><th>왜 중요할까?</th></tr><tr><td>씹기와 영양</td><td>음식을 잘게 씹어야 다양한 음식을 먹고 소화할 수 있어요</td></tr><tr><td>말소리</td><td>앞니와 혀가 만나 정확한 발음을 만들어요</td></tr><tr><td>영구치의 자리 지킴이</td><td>유치가 충치로 일찍 빠지면 영구치가 나올 자리가 좁아질 수 있어요</td></tr><tr><td>자신감과 표정</td><td>웃을 때 보이는 이는 아이의 자신감과도 연결돼요</td></tr></table>
+<h3>이 나는 순서와 대략적인 시기</h3>
+<table class="t"><tr><th>유치</th><th>대략적인 시기</th><th>알아 둘 점</th></tr><tr><td>아래 가운데 앞니 (2개)</td><td>6~10개월 무렵</td><td>가장 먼저 나는 경우가 많아요</td></tr><tr><td>위 가운데 앞니 (2개)</td><td>8~12개월 무렵</td><td>&quot;토끼 이&quot; 모양이 생겨요</td></tr><tr><td>위·아래 옆 앞니 (4개)</td><td>9~16개월 무렵</td><td>돌 무렵 앞니가 여러 개 보여요</td></tr><tr><td>첫째 어금니 (4개)</td><td>13~19개월 무렵</td><td>이앓이가 심해지기도 해요</td></tr><tr><td>송곳니 (4개)</td><td>16~23개월 무렵</td><td>앞니와 어금니 사이에 나요</td></tr><tr><td>둘째 어금니 (4개)</td><td>23~33개월 무렵</td><td>대개 만 3세 무렵 유치 20개가 모두 나요</td></tr></table>
+<p class="small">※ 시기와 순서는 아기마다 크게 달라요. 순서가 조금 바뀌거나 몇 달 빠르고 늦는 것은 흔한 일이에요.</p>
+<h3>이가 날 때 흔히 보이는 모습</h3>
+<table class="t"><tr><th>흔한 이앓이 신호</th><th>이앓이로 보기 어려운 증상</th></tr><tr><td>침을 많이 흘림, 턱·입 주변 발진 뭐든 깨물고 싶어 함</td><td>38℃ 이상의 열</td></tr></table>
+<p>설사, 반복되는 구토</p>
+<p>잇몸이 붓거나 빨갛게 보임 평소보다 보채고 잠을 설침 · 콧물·기침이 심함</p>
+<p>며칠씩 잘 먹지 못하고 소변이 줄어듦</p>
+<p>귀를 만지거나 볼을 문지름 · 축 처지고 잘 놀지 않음</p>
+<p>오른쪽 증상이 있다면 &quot;이가 나서 그렇겠지&quot; 하고 넘기지 말고 다른 원인을 확인하러 진료를 받으세요. 이앓이는 대부분 가볍고 며칠 안에 지나가요.</p>
+<div class="sum"><div class="lb">요약 &amp; 오늘 바로 해 볼 Action Step</div><p>오늘 깨끗한 손가락으로 아기 잇몸을 살짝 만져 보세요. 단단하게 볼록한 곳이나 하얀 점이 보이면 곧 이가 나올 자리예요. 부록 기록표에 날짜를 적어 두세요.</p></div>
+</section>
+<section class="pb" id="ch2">
+<div class="ch-head compact"><div class="lab">제2장 · 구강 관리 원칙</div><div class="big">착각 → 공식</div><div class="sub">부모의 3대 착각 vs 3단계 치아 지킴 공식</div><div class="desc">&quot;어차피 빠질 이&quot;라는 생각이 충치를 부를 수 있어요.</div></div>
+<h3>아기 치아를 위협하는 3대 착각</h3>
+<table class="t"><tr><td>✕<b> 착각</b></td><td>실제로는</td><td>✓ 이렇게 바꿔요</td></tr><tr><td>&quot;유치는 어차피 빠지니까 괜찮아&quot;</td><td>유치 충치는 통증, 씹기 어려움, 영구치 문제로 이어질 수 있어요</td><td>&quot;첫니부터 하루 두 번 닦는다&quot;</td></tr><tr><td>&quot;아기한테 치약은 아직 일러&quot;</td><td>최근 지침은 첫니가 나면 불소가 든 치약을 아주 소량 쓰도록 권해요</td><td>&quot;쌀알만큼, 첫니부터&quot;</td></tr><tr><td>&quot;젖병 물고 자면 잘 자니까&quot;</td><td>우유·분유가 밤새 이에 닿아 있으면 충치가 생기기 쉬워요</td><td>&quot;잠들기 전 젖병은 빼고, 닦고 재운다&quot;</td></tr></table>
+<h3>평생 치아를 지키는 3단계 공식</h3>
+<p>1단계 · 이가 나기 전 — 잇몸 닦기로 습관 만들기</p>
+<p>수유 후나 목욕할 때 젖은 거즈나 실리콘 손가락 칫솔로 잇몸을 부드럽게 닦아 줘요. 입안을 닦는 느낌에 익숙해지면 나중에 양치를 덜 거부해요.</p>
+<p>2단계 · 첫니가 나면 — 하루 두 번, 불소 치약 쌀알만큼</p>
+<p>아기용 작은 칫솔에 불소가 든 치약을 <b>쌀알만큼</b> 묻혀 하루 두 번, 특히 <b>자기 전</b>에는 꼭 닦아 줘요. 양치 후 아기가 치약을 뱉지 못해도 이 정도 양이면 괜찮다는 것이 일반적인 권고예요.</p>
+<h3>&quot;치카치카~ 앞니 반짝반짝 닦자!&quot;</h3>
+<p>3단계 · 습관 지키기 — 젖병·간식·첫 치과</p>
+<p>젖병을 물고 잠들지 않게 하고, 돌 무렵부터 컵 사용을 연습해요. 단 음료·주스는 주지 않고, 첫니가 나고 나면 돌 무렵까지는 소아치과에서 첫 검진을 받아요.</p>
+<div class="sum"><div class="lb">요약 &amp; 오늘 바로 해 볼 Action Step</div><p>잇몸 닦기 → 첫니부터 쌀알 치약 → 젖병·간식 습관과 첫 치과. 오늘 저녁 목욕 후 거즈로 아기 잇몸을 한 번 닦아 주세요. 오늘이 우리 아기 양치 습관의 첫날이에요.</p></div>
+<div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_teeth_shelf" data-hit="shop-teeth" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1YXp6sCrJeF2zssrf7ulVFzP3RoaWRegi/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+</section>
+<section class="pb" id="ch3">
+<div class="ch-head compact"><div class="lab">제3장 · 실전 처방 1</div><div class="big">상황 01 → 15</div><div class="sub">이앓이 달래기와 첫니 궁금증 · 보채는 밤을 편하게</div><div class="desc">아픈 아기를 달래는 안전한 방법과, 피해야 할 방법을 함께 알아 두세요.</div></div>
+<p class="hint">✕ 흔한 모습을 누르면 ✓ 바꾸는 방법이 펼쳐져요</p><div class="grp">[이앓이 달래기] 상황 1~8</div>
+<details class="item"><summary><span class="no">01</span><span class="st"><b class="h">잇몸이 간지러운지 자꾸 깨물 때</b><div class="x">딱딱한 과자나 어른 장난감을 쥐여 주기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">아기 전용 치발기를 깨끗이 씻어 주세요. 깨끗이 씻은 손가락으로 잇몸을 부드럽게 꾹꾹 눌러 마사지해 주는 것도 효과적이에요.</div><div class="tip">치발기는 한 덩어리로 된 단단한 실리콘 제품이 좋아요. 작은 부품이 떨어지거나 금이 간 치발기는 바로 버리세요.</div></div></details>
+<details class="item"><summary><span class="no">02</span><span class="st"><b class="h">차갑게 해 주면 덜 아파할까?</b><div class="x">치발기를 냉동실에 꽁꽁 얼려 주기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">치발기나 깨끗한 젖은 거즈를 냉장실에서 시원하게 해 주면 잇몸 통증을 덜어 줄 수 있어요. 꽁꽁 얼린 것은 너무 딱딱하고 차가워서 잇몸을 다치게 할 수 있어요.</div><div class="tip">이유식을 먹는 아기라면 시원한 과일 퓌레나 요거트(월령에 맞는 것)를 주는 것도 방법이에요.</div></div></details>
+<details class="item"><summary><span class="no">03</span><span class="st"><b class="h">침을 너무 많이 흘려 턱 밑이 빨개질 때</b><div class="x">젖은 턱받이를 계속 그대로 두기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">부드러운 수건으로 침을 톡톡 두드려 자주 닦아 주고, 턱받이는 젖으면 바로 갈아 줘요. 자기 전에 보습제나 보호 연고를 얇게 발라 피부를 보호해요.</div><div class="tip">문지르면 피부가 더 쓸려요. 잠잘 때는 턱받이를 벗겨 주세요(목에 감길 수 있어요).</div></div></details>
+<details class="item"><summary><span class="no">04</span><span class="st"><b class="h">밤에 자꾸 깨서 울 때</b><div class="x">깰 때마다 젖병을 물려 재우기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">안아서 토닥이며 달래고, 잇몸 마사지를 잠깐 해 준 뒤 다시 재워요. 이앓이로 인한 수면 변화는 대개 며칠이면 지나가요.</div><div class="tip">젖병을 물고 잠드는 습관이 생기면 충치 위험이 커지고 밤중 수유가 길어질 수 있어요. 가능하면 평소 수면 루틴을 유지하세요.</div></div></details>
+<details class="item"><summary><span class="no">05</span><span class="st"><b class="h">너무 아파해서 진통제를 먹여도 될까?</b><div class="x">어른 진통제를 쪼개 먹이거나, 감으로 용량 정하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">달래기로 나아지지 않을 만큼 힘들어하면 소아청소년과나 약사와 상의해 아기 월령과 몸무게에 맞는 해열진통제를 정확한 용량으로 사용해요.</div><div class="tip">약을 먹이기 전에 열이나 다른 증상은 없는지 먼저 확인하세요. 진통제가 다른 질병의 증상을 가릴 수 있어요.</div></div></details>
+<details class="item"><summary><span class="no">06</span><span class="st"><b class="h">잇몸에 바르는 젤이나 연고, 써도 될까?</b><div class="x">마취 성분이 든 잇몸 젤을 자주 바르기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">일부 잇몸 마취 젤 성분(벤조카인 등)은 어린 아기에게 드물지만 심각한 부작용 우려가 있어 여러 해외 기관에서 영유아 사용을 권하지 않아요. 의사의 처방 없이 사용하지 마세요.</div><div class="tip">시중 제품의 성분과 사용 연령을 꼭 확인하세요. 대부분은 치발기와 잇몸 마사지로도 충분히 달랠 수 있어요.</div></div></details>
+<details class="item"><summary><span class="no">07</span><span class="st"><b class="h">이앓이에 좋다는 호박 목걸이·팔찌</b><div class="x">&quot;효과 있대&quot; 하고 잠잘 때도 채워 두기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">호박 구슬 목걸이·팔찌는 통증을 줄인다는 과학적 근거가 부족하고, 목 졸림과 구슬 삼킴(질식) 위험이 있어 권하지 않아요.</div><div class="tip">목걸이, 팔찌, 공갈젖꼭지 긴 줄 등 아기 목에 거는 것은 모두 위험할 수 있어요.</div><div class="sos"><b> 아기 목·손목에 거는 구슬 장신구는 사용하지 않기</b></div></div></details>
+<details class="item"><summary><span class="no">08</span><span class="st"><b class="h">엄마 젖꼭지를 깨물 때</b><div class="x">깜짝 놀라 &quot;아야!&quot; 하고 크게 소리치기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">깨물면 손가락을 아기 입꼬리에 넣어 입을 살짝 벌려 떼어 내고, 차분하게 &quot;깨물면 아파&quot; 하고 잠시 수유를 멈춰요. 깨물기 전에 아기가 먹는 걸 멈추고 장난을 치는 신호가 보이면 미리 수유를 끝내요.</div><div class="tip">수유 직전에 시원한 치발기로 잇몸을 달래 주면 깨무는 일이 줄기도 해요. 상처가 생기면 수유 전문가와 상의하세요.</div></div></details>
+<div class="grp">[첫니 궁금증] 상황 9~15</div>
+<details class="item"><summary><span class="no">09</span><span class="st"><b class="h">돌이 다 되어 가는데 이가 하나도 안 날 때</b><div class="x">&quot;이가 늦으면 발달이 늦은 거야?&quot; 하고 걱정만 하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">첫니가 늦게 나는 아기도 많아요. 대개 큰 문제는 아니지만, 돌이 지나도 이가 전혀 보이지 않으면 소아치과나 소아청소년과에서 확인을 받아 보세요.</div><div class="tip">부모가 어릴 때 이가 늦게 났다면 아기도 늦을 수 있어요. 다른 발달이 잘 되고 있다면 너무 걱정하지 마세요.</div></div></details>
+<details class="item"><summary><span class="no">10</span><span class="st"><b class="h">태어날 때부터 이가 있거나, 아주 일찍 났을 때</b><div class="x">흔들리는데도 그대로 지켜보기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">드물게 태어날 때부터 이가 있거나 생후 한 달 안에 나는 경우가 있어요. 이가 흔들리거나 수유를 방해하면 삼킬 위험이 있으니 소아치과 진료를 받아요.</div><div class="tip">혀 아래에 상처가 생기거나 수유 중 엄마 젖꼭지가 다친다면 꼭 의사에게 알려 주세요.</div></div></details>
+<details class="item"><summary><span class="no">11</span><span class="st"><b class="h">순서대로 안 나고 위 앞니부터 났을 때</b><div class="x">&quot;순서가 틀려서 이상한가?&quot; 하고 걱정하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">이가 나는 순서는 아기마다 조금씩 달라요. 위 앞니가 먼저 나거나 옆 앞니가 먼저 보이는 것도 흔한 일이에요.</div><div class="tip">이가 대칭으로 양쪽에서 비슷하게 나오는지 정도만 살펴보세요. 한쪽만 오래 안 나면 검진 때 물어보세요.</div></div></details>
+<details class="item"><summary><span class="no">12</span><span class="st"><b class="h">잇몸에 푸르스름한 물집 같은 게 생겼을 때</b><div class="x">바늘로 터뜨리기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">이가 나오기 전에 잇몸에 푸르스름하거나 투명한 물집처럼 볼록 솟는 경우가 있어요. 대부분은 이가 올라오면서 저절로 사라져요. 터뜨리지 말고 지켜봐요.</div><div class="tip">점점 커지거나, 아기가 많이 아파하거나, 고름이나 열이 동반되면 진료를 받으세요.</div></div></details>
+<details class="item"><summary><span class="no">13</span><span class="st"><b class="h">이가 나면서 열이 나는 것 같을 때</b><div class="x">&quot;이앓이 열이니까&quot; 하고 고열에도 지켜보기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">이가 날 때 체온이 아주 살짝 오를 수는 있지만, 38℃ 이상의 열은 이앓이 때문이라고 보기 어려워요. 감염 등 다른 원인이 있을 수 있으니 진료를 받아요.</div><div class="tip">마침 이가 나는 시기와 감기 등이 겹치는 경우도 많아요. 열이 언제부터, 몇 도까지 났는지 기록해 두세요.</div><div class="sos"><b> 생후 3개월 미만 38℃ 이상, 처짐, 탈수, 경련 → 바로 진료·119</b></div></div></details>
+<details class="item"><summary><span class="no">14</span><span class="st"><b class="h">이 나는 시기에 설사를 할 때</b><div class="x">&quot;이 날 때 원래 설사해&quot; 하고 수분 보충 없이 지켜보기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">이가 나는 것과 설사는 직접 관련이 없다는 것이 일반적인 의견이에요. 손과 장난감을 많이 입에 넣는 시기라 장염에 걸리기 쉬울 수도 있어요. 설사가 계속되면 진료를 받아요.</div><div class="tip">설사할 때는 수유를 계속하며 소변 횟수와 탈수 신호를 지켜보세요. 장난감과 치발기는 자주 씻어 주세요.</div></div></details>
+<details class="item"><summary><span class="no">15</span><span class="st"><b class="h">넘어져서 새로 난 이가 다쳤을 때</b><div class="x">&quot;유치니까 괜찮아&quot; 하고 넘기기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">입술과 잇몸을 살펴보고, 피가 나면 깨끗한 거즈로 지그시 눌러요. 이가 흔들리거나, 밀려 들어가거나, 깨지거나, 색이 변하면 소아치과 진료를 받아요.</div><div class="tip">유치가 다치면 잇몸 속 영구치에 영향을 줄 수 있어요. 빠진 유치는 다시 심지 않지만, 꼭 치과에서 확인을 받으세요.</div><div class="say">요약 &amp; 오늘 바로 해 볼 Action Step</div><div class="say">치발기는 냉장으로 시원하게, 마취 젤·호박 목걸이는 피하고, 고열·설사는 이앓이로 넘기지 않기. 오늘 아기 치발기에 금이 간 곳이 없는지 확인하고 깨끗이 씻어 두세요.</div></div></details>
+<div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_teeth_shelf" data-hit="shop-teeth" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1YXp6sCrJeF2zssrf7ulVFzP3RoaWRegi/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+</section>
+<section class="pb" id="ch4">
+<div class="ch-head compact"><div class="lab">제4장 · 실전 처방 2</div><div class="big">상황 16 → 30</div><div class="sub">첫 양치와 충치 예방, 첫 치과 · 습관은 지금부터</div><div class="desc">하루 두 번 2분, 이 작은 습관이 평생 치아를 지켜요.</div></div>
+<div class="grp">[양치하기] 상황 16~22</div>
+<details class="item"><summary><span class="no">16</span><span class="st"><b class="h">이가 나기 전, 잇몸도 닦아야 할까?</b><div class="x">&quot;이가 없으니 닦을 필요 없지&quot;</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">하루 한두 번 수유 후나 목욕할 때, 깨끗한 물에 적신 거즈나 실리콘 손가락 칫솔로 잇몸과 혀를 부드럽게 닦아 줘요.</div><div class="tip">잇몸 닦기의 가장 큰 목적은 &#x27;입안을 닦는 느낌&#x27;에 익숙해지게 하는 거예요. 노래를 부르며 놀이처럼 해 주세요.</div></div></details>
+<details class="item"><summary><span class="no">17</span><span class="st"><b class="h">첫니가 났어요, 칫솔은 어떤 걸로?</b><div class="x">어른 칫솔이나 거친 칫솔 쓰기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">머리가 작고 솔이 부드러운 영유아용 칫솔을 골라요. 첫니가 한두 개일 때는 거즈나 손가락 칫솔도 괜찮지만, 이가 늘어나면 칫솔로 바꿔 주세요.</div><div class="tip">칫솔모가 벌어지면 대개 몇 달마다 교체하세요. 아기가 혼자 물고 돌아다니지 않도록, 양치는 앉아 있을 때만 해요.</div></div></details>
+<details class="item"><summary><span class="no">18</span><span class="st"><b class="h">치약은 언제부터, 얼마나?</b><div class="x">&quot;삼키면 안 되니까&quot; 치약 없이 물로만 닦기 / 반대로 콩알만큼 듬뿍 짜기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">최근 국내외 소아치과 관련 지침은 첫니가 나면 불소가 든 치약을 쌀알만큼 사용하도록 권하고 있어요. 만 3세 무렵부터는 완두콩 크기로 늘려요.</div><div class="tip">치약 양이 핵심이에요. 쌀알만큼이면 아기가 삼켜도 걱정하지 않아도 되는 양이에요. 치약은 아기 손이 닿지 않는 곳에 보관하세요. 우리 아기에게 맞는 치약은 소아치과에서 확인받으세요.</div></div></details>
+<details class="item"><summary><span class="no">19</span><span class="st"><b class="h">양치할 때 자세는 어떻게?</b><div class="x">아기를 세워 두고 마주 보며 닦기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">부모가 바닥에 앉아 아기를 무릎에 눕히고 머리를 부모 쪽에 두면 입안이 잘 보여요. 한 손으로 입술을 살짝 들추고 칫솔을 작게 움직이며 이와 잇몸 경계를 닦아요.</div><div class="tip">윗입술 안쪽의 얇은 막(순소대)은 칫솔에 닿으면 아파요. 손가락으로 살짝 막아 주며 닦으세요.</div></div></details>
+<details class="item"><summary><span class="no">20</span><span class="st"><b class="h">양치를 너무 싫어하고 울 때</b><div class="x">매번 억지로 붙잡고 울면서 닦기 / 포기하고 건너뛰기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">양치 노래를 정해 짧게 부르고, 인형이나 부모가 먼저 양치하는 모습을 보여 줘요. 아기에게도 칫솔을 하나 쥐여 주고 &quot;이번엔 엄마 차례!&quot; 하며 번갈아 해요.</div><div class="tip">완벽하게 닦지 못해도 매일 두 번 하는 습관이 더 중요해요. 특히 자기 전 양치는 꼭 지켜 주세요.</div></div></details>
+<details class="item"><summary><span class="no">21</span><span class="st"><b class="h">양치 후 물로 헹궈야 할까?</b><div class="x">아기에게 물을 머금고 뱉으라고 반복시키기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">어린 아기는 뱉기 어려워요. 쌀알만큼의 불소 치약을 썼다면 거즈로 입안을 가볍게 닦아 내는 정도로 충분해요. 불소가 이에 남아 있는 것이 충치 예방에 도움이 돼요.</div><div class="tip">아기가 자라 뱉기를 할 수 있게 되면 뱉는 연습을 하되, 물로 여러 번 헹구지는 않아도 돼요.</div></div></details>
+<details class="item"><summary><span class="no">22</span><span class="st"><b class="h">이 사이에 음식이 낄 때</b><div class="x">이쑤시개로 빼기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">칫솔로 부드럽게 닦아 내고, 이가 붙어 나기 시작하면 치과에서 영유아용 치실 사용법을 안내받아요.</div><div class="tip">어금니가 나면 씹는 면의 홈에 음식이 잘 껴요. 어금니 양치를 특히 꼼꼼히 해 주세요.</div></div></details>
+<div class="grp">[충치 예방·첫 치과] 상황 23~30</div>
+<details class="item"><summary><span class="no">23</span><span class="st"><b class="h">젖병을 물고 자야 잠드는 아기</b><div class="x">&quot;잘 자니까&quot; 매일 밤 젖병을 물린 채 재우기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">분유나 우유가 밤새 이에 닿아 있으면 앞니부터 충치가 생기기 쉬워요(이른바 &#x27;젖병 충치&#x27;). 수유는 잠들기 전에 마치고, 양치 후 젖병 없이 재우는 습관을 들여요.</div><div class="tip">갑자기 끊기 어렵다면 수유 시간을 조금씩 앞당기고, 자장가·토닥임 같은 다른 수면 신호로 바꿔 가요. 젖병에 물만 담아 주는 것도 과도기 방법이에요.</div></div></details>
+<details class="item"><summary><span class="no">24</span><span class="st"><b class="h">밤중 수유를 계속할 때</b><div class="x">밤중 수유 후 그대로 재우기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">밤중 수유가 필요한 아기라면, 수유 후 거즈로 이를 가볍게 닦아 주거나 물을 조금 먹여 입안을 헹궈 줘요. 밤중 수유를 언제까지 할지는 아기 상태에 맞게 소아청소년과와 상의해요.</div><div class="tip">모유 수유도 이가 난 뒤에는 관리가 필요해요. 수유 방법과 관계없이 이를 닦는 습관이 중요해요.</div></div></details>
+<details class="item"><summary><span class="no">25</span><span class="st"><b class="h">돌 무렵, 컵 사용 연습</b><div class="x">두 돌이 넘도록 젖병만 쓰기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">이유식을 시작하면 컵으로 물 마시는 연습을 시작하고, 돌 무렵부터는 젖병을 서서히 줄이고 컵 사용을 늘려 가요.</div><div class="tip">젖병을 오래 쓰면 충치뿐 아니라 우유를 너무 많이 마셔 식사량이 줄 수 있어요. 젖병을 언제 끊을지는 아기 상황에 맞춰 의사와 상의하세요.</div></div></details>
+<details class="item"><summary><span class="no">26</span><span class="st"><b class="h">과일 주스나 단 간식을 줄 때</b><div class="x">젖병이나 빨대컵에 주스를 담아 하루 종일 들고 다니게 하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">돌 전에는 과일 주스를 권하지 않아요. 과일은 생과일로 주고, 단 간식이나 끈적한 과자는 피해요. 간식 시간을 정해 두고, 하루 종일 조금씩 먹는 습관을 만들지 않아요.</div><div class="tip">충치는 &#x27;얼마나 많이&#x27;보다 &#x27;얼마나 자주&#x27; 단 음식이 입에 닿느냐에 더 영향을 받아요.</div></div></details>
+<details class="item"><summary><span class="no">27</span><span class="st"><b class="h">어른이 쓰던 숟가락으로 먹여도 될까?</b><div class="x">음식을 입으로 식혀 주거나, 같은 숟가락을 함께 쓰기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">충치균이 침을 통해 옮을 수 있다는 의견이 있어요. 아기 숟가락은 따로 쓰고, 음식은 입으로 불지 말고 자연스럽게 식혀서 주는 것이 좋아요.</div><div class="tip">무엇보다 엄마 아빠의 치아 건강도 중요해요. 부모가 먼저 치과 검진과 충치 치료를 받아 두세요.</div></div></details>
+<details class="item"><summary><span class="no">28</span><span class="st"><b class="h">앞니에 하얀 반점이나 갈색 점이 보일 때</b><div class="x">&quot;원래 그런가 보다&quot; 하고 넘기기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">이와 잇몸 경계에 생기는 하얗고 탁한 띠나 반점은 초기 충치 신호일 수 있어요. 갈색·검은 점이 보이면 충치가 진행된 것일 수 있으니 소아치과에 가요.</div><div class="tip">한 달에 한 번, 밝은 곳에서 아기 윗입술을 들춰 앞니 안팎을 살펴보는 &#x27;셀프 체크&#x27;를 해 보세요.</div></div></details>
+<details class="item"><summary><span class="no">29</span><span class="st"><b class="h">첫 치과는 언제 가야 할까?</b><div class="x">&quot;아플 때 가면 되지&quot; 하고 미루기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">일반적으로 첫니가 나고 몇 달 안, 늦어도 첫돌 무렵에 소아치과에서 첫 검진을 받도록 권해요. 충치 확인과 함께 양치법, 불소 사용, 식습관 상담을 받을 수 있어요.</div><div class="tip">국가 영유아 구강검진도 정해진 시기에 받을 수 있어요(시기는 국민건강보험공단 안내 확인). 아프기 전에 가야 치과가 무서운 곳이 되지 않아요.</div></div></details>
+<details class="item"><summary><span class="no">30</span><span class="st"><b class="h">공갈젖꼭지·손가락 빨기, 이에 안 좋을까?</b><div class="x">돌 전 아기의 손가락 빨기를 억지로 막기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">영아기에 공갈젖꼭지를 쓰거나 손가락을 빠는 건 흔하고 자연스러운 행동이에요. 다만 오래 지속되면 치열에 영향을 줄 수 있어, 아기가 자라면서 서서히 줄여 가는 것이 좋아요.</div><div class="tip">공갈젖꼭지에 꿀이나 설탕을 묻히지 마세요. 언제부터 줄일지는 소아치과 검진 때 상담하세요.</div></div></details>
+<h3>상황별 첫니·구강 관리 30선 요약표</h3>
+<table class="t"><tr><th>영역</th><th>핵심 한마디</th></tr><tr><td>이앓이 달래기 (1~8)</td><td>&quot;치발기는 냉장으로 시원하게&quot; / &quot;마취 젤·호박 목걸이는 피하기&quot;</td></tr><tr><td>첫니 궁금증 (9~15)</td><td>&quot;시기와 순서는 제각각&quot; / &quot;고열·설사는 이앓이로 넘기지 않기&quot;</td></tr><tr><td>양치하기 (16~22)</td><td>&quot;이 나기 전엔 잇몸 닦기&quot; / &quot;첫니부터 불소 치약 쌀알만큼, 하루 두 번&quot;</td></tr><tr><td>충치 예방·첫 치과 (23~30)</td><td>&quot;젖병 물고 자지 않기&quot; / &quot;첫돌 무렵 첫 치과&quot;</td></tr></table>
+<div class="sum"><div class="lb">요약 &amp; 오늘 바로 해 볼 Action Step</div><p>오늘 집 근처 소아치과를 한 곳 찾아 연락처를 저장해 두세요. 첫돌 즈음 첫 검진을 예약하면, 우리 아기 평생 치아 관리의 든든한 출발이 됩니다.</p></div>
+<p>욕실에 붙이는 아기 구강 관리 핵심 20</p>
+<p class="small">건강마컨 · 맘들의 정보터 · 양치 도구 옆에 붙이고 가족 모두 함께 지켜요</p>
+<div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_teeth_shelf" data-hit="shop-teeth" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1YXp6sCrJeF2zssrf7ulVFzP3RoaWRegi/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+<div class="grp">이앓이 달래기</div>
+<p class="numl"><b>01</b> 깨끗한 손가락으로 잇몸 마사지.</p>
+<p class="numl"><b>02</b> 치발기는 냉장실에서 시원하게 (냉동 ✕).</p>
+<p class="numl"><b>03</b> 침은 톡톡 닦고, 턱받이는 자주 갈아요.</p>
+<p class="numl"><b>04</b> 진통제는 몸무게에 맞게, 의사·약사와 상의.</p>
+<p class="numl"><b>05</b> 마취 성분 잇몸 젤은 처방 없이 ✕.</p>
+<p class="numl"><b>06</b> 호박 목걸이 등 목에 거는 장신구 ✕.</p>
+<div class="grp">이건 이앓이가 아니에요</div>
+<p class="numl"><b>07</b> 38℃ 이상의 열 → 진료.</p>
+<p class="numl"><b>08</b> 설사·구토가 계속됨 → 진료.</p>
+<p class="numl"><b>09</b> 잘 먹지 못하고 소변이 줄어듦 → 진료.</p>
+<div class="grp">양치하기</div>
+<p class="numl"><b>10</b> 이 나기 전: 거즈로 잇몸·혀 닦기.</p>
+<p class="numl"><b>11</b> 첫니부터: 불소 치약 쌀알만큼.</p>
+<p class="numl"><b>12</b> 하루 두 번, 자기 전엔 꼭.</p>
+<p class="numl"><b>13</b> 무릎에 눕혀 머리를 부모 쪽으로.</p>
+<p class="numl"><b>14</b> 윗입술 안쪽 막은 손가락으로 보호.</p>
+<p class="numl"><b>15</b> 치약은 아기 손 닿지 않는 곳에.</p>
+<div class="grp">충치 예방</div>
+<p class="numl"><b>16</b> 젖병 물고 잠들지 않기.</p>
+<p class="numl"><b>17</b> 돌 무렵부터 컵 사용 늘리기.</p>
+<p class="numl"><b>18</b> 주스·단 간식은 피하고 간식 시간 정하기.</p>
+<p class="numl"><b>19</b> 한 달에 한 번 앞니 셀프 체크.</p>
+<details class="item"><summary><span class="no">20</span><span class="st"><b class="h">첫니 후 늦어도 첫돌 무렵 첫 치과.</b></span><span class="ar">›</span></summary><div class="bd"><div class="say">🦷<b> 소아치과</b> <span class="blank"></span> 📅<b> 첫 검진 예정일</b> <span class="blank"></span></div></div></details>
+<p id="a96649">우리 아기 이 나는 순서 기록표</p>
+<p class="small">이가 난 날을 적어 두세요 · 소중한 성장 기록이자 치과 검진 때 참고 자료가 돼요</p>
+<table class="t"><tr><th>유치</th><th>대략적인 시기</th><th>위쪽 난 날</th><th>아래쪽 난 날</th></tr><tr><td>가운데 앞니</td><td>6~12개월</td><td>.    .</td><td>.    .</td></tr><tr><td>옆 앞니</td><td>9~16개월</td><td>.    .</td><td>.    .</td></tr><tr><td>첫째 어금니</td><td>13~19개월</td><td>.    .</td><td>.    .</td></tr><tr><td>송곳니</td><td>16~23개월</td><td>.    .</td><td>.    .</td></tr><tr><td>둘째 어금니</td><td>23~33개월</td><td>.    .</td><td>.    .</td></tr></table>
+<table class="t"><tr><th>첫니가 난 날</th><th>년 월 일 (생후 개월)</th><th>첫 양치 시작일</th><th></th></tr><tr><td>첫 치과 검진일</td><td></td><td>다음 검진 예정</td><td></td></tr></table>
+<h3>한 달에 한 번 셀프 체크</h3>
+<p><label class="ck"><input type="checkbox">밝은 곳에서 윗입술을 들춰 앞니 안팎을 확인했다</label></p>
+<p><label class="ck"><input type="checkbox">이와 잇몸 경계에 하얗고 탁한 띠나 반점이 없다</label></p>
+<p><label class="ck"><input type="checkbox">갈색</label>·검은 점이나 구멍처럼 보이는 곳이 없다</p>
+<p><label class="ck"><input type="checkbox">잇몸이 심하게 붓거나 피가 나지 않는다</label></p>
+<p><label class="ck"><input type="checkbox">하루 두 번 양치, 특히 자기 전 양치를 지키고 있다</label></p>
+<p><label class="ck"><input type="checkbox">젖병을 물고 잠드는 습관이 없다</label></p>
+<p class="small">※ 이 기록표와 체크리스트는 진단 도구가 아니라 아기 구강 상태를 관찰하고 기록하기 위한 참고용입니다. 이상이 의심되면 소아치과에서 진료를 받으세요.</p>
+</section>
+<section class="pb" id="end">
+<h2 class="pt">에필로그 · 하얀 첫니가 웃음 사이로 반짝일 때</h2>
+<p>밤새 보채던 날들이 지나고 어느 날 아기가 활짝 웃을 때, 아랫니 두 개가 하얗게 반짝여요. 그 작은 이 두 개가 얼마나 사랑스러운지요.</p>
+<p>그 첫니를 처음 닦아 주던 날, 아기가 칫솔을 앙 물고 웃던 순간을 기억해 주세요. 그렇게 시작한 하루 두 번의 양치가, 언젠가 아이 스스로 이를 닦는 습관이 되고 평생의 건강한 미소가 될 거예요.</p>
+<div class="mentor"><div class="lb">멘토의 마지막 한마디</div><p>이앓이는 아기에게도 부모에게도 힘든 시간이지만 <b>반드시 지나가요</b>. 아픈 아기를 안아 주는 따뜻한 품과, 매일 저녁 치카치카 노래 한 곡. 그것이면 충분해요.</p></div>
+</section>
+<section class="pb" id="s8">
+<h2 class="pt">자주 묻는 질문</h2>
+<h3>Q. 불소 치약, 정말 아기에게 써도 안전한가요?</h3>
+<div class="faq"><p class="a">A. 첫니부터 쌀알만큼의 불소 치약을 쓰는 것은 충치 예방에 도움이 되고, 이 양이면 아기가 삼켜도 걱정하지 않아도 된다는 것이 일반적인 권고예요. 다만 양을 지키는 것이 중요하고, 치약은 아기가 짜 먹지 않게 보관하세요. 궁금한 점은 소아치과에서 상담하세요.</p></div>
+<h3>Q. 이가 나는 동안 이유식을 잘 안 먹어요.</h3>
+<div class="faq"><p class="a">A. 잇몸이 아프면 잘 안 먹을 수 있어요. 시원하고 부드러운 음식을 주고, 며칠 정도 양이 줄어도 대개 괜찮아요. 오래 잘 먹지 못하거나 소변이 줄면 진료를 받으세요.</p></div>
+<h3>Q. 유치에 충치가 생기면 꼭 치료해야 하나요?</h3>
+<div class="faq"><p class="a">A. 유치 충치도 진행되면 통증과 염증이 생기고, 영구치에 영향을 줄 수 있어요. 치료 방법과 시기는 소아치과에서 아기의 상태에 맞게 결정해요. 그래서 일찍, 정기적으로 검진받는 것이 중요해요.</p></div>
+<h3>Q. 양치를 너무 싫어해서 하루 한 번만 해도 될까요?</h3>
+<div class="faq"><p class="a">A. 하루 두 번이 권장되지만, 정 어렵다면 <b>자기 전 양치</b>만큼은 꼭 지켜 주세요. 밤에는 침이 적게 나와 충치가 생기기 쉬워요. 놀이처럼 즐겁게 하는 방법을 찾아보세요.</p></div>
+</section>
+<section class="pb" id="s9">
+<h2 class="pt">이용 안내</h2>
+<p>1. 이 책은 2026년 10월 기준으로 국내외 공개된 영유아 구강 건강 및 이앓이 관련 일반 정보를 바탕으로, 0~12개월 아기를 키우는 보호자가 참고할 수 있도록 정리한 교육 참고 자료입니다.</p>
+<p>2. 이 책에 적힌 유치가 나는 시기와 순서는 대략적인 기준이며, 아기마다 크게 다를 수 있습니다.</p>
+<p>3. 치약의 불소 농도와 사용량, 진통제 사용, 잇몸 젤 등 제품 사용은 반드시 제품 설명서와 소아청소년과·소아치과 의사, 약사의 안내를 따르십시오.</p>
+<p>4. 이 책에서 언급한 제품 종류(치발기, 칫솔 등)는 특정 상품을 추천하는 것이 아니며, 사용 연령과 안전 인증을 확인하십시오.</p>
+<p>5. 국가 영유아 구강검진 등 제도의 시기와 내용은 변경될 수 있으므로 국민건강보험공단 등 공식 안내를 확인하십시오.</p>
+<p>6. 열, 설사, 구토, 처짐 등 다른 증상이 있다면 이앓이로 단정하지 말고 진료를 받으십시오.</p>
+<p>[면책조항 및 안내 고지]</p>
+<p>본 전자책은 2026년 10월 기준 공개된 영유아 구강 건강 관련 일반 정보를 바탕으로, 보호자의 이해와 가정 내 구강 관리를 돕기 위해 작성된 <b>일반 교육용 참고 자료</b>입니다. 본서의 내용은 소아치과 전문의, 소아청소년과 전문의 등 의료 전문가의 진찰, 진단, 치료를 <b>대신할 수 없습니다</b>. 아기의 구강 상태와 건강 상태는 저마다 다르므로, 본서의 방법이 모든 아기에게 적합하거나 충치 등을 예방한다고 <b>보장하지 않습니다</b>. 아기에게 고열, 처짐, 탈수 증상, 호흡 곤란, 경련, 입안의 심한 부기나 출혈 등이 나타나면 <b>본서를 참고하기에 앞서 즉시 의료기관을 방문</b>하고, 응급 상황에서는 119에 신고하십시오. 본서에 소개된 지침, 제도, 권고 내용은 작성 시점 기준이며 이후 변경될 수 있습니다.</p>
+</section>
+<section class="pb" id="s10">
+<h2 class="pt">책임 및 저작권 안내</h2>
+<p>1. 저자와 출판 레이블은 정보의 정확성을 위해 노력하였으나, 이 책의 내용을 근거로 한 개인의 판단과 구강 관리, 제품 사용, 그리고 그로 인해 발생한 결과에 대해 법적 책임을 지지 않습니다. 아기의 건강에 관한 판단이 필요한 경우 반드시 의료 전문가와 상담하십시오.</p>
+<p>2. 책 속의 배너와 링크는 저자가 운영하는 채널 및 판매처로 연결되며, 링크 이동 후의 상품 정보·가격·구매 조건은 각 판매 페이지의 안내가 우선합니다. 이 책의 본문 내용은 특정 상품의 효능이나 효과를 보증하지 않습니다.</p>
+<p>3. 이 책의 저작권은 건강마컨에게 있으며, 개인적 이용(가정 내 인쇄 및 카드·기록표 인쇄 포함)을 제외한 무단 복제·배포· 재판매·공중송신·2차 가공을 금합니다.</p>
+<p>4. 내용 오류나 개선 의견이 있으시면 맘들의 정보터 채널로 알려주십시오. 확인 후 개정판에 반영하겠습니다.</p>
+<p>《첫니가 나기 시작했어요》</p>
+<p>&quot;요즘 왜 이렇게 보채고 침을 흘릴까요?&quot; 이앓이와 0~12개월 구강 관리 30가지 지은이 건강마컨 · 펴낸곳 맘들의 정보터 2026년 10월 기준 초판 ⓒ 건강마컨. All rights reserved.</p>
+</section>
+<div id="guide"><div class="gbox"></div></div><script>window.SHELF={"ch": "jungbo", "short": "정보터 책장"};</script><script>
+(function(){
+  var C = window.SHELF, NS = /localhost|127\.0\.0\.1|^$/.test(location.hostname) ? 'oxy-books-test' : 'oxy-books';
+  function hit(k){ try { fetch('https://abacus.jasoncameron.dev/hit/' + NS + '/' + C.ch + '-' + k, {mode:'cors', keepalive:true}).catch(function(){}); } catch(e){} }
+  window.shelfHit = hit;
+  var ua = navigator.userAgent;
+  var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  var android = /Android/i.test(ua), ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var kakao = /KAKAOTALK/i.test(ua);
+  var inapp = kakao || /Instagram|FBAN|FBAV|FB_IAB|NAVER\(|NAVER|Line\/|DaumApps|Threads|BAND\//i.test(ua);
+  var samsung = /SamsungBrowser/i.test(ua);
+  if (standalone) document.documentElement.classList.add('standalone');
+  var page = document.body.dataset.page;
+  var first = !sessionStorage.getItem('sh_seen'); sessionStorage.setItem('sh_seen', '1');
+  if (page === 'shelf') { hit('open'); if (first && (standalone || /from=home/.test(location.search))) hit('home'); }
+  else { hit('book-' + document.body.dataset.key); if (first && standalone) hit('home'); }
+
+  var deferred = null;
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred = e; });
+  window.addEventListener('appinstalled', function(){ hit('installed'); });
+
+  var here = location.href.split('#')[0];
+  function chromeIntent(){ return 'intent://' + location.host + location.pathname + location.search + '#Intent;scheme=https;package=com.android.chrome;end'; }
+  function guideHTML(){
+    var s = '<b class="gt">📌 홈 화면에 책장 저장하기</b>';
+    if (inapp) {
+      s += '<p class="gw">지금은 인스타·카톡·네이버 같은 <b>앱 안 화면</b>이라 바로 저장이 안 돼요. 먼저 Chrome이나 Safari로 열어 주세요.</p>';
+      if (kakao) s += '<a class="gbtn" href="kakaotalk://web/openExternal?url=' + encodeURIComponent(here) + '">기본 브라우저로 열기</a>';
+      else if (android) s += '<a class="gbtn" href="' + chromeIntent() + '">Chrome으로 열기</a><p class="gs">안 열리면: 오른쪽 위 <b>⋮</b> → <b>다른 브라우저로 열기</b>(또는 Chrome에서 열기)</p>';
+      else s += '<ol class="gl"><li>오른쪽 위(또는 아래) <b>···</b> 누르기</li><li><b>Safari로 열기</b>(외부 브라우저로 열기) 누르기</li><li>Safari에서 이 버튼을 한 번 더 누르면 저장 방법이 나와요</li></ol>';
+      s += '<button class="gcopy" type="button">주소 복사하기</button><p class="gs">주소를 복사해 Chrome·Safari 주소창에 붙여 넣어도 돼요.</p>';
+    } else if (ios) {
+      s += '<ol class="gl"><li>화면 아래 가운데 <b>공유 버튼(□↑)</b> 누르기<br><span class="gs">버튼이 안 보이면 화면을 살짝 위로 올려 보세요</span></li><li>목록을 올려서 <b>「홈 화면에 추가」</b> 누르기</li><li>오른쪽 위 <b>「추가」</b> 누르면 끝!</li></ol>';
+    } else if (samsung) {
+      s += '<ol class="gl"><li>화면 아래 <b>≡ (메뉴)</b> 누르기</li><li><b>「현재 페이지 추가」</b> → <b>「홈 화면」</b></li><li><b>「추가」</b> 누르면 끝!</li></ol>';
+    } else {
+      s += '<ol class="gl"><li>오른쪽 위 <b>⋮</b> 누르기</li><li><b>「홈 화면에 추가」</b> 또는 <b>「앱 설치」</b> 누르기</li><li><b>「추가」</b>(설치) 누르면 끝!</li></ol>';
+    }
+    s += '<p class="gn">저장하면 홈 화면에 <b>' + C.short + '</b> 아이콘이 생겨요. 새 책이 나오면 책장에 저절로 늘어나요.</p><button class="gclose" type="button">닫기</button>';
+    return s;
+  }
+  function openGuide(){
+    hit('savebtn');
+    if (deferred && !inapp) { var d = deferred; deferred = null; d.prompt(); d.userChoice.then(function(r){ if (r.outcome === 'accepted') hit('installed'); }); return; }
+    var m = document.getElementById('guide');
+    m.querySelector('.gbox').innerHTML = guideHTML(); m.classList.add('on');
+    var cp = m.querySelector('.gcopy');
+    if (cp) cp.onclick = function(){ (navigator.clipboard ? navigator.clipboard.writeText(here) : Promise.reject()).then(function(){ cp.textContent = '복사됐어요 ✓'; }, function(){ prompt('이 주소를 복사하세요', here); }); };
+    m.querySelector('.gclose').onclick = function(){ m.classList.remove('on'); };
+  }
+  document.getElementById('guide').addEventListener('click', function(e){ if (e.target.id === 'guide') this.classList.remove('on'); });
+  document.querySelectorAll('[data-save]').forEach(function(b){ b.addEventListener('click', function(e){ e.preventDefault(); openGuide(); }); });
+  document.querySelectorAll('a[data-hit]').forEach(function(a){ a.addEventListener('click', function(){ hit(a.dataset.hit); }); });
+  if (inapp && !standalone) {
+    var b = document.createElement('div'); b.className = 'inapp';
+    b.innerHTML = '📌 홈 화면에 저장하려면 <b>' + (ios ? 'Safari로' : 'Chrome으로') + ' 열기</b>가 필요해요 <a href="#" data-save>방법</a>';
+    document.body.insertBefore(b, document.body.firstChild);
+    b.querySelector('a').addEventListener('click', function(e){ e.preventDefault(); openGuide(); });
+  }
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function(){});
+
+  // 체크 칸 저장 · 모두 펼치기 (책 쪽)
+  var key = 'ebook_' + (document.body.dataset.key || 'shelf'), saved = {};
+  try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch(e) {}
+  document.querySelectorAll('label.ck input').forEach(function(box, i){
+    box.checked = !!saved[i];
+    box.addEventListener('change', function(){ saved[i] = box.checked; localStorage.setItem(key, JSON.stringify(saved)); });
+  });
+  var all = document.getElementById('openall');
+  if (all) all.addEventListener('click', function(e){ e.preventDefault();
+    var items = document.querySelectorAll('details.item'); var open = !items[0].open;
+    items.forEach(function(d){ d.open = open; }); all.textContent = open ? '모두 접기' : '모두 펼치기'; });
+  // 마지막으로 본 책 기억
+  if (page === 'book') localStorage.setItem('sh_last', JSON.stringify({k: document.body.dataset.key, t: document.title}));
+  var last = document.getElementById('last');
+  if (last) { try { var l = JSON.parse(localStorage.getItem('sh_last')); var a = document.querySelector('.book[data-k="' + l.k + '"]');
+    if (a) { last.innerHTML = '📖 이어 읽기 · <a href="' + a.getAttribute('href') + '">' + a.querySelector('.bt').textContent + '</a>'; last.hidden = false; } } catch(e) {} }
+})();
+</script></body></html>

@@ -1,0 +1,627 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>출산 전 30일, 이것부터 준비하세요! _ 맘들의 정보터</title><meta name="theme-color" content="#6a4a9c"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="정보터 책장"><style>
+  @page { size: A4; margin: 20mm 17mm 18mm; }
+  :root {
+    --purple: #6a4a9c; --purple-d: #4e3578; --purple-l: #f1ecf8;
+    --green: #3d8a68; --green-l: #eef7f2; --coral: #e2736c; --red: #d64545;
+    --text: #232323; --gray: #6b6b6b; --line: #e3e0e8;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body { font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; color: var(--text); font-size: 10.6pt; line-height: 1.75; word-break: keep-all; }
+  p { margin: 0 0 9pt; }
+  b, strong { font-weight: 700; }
+  .pb { break-before: page; }
+  .nobreak { break-inside: avoid; }
+
+  /* cover */
+  .cover { height: 257mm; display: flex; flex-direction: column; padding-top: 18mm; }
+  .series { color: var(--green); font-weight: 700; font-size: 11pt; margin-bottom: 14mm; }
+  .keyword { color: var(--purple); font-size: 56pt; font-weight: 900; line-height: 1.1; margin-bottom: 4mm; letter-spacing: -1px; }
+  .title { font-size: 25pt; font-weight: 800; line-height: 1.38; margin-bottom: 7mm; }
+  .hook { color: var(--gray); font-size: 12.5pt; line-height: 1.7; margin-bottom: 6mm; }
+  .tags span { display: inline-block; border: 1px solid #d9d6de; border-radius: 20px; padding: 1px 11px; font-size: 8.8pt; color: #555; margin: 0 5px 5px 0; }
+  .cover-foot { margin-top: auto; font-size: 10pt; line-height: 1.9; border-bottom: 1px solid var(--line); padding-bottom: 5mm; }
+  .cover-foot b { color: var(--purple); }
+  .cover-foot .muted { color: var(--gray); font-size: 9pt; }
+
+  /* toc */
+  h1.sec { font-size: 15pt; font-weight: 800; margin: 0 0 6mm; padding-bottom: 3mm; border-bottom: 2px solid var(--text); }
+  table.toc { width: 100%; border-collapse: collapse; margin-bottom: 7mm; }
+  table.toc td { padding: 7px 4px; border-bottom: 1px solid var(--line); font-size: 10.4pt; vertical-align: top; }
+  table.toc td.k { width: 14mm; color: var(--purple); font-weight: 800; }
+  .notice { background: #f7f6f9; border: 1px solid var(--line); border-radius: 6px; padding: 10px 14px; font-size: 9.4pt; color: #555; line-height: 1.7; }
+  .notice.red { background: #fdf2f1; border-color: #f0c8c4; color: #8a2f2a; }
+
+  /* section titles */
+  h2.pt { font-size: 15pt; font-weight: 800; margin: 0 0 5mm; }
+  h3 { font-size: 12.4pt; color: var(--purple); font-weight: 800; margin: 7mm 0 3mm; }
+  h4 { font-size: 11pt; font-weight: 800; margin: 5mm 0 2mm; }
+  h3, h4 { break-after: avoid; page-break-after: avoid; }
+
+  .mentor { background: var(--purple-l); border-left: 4px solid var(--purple); border-radius: 0 6px 6px 0; padding: 10px 15px; margin: 5mm 0; break-inside: avoid; }
+  .mentor .lb { font-size: 8.8pt; color: var(--purple); font-weight: 800; margin-bottom: 2px; }
+  .mentor p { margin: 0; }
+
+  ol.use, ul.dot { padding-left: 18px; margin: 0 0 9pt; }
+  ol.use li, ul.dot li { margin-bottom: 4px; }
+
+  /* banners */
+  .banners { border: 1.5px solid #e8a9a2; background: #fdf7f5; border-radius: 4px; padding: 14px 26px; margin: 0 0 9mm; break-inside: avoid; }
+  .banners a { display: block; text-align: center; color: #fff; text-decoration: none; font-weight: 700; font-size: 10.4pt; padding: 10px 6px; margin: 9px 0; border-radius: 3px; box-shadow: 3px 3px 0 rgba(0,0,0,.18); }
+  .b1 { background: #e7756f; } .b2 { background: #4fa486; } .b3 { background: #9b7bc6; }
+
+  /* chapter head */
+  .ch-head { border-top: 3px solid var(--purple); padding-top: 4mm; margin-bottom: 6mm; break-inside: avoid; }
+  .ch-head .lab { color: var(--green); font-size: 9.4pt; font-weight: 700; }
+  .ch-head .big { color: var(--purple); font-size: 27pt; font-weight: 900; line-height: 1.25; margin: 1mm 0 1mm; }
+  .ch-head .sub { font-size: 14pt; font-weight: 800; line-height: 1.4; margin-bottom: 2mm; }
+  .ch-head .desc { color: var(--gray); font-size: 10pt; }
+  .ch-head.compact .big { font-size: 21pt; }
+  .ch-head.compact { margin-bottom: 3mm; }
+
+  /* tables */
+  table.t { width: 100%; border-collapse: collapse; margin: 2mm 0 6mm; font-size: 9.4pt; line-height: 1.55; break-inside: avoid; }
+  table.t th { background: var(--purple-l); color: var(--purple-d); text-align: left; padding: 5px 8px; font-weight: 800; border-bottom: 1.5px solid #cfc2e4; }
+  table.t td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.t td:first-child { font-weight: 700; }
+  .tl td.g { background: #e6f5ea; font-weight: 800; color: #1d6b37; }
+  .tl td.y { background: #fff6d9; font-weight: 800; color: #8a6200; }
+  .tl td.r { background: #fde7e5; font-weight: 800; color: #a12a22; }
+
+  /* summary */
+  .sum { background: var(--green-l); border: 1.5px solid #b9dcc9; border-radius: 6px; padding: 11px 16px; margin: 6mm 0 8mm; break-inside: avoid; }
+  .sum .lb { color: var(--green); font-weight: 800; font-size: 9.4pt; margin-bottom: 3px; }
+  .sum p { margin: 0; font-size: 10.6pt; }
+
+  /* steps */
+  .step { border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; margin: 0 0 3mm; break-inside: avoid; }
+  .step .n { display: inline-block; background: var(--purple); color: #fff; font-weight: 800; font-size: 9pt; padding: 1px 9px; border-radius: 10px; margin-right: 6px; }
+  .step .h { font-weight: 800; font-size: 11pt; }
+  .step p { margin: 4px 0 0; font-size: 10pt; }
+  .step .say { color: var(--purple-d); font-weight: 700; }
+
+  /* items */
+  .grp { display: block; width: fit-content; background: var(--purple); color: #fff; font-weight: 800; font-size: 10pt; padding: 3px 12px; border-radius: 4px; margin: 3mm 0 3mm; break-after: avoid; page-break-after: avoid; }
+  .item { border: 1px solid var(--line); border-radius: 8px; padding: 5px 12px 4px; margin: 0 0 2mm; break-inside: avoid; }
+  .item .hd { font-weight: 800; font-size: 10.4pt; margin-bottom: 2px; }
+  .item .hd .no { color: #9a9a9a; margin-right: 6px; }
+  .item .x { color: #444; font-size: 9.2pt; margin-bottom: 2px; }
+  .item .x::before { content: "✕"; color: var(--red); font-weight: 900; margin-right: 6px; }
+  .item .o { background: var(--purple-l); border-left: 4px solid var(--purple); padding: 3px 9px; font-weight: 700; font-size: 9.4pt; line-height: 1.5; margin-bottom: 3px; }
+  .item .o::before { content: "✓"; display: inline-block; background: var(--green); color: #fff; width: 15px; height: 15px; line-height: 15px; text-align: center; border-radius: 3px; font-size: 9pt; margin-right: 6px; }
+  .item .tip { color: var(--gray); font-size: 8.6pt; line-height: 1.45; }
+  .item .tip::before { content: "💡 "; }
+  .item .sos { color: var(--red); font-size: 8.6pt; font-weight: 700; line-height: 1.45; margin-top: 2px; }
+  .item .sos::before { content: "🚨 "; }
+
+  /* card */
+  .card { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; break-inside: avoid; }
+  .card .ct { text-align: center; font-size: 14pt; font-weight: 900; color: var(--purple-d); }
+  .card .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 9px; }
+  .cols { display: flex; gap: 14px; }
+  .cols > div { flex: 1; }
+  .cg { margin-bottom: 8px; }
+  .cg .gh { display: inline-block; background: var(--green); color: #fff; font-size: 8.6pt; font-weight: 800; padding: 1px 9px; border-radius: 3px; margin-bottom: 3px; }
+  .cg ol { margin: 0; padding-left: 0; list-style: none; font-size: 8.9pt; line-height: 1.6; }
+  .cg ol li { display: flex; gap: 6px; }
+  .cg ol li .i { color: var(--purple); font-weight: 800; min-width: 15px; }
+  .call { background: #fdf2f1; border: 1.5px dashed #e39a93; border-radius: 8px; padding: 8px 12px; font-size: 9pt; line-height: 1.65; margin-top: 4px; }
+  .call b { color: var(--red); }
+
+  /* flow chart */
+  .flow { display: flex; flex-direction: column; gap: 0; }
+  .flow .fs { display: flex; align-items: center; gap: 10px; border: 1.5px solid #cfc2e4; border-radius: 8px; padding: 6px 12px; background: #fff; }
+  .flow .fs .tm { flex: 0 0 22mm; color: var(--purple); font-weight: 900; font-size: 9.6pt; }
+  .flow .fs .qq { flex: 1; font-weight: 700; font-size: 9.8pt; }
+  .flow .fs .aa { flex: 0 0 52mm; font-size: 9pt; color: var(--green); font-weight: 700; }
+  .flow .ar { text-align: center; color: #b3a3d1; font-size: 9pt; line-height: 1.2; }
+  .flow .fs.red { border-color: #e9a29c; background: #fdf2f1; }
+  .flow .fs.red .tm, .flow .fs.red .aa { color: var(--red); }
+
+  /* checklist */
+  .chk { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; }
+  .chk .ct { text-align: center; font-size: 13pt; font-weight: 900; color: var(--purple-d); }
+  .chk .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 8px; }
+  .chk ul { list-style: none; padding: 0; margin: 2px 0 8px; font-size: 9.4pt; line-height: 1.55; }
+  .chk ul li { padding: 3px 0; border-bottom: 1px dotted #ddd; }
+  .chk ul li::before { content: "☐"; margin-right: 7px; color: var(--purple); }
+  .fill { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; table-layout: fixed; }
+  .fill td { border: 1px solid #ddd; padding: 6px 8px; }
+  .fill td:nth-child(odd) { background: var(--purple-l); font-weight: 700; width: 20%; }
+  .fill td:nth-child(even) { width: 30%; }
+  .small { font-size: 8.6pt; color: var(--gray); line-height: 1.6; }
+
+  table.q { width: 100%; border-collapse: collapse; font-size: 9.6pt; margin: 2mm 0 4mm; }
+  table.q td { border-bottom: 1px solid var(--line); padding: 3.5px 6px; vertical-align: middle; }
+  table.q td.n { width: 8mm; color: var(--purple); font-weight: 800; }
+  table.q td.b { width: 16mm; text-align: center; color: var(--purple); font-weight: 700; white-space: nowrap; }
+  table.q tr.hot td.n::after { content: "★"; color: #e85d4a; margin-left: 1px; }
+
+  table.log { width: 100%; border-collapse: collapse; font-size: 9pt; margin: 2mm 0 4mm; }
+  table.log th { background: var(--purple-l); color: var(--purple-d); padding: 5px 4px; border: 1px solid #d8cdea; font-weight: 800; }
+  table.log td { border: 1px solid #e0d8ec; padding: 9px 5px; text-align: center; }
+  table.log td:first-child { font-weight: 700; background: #faf8fd; }
+
+  table.memo { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; }
+  table.memo td { border: 1px solid #ddd3ea; padding: 7px 8px; vertical-align: top; }
+  table.memo td.lbl { background: var(--purple-l); font-weight: 700; width: 24%; }
+  .lines { height: 9mm; border-bottom: 1px dotted #aaa; }
+
+  .faq .q { font-weight: 800; margin-top: 4mm; }
+  .faq .a { margin: 1mm 0 0; }
+
+  ol.guide { padding-left: 18px; font-size: 9.2pt; line-height: 1.6; }
+  ol.guide li { margin-bottom: 3px; }
+  .disc { border: 2px solid #333; border-radius: 4px; padding: 10px 14px; margin: 4mm 0; font-size: 9.3pt; line-height: 1.65; break-inside: avoid; }
+  .disc .dh { font-weight: 900; font-size: 11pt; margin-bottom: 4px; }
+  .disc p { margin: 0 0 6px; }
+  .colophon { margin-top: 5mm; padding-top: 4mm; border-top: 1px solid var(--line); text-align: center; font-size: 9.6pt; line-height: 1.7; color: #444; }
+  .colophon .bt { font-size: 12pt; font-weight: 900; color: var(--text); }
+
+
+[id] { scroll-margin-top: 60px; }
+p.pic { text-align: center; margin: 14px 0; }
+p.pic img { max-width: 100%; height: auto; border-radius: 12px; }
+.mentor, .sum { margin: 14px 0; }
+.item .say { color: var(--purple-d); font-weight: 700; background: var(--purple-l); border-radius: 8px; padding: 6px 10px; margin: 6px 0; }
+
+
+@page { size: auto; }
+html { background: #efedf3; }
+body { max-width: 640px; margin: 0 auto; background: #fff; font-size: 17px; line-height: 1.75; padding: 0 0 90px; }
+section { padding: 26px 20px 10px; scroll-margin-top: 56px; }
+.pb { break-before: auto; border-top: 10px solid #efedf3; }
+p { margin: 0 0 12px; }
+.cover { height: auto; min-height: 78vh; padding-top: 40px; }
+.series { font-size: 15px; margin-bottom: 28px; }
+.keyword { font-size: 40px; }
+.title { font-size: 24px; }
+.hook { font-size: 16px; }
+.tags span { font-size: 13px; }
+.cover-foot { font-size: 15px; margin-top: 30px; }
+.cover-foot .muted { font-size: 13px; }
+h1.sec, h2.pt { font-size: 22px; }
+h3 { font-size: 19px; margin: 26px 0 10px; }
+h4 { font-size: 17px; }
+table.toc td { font-size: 16px; padding: 13px 4px; }
+table.toc td.k { width: 52px; }
+table.toc a { color: inherit; text-decoration: none; display: block; }
+table.toc a::after { content: " ›"; color: var(--purple); font-weight: 800; }
+table.t { display: block; overflow-x: auto; }
+table.t th, table.t td { font-size: 15px; padding: 7px 8px; line-height: 1.55; }
+.notice { font-size: 15px; }
+.small, .muted { font-size: 14px; }
+.ch-head .big { font-size: 34px !important; }
+.ch-head .lab, .ch-head .sub, .ch-head .desc { font-size: 15px !important; }
+.mentor p, .sum p { font-size: 16px; }
+.grp { font-size: 16px; margin: 18px 0 8px !important; }
+.cols { display: block !important; }
+.chk .ct, .card .ct { font-size: 19px; }
+.chk .cs, .card .cs { font-size: 14px; }
+.chk td, .card li, .card td { font-size: 15px; }
+.faq .q { font-size: 17px; } .faq .a { font-size: 16px; }
+.guide li, .disc p { font-size: 14px; }
+.colophon { font-size: 14px; }
+/* 누르면 펼치는 항목 */
+details.item { border: 1px solid var(--line); border-radius: 12px; margin: 0 0 10px !important; padding: 0 !important; background: #fff; }
+details.item summary { list-style: none; cursor: pointer; padding: 12px 14px; display: flex; gap: 10px; align-items: flex-start; }
+details.item summary::-webkit-details-marker { display: none; }
+details.item .no { min-width: 30px; height: 26px; border-radius: 13px; background: var(--purple); color: #fff !important;
+  font-size: 13px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin: 1px 0 0 !important; }
+details.item .st { flex: 1; }
+details.item .st b.h { display: block; font-size: 17px; font-weight: 800; line-height: 1.45; }
+details.item .st .x { font-size: 14.5px !important; color: #555; margin: 3px 0 0 !important; font-weight: 400; }
+details.item .ar { color: var(--purple); font-size: 18px; transition: transform .2s; margin-top: 1px; }
+details.item[open] .ar { transform: rotate(90deg); }
+details.item[open] summary { background: var(--purple-l); border-radius: 12px 12px 0 0; }
+details.item .bd { padding: 10px 14px 12px 14px; }
+.blank { display: inline-block; width: 64px; border-bottom: 1.5px solid #999; margin: 0 3px; }
+table.memo, table.memo tbody { display: block; width: 100%; } table.memo tr { display: flex; } table.memo td { font-size: 15px; } table.memo td.lbl { flex: 0 0 74px; }
+* { overflow-wrap: anywhere; }
+details.item .o { font-size: 16px !important; line-height: 1.6 !important; }
+details.item .tip, details.item .sos { font-size: 14.5px !important; margin-top: 6px; }
+.hint { font-size: 14px; color: var(--gray); text-align: center; margin: 0 0 12px; }
+/* 체크 칸 */
+label.ck { display: inline-flex; align-items: center; gap: 3px; cursor: pointer; margin: 2px 10px 2px 0; }
+label.ck input { width: 19px; height: 19px; accent-color: var(--purple); margin: 0 2px 0 0; }
+/* 위쪽 막대·버튼 */
+.bar { position: sticky; top: 0; z-index: 9; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line);
+  display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; font-size: 14px; font-weight: 800; color: var(--purple-d); }
+.bar a { background: var(--purple); color: #fff; text-decoration: none; border-radius: 18px; padding: 6px 14px; font-size: 14px; }
+.cta { margin: 22px 0; }
+.cta .ch { text-align: center; font-weight: 800; font-size: 17px; margin-bottom: 10px; }
+.cta a { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); border: 2px solid var(--purple);
+  border-radius: 14px; padding: 12px 14px; margin-bottom: 10px; background: #fff; }
+.cta a .ic { font-size: 26px; }
+.cta a b { display: block; font-size: 17px; color: var(--purple-d); }
+.cta a small { display: block; font-size: 13.5px; color: var(--gray); }
+.cta a .ar { margin-left: auto; color: var(--purple); font-weight: 900; font-size: 22px; }
+.navtop { display: none; }
+
+
+.bar { gap: 8px; }
+.bar > span:nth-child(2) { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar > span:last-child { display: flex; gap: 6px; flex: 0 0 auto; }
+.bar a { white-space: nowrap; flex: 0 0 auto; }
+.bar .back { background: #fff !important; color: var(--purple) !important; border: 1.5px solid var(--purple); }
+.cta .ch { font-size: 17px; }
+.more { text-align: center; font-size: 13.5px; color: #888; margin: 4px 0 18px; line-height: 1.9; }
+.more a { color: #666; }
+
+
+:root { --purple: #6a4a9c; --purple-d: #4e3578; --purple-l: #f1ecf8; }
+.inapp { background: #fff7d6; color: #5a4600; font-size: 14px; padding: 10px 14px; line-height: 1.5; border-bottom: 1px solid #ecd98f; }
+.inapp a { color: var(--purple-d); font-weight: 800; margin-left: 6px; }
+#guide { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: none; align-items: flex-end; justify-content: center; z-index: 99; }
+#guide.on { display: flex; }
+.gbox { background: #fff; width: 100%; max-width: 520px; border-radius: 20px 20px 0 0; padding: 22px 22px 28px; font-size: 16px; line-height: 1.65; color: #222; }
+.gt { display: block; font-size: 20px; margin-bottom: 10px; color: var(--purple-d); }
+.gl { padding-left: 22px; margin: 8px 0; } .gl li { margin: 8px 0; }
+.gw { background: var(--purple-l); border-radius: 10px; padding: 10px 12px; font-size: 15px; }
+.gs { color: #777; font-size: 13.5px; }
+.gn { font-size: 14.5px; color: #555; border-top: 1px dashed #ddd; padding-top: 10px; margin-top: 12px; }
+.gbtn, .gclose, .gcopy { display: block; width: 100%; text-align: center; border-radius: 12px; padding: 13px; font-size: 16px; font-weight: 800; margin-top: 10px; border: 0; text-decoration: none; font-family: inherit; }
+.gbtn { background: var(--purple); color: #fff; }
+.gcopy { background: #fff; color: var(--purple-d); border: 1.5px solid var(--purple); }
+.gclose { background: #eee; color: #444; }
+.standalone [data-save] { display: none !important; }
+</style></head><body data-page="book" data-key="d30"><div class="bar"><a class="back" href="./">‹ 책장</a><span>출산 전 30일</span><span><a href="#toc">목차</a> <a href="#" id="openall" style="background:#fff;color:var(--purple);border:1.5px solid var(--purple)">펼치기</a></span></div>
+<section class="cover" id="cover"><div class="series">맘들의 정보터 출산준비 가이드</div>
+<div class="keyword">D-30</div>
+<div class="title">출산 전 30일,<br>이것부터 준비하세요</div>
+<div class="hook">예비엄마·아빠가 아기 만나기 전에<br>끝내야 할 현실 준비 50가지</div>
+<div class="tags"><span>출산</span><span>육아</span><span>라이프스타일</span></div>
+<div class="cover-foot">지은이 <b>건강마컨</b><br>펴낸곳 <b>맘들의 정보터</b><br><span class="muted">2026년 9월 29일 기준</span></div>
+</section>
+<section class="pb" id="toc"><h1 class="sec">목차</h1><table class="toc"><tr><td class="k"><a href="#start">시작</a></td><td><a href="#start">프롤로그 · 출산 한 달 전, 불안한 마음에게 보내는 편지</a></td></tr><tr><td class="k"><a href="#ch1">1부</a></td><td><a href="#ch1">D-30~D-21 · 아기를 맞이하는 안심 공간 만들기 (1~10)</a></td></tr><tr><td class="k"><a href="#ch2">2부</a></td><td><a href="#ch2">D-20~D-14 · 입히고 먹이는 현실 준비 (11~20)</a></td></tr><tr><td class="k"><a href="#ch3">3부</a></td><td><a href="#ch3">D-13~D-7 · 출산가방과 카시트 (21~30)</a></td></tr><tr><td class="k"><a href="#ch4">4부</a></td><td><a href="#ch4">남편 D-Day 행동 매뉴얼 · 진통부터 출생신고까지 (31~38)</a></td></tr><tr><td class="k"><a href="#ch5">5부</a></td><td><a href="#ch5">지금 살 것 vs 조리원 퇴소 후 살 것 (39~44)</a></td></tr><tr><td class="k"><a href="#ch6">6부</a></td><td><a href="#ch6">D-3~D-Day · 병원에 가야 하는 출산 신호</a></td></tr><tr><td class="k"><a href="#ch7">7부</a></td><td><a href="#ch7">산후 평화 수칙 · 양가 면회와 부부 역할 분담 (45~50)</a></td></tr><tr><td class="k"><a href="#ch8">8부</a></td><td><a href="#ch8">조리원 퇴소 D-3 · 집으로 돌아가기 전 점검</a></td></tr><tr><td class="k"><a href="#ch9">9부</a></td><td><a href="#ch9">초보 부모 Q&amp;A BEST 6</a></td></tr><tr><td class="k"><a href="#f896">부록</a></td><td><a href="#f896">출산 D-30 한 장 체크표</a></td></tr><tr><td class="k"><a href="#end">끝</a></td><td><a href="#end">에필로그 · 이용 안내 · 면책조항 · 판권</a></td></tr></table><div class="notice">이 책의 정부 지원금·제도 정보는 2026년 9월 29일 기준입니다. 체크박스는 화면에서 눌러 표시할 수 있어요. 건강 관련 내용은 담당 의료진의 안내가 언제나 우선이며, 자세한 이용 안내와 면책조항은 책 마지막에 있습니다.</div><p></p></section>
+<section class="pb" id="start">
+<h2 class="pt">프롤로그 · 출산 한 달 전, 불안한 마음에게</h2>
+<p>출산 한 달 전, 아기 맞을 준비는 잘 되어가고 계시나요?</p>
+<p>막상 디데이가 다가오면 머릿속이 하얘지고 <b>&#x27;혹시 내가 뭘 빠뜨린 건 아닐까&#x27;</b> 불안해지기 쉽습니다. 남편분도 돕고 싶은 마음은 굴뚝같은데,</p>
+<p>무엇부터 해야 할지 막막하셨을 거예요.</p>
+<p>이제 걱정하지 마세요. 이 책은 정보를 잔뜩 쌓아두는 책이 아니라 <b>지워나가는 책</b>입니다. 오늘부터 부부가 함께 하루에 하나씩 지울 수</p>
+<p>있도록, 가장 현실적인 50가지를 시간 순서대로 짚어드릴게요.</p>
+<div class="mentor"><div class="lb">선배 멘토의 한마디</div><p>준비를 완벽하게 끝낸 부모는 없어요. 중요한 것만 먼저 끝내두면,</p><p>나머지는 아기를 보면서 채워도 충분합니다.</p></div>
+<h4>이렇게 활용하세요.</h4>
+<p>1. 각 장의 체크박스를 <b>부부가 같이</b> 읽고, 담당자를 정해 지웁니다.</p>
+<p>2. 각 장 끝의 <b>&#x27;오늘 밤 5분 액션&#x27;</b>만큼은 그날 바로 끝냅니다.</p>
+<p>3. 부록의 <b>한 장 체크표</b>를 인쇄해 냉장고나 현관에 붙여두세요.</p>
+<div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://mkt.shopping.naver.com/link/6ad0364f04217b35835a4265?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_d30_shelf" data-hit="shop-d30" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마를 위한 준비물, 산후복대도 미리</b><small>대한민국 제조 · 닥터코어런 산후복대</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1t4YosxwB5lNZ1Gaxl-WKB2LPSxj_c86h/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+</section>
+<section class="pb" id="ch1">
+<div class="ch-head compact"><div class="lab">제1부 · 환경 세팅</div><div class="big">D-30 → D-21</div><div class="sub">아기를 맞이하는 우리 집 안심 공간</div><div class="desc">몸이 아직 움직일 만한 지금, 집과 서류부터 끝내두는 시기예요.</div></div>
+<details class="item"><summary><span class="no">01</span><span class="st"><b class="h">아기 잠자리 위치 정하기</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">창문 외풍과 에어컨 바람이 직접 닿지 않고, 한낮 직사광선이 들지 않는 벽 쪽이 좋아요. 머리 위에 떨어질 수 있는 액자·선반은 미리 치워주세요.</div></div></details>
+<details class="item"><summary><span class="no">02</span><span class="st"><b class="h">안전한 수면 환경 만들기</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">단단하고 평평한 매트리스에 몸에 맞는 시트만 씌웁니다. 베개·범퍼·두꺼운 이불·인형은 두지 않고, 아기는 <b>등을 대고</b> 재웁니다. 부모와 같은 방, 다른 잠자리가 권장돼요.</div></div></details>
+<details class="item"><summary><span class="no">03</span><span class="st"><b class="h">온·습도계 설치</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">아기 잠자리 높이에 둡니다. 흔히 실내 22~24℃, 습도 40~60%를 참고 범위로 삼고, 아기 등과 목덜미 땀을 함께 보며 조절하세요.</div></div></details>
+<details class="item"><summary><span class="no">04</span><span class="st"><b class="h">&#x27;먼지 원천&#x27; 위주 대청소</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">커튼·러그·침구 세탁과 높은 곳 먼지 제거가 우선이에요. 강한 방향제나 락스 냄새는 아기가 오기 전에 충분히 환기해 빼둡니다. 무거운 가구 이동은 남편 몫!</div></div></details>
+<details class="item"><summary><span class="no">05</span><span class="st"><b class="h">에어컨·공기청정기·가습기 필터 점검</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">교체 시기가 된 필터는 지금 바꾸고, 교체일을 필터에 적어둡니다. 가습기는 매일 물을 갈고 세척하며, <b>물에 살균제나 첨가제를 넣지 않습니다.</b></div></div></details>
+<details class="item"><summary><span class="no">06</span><span class="st"><b class="h">산후도우미 바우처 신청</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">정식 이름은 &#x27;산모·신생아 건강관리 지원사업&#x27;이에요. <b>출산예정일 40일 전부터 출산 후 60일까지</b> 복지로·정부24 또는 주소지 보건소에서 신청합니다. 제공기관 방문 시작일까지 확정해두세요.</div></div></details>
+<details class="item"><summary><span class="no">07</span><span class="st"><b class="h">조리원·병원 일정 재확인</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">조리원 입소 기준(출산일 기준인지), 준비물 목록, 면회 규정을 받아두고 병원의 입원 안내서도 챙겨둡니다.</div></div></details>
+<details class="item"><summary><span class="no">08</span><span class="st"><b class="h">야간 분만 동선 미리 가보기</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">낮 경로와 심야 경로를 각각 확인하고 소요 시간을 적어둡니다. 야간에는 <b>응급실·분만실 출입구가 따로</b>인 병원이 많으니 입구와 주차 위치까지 봐두세요.</div></div></details>
+<details class="item"><summary><span class="no">09</span><span class="st"><b class="h">비상연락망 한 장 만들기</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">분만실 직통번호, 조리원, 남편 회사, 양가, 첫째 아이를 맡아줄 분의 연락처를 한 장에. 부부 휴대폰 즐겨찾기에도 똑같이 등록합니다.</div></div></details>
+<details class="item"><summary><span class="no">10</span><span class="st"><b class="h">휴가 일정 부부 공유</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">배우자 출산휴가는 <b>총 20일(근무일 기준), 출산일부터 120일 안에, 최대 3회 분할</b> 사용할 수 있어요. 예정일을 회사에 미리 알리고 사용 계획을 세워두세요.</div></div></details>
+<div class="mentor"><div class="lb">선배 멘토의 한마디</div><p>6번 산후도우미 신청은 &#x27;나중에 해야지&#x27; 하다 놓치기 쉬운 1순위예요.</p><p>원하는 관리사 일정은 빨리 마감되니, 신청 가능한 날짜가 되면 바로</p><p>접수해 두세요.</p></div>
+<h4>오늘 밤 부부가 5분 만에 끝내는 실천 액션</h4>
+<p>1. 휴대폰 캘린더에 &#x27;산후도우미 신청 시작일(예정일 40일 전)&#x27; 알림 등록</p>
+<p>2. 비상연락망 5개 번호를 서로의 즐겨찾기에 저장</p>
+</section>
+<section class="pb" id="ch2">
+<div class="ch-head compact"><div class="lab">제2부 · 패브릭 &amp; 수유 세팅</div><div class="big">D-20 → D-14</div><div class="sub">입히고 먹이는 현실 준비</div><div class="desc">빨래와 젖병, 두 가지만 끝내도 조리원 퇴소 후가 훨씬 가벼워져요.</div></div>
+<h3>신생아 빨래 3원칙</h3>
+<p>1. <b>분리 세탁</b> — 어른 빨래와 따로 돌립니다.</p>
+<p>2. <b>저자극 세제 적량</b> — 향이나 형광증백제가 없는 세제를 정량만.</p>
+<p>3. <b>충분한 헹굼</b> — 헹굼 1회 추가, 섬유유연제는 생략해도 괜찮아요.</p>
+<details class="item"><summary><span class="no">11</span><span class="st"><b class="h">배냇저고리·손수건 첫 세탁</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">새 옷은 입히기 전 한 번 세탁해요. 위 3원칙대로 돌리고, 가제손수건은 넉넉히 함께 빨아둡니다.</div></div></details>
+<details class="item"><summary><span class="no">12</span><span class="st"><b class="h">완전 건조 후 밀봉 보관</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">햇볕이나 통풍 좋은 곳에서 속까지 바싹 말린 뒤, 지퍼백이나 뚜껑 있는 함에 <b>종류별로 나눠</b> 담습니다. 겉에 &#x27;속싸개&#x27; &#x27;손수건&#x27;처럼 적어두면 남편도 한 번에 찾아요.</div></div></details>
+<details class="item"><summary><span class="no">13</span><span class="st"><b class="h">목욕 동선 준비</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">욕조, 물 온도계, 큰 수건, 신생아 바디워시, 갈아입힐 옷을 한곳에. 목욕물은 흔히 38~40℃를 참고하되, 넣기 전 팔꿈치 안쪽으로 한 번 더 확인합니다.</div></div></details>
+<details class="item"><summary><span class="no">14</span><span class="st"><b class="h">기저귀 교환 스테이션</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">기저귀·물티슈·손수건·여벌 옷을 <b>한 팔 거리 안에</b> 둡니다. 높은 교환대라면 아기 몸에서 손을 떼지 않는 것이 원칙이에요.</div></div></details>
+<details class="item"><summary><span class="no">15</span><span class="st"><b class="h">젖병 첫 소독</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">새 젖병은 첫 사용 전 소독합니다. 열탕·스팀·전자레인지 가능 여부는 <b>소재마다 다르니</b> 제품 설명서를 먼저 보세요.</div></div></details>
+<details class="item"><summary><span class="no">16</span><span class="st"><b class="h">젖병 세척 루틴 정하기</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">먹인 직후 바로 헹구고, 전용 솔로 젖꼭지 안쪽까지 씻어 <b>완전히 말리는 것</b>이 핵심이에요. 세척·소독 담당을 지금 정해두세요.</div></div></details>
+<details class="item"><summary><span class="no">17</span><span class="st"><b class="h">분유 타는 법 미리 익히기</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">세계보건기구(WHO)는 가루분유를 <b>끓인 뒤 70 ℃  이상인 물</b>로 타고 식혀 먹이도록 권해요. 손목 안쪽으로 온도를 확인하고, 먹다 남은 분유는 버립니다. 분유포트는 온도 유지 기능을 확인하세요.</div></div></details>
+<details class="item"><summary><span class="no">18</span><span class="st"><b class="h">유축기는 &#x27;확인 후&#x27; 결정</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">병원·조리원에 비치되어 있는지, 대여가 가능한지 먼저 알아봅니다. 수유 방식이 정해진 뒤에 사도 늦지 않아요.</div></div></details>
+<details class="item"><summary><span class="no">19</span><span class="st"><b class="h">수유존 한 곳 만들기</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">등받이 있는 자리, 수유쿠션, 물병, 긴 충전기, 은은한 조명, 손수건. 새벽 수유 때 일어나서 찾을 게 없도록요.</div></div></details>
+<details class="item"><summary><span class="no">20</span><span class="st"><b class="h">수유·기저귀 기록 방법 정하기</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">앱이든 종이든 하나로 통일해 <b>부부가 같이</b> 봅니다. 수유 시각·양, 소변·대변 횟수는 소아과 상담 때 그대로 보여주면 돼요.</div></div></details>
+<h4>오늘 밤 부부가 5분 만에 끝내는 실천 액션</h4>
+<p>1. 세탁기에 신생아 옷 첫 빨래 돌려두기</p>
+<p>2. &#x27;젖병 세척·소독은 누가?&#x27; 한 문장으로 정하기</p>
+</section>
+<section class="pb" id="ch3">
+<div class="ch-head compact"><div class="lab">제3부 · 출산가방 &amp; 카시트</div><div class="big">D-13 → D-7</div><div class="sub">군더더기 없는 이동 준비</div><div class="desc">가방은 두 개로 나누고, 카시트는 남편 손에 익을 때까지 연습합니다.</div></div>
+<details class="item"><summary><span class="no">21</span><span class="st"><b class="h">병원 가방 · 조리원 가방 분리</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">병원 가방은 <b>입원 기간 최소품</b>만 가볍게, 조리원 가방은 차 트렁크나 현관에 두고 퇴원 날 가져갑니다. 조리원이 제공하는 물품 목록을 보고 중복을 빼세요.</div></div></details>
+<details class="item"><summary><span class="no">22</span><span class="st"><b class="h">병원 가방 · 산모용</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">산모패드, 수유브라, 앞트임 편한 옷, 수면양말, 세면도구, 립밤, 빨대컵, 슬리퍼, 긴 충전기.</div></div></details>
+<details class="item"><summary><span class="no">23</span><span class="st"><b class="h">입원 필수 서류 한 파우치</b></span><span class="ar">›</span></summary><div class="bd"><div class="o"><b>신분증, 산모수첩, 국민행복카드</b>, 병원 안내서류를 투명 파우치 하나에 넣어 가방 맨 위에 둡니다.</div></div></details>
+<details class="item"><summary><span class="no">24</span><span class="st"><b class="h">아기 퇴원복 세트</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">배냇저고리, 속싸개, 계절에 맞는 겉싸개, 모자. 두꺼운 겉싸개는 카시트 벨트를 채운 <b>위에</b> 덮어주세요.</div></div></details>
+<details class="item"><summary><span class="no">25</span><span class="st"><b class="h">조리원 가방 완성</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">조리원 안내 목록 기준으로 꾸립니다. 기저귀·산모패드를 조리원이 주는지 확인하면 짐이 반으로 줄어요.</div></div></details>
+<details class="item"><summary><span class="no">26</span><span class="st"><b class="h">압박스타킹·산후 용품 점검</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">압박스타킹이나 복대는 <b>담당 의사가 권한 경우</b>에 맞춰 준비합니다. 특히 제왕절개 예정이라면 병원 안내를 따르세요.</div></div></details>
+<details class="item"><summary><span class="no">27</span><span class="st"><b class="h">신생아 카시트 준비</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">도로교통법상 <b>6세 미만 아이는 카시트 착용이 의무</b>예요. 신생아는 뒤보기로 설치할 수 있는 제품인지, 신생아 인서트가 있는지 확인합니다.</div></div></details>
+<details class="item"><summary><span class="no">28</span><span class="st"><b class="h">뒤보기(Rear-facing) 장착</b></span><span class="ar">›</span></summary><div class="bd"><div class="o"><b>뒷좌석</b>에 설치하고, 에어백이 있는 조수석에는 두지 않습니다. 각도 표시기를 맞추고, 고정 부위를 잡고 흔들었을 때 크게 움직이지 않아야 해요.</div></div></details>
+<details class="item"><summary><span class="no">29</span><span class="st"><b class="h">남편 실전 연습 3회</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">인형으로 연습해요. 가슴클립은 <b>겨드랑이 높이</b>, 어깨 벨트를 손끝으로 집었을 때 주름이 잡히지 않을 만큼 조입니다. 두꺼운 외투는 입힌 채 태우지 않아요.</div></div></details>
+<details class="item"><summary><span class="no">30</span><span class="st"><b class="h">퇴원 날 이동 계획</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">누가 운전할지, 산모는 뒷좌석 아기 옆에 앉을지 정하고 과속방지턱이 적은 길을 골라둡니다. 카시트 설명서는 차에 보관하세요.</div></div></details>
+<div class="mentor"><div class="lb">선배 멘토의 한마디</div><p>퇴원 날 병원 주차장에서 카시트 벨트와 씨름하는 아빠, 정말 많아요.</p><p>인형으로 세 번만 연습하면 그날 어깨에 힘이 들어가지 않습니다.</p></div>
+<h4>오늘 밤 부부가 5분 만에 끝내는 실천 액션</h4>
+<p>1. 서류 파우치에 신분증 외 3가지 넣고 현관 옆에 두기</p>
+<p>2. 주말 중 카시트 연습 시간 30분 캘린더에 잡기</p>
+</section>
+<section class="pb" id="ch4">
+<div class="ch-head compact"><div class="lab">제4부 · 남편 전용</div><div class="big">D-Day</div><div class="sub">진통 시작부터 출생신고까지</div><div class="desc">이 장은 남편분이 직접 읽어주세요. 당일 해야 할 일은 딱 세 가지로 요약됩니다.</div></div>
+<h3>진통이 시작되면 남편의 3가지</h3>
+<p>1. <b>침착 유지</b> — 목소리를 낮추고, 산모의 호흡 리듬에 맞춰 함께 숨 쉽니다.</p>
+<p>2. <b>진통 기록</b> — 앱으로 간격과 지속 시간을 기록해 병원에 그대로 전달합니다.</p>
+<p>3. <b>안전한 이송</b> — 서두르되 과속은 금물. 상황이 급하면 119를 부릅니다.</p>
+<details class="item"><summary><span class="no">31</span><span class="st"><b class="h">진통 기록 앱 설치·연습</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">진통이 <b>시작된 순간부터 다음 시작까지</b>가 간격, 한 번의 진통이 이어진 시간이 지속 시간입니다. 미리 한 번 눌러보세요.</div></div></details>
+<details class="item"><summary><span class="no">32</span><span class="st"><b class="h">&#x27;병원에 전화할 기준&#x27; 받아두기</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">흔히 첫 출산은 <b>5분 간격 진통이 1시간 정도 규칙적으로</b> 이어질 때를 기준으로 삼지만, 병원마다 달라요. 담당 병원 기준을 물어 메모하세요. 양수가 터지거나 출혈이 있으면 간격과 상관없이 바로 연락합니다.</div></div></details>
+<details class="item"><summary><span class="no">33</span><span class="st"><b class="h">차량 상시 대기</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">연료나 배터리를 절반 이상 유지하고, 조수석이나 뒷좌석에 방수패드·수건을 깔아둡니다. 차를 쓸 수 없는 날을 대비해 택시 앱도 준비해 두세요.</div></div></details>
+<details class="item"><summary><span class="no">34</span><span class="st"><b class="h">입원 수속 동선 익히기</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">야간 출입구 → 분만실 접수 → 보호자 대기 위치까지. 보호자 출입 규정과 가족분만실 이용 조건을 미리 물어둡니다.</div></div></details>
+<details class="item"><summary><span class="no">35</span><span class="st"><b class="h">분만실에서의 역할 연습</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">호흡 같이 하기, 허리 마사지, 짧은 격려. <b>의료진 지시가 언제나 우선</b>이고, 물이나 음식은 의료진에게 먼저 물어봅니다. 촬영은 산모와 미리 합의한 만큼만.</div></div></details>
+<details class="item"><summary><span class="no">36</span><span class="st"><b class="h">탯줄 자르기 의사 정하기</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">의료진이 위치를 잡아주면 안내대로 한 번에 자르면 됩니다. 부담스럽다면 사양해도 괜찮아요. 미리 의사를 전해두세요.</div></div></details>
+<details class="item"><summary><span class="no">37</span><span class="st"><b class="h">출생신고 + 행복출산 원스톱</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">출생신고는 <b>출생일로부터 1개월 이내</b>가 법정 기한이에요. 병원에서 받은 출생증명서로 정부24 또는 주민센터에서 신고하면서 &#x27;행복출산 원스톱서비스&#x27;로 지원금을 한 번에 신청합니다.</div></div></details>
+<details class="item"><summary><span class="no">38</span><span class="st"><b class="h">&#x27;출생 후 60일&#x27; 달력에 표시</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">부모급여와 아동수당은 <b>출생일을 포함해 60일 이내</b>에 신청해야 태어난 달부터 소급해 받을 수 있어요. 늦으면 지나간 달치를 놓칠 수 있습니다.</div></div></details>
+<h3>D-Day 남편 동선 체크표</h3>
+<table class="t"><tr><th>시점</th><th>남편이 할 일</th><th>체크</th></tr><tr><td>진통 시작</td><td>앱 기록 시작, 산모 호흡 돕기, 병원 기준 확인</td><td>□</td></tr><tr><td>병원 연락 후</td><td>서류 파우치·병원 가방 챙겨 차에 싣기</td><td>□</td></tr><tr><td>이동</td><td>안전 운전, 야간 출입구로 진입</td><td>□</td></tr><tr><td>입원 수속</td><td>접수, 보호자 등록, 양가에 짧게 소식 전하기</td><td>□</td></tr><tr><td>분만</td><td>곁에서 호흡·격려, 탯줄 자르기(원할 때)</td><td>□</td></tr><tr><td>출산 직후</td><td>출생증명서 수령 시기 확인, 조리원에 알리기</td><td>□</td></tr><tr><td>출생 1주 안팎</td><td>출생신고 + 행복출산 원스톱 신청</td><td>□</td></tr></table>
+<h3>2026년 출산 지원금 한눈에 보기</h3>
+<table class="t"><tr><th>제도</th><th>지원 내용 (2026.9.29 기준)</th><th>포인트</th></tr><tr><td>부모급여</td><td>0세 월 100만 원, 1세 월 50만 원</td><td>출생 60일 이내 신청 시 출생월부터 소급</td></tr><tr><td>아동수당</td><td>만 9세 미만, 월 10만 원 (비수도권· 인구감소지역은 추가 지급, 최대 월 13만 원)</td><td>부모급여와 중복 수령</td></tr></table>
+<p>가능</p>
+<table class="t"><tr><td>첫만남이용권</td><td>첫째 200만 원, 둘째 이상 300만 원 (국민행복카드 바우처)</td><td>사용 기한이 있으니</td></tr></table>
+<p>카드사 앱에서 확인</p>
+<table class="t"><tr><td>산모·신생아 건강관리</td><td>건강관리사 가정방문 바우처 (기준중위소득 150% 이하, 초과 가구는 지자체별 예외)</td><td>예정일 40일 전~출산 후 60일 신청</td></tr></table>
+<p class="small">지자체별 출산지원금은 거주지마다 달라요. 행복출산 원스톱서비스 신청 화면에서 함께 확인할 수 있습니다.</p>
+<h4>오늘 밤 부부가 5분 만에 끝내는 실천 액션</h4>
+<p>1. 진통 앱 설치하고 담당 병원 &#x27;전화 기준&#x27; 메모에 저장</p>
+<p>2. 예정일 기준 &#x27;+30일 출생신고&#x27;, &#x27;+60일 지원금 기한&#x27; 알림 등록</p>
+<div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://mkt.shopping.naver.com/link/6ad0364f04217b35835a4265?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_d30_shelf" data-hit="shop-d30" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마를 위한 준비물, 산후복대도 미리</b><small>대한민국 제조 · 닥터코어런 산후복대</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1t4YosxwB5lNZ1Gaxl-WKB2LPSxj_c86h/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+</section>
+<section class="pb" id="ch5">
+<div class="ch-head compact"><div class="lab">제5부 · 육아용품 소비의 기술</div><div class="big">1단계 vs 2단계</div><div class="sub">지금 살 것, 조리원 퇴소 후 살 것</div><div class="desc">아기마다 체질도, 좋아하는 것도 달라요. 확인하고 사면 지갑과 공간이 함께</div></div>
+<p class="small">지켜집니다.</p>
+<table class="t"><tr><th>구분</th><th>품목</th><th>이유</th></tr><tr><td>1단계 출산 전 필수</td><td>배냇저고리 3~4벌, 속싸개·겉싸개, 가제손수건, 온· 습도계, 신생아 바디워시, 욕조, 기저귀 1단계 1~2팩, 물티슈, 카시트, 잠자리</td><td>퇴원 첫날부터 바로 쓰는 것</td></tr><tr><td>2단계 퇴소 후 천천히</td><td>특정 분유 대용량, 젖병 여러 개, 아기띠, 역류방지쿠션, 바운서, 유축기, 큰 사이즈 옷</td><td>아기 반응·체질· 수유 방식을 보고 결정</td></tr></table>
+<details class="item"><summary><span class="no">39</span><span class="st"><b class="h">1단계 필수템 구매 완료</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">위 표의 1단계만 먼저 끝냅니다. 옷은 금방 작아지니 <b>작은 사이즈를 많이 사지 않는 것</b>이 요령이에요.</div></div></details>
+<details class="item"><summary><span class="no">40</span><span class="st"><b class="h">2단계 품목은 &#x27;장바구니&#x27;까지만</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">광고에서 본 제품은 담아만 두세요. 퇴소 후 필요할 때 결제해도 빠르면 다음 날 도착합니다.</div></div></details>
+<details class="item"><summary><span class="no">41</span><span class="st"><b class="h">분유·젖병은 소량만</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">조리원에서 먹던 분유와 젖꼭지 단계를 확인한 뒤 맞춰 사면 됩니다. 처음부터 대용량·세트를 사지 마세요.</div></div></details>
+<details class="item"><summary><span class="no">42</span><span class="st"><b class="h">물려받기·중고 원칙 정하기</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">옷·바운서·장난감은 물려받아도 좋아요. 다만 <b>카시트는 사고 이력과 사용 기한</b>을 알 수 없으면 새것을 권하고, 제품 리콜 여부는 제품안전정보센터에서 확인합니다.</div></div></details>
+<details class="item"><summary><span class="no">43</span><span class="st"><b class="h">첫만남이용권 사용 계획</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">유흥·사행업종 등을 제외하면 온라인 구매를 포함해 폭넓게 쓸 수 있어요. 2단계 품목 구매에 쓰도록 계획해 두면 편합니다.</div></div></details>
+<details class="item"><summary><span class="no">44</span><span class="st"><b class="h">선물 리스트 공유</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">양가와 지인에게 &#x27;필요한 것 / 이미 있는 것&#x27; 목록을 공유하면 같은 선물이 세 개씩 오는 일을 막을 수 있어요.</div></div></details>
+<div class="mentor"><div class="lb">선배 멘토의 한마디</div><p>&#x27;다들 산다&#x27;는 말보다 &#x27;우리 아기에게 필요한가&#x27;가 기준이에요. 안 사고</p><p>버틴 품목 중 상당수는 끝까지 필요 없었다는 선배가 많답니다.</p></div>
+<h4>오늘 밤 부부가 5분 만에 끝내는 실천 액션</h4>
+<p>1. 장바구니에서 2단계 품목을 &#x27;나중에&#x27; 폴더로 옮기기</p>
+<p>2. 양가 단톡방에 선물 리스트 링크 하나 공유하기</p>
+</section>
+<section class="pb" id="ch6">
+<div class="ch-head compact"><div class="lab">제6부 · 출산 신호 감별</div><div class="big">D-3 → D-Day</div><div class="sub">병원에 가야 하는 3대 출산 신호</div><div class="desc">신호를 알고 있으면 가진통에 허둥대지도, 진짜 신호를 놓치지도 않아요.</div></div>
+<table class="t"><tr><th>신호</th><th>이렇게 나타나요</th><th>이렇게 하세요</th></tr><tr><td>이슬</td><td>피가 살짝 섞인 끈적한 분비물</td><td>진통이 곧 시작될 수 있어요. 가방을 확인하고 진통 간격을 지켜봅니다. 출혈이 많으면 바로 연락.</td></tr><tr><td>양수 파수</td><td>맑은 물이 주르륵 흐르거나 조금씩 계속 샘</td><td><b>진통이 없어도 바로 병원에 연락</b>합니다. 시각, 색(맑음·초록·갈색), 양을 메모해 전달해요.</td></tr><tr><td>규칙적 진통</td><td>간격이 점점 짧아지고 강해지며, 쉬어도 사라지지 않음</td><td>병원이 알려준 기준(흔히 첫 출산 5분 간격 ·1시간 지속)에 도달하면 연락 후 이동합니다.</td></tr><tr><td>가진통</td><td>간격이 불규칙하고, 자세를 바꾸거나 쉬면 잦아듦</td><td>기록을 이어가며 지켜보되, 헷갈리면 병원에</td></tr></table>
+<p>전화로 물어도 괜찮아요.</p>
+<h4>⚠ 간격과 상관없이 즉시 병원·119</h4>
+<p>선홍색 출혈이 생리량 이상으로 나올 때</p>
+<p>배가 단단하게 뭉친 채 풀리지 않는 심한 복통</p>
+<p>태동이 평소보다 뚜렷하게 줄거나 느껴지지 않을 때</p>
+<p>초록·갈색 양수, 심한 두통·시야 흐림, 고열</p>
+<p>이 시기엔 <b>휴대폰 배터리와 연료</b>를 늘 넉넉히 유지하고, 남편은 가급적</p>
+<p>연락이 닿는 곳에 있어 주세요. 샤워 후 바로 나설 수 있게 산모 옷 한 벌을</p>
+<p>현관 가까이 걸어두면 좋아요.</p>
+</section>
+<section class="pb" id="ch7">
+<div class="ch-head compact"><div class="lab">제7부 · 산후 평화 수칙</div><div class="big">출산 후 4주</div><div class="sub">양가 면회 기준과 부부 역할 분담</div><div class="desc">서운함은 대부분 &#x27;미리 말하지 않아서&#x27; 생겨요. 출산 전에 정하면 누구도 나쁜</div></div>
+<p class="small">사람이 되지 않습니다.</p>
+<details class="item"><summary><span class="no">45</span><span class="st"><b class="h">조리원 면회 규정 공유</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">조리원이 정한 면회 시간·인원·장소를 양가에 먼저 알립니다. &#x27;우리 규칙&#x27;이 아니라 &#x27;조리원 규정&#x27;이라 부드럽게 전하기 좋아요.</div></div></details>
+<details class="item"><summary><span class="no">46</span><span class="st"><b class="h">면회 안내 멘트 준비</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">각자 <b>자기 부모님께는 본인이</b> 전하는 것이 원칙이에요. 아래 예시를 참고해 우리 말투로 바꿔두세요.</div></div></details>
+<details class="item"><summary><span class="no">47</span><span class="st"><b class="h">퇴소 후 방문 규칙 합의</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">사전 연락, 1시간 이내, 손 씻기, 아픈 기색이 있으면 연기. 아래 표로 정리해 공유합니다.</div></div></details>
+<details class="item"><summary><span class="no">48</span><span class="st"><b class="h">가족 예방접종 확인</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">질병관리청은 영아를 돌볼 가족에게 <b>백일해(Tdap) 예방접종</b>을 권고해요. 독감 시즌이라면 독감 접종도 함께 챙기면 좋습니다.</div></div></details>
+<details class="item"><summary><span class="no">49</span><span class="st"><b class="h">산후 4주 역할 분담표 작성</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">아래 표를 기본으로 우리 집 상황에 맞게 고칩니다. 냉장고에 붙여두면 말다툼이 줄어요.</div></div></details>
+<details class="item"><summary><span class="no">50</span><span class="st"><b class="h">부부 &#x27;신호 단어&#x27; 정하기</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">&quot;나 지금 한계야&quot;를 대신할 짧은 단어를 정해두세요. 이 말이 나오면 이유를 묻지 않고 30분 교대합니다. 산모의 우울감이 2주 넘게 이어지면 담당 의사나 보건소와 꼭 상담하세요.</div></div></details>
+<h3>마음 상하지 않는 면회 안내 멘트</h3>
+<p>&quot;어머니, 조리원이 감염 때문에 면회를 정해진 시간에만 받는대요.</p>
+<p>아기 예방접종 시작하기 전이라 저희도 조심하고 싶어서요. 퇴소하고</p>
+<p>○일쯤 오시면 아기 제대로 안아보실 수 있게 준비해 둘게요.&quot;</p>
+<p>&quot;아버님, 요즘 감기 기운 있으시면 이번엔 영상통화로 먼저</p>
+<p>보여드릴게요. 다 나으시면 바로 모실게요!&quot;</p>
+<h3>양가 방문 규칙 안내 가이드</h3>
+<table class="t"><tr><th>항목</th><th>우리 집 약속</th></tr><tr><td>방문 연락</td><td>최소 하루 전 연락, 당일 컨디션에 따라 조정 가능</td></tr><tr><td>머무는 시간</td><td>1시간 이내 (산모 휴식 시간 확보)</td></tr><tr><td>위생</td><td>도착 후 손 씻기, 필요 시 마스크, 아기 얼굴에 입맞춤 금지</td></tr><tr><td>건강 상태</td><td>기침·발열·감기 기운이 있으면 방문 연기</td></tr><tr><td>도움 방식</td><td>아기 안기보다 식사·청소·장보기 도움을 부탁</td></tr></table>
+<h3>산후 4주 부부 역할 분담표 (예시)</h3>
+<table class="t"><tr><th>영역</th><th>엄마</th><th>아빠</th></tr><tr><td>수유</td><td>모유수유·유축</td><td>분유 준비, 수유 후 트림시키기</td></tr><tr><td>새벽</td><td>수유 담당 구간</td><td><b>새벽 기저귀 갈기</b>, 아기 다시 재우기</td></tr><tr><td>위생</td><td>—</td><td><b>젖병 세척·소독 전담</b>, 아기 빨래</td></tr><tr><td>살림</td><td>회복 우선</td><td>식사 준비·설거지·장보기</td></tr><tr><td>연락</td><td>친정 소식 전달</td><td>양가 방문 일정 조율</td></tr><tr><td>휴식</td><td>하루 한 번씩 서로에게 <b>2시간 온전한 휴식</b> 보장</td><td></td></tr></table>
+<h4>오늘 밤 부부가 5분 만에 끝내는 실천 액션</h4>
+<p>1. 각자 자기 부모님께 보낼 면회 안내 문자 초안 쓰기</p>
+<p>2. &#x27;신호 단어&#x27; 하나 정하고 서로 소리 내어 말해보기</p>
+<div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://mkt.shopping.naver.com/link/6ad0364f04217b35835a4265?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_d30_shelf" data-hit="shop-d30" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마를 위한 준비물, 산후복대도 미리</b><small>대한민국 제조 · 닥터코어런 산후복대</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1t4YosxwB5lNZ1Gaxl-WKB2LPSxj_c86h/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+</section>
+<section class="pb" id="ch8">
+<div class="ch-head compact"><div class="lab">제8부 · 조리원 퇴소 준비</div><div class="big">퇴소 D-3</div><div class="sub">집으로 돌아가기 전 확인할 것들</div><div class="desc">퇴소 날은 생각보다 정신없어요. 사흘 전에 남편이 집을 먼저 세팅해 둡니다.</div></div>
+<h3>집 환경 재점검</h3>
+<p>온·습도계 확인, 난방·가습기 시험 가동 (가습기 물은 새로)</p>
+<p>아기 잠자리 시트 교체, 잠자리 주변 물건 치우기</p>
+<p>기저귀 스테이션·수유존 다시 채우기</p>
+<h3>냉장고 비상식량</h3>
+<p>데우기만 하면 되는 반찬·국 3~4일치, 과일, 생수</p>
+<p>한 손으로 먹을 수 있는 간식 (주먹밥, 바나나, 견과류)</p>
+<p>산모가 먹는 음식은 담당 의사 안내에 맞춰 준비</p>
+<h3>일정과 연락처</h3>
+<p>조리원에서 받은 신생아 기록(몸무게, 수유량, 황달 여부) 챙기기</p>
+<p>집 근처 소아청소년과 한 곳 정하고 진료 시간 확인</p>
+<p><b>첫 예방접종 일정</b> 확인 — BCG(결핵)는 생후 4주 이내, B형간염 2차는</p>
+<p>생후 1개월. 조리원·병원 안내와 예방접종도우미 누리집으로 확인해요.</p>
+<p>산후도우미 방문 시작일 재확인</p>
+<h4>오늘 밤 부부가 5분 만에 끝내는 실천 액션</h4>
+<p>1. 퇴소 날 동선(짐 싣기 → 카시트 → 귀가) 3줄로 정리하기</p>
+<p>2. 집 근처 소아과 이름과 번호를 비상연락망에 추가</p>
+</section>
+<section class="pb" id="ch9">
+<div class="ch-head compact"><div class="lab">제9부 · 초보 부모 Q&amp;A</div><div class="big">BEST 6</div><div class="sub">가장 많이 묻는 질문</div></div>
+<div class="faq"><div class="q">Q. 출산 가방은 언제 싸야 하나요?</div><p class="a"><b>A. </b>이 책 기준으로는 D-13~D-7이지만, 예정일보다 일찍 신호가 올 수 있으니 <b>서류 파우치와 산모 기본용품만큼은 지금</b> 먼저 챙겨두세요.</p></div>
+<p>나머지는 목록을 가방에 붙여두면 됩니다.</p>
+<div class="faq"><div class="q">Q. 남편 출산휴가는 언제 쓰는 게 좋을까요?</div><p class="a"><b>A. </b>배우자 출산휴가는 출산일부터 120일 안에 최대 3번 나눠 쓸 수 있어요. 예를 들어 <b>출산 직후 한 번, 조리원 퇴소 직후 한 번</b>으로 나누는</p></div>
+<p>부부가 많습니다. 회사 규정과 함께 미리 조율하세요.</p>
+<div class="faq"><div class="q">Q. 조리원에 가는데 산후도우미도 필요할까요?</div><p class="a"><b>A. </b>조리원 퇴소 후 첫 몇 주가 가장 힘들다는 부모가 많아요. 두 가지를</p></div>
+<p>이어서 쓰는 경우가 흔하고, 산모·신생아 건강관리 바우처는 출산 후 60일까지 신청할 수 있지만 원하는 일정을 잡으려면 <b>미리 신청</b>하는 편이</p>
+<p>유리합니다.</p>
+<div class="faq"><div class="q">Q. 2027년에 지원금이 바뀐다는데, 우리 아기는요?</div><p class="a"><b>A. </b>정부는 <b>2027년 7월 1일 이후 출생아</b>부터 지원 체계를 개편하는 안을</p></div>
+<p>발표했지만, 2026년 9월 현재는 예산안 단계라 확정된 제도가 아니에요.</p>
+<p>지금 출산을 앞둔 가정은 이 책에 정리한 현행 제도로 신청하시면 됩니다.</p>
+<div class="faq"><div class="q">Q. 퇴원할 때 택시를 타도 되나요?</div><p class="a"><b>A. </b>택시 역시 6세 미만 아이는 카시트 사용이 원칙이에요. 차가 없다면 <b>카시트를 가져가서 설치</b>하거나, 카시트 장착 차량 서비스가 있는지</p></div>
+<p>알아보세요. 신생아를 품에 안고 타는 것은 사고 시 매우 위험합니다.</p>
+<div class="faq"><div class="q">Q. 양가 부모님이 서운해하시면 어떡하죠?</div><p class="a"><b>A. </b>규칙을 &#x27;거절&#x27;이 아니라 <b>&#x27;아기를 지키는 약속&#x27;</b>으로 전해보세요.</p></div>
+<p>영상통화로 자주 보여드리고, 방문하실 때 부탁드릴 일을 구체적으로</p>
+<p>정해두면 오히려 더 반가워하세요.</p>
+<div class="mentor"><div id="f896" class="lb">출산 D-30 한 장 체크표</div></div>
+<p class="small">예정일 <span class="blank"></span>월 <span class="blank"></span>일 · 건강마컨 · 맘들의 정보터</p>
+<div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://mkt.shopping.naver.com/link/6ad0364f04217b35835a4265?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_d30_shelf" data-hit="shop-d30" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마를 위한 준비물, 산후복대도 미리</b><small>대한민국 제조 · 닥터코어런 산후복대</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 58권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://drive.google.com/file/d/1t4YosxwB5lNZ1Gaxl-WKB2LPSxj_c86h/preview" target="_blank" rel="noopener">PDF로 보기</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+<p class="hint">✕ 흔한 모습을 누르면 ✓ 바꾸는 방법이 펼쳐져요</p><div class="grp">D-30~D-21 환경·서류</div>
+<p class="numl"><b>01</b> 아기 잠자리 위치 정하기</p>
+<p class="numl"><b>02</b> 안전한 수면 환경 세팅</p>
+<p class="numl"><b>03</b> 온·습도계 설치</p>
+<p class="numl"><b>04</b> 먼지 원천 대청소</p>
+<p class="numl"><b>05</b> 필터 점검·교체일 기록</p>
+<p class="numl"><b>06</b> 산후도우미 바우처 신청</p>
+<p class="numl"><b>07</b> 조리원·병원 일정 재확인</p>
+<p class="numl"><b>08</b> 야간 분만 동선 확인</p>
+<p class="numl"><b>09</b> 비상연락망 한 장</p>
+<p class="numl"><b>10</b> 휴가 일정 부부 공유</p>
+<div class="grp">D-Day 남편 매뉴얼</div>
+<p class="numl"><b>31</b> 진통 기록 앱 설치</p>
+<p class="numl"><b>32</b> 병원 전화 기준 메모</p>
+<p class="numl"><b>33</b> 연료·방수패드 상시 대기</p>
+<p class="numl"><b>34</b> 입원 수속 동선 익히기</p>
+<p class="numl"><b>35</b> 분만실 역할 연습</p>
+<p class="numl"><b>36</b> 탯줄 자르기 의사 정하기</p>
+<p class="numl"><b>37</b> 출생신고(1개월 내)+원스톱</p>
+<p class="numl"><b>38</b> 출생 60일 지원금 기한 표시</p>
+<div class="grp">스마트 소비</div>
+<div class="grp">D-20~D-14 빨래·수유</div>
+<p class="numl"><b>11</b> 배냇저고리·손수건 첫 세탁</p>
+<p class="numl"><b>12</b> 완전 건조 후 밀봉 보관</p>
+<p class="numl"><b>13</b> 목욕 동선 준비</p>
+<p class="numl"><b>14</b> 기저귀 교환 스테이션</p>
+<p class="numl"><b>15</b> 젖병 첫 소독</p>
+<p class="numl"><b>16</b> 젖병 세척 담당 정하기</p>
+<p class="numl"><b>17</b> 분유 타는 법 익히기</p>
+<p class="numl"><b>18</b> 유축기 비치·대여 확인</p>
+<p class="numl"><b>19</b> 수유존 만들기</p>
+<p class="numl"><b>20</b> 수유 기록 방법 통일</p>
+<div class="grp">D-13~D-7 가방·카시트</div>
+<p class="numl"><b>21</b> 병원·조리원 가방 분리</p>
+<p class="numl"><b>22</b> 병원 가방 산모용품</p>
+<p class="numl"><b>23</b> 서류 파우치 (신분증·산모수첩·행복카드)</p>
+<p class="numl"><b>24</b> 아기 퇴원복 세트</p>
+<p class="numl"><b>25</b> 조리원 가방 완성</p>
+<p class="numl"><b>26</b> 압박스타킹 등 의료진 권고품</p>
+<p class="numl"><b>27</b> 신생아 카시트 준비</p>
+<p class="numl"><b>28</b> 뒷좌석 뒤보기 장착</p>
+<p class="numl"><b>29</b> 남편 카시트 연습 3회</p>
+<p class="numl"><b>30</b> 퇴원 날 이동 계획</p>
+<p>엄마 확인 <span class="blank"></span> · 아빠 확인 <span class="blank"></span></p>
+</section>
+<section class="pb" id="end">
+<h2 class="pt">에필로그 · 완벽하지 않아도 괜찮습니다</h2>
+<p class="numl"><b>39</b> 1단계 필수템 구매</p>
+<p class="numl"><b>40</b> 2단계는 장바구니만</p>
+<p class="numl"><b>41</b> 분유·젖병 소량만</p>
+<p class="numl"><b>42</b> 물려받기·리콜 확인</p>
+<p class="numl"><b>43</b> 첫만남이용권 사용 계획</p>
+<p class="numl"><b>44</b> 선물 리스트 공유</p>
+<div class="grp">산후 평화 수칙</div>
+<p class="numl"><b>45</b> 조리원 면회 규정 공유</p>
+<p class="numl"><b>46</b> 면회 안내 멘트 준비</p>
+<p class="numl"><b>47</b> 퇴소 후 방문 규칙 합의</p>
+<p class="numl"><b>48</b> 가족 백일해 접종 확인</p>
+<p class="numl"><b>49</b> 산후 4주 역할 분담표</p>
+<details class="item"><summary><span class="no">50</span><span class="st"><b class="h">부부 신호 단어 정하기</b></span><span class="ar">›</span></summary><div class="bd"><div class="o">응급 시 담당 병원·119</div></div></details>
+<p>여기까지 오신 두 분, 정말 수고 많으셨어요.</p>
+<p>50개를 다 지우지 못했어도 괜찮습니다. 이 책을 펼치고 함께 이야기를 나눈 순간, 두 분은 이미 <b>아기를 위해 준비하는 부모</b>가 되었으니까요.</p>
+<p>아기가 태어나면 계획대로 되지 않는 날이 훨씬 많을 거예요. 그럴 때마다</p>
+<p>서로를 탓하기보다, 오늘 정한 역할표와 신호 단어를 떠올려 주세요.</p>
+<div class="mentor"><div class="lb">선배 멘토의 마지막 한마디</div><p>완벽한 준비보다 중요한 건 지친 서로를 알아봐 주는 마음이에요.</p><p>당신은 이미 훌륭한 부모입니다. 아기와의 첫 만남을 진심으로</p><p>응원합니다.</p></div>
+<h4>이용 안내</h4>
+<p class="small">1. 이 책은 2026년 9월 29일 기준으로 공개된 정부 제도 안내와 공인된 출산·신생아 돌봄 권고를 바탕으로, 출산을 앞둔 가정이 준비 순서를 정리할 수 있도록 만든 일반 정보 가이드입니다.</p>
+<p class="small">2. 체크리스트의 날짜 구간(D-30~D-Day)은 준비 흐름을 돕기 위한 권장 예시입니다. 조산 위험, 다태아 임신, 제왕절개 예정 등 개별 상황에 따라 준비 시기와 방법이 달라질 수 있으므로 담당 의료진의 안내를 우선하십시오.</p>
+<p class="small">3. 진통 간격(예: 첫 출산 5분 간격·1시간 지속), 실내 온·습도, 목욕물 온도 등 본문의 수치는 일반적으로 쓰이는 참고 기준이며 병원·제품·아기 상태에 따라 다를 수 있습니다.</p>
+<p class="small">4. 젖병·분유포트·카시트·가습기 등 제품의 사용과 소독 방법은 반드시 해당 제품의 설명서와 제조사 안내를 따르십시오. 카시트 설치는 차량 및 제품 설명서를 함께 확인하십시오.</p>
+<p class="small">5. 부모급여, 아동수당, 첫만남이용권, 산모·신생아 건강관리 지원, 배우자 출산휴가 등의 금액· 기한·자격 요건은 법령 개정, 정부 예산, 지자체 조례에 따라 바뀔 수 있습니다. 특히 2027년 이후 출생아 대상 제도 개편안은 이 책 작성 시점 기준 확정되지 않은 사항입니다.</p>
+<p class="small">6. 본문의 면회 안내 멘트와 역할 분담표는 예시이며, 가정의 상황에 맞게 자유롭게 고쳐 쓰시기 바랍니다.</p>
+<h4>[면책조항 및 안내 고지]</h4>
+<p>본 전자책은 2026년 9월 29일 기준 대한민국 보건복지부, 질병관리청 및 공인된 산부인과·소아청소년과 전문 가이드라인을 바탕으로 작성된 일반 출산 및 육아 준비 가이드입니다. 본 도서에 수록된 출산 신호, 신생아 케어 수칙, 체크리스트는 산모와 태아의 건강한 출산을 돕기 위한 참고 자료이며, 담당 의사의 진료와 의학적 판단을 대신할 수 없습니다. 양수 파수, 심한 복통, 선홍색 출혈 등 응급 징후가 발생할 경우 즉시 담당 산부인과 응급실로 이동해야 합니다. 아울러 정부 지원금(부모급여, 아동수당, 첫만남이용권 등) 및 산후도우미 바우처 정책은 지자체 조례 및 정부 방침에</p>
+<p>따라 세부 자격 요건과 금액이 변동될 수 있으므로 신청 전 관할 주민센터 및 복지로 (Bokjiro)를 통해 최신 공고를 확인하시기 바랍니다.</p>
+<h4>책임 및 저작권 안내</h4>
+<p class="small">1. 저자와 출판 레이블은 정보의 정확성을 위해 노력하였으나, 이 책의 내용을 근거로 한 개인의 판단과 행동, 그리고 제도 변경으로 인한 결과에 대해 법적 책임을 지지 않습니다. 의학적 판단이 필요한 상황에서는 반드시 의료진과 상담하십시오.</p>
+<p class="small">2. 책 속의 배너와 링크는 저자가 운영하는 채널 및 판매처로 연결되며, 링크 이동 후의 상품 정보 ·가격·구매 조건은 각 판매 페이지의 안내가 우선합니다. 이 책의 본문 내용은 특정 상품의 효능이나 효과를 보증하지 않습니다.</p>
+<p class="small">3. 외부 누리집(복지로, 정부24, 제품안전정보센터 등)의 서비스 명칭과 화면 구성은 운영 기관의 사정에 따라 바뀔 수 있습니다.</p>
+<p class="small">4. 이 책의 저작권은 건강마컨에게 있으며, 구매자 본인의 개인적 이용(가정 내 인쇄 포함)을 제외한 무단 복제·배포·재판매·공중송신·2차 가공을 금합니다.</p>
+<p class="small">5. 내용 오류나 제도 변경 사항을 발견하시면 맘들의 정보터 채널로 알려주십시오. 확인 후 개정판에 반영하겠습니다.</p>
+<p class="small">《출산 전 30일, 이것부터 준비하세요》</p>
+<p class="small">예비엄마·아빠가 아기 만나기 전에 끝내야 할 현실 준비 50가지 지은이 건강마컨 · 펴낸곳 맘들의 정보터 2026년 9월 29일 기준 초판 ⓒ 건강마컨. All rights reserved.</p>
+</section>
+<div id="guide"><div class="gbox"></div></div><script>window.SHELF={"ch": "jungbo", "short": "정보터 책장"};</script><script>
+(function(){
+  var C = window.SHELF, NS = /localhost|127\.0\.0\.1|^$/.test(location.hostname) ? 'oxy-books-test' : 'oxy-books';
+  function hit(k){ try { fetch('https://abacus.jasoncameron.dev/hit/' + NS + '/' + C.ch + '-' + k, {mode:'cors', keepalive:true}).catch(function(){}); } catch(e){} }
+  window.shelfHit = hit;
+  var ua = navigator.userAgent;
+  var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  var android = /Android/i.test(ua), ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var kakao = /KAKAOTALK/i.test(ua);
+  var inapp = kakao || /Instagram|FBAN|FBAV|FB_IAB|NAVER\(|NAVER|Line\/|DaumApps|Threads|BAND\//i.test(ua);
+  var samsung = /SamsungBrowser/i.test(ua);
+  if (standalone) document.documentElement.classList.add('standalone');
+  var page = document.body.dataset.page;
+  var first = !sessionStorage.getItem('sh_seen'); sessionStorage.setItem('sh_seen', '1');
+  if (page === 'shelf') { hit('open'); if (first && (standalone || /from=home/.test(location.search))) hit('home'); }
+  else { hit('book-' + document.body.dataset.key); if (first && standalone) hit('home'); }
+
+  var deferred = null;
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred = e; });
+  window.addEventListener('appinstalled', function(){ hit('installed'); });
+
+  var here = location.href.split('#')[0];
+  function chromeIntent(){ return 'intent://' + location.host + location.pathname + location.search + '#Intent;scheme=https;package=com.android.chrome;end'; }
+  function guideHTML(){
+    var s = '<b class="gt">📌 홈 화면에 책장 저장하기</b>';
+    if (inapp) {
+      s += '<p class="gw">지금은 인스타·카톡·네이버 같은 <b>앱 안 화면</b>이라 바로 저장이 안 돼요. 먼저 Chrome이나 Safari로 열어 주세요.</p>';
+      if (kakao) s += '<a class="gbtn" href="kakaotalk://web/openExternal?url=' + encodeURIComponent(here) + '">기본 브라우저로 열기</a>';
+      else if (android) s += '<a class="gbtn" href="' + chromeIntent() + '">Chrome으로 열기</a><p class="gs">안 열리면: 오른쪽 위 <b>⋮</b> → <b>다른 브라우저로 열기</b>(또는 Chrome에서 열기)</p>';
+      else s += '<ol class="gl"><li>오른쪽 위(또는 아래) <b>···</b> 누르기</li><li><b>Safari로 열기</b>(외부 브라우저로 열기) 누르기</li><li>Safari에서 이 버튼을 한 번 더 누르면 저장 방법이 나와요</li></ol>';
+      s += '<button class="gcopy" type="button">주소 복사하기</button><p class="gs">주소를 복사해 Chrome·Safari 주소창에 붙여 넣어도 돼요.</p>';
+    } else if (ios) {
+      s += '<ol class="gl"><li>화면 아래 가운데 <b>공유 버튼(□↑)</b> 누르기<br><span class="gs">버튼이 안 보이면 화면을 살짝 위로 올려 보세요</span></li><li>목록을 올려서 <b>「홈 화면에 추가」</b> 누르기</li><li>오른쪽 위 <b>「추가」</b> 누르면 끝!</li></ol>';
+    } else if (samsung) {
+      s += '<ol class="gl"><li>화면 아래 <b>≡ (메뉴)</b> 누르기</li><li><b>「현재 페이지 추가」</b> → <b>「홈 화면」</b></li><li><b>「추가」</b> 누르면 끝!</li></ol>';
+    } else {
+      s += '<ol class="gl"><li>오른쪽 위 <b>⋮</b> 누르기</li><li><b>「홈 화면에 추가」</b> 또는 <b>「앱 설치」</b> 누르기</li><li><b>「추가」</b>(설치) 누르면 끝!</li></ol>';
+    }
+    s += '<p class="gn">저장하면 홈 화면에 <b>' + C.short + '</b> 아이콘이 생겨요. 새 책이 나오면 책장에 저절로 늘어나요.</p><button class="gclose" type="button">닫기</button>';
+    return s;
+  }
+  function openGuide(){
+    hit('savebtn');
+    if (deferred && !inapp) { var d = deferred; deferred = null; d.prompt(); d.userChoice.then(function(r){ if (r.outcome === 'accepted') hit('installed'); }); return; }
+    var m = document.getElementById('guide');
+    m.querySelector('.gbox').innerHTML = guideHTML(); m.classList.add('on');
+    var cp = m.querySelector('.gcopy');
+    if (cp) cp.onclick = function(){ (navigator.clipboard ? navigator.clipboard.writeText(here) : Promise.reject()).then(function(){ cp.textContent = '복사됐어요 ✓'; }, function(){ prompt('이 주소를 복사하세요', here); }); };
+    m.querySelector('.gclose').onclick = function(){ m.classList.remove('on'); };
+  }
+  document.getElementById('guide').addEventListener('click', function(e){ if (e.target.id === 'guide') this.classList.remove('on'); });
+  document.querySelectorAll('[data-save]').forEach(function(b){ b.addEventListener('click', function(e){ e.preventDefault(); openGuide(); }); });
+  document.querySelectorAll('a[data-hit]').forEach(function(a){ a.addEventListener('click', function(){ hit(a.dataset.hit); }); });
+  if (inapp && !standalone) {
+    var b = document.createElement('div'); b.className = 'inapp';
+    b.innerHTML = '📌 홈 화면에 저장하려면 <b>' + (ios ? 'Safari로' : 'Chrome으로') + ' 열기</b>가 필요해요 <a href="#" data-save>방법</a>';
+    document.body.insertBefore(b, document.body.firstChild);
+    b.querySelector('a').addEventListener('click', function(e){ e.preventDefault(); openGuide(); });
+  }
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function(){});
+
+  // 체크 칸 저장 · 모두 펼치기 (책 쪽)
+  var key = 'ebook_' + (document.body.dataset.key || 'shelf'), saved = {};
+  try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch(e) {}
+  document.querySelectorAll('label.ck input').forEach(function(box, i){
+    box.checked = !!saved[i];
+    box.addEventListener('change', function(){ saved[i] = box.checked; localStorage.setItem(key, JSON.stringify(saved)); });
+  });
+  var all = document.getElementById('openall');
+  if (all) all.addEventListener('click', function(e){ e.preventDefault();
+    var items = document.querySelectorAll('details.item'); var open = !items[0].open;
+    items.forEach(function(d){ d.open = open; }); all.textContent = open ? '모두 접기' : '모두 펼치기'; });
+  // 마지막으로 본 책 기억
+  if (page === 'book') localStorage.setItem('sh_last', JSON.stringify({k: document.body.dataset.key, t: document.title}));
+  var last = document.getElementById('last');
+  if (last) { try { var l = JSON.parse(localStorage.getItem('sh_last')); var a = document.querySelector('.book[data-k="' + l.k + '"]');
+    if (a) { last.innerHTML = '📖 이어 읽기 · <a href="' + a.getAttribute('href') + '">' + a.querySelector('.bt').textContent + '</a>'; last.hidden = false; } } catch(e) {} }
+})();
+</script></body></html>
