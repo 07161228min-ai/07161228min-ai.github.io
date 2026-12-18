@@ -575,13 +575,16 @@ label.ck input { width: 19px; height: 19px; accent-color: var(--purple); margin:
   var first = !sessionStorage.getItem('sh_seen'); sessionStorage.setItem('sh_seen', '1');
   if (page === 'shelf') { hit('open'); if (first && (standalone || /from=home/.test(location.search))) hit('home'); }
   else { hit('book-' + document.body.dataset.key); if (first && standalone) hit('home'); }
+  var src = (location.search.match(/[?&]from=([a-z0-9_]{2,30})/) || [])[1];
+  if (first && src && src !== 'home') hit('from-' + src);
+  var cleanSearch = location.search.replace(/([?&])from=[^&]*&?/, '$1').replace(/[?&]$/, '');
 
   var deferred = null;
   window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred = e; });
   window.addEventListener('appinstalled', function(){ hit('installed'); });
 
-  var here = location.href.split('#')[0];
-  function chromeIntent(){ return 'intent://' + location.host + location.pathname + location.search + '#Intent;scheme=https;package=com.android.chrome;end'; }
+  var here = location.origin + location.pathname + cleanSearch;
+  function chromeIntent(){ return 'intent://' + location.host + location.pathname + cleanSearch + '#Intent;scheme=https;package=com.android.chrome;end'; }
   function guideHTML(){
     var s = '<b class="gt">📌 홈 화면에 책장 저장하기</b>';
     if (inapp) {
