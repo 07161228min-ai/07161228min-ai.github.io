@@ -316,5 +316,25 @@ function saveCard(){
     const s={}; ORDER.forEach((k,i)=>s[k]=parseInt(m[i],16)); window._mine = r; showResult(r, s); }
 })();
 </script>
+<!-- oxy-shelf v1 -->
+<style>.oxshelf{margin:4px 20px 12px;padding:16px;border-radius:18px;background:linear-gradient(135deg,#f1ecfb,#e8f6f1);border:2px solid #cfc3ef;text-align:center}.oxshelf p{font-size:15px;font-weight:800;line-height:1.45;margin:0}.oxshelf small{display:block;font-size:13px;color:#777;font-weight:600;margin-top:4px}.oxshelf a.b{display:block;margin-top:12px;padding:14px;border-radius:14px;background:#6b4fc8;color:#fff;font-size:16px;font-weight:800;text-decoration:none;box-shadow:0 4px 0 rgba(0,0,0,.18)}.oxshelf a.s{display:inline-block;margin-top:10px;font-size:13px;color:#6b4fc8;font-weight:700}</style>
+<script>
+(function(){
+var NS='oxy-books',T='papatype',SH='jungbo',G='https://07161228min-ai.github.io/books/';
+function hit(k){try{fetch('https://abacus.jasoncameron.dev/hit/'+NS+'/test-'+T+'-'+k,{mode:'cors',keepalive:true}).catch(function(){})}catch(e){}}
+var f=((location.search.match(/[?&]from=([a-z0-9_]{2,30})/i)||[])[1]||'direct').toLowerCase();
+try{var sk='oxt_'+T;if(!sessionStorage.getItem(sk)){sessionStorage.setItem(sk,'1');hit('open');hit('from-'+f);}}catch(e){hit('open');}
+var once={};
+if(!window.gtag){window.gtag=function(a,ev){if(a!=='event')return;if(ev==='start'||ev==='finish'){if(once[ev])return;once[ev]=1;}if(['start','finish','share','rec','follow','save','kakao'].indexOf(ev)>-1)hit(ev);};}
+var H=SH==='health';
+var box=document.createElement('div');box.className='oxshelf';
+box.innerHTML='<p>'+(H?'📚 엄마·부모님 건강 전자책 45권, 전부 무료':'📚 육아 전자책 58권, 전부 무료')+'</p><small>홈 화면에 저장해 두고 필요할 때 꺼내 보세요</small>'
++'<a class="b" href="'+G+SH+'/?from=test_'+T+'" data-o="shelf">'+(H?'🌿 무료 건강 책장 열기':'🧸 무료 육아 책장 열기')+'</a>'
++'<a class="s" href="'+G+(H?'jungbo':'health')+'/?from=test_'+T+'" data-o="shelf2">'+(H?'🧸 육아 전자책 책장도 있어요 →':'🌿 엄마·부모님 건강 책장도 있어요 →')+'</a>';
+box.addEventListener('click',function(e){var a=e.target.closest('a');if(a)hit(a.getAttribute('data-o'));});
+var m=document.getElementById('more'),r=document.getElementById('result');
+if(m&&m.parentNode)m.parentNode.insertBefore(box,m);else if(r)r.appendChild(box);
+})();
+</script>
 </body>
 </html>
