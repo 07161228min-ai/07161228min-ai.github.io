@@ -1,0 +1,679 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>아이 열날 때 30 · 몇 도면 병원, 해열제 간격, 밤에 지켜볼 신호 _ 맘들의 정보터</title><meta name="theme-color" content="#6a4a9c"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="정보터 책장"><style>
+  @page { size: A4; margin: 20mm 17mm 18mm; }
+  :root {
+    --purple: #6a4a9c; --purple-d: #4e3578; --purple-l: #f1ecf8;
+    --green: #3d8a68; --green-l: #eef7f2; --coral: #e2736c; --red: #d64545;
+    --text: #232323; --gray: #6b6b6b; --line: #e3e0e8;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body { font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; color: var(--text); font-size: 10.6pt; line-height: 1.75; word-break: keep-all; }
+  p { margin: 0 0 9pt; }
+  b, strong { font-weight: 700; }
+  .pb { break-before: page; }
+  .nobreak { break-inside: avoid; }
+
+  /* cover */
+  .cover { height: 257mm; display: flex; flex-direction: column; padding-top: 18mm; }
+  .series { color: var(--green); font-weight: 700; font-size: 11pt; margin-bottom: 14mm; }
+  .keyword { color: var(--purple); font-size: 56pt; font-weight: 900; line-height: 1.1; margin-bottom: 4mm; letter-spacing: -1px; }
+  .title { font-size: 25pt; font-weight: 800; line-height: 1.38; margin-bottom: 7mm; }
+  .hook { color: var(--gray); font-size: 12.5pt; line-height: 1.7; margin-bottom: 6mm; }
+  .tags span { display: inline-block; border: 1px solid #d9d6de; border-radius: 20px; padding: 1px 11px; font-size: 8.8pt; color: #555; margin: 0 5px 5px 0; }
+  .cover-foot { margin-top: auto; font-size: 10pt; line-height: 1.9; border-bottom: 1px solid var(--line); padding-bottom: 5mm; }
+  .cover-foot b { color: var(--purple); }
+  .cover-foot .muted { color: var(--gray); font-size: 9pt; }
+
+  /* toc */
+  h1.sec { font-size: 15pt; font-weight: 800; margin: 0 0 6mm; padding-bottom: 3mm; border-bottom: 2px solid var(--text); }
+  table.toc { width: 100%; border-collapse: collapse; margin-bottom: 7mm; }
+  table.toc td { padding: 7px 4px; border-bottom: 1px solid var(--line); font-size: 10.4pt; vertical-align: top; }
+  table.toc td.k { width: 14mm; color: var(--purple); font-weight: 800; }
+  .notice { background: #f7f6f9; border: 1px solid var(--line); border-radius: 6px; padding: 10px 14px; font-size: 9.4pt; color: #555; line-height: 1.7; }
+  .notice.red { background: #fdf2f1; border-color: #f0c8c4; color: #8a2f2a; }
+
+  /* section titles */
+  h2.pt { font-size: 15pt; font-weight: 800; margin: 0 0 5mm; }
+  h3 { font-size: 12.4pt; color: var(--purple); font-weight: 800; margin: 7mm 0 3mm; }
+  h4 { font-size: 11pt; font-weight: 800; margin: 5mm 0 2mm; }
+  h3, h4 { break-after: avoid; page-break-after: avoid; }
+
+  .mentor { background: var(--purple-l); border-left: 4px solid var(--purple); border-radius: 0 6px 6px 0; padding: 10px 15px; margin: 5mm 0; break-inside: avoid; }
+  .mentor .lb { font-size: 8.8pt; color: var(--purple); font-weight: 800; margin-bottom: 2px; }
+  .mentor p { margin: 0; }
+
+  ol.use, ul.dot { padding-left: 18px; margin: 0 0 9pt; }
+  ol.use li, ul.dot li { margin-bottom: 4px; }
+
+  /* banners */
+  .banners { border: 1.5px solid #e8a9a2; background: #fdf7f5; border-radius: 4px; padding: 14px 26px; margin: 0 0 9mm; break-inside: avoid; }
+  .banners a { display: block; text-align: center; color: #fff; text-decoration: none; font-weight: 700; font-size: 10.4pt; padding: 10px 6px; margin: 9px 0; border-radius: 3px; box-shadow: 3px 3px 0 rgba(0,0,0,.18); }
+  .b1 { background: #e7756f; } .b2 { background: #4fa486; } .b3 { background: #9b7bc6; }
+
+  /* chapter head */
+  .ch-head { border-top: 3px solid var(--purple); padding-top: 4mm; margin-bottom: 6mm; break-inside: avoid; }
+  .ch-head .lab { color: var(--green); font-size: 9.4pt; font-weight: 700; }
+  .ch-head .big { color: var(--purple); font-size: 27pt; font-weight: 900; line-height: 1.25; margin: 1mm 0 1mm; }
+  .ch-head .sub { font-size: 14pt; font-weight: 800; line-height: 1.4; margin-bottom: 2mm; }
+  .ch-head .desc { color: var(--gray); font-size: 10pt; }
+  .ch-head.compact .big { font-size: 21pt; }
+  .ch-head.compact { margin-bottom: 3mm; }
+
+  /* tables */
+  table.t { width: 100%; border-collapse: collapse; margin: 2mm 0 6mm; font-size: 9.4pt; line-height: 1.55; break-inside: avoid; }
+  table.t th { background: var(--purple-l); color: var(--purple-d); text-align: left; padding: 5px 8px; font-weight: 800; border-bottom: 1.5px solid #cfc2e4; }
+  table.t td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.t td:first-child { font-weight: 700; }
+  .tl td.g { background: #e6f5ea; font-weight: 800; color: #1d6b37; }
+  .tl td.y { background: #fff6d9; font-weight: 800; color: #8a6200; }
+  .tl td.r { background: #fde7e5; font-weight: 800; color: #a12a22; }
+
+  /* summary */
+  .sum { background: var(--green-l); border: 1.5px solid #b9dcc9; border-radius: 6px; padding: 11px 16px; margin: 6mm 0 8mm; break-inside: avoid; }
+  .sum .lb { color: var(--green); font-weight: 800; font-size: 9.4pt; margin-bottom: 3px; }
+  .sum p { margin: 0; font-size: 10.6pt; }
+
+  /* steps */
+  .step { border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; margin: 0 0 3mm; break-inside: avoid; }
+  .step .n { display: inline-block; background: var(--purple); color: #fff; font-weight: 800; font-size: 9pt; padding: 1px 9px; border-radius: 10px; margin-right: 6px; }
+  .step .h { font-weight: 800; font-size: 11pt; }
+  .step p { margin: 4px 0 0; font-size: 10pt; }
+  .step .say { color: var(--purple-d); font-weight: 700; }
+
+  /* items */
+  .grp { display: block; width: fit-content; background: var(--purple); color: #fff; font-weight: 800; font-size: 10pt; padding: 3px 12px; border-radius: 4px; margin: 3mm 0 3mm; break-after: avoid; page-break-after: avoid; }
+  .item { border: 1px solid var(--line); border-radius: 8px; padding: 5px 12px 4px; margin: 0 0 2mm; break-inside: avoid; }
+  .item .hd { font-weight: 800; font-size: 10.4pt; margin-bottom: 2px; }
+  .item .hd .no { color: #9a9a9a; margin-right: 6px; }
+  .item .x { color: #444; font-size: 9.2pt; margin-bottom: 2px; }
+  .item .x::before { content: "✕"; color: var(--red); font-weight: 900; margin-right: 6px; }
+  .item .o { background: var(--purple-l); border-left: 4px solid var(--purple); padding: 3px 9px; font-weight: 700; font-size: 9.4pt; line-height: 1.5; margin-bottom: 3px; }
+  .item .o::before { content: "✓"; display: inline-block; background: var(--green); color: #fff; width: 15px; height: 15px; line-height: 15px; text-align: center; border-radius: 3px; font-size: 9pt; margin-right: 6px; }
+  .item .tip { color: var(--gray); font-size: 8.6pt; line-height: 1.45; }
+  .item .tip::before { content: "💡 "; }
+  .item .sos { color: var(--red); font-size: 8.6pt; font-weight: 700; line-height: 1.45; margin-top: 2px; }
+  .item .sos::before { content: "🚨 "; }
+
+  /* card */
+  .card { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; break-inside: avoid; }
+  .card .ct { text-align: center; font-size: 14pt; font-weight: 900; color: var(--purple-d); }
+  .card .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 9px; }
+  .cols { display: flex; gap: 14px; }
+  .cols > div { flex: 1; }
+  .cg { margin-bottom: 8px; }
+  .cg .gh { display: inline-block; background: var(--green); color: #fff; font-size: 8.6pt; font-weight: 800; padding: 1px 9px; border-radius: 3px; margin-bottom: 3px; }
+  .cg ol { margin: 0; padding-left: 0; list-style: none; font-size: 8.9pt; line-height: 1.6; }
+  .cg ol li { display: flex; gap: 6px; }
+  .cg ol li .i { color: var(--purple); font-weight: 800; min-width: 15px; }
+  .call { background: #fdf2f1; border: 1.5px dashed #e39a93; border-radius: 8px; padding: 8px 12px; font-size: 9pt; line-height: 1.65; margin-top: 4px; }
+  .call b { color: var(--red); }
+
+  /* flow chart */
+  .flow { display: flex; flex-direction: column; gap: 0; }
+  .flow .fs { display: flex; align-items: center; gap: 10px; border: 1.5px solid #cfc2e4; border-radius: 8px; padding: 6px 12px; background: #fff; }
+  .flow .fs .tm { flex: 0 0 22mm; color: var(--purple); font-weight: 900; font-size: 9.6pt; }
+  .flow .fs .qq { flex: 1; font-weight: 700; font-size: 9.8pt; }
+  .flow .fs .aa { flex: 0 0 52mm; font-size: 9pt; color: var(--green); font-weight: 700; }
+  .flow .ar { text-align: center; color: #b3a3d1; font-size: 9pt; line-height: 1.2; }
+  .flow .fs.red { border-color: #e9a29c; background: #fdf2f1; }
+  .flow .fs.red .tm, .flow .fs.red .aa { color: var(--red); }
+
+  /* checklist */
+  .chk { border: 2px solid var(--purple); border-radius: 12px; padding: 14px 18px; }
+  .chk .ct { text-align: center; font-size: 13pt; font-weight: 900; color: var(--purple-d); }
+  .chk .cs { text-align: center; color: var(--gray); font-size: 9pt; margin-bottom: 8px; }
+  .chk ul { list-style: none; padding: 0; margin: 2px 0 8px; font-size: 9.4pt; line-height: 1.55; }
+  .chk ul li { padding: 3px 0; border-bottom: 1px dotted #ddd; }
+  .chk ul li::before { content: "☐"; margin-right: 7px; color: var(--purple); }
+  .fill { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; table-layout: fixed; }
+  .fill td { border: 1px solid #ddd; padding: 6px 8px; }
+  .fill td:nth-child(odd) { background: var(--purple-l); font-weight: 700; width: 20%; }
+  .fill td:nth-child(even) { width: 30%; }
+  .small { font-size: 8.6pt; color: var(--gray); line-height: 1.6; }
+
+  table.q { width: 100%; border-collapse: collapse; font-size: 9.6pt; margin: 2mm 0 4mm; }
+  table.q td { border-bottom: 1px solid var(--line); padding: 3.5px 6px; vertical-align: middle; }
+  table.q td.n { width: 8mm; color: var(--purple); font-weight: 800; }
+  table.q td.b { width: 16mm; text-align: center; color: var(--purple); font-weight: 700; white-space: nowrap; }
+  table.q tr.hot td.n::after { content: "★"; color: #e85d4a; margin-left: 1px; }
+
+  table.log { width: 100%; border-collapse: collapse; font-size: 9pt; margin: 2mm 0 4mm; }
+  table.log th { background: var(--purple-l); color: var(--purple-d); padding: 5px 4px; border: 1px solid #d8cdea; font-weight: 800; }
+  table.log td { border: 1px solid #e0d8ec; padding: 9px 5px; text-align: center; }
+  table.log td:first-child { font-weight: 700; background: #faf8fd; }
+
+  table.memo { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 2px 0 8px; }
+  table.memo td { border: 1px solid #ddd3ea; padding: 7px 8px; vertical-align: top; }
+  table.memo td.lbl { background: var(--purple-l); font-weight: 700; width: 24%; }
+  .lines { height: 9mm; border-bottom: 1px dotted #aaa; }
+
+  .faq .q { font-weight: 800; margin-top: 4mm; }
+  .faq .a { margin: 1mm 0 0; }
+
+  ol.guide { padding-left: 18px; font-size: 9.2pt; line-height: 1.6; }
+  ol.guide li { margin-bottom: 3px; }
+  .disc { border: 2px solid #333; border-radius: 4px; padding: 10px 14px; margin: 4mm 0; font-size: 9.3pt; line-height: 1.65; break-inside: avoid; }
+  .disc .dh { font-weight: 900; font-size: 11pt; margin-bottom: 4px; }
+  .disc p { margin: 0 0 6px; }
+  .colophon { margin-top: 5mm; padding-top: 4mm; border-top: 1px solid var(--line); text-align: center; font-size: 9.6pt; line-height: 1.7; color: #444; }
+  .colophon .bt { font-size: 12pt; font-weight: 900; color: var(--text); }
+
+.item{margin-bottom:1.5mm;padding:4px 11px 3px}.item .o{line-height:1.42;font-size:9.1pt}.item .x{font-size:8.9pt;margin-bottom:1px}.item .hd{font-size:10.2pt;margin-bottom:1px}.item .tip,.item .sos{font-size:8.4pt}.grp{margin:2mm 0 2mm}.tight .item{padding:3px 11px 2px;margin-bottom:1.2mm}.tight .item .o{line-height:1.36}.tight .sum{margin:3mm 0 0;padding:8px 14px}
+
+@page { size: auto; }
+html { background: #efedf3; }
+body { max-width: 640px; margin: 0 auto; background: #fff; font-size: 17px; line-height: 1.75; padding: 0 0 90px; }
+section { padding: 26px 20px 10px; scroll-margin-top: 56px; }
+.pb { break-before: auto; border-top: 10px solid #efedf3; }
+p { margin: 0 0 12px; }
+.cover { height: auto; min-height: 78vh; padding-top: 40px; }
+.series { font-size: 15px; margin-bottom: 28px; }
+.keyword { font-size: 40px; }
+.title { font-size: 24px; }
+.hook { font-size: 16px; }
+.tags span { font-size: 13px; }
+.cover-foot { font-size: 15px; margin-top: 30px; }
+.cover-foot .muted { font-size: 13px; }
+h1.sec, h2.pt { font-size: 22px; }
+h3 { font-size: 19px; margin: 26px 0 10px; }
+h4 { font-size: 17px; }
+table.toc td { font-size: 16px; padding: 13px 4px; }
+table.toc td.k { width: 52px; }
+table.toc a { color: inherit; text-decoration: none; display: block; }
+table.toc a::after { content: " ›"; color: var(--purple); font-weight: 800; }
+table.t { display: block; overflow-x: auto; }
+table.t th, table.t td { font-size: 15px; padding: 7px 8px; line-height: 1.55; }
+.notice { font-size: 15px; }
+.small, .muted { font-size: 14px; }
+.ch-head .big { font-size: 34px !important; }
+.ch-head .lab, .ch-head .sub, .ch-head .desc { font-size: 15px !important; }
+.mentor p, .sum p { font-size: 16px; }
+.grp { font-size: 16px; margin: 18px 0 8px !important; }
+.cols { display: block !important; }
+.chk .ct, .card .ct { font-size: 19px; }
+.chk .cs, .card .cs { font-size: 14px; }
+.chk td, .card li, .card td { font-size: 15px; }
+.faq .q { font-size: 17px; } .faq .a { font-size: 16px; }
+.guide li, .disc p { font-size: 14px; }
+.colophon { font-size: 14px; }
+/* 누르면 펼치는 항목 */
+details.item { border: 1px solid var(--line); border-radius: 12px; margin: 0 0 10px !important; padding: 0 !important; background: #fff; }
+details.item summary { list-style: none; cursor: pointer; padding: 12px 14px; display: flex; gap: 10px; align-items: flex-start; }
+details.item summary::-webkit-details-marker { display: none; }
+details.item .no { min-width: 30px; height: 26px; border-radius: 13px; background: var(--purple); color: #fff !important;
+  font-size: 13px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin: 1px 0 0 !important; }
+details.item .st { flex: 1; }
+details.item .st b.h { display: block; font-size: 17px; font-weight: 800; line-height: 1.45; }
+details.item .st .x { font-size: 14.5px !important; color: #555; margin: 3px 0 0 !important; font-weight: 400; }
+details.item .ar { color: var(--purple); font-size: 18px; transition: transform .2s; margin-top: 1px; }
+details.item[open] .ar { transform: rotate(90deg); }
+details.item[open] summary { background: var(--purple-l); border-radius: 12px 12px 0 0; }
+details.item .bd { padding: 10px 14px 12px 14px; }
+.blank { display: inline-block; width: 64px; border-bottom: 1.5px solid #999; margin: 0 3px; }
+table.memo, table.memo tbody { display: block; width: 100%; } table.memo tr { display: flex; } table.memo td { font-size: 15px; } table.memo td.lbl { flex: 0 0 74px; }
+* { overflow-wrap: anywhere; }
+details.item .o { font-size: 16px !important; line-height: 1.6 !important; }
+details.item .tip, details.item .sos { font-size: 14.5px !important; margin-top: 6px; }
+.hint { font-size: 14px; color: var(--gray); text-align: center; margin: 0 0 12px; }
+/* 체크 칸 */
+label.ck { display: inline-flex; align-items: center; gap: 3px; cursor: pointer; margin: 2px 10px 2px 0; }
+label.ck input { width: 19px; height: 19px; accent-color: var(--purple); margin: 0 2px 0 0; }
+/* 위쪽 막대·버튼 */
+.bar { position: sticky; top: 0; z-index: 9; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line);
+  display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; font-size: 14px; font-weight: 800; color: var(--purple-d); }
+.bar a { background: var(--purple); color: #fff; text-decoration: none; border-radius: 18px; padding: 6px 14px; font-size: 14px; }
+.cta { margin: 22px 0; }
+.cta .ch { text-align: center; font-weight: 800; font-size: 17px; margin-bottom: 10px; }
+.cta a { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); border: 2px solid var(--purple);
+  border-radius: 14px; padding: 12px 14px; margin-bottom: 10px; background: #fff; }
+.cta a .ic { font-size: 26px; }
+.cta a b { display: block; font-size: 17px; color: var(--purple-d); }
+.cta a small { display: block; font-size: 13.5px; color: var(--gray); }
+.cta a .ar { margin-left: auto; color: var(--purple); font-weight: 900; font-size: 22px; }
+.navtop { display: none; }
+
+
+.bar { gap: 8px; }
+.bar > span:nth-child(2) { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar > span:last-child { display: flex; gap: 6px; flex: 0 0 auto; }
+.bar a { white-space: nowrap; flex: 0 0 auto; }
+.bar .back { background: #fff !important; color: var(--purple) !important; border: 1.5px solid var(--purple); }
+.cta .ch { font-size: 17px; }
+.more { text-align: center; font-size: 13.5px; color: #888; margin: 4px 0 18px; line-height: 1.9; }
+.more a { color: #666; }
+
+
+:root { --purple: #6a4a9c; --purple-d: #4e3578; --purple-l: #f1ecf8; }
+.inapp { background: #fff7d6; color: #5a4600; font-size: 14px; padding: 10px 14px; line-height: 1.5; border-bottom: 1px solid #ecd98f; }
+.inapp a { color: var(--purple-d); font-weight: 800; margin-left: 6px; }
+#guide { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: none; align-items: flex-end; justify-content: center; z-index: 99; }
+#guide.on { display: flex; }
+.gbox { background: #fff; width: 100%; max-width: 520px; border-radius: 20px 20px 0 0; padding: 22px 22px 28px; font-size: 16px; line-height: 1.65; color: #222; }
+.gt { display: block; font-size: 20px; margin-bottom: 10px; color: var(--purple-d); }
+.gl { padding-left: 22px; margin: 8px 0; } .gl li { margin: 8px 0; }
+.gw { background: var(--purple-l); border-radius: 10px; padding: 10px 12px; font-size: 15px; }
+.gs { color: #777; font-size: 13.5px; }
+.gn { font-size: 14.5px; color: #555; border-top: 1px dashed #ddd; padding-top: 10px; margin-top: 12px; }
+.gbtn, .gclose, .gcopy { display: block; width: 100%; text-align: center; border-radius: 12px; padding: 13px; font-size: 16px; font-weight: 800; margin-top: 10px; border: 0; text-decoration: none; font-family: inherit; }
+.gbtn { background: var(--purple); color: #fff; }
+.gcopy { background: #fff; color: var(--purple-d); border: 1.5px solid var(--purple); }
+.gclose { background: #eee; color: #444; }
+.standalone [data-save] { display: none !important; }
+</style></head><body data-page="book" data-key="fever"><div class="bar"><a class="back" href="./">‹ 책장</a><span>아이 열날 때 30</span><span><a href="#toc">목차</a> <a href="#" id="openall" style="background:#fff;color:var(--purple);border:1.5px solid var(--purple)">펼치기</a></span></div>
+
+<section class="cover">
+  <div class="series">맘들의 정보터 겨울 건강 가이드</div>
+  <div class="keyword">새벽 2시, 뜨끈한 이마</div>
+  <div class="title">아이 열날 때 30<br>몇 도면 병원, 해열제 간격,<br>밤에 지켜볼 신호</div>
+  <div class="hook">"38.5℃인데 지금 응급실 가야 해요?" "해열제 먹인 지 3시간인데 또 먹여도 돼요?"<br>체온 재는 법부터 해열제 간격, 밤에 지켜볼 신호, 어디로 갈지까지 30가지<br>체온·해열제 기록표 · 병원 갈 때 말할 것 · 🔴 밤 체크리스트</div>
+  <div class="tags"><span>육아</span><span>0~7세</span><span>아이 열</span><span>해열제</span><span>열성경련</span><span>병원 신호</span></div>
+  <div class="cover-foot">
+    지은이 <b>건강마컨</b><br>
+    펴낸곳 <b>맘들의 정보터</b><br>
+    <span class="muted">2026년 12월 기준</span>
+  </div>
+</section>
+
+<section id="toc" class="pb">
+  <h1 class="sec">목차</h1>
+  <table class="toc">
+    <tr><td class="k"><a href="#start">시작</a></td><td><a href="#start">프롤로그 · 새벽 2시의 체온계</a></td></tr>
+    <tr><td class="k">1장</td><td>열은 왜 날까 · 부위별 열 기준 · 우리 아이 열 신호등</td></tr>
+    <tr><td class="k"><a href="#ch2">2장</a></td><td><a href="#ch2">원칙 · 열 3대 착각 vs "제대로 재기 · 컨디션 보기 · 약은 체중대로 · 기록" 4원칙 · 어디로 갈까</a></td></tr>
+    <tr><td class="k"><a href="#ch3">3장</a></td><td><a href="#ch3">실전 1 · 체온 재기와 병원 갈지 판단하기 (상황 1~15)</a></td></tr>
+    <tr><td class="k"><a href="#ch4">4장</a></td><td><a href="#ch4">실전 2 · 해열제 · 밤에 돌보기 · 경련·탈수 · 🔴 바로 병원 · 등원 (상황 16~30)</a></td></tr>
+    <tr><td class="k"><a href="#appx">5장</a></td><td><a href="#appx">부록 · 체온·해열제 기록표 · 병원 갈 때 말할 것 · 밤 체크리스트 · 핵심 20</a></td></tr>
+    <tr><td class="k"><a href="#end">끝</a></td><td><a href="#end">에필로그 · 자주 묻는 질문 · 이용 안내 · 면책조항 · 판권</a></td></tr>
+  </table>
+  <div class="notice red">
+    <b>이럴 땐 기다리지 말고 바로 응급실에 가거나 119에 연락하세요.</b> 생후 3개월 미만 아기가 38℃ 이상일 때(컨디션과 상관없이) · 깨워도 잘 깨지 않거나 반응이 약하고 늘어질 때 · 숨쉬며 끙끙거리거나 숨이 매우 빠를 때 · 입술·손톱이 푸르스름하거나 피부가 창백·얼룩덜룩할 때 · 눌러도 사라지지 않는 점 모양 발진이 있을 때 · 경련이 5분 이상 이어지거나 멈춘 뒤에도 의식이 잘 돌아오지 않을 때. 숨이 멈추거나 반응이 없으면 <b>즉시 119</b>예요.
+  </div>
+  <p></p>
+  <div class="notice">
+    이 책은 열이 나는 아이(0~7세)를 돌보는 부모를 위해 정리한 <b>생활 참고 자료</b>예요. 질병관리청 국가건강정보포털 「소아 발열 대처법」과 식품의약품안전처 의약품안전나라의 해열제 허가 정보 등을 집에서 쓰기 쉽게 풀었어요. 열의 원인과 치료는 반드시 <b>소아청소년과 진료</b>로 정하고, 약은 제품 설명서와 의사·약사 안내를 따르세요. 걱정되면 진료가 먼저예요. 자세한 이용 안내와 면책조항은 책 마지막에 있습니다.
+  </div>
+</section>
+
+<section id="start" class="pb">
+  <h2 class="pt">프롤로그 · 새벽 2시의 체온계</h2>
+  <p>자다가 아이 몸에 팔이 닿았는데 뜨끈해요. 불을 켜고 체온계를 찾아 귀에 대 보니 38.6℃. 다른 쪽 귀는 38.1℃. 어느 숫자를 믿어야 할지, 해열제를 먹여야 할지, 지금 응급실에 가야 할지 머릿속이 하얘져요.</p>
+  <p>아이 열은 대부분 바이러스 감염 때문이고, 며칠 안에 저절로 좋아지는 경우가 많아요. 하지만 열 중에는 <b>숫자와 상관없이 바로 가야 하는 열</b>도 있어요. 엄마에게 필요한 건 "몇 도"라는 숫자 하나보다, "지금 우리 아이가 어느 쪽인지" 가르는 눈이에요.</p>
+  <p>이 책은 체온을 제대로 재는 법, 숫자보다 먼저 볼 신호, 해열제를 안전하게 쓰는 원칙, 밤에 지켜볼 것, 그리고 기다리면 안 되는 신호를 30가지로 정리했어요.</p>
+  <div class="mentor">
+    <div class="lb">멘토의 따뜻한 조언</div>
+    <p>열은 몸이 감염과 싸우고 있다는 신호예요. 체온계 숫자보다 먼저 <b>아이가 어떻게 놀고, 마시고, 숨 쉬는지</b>를 보세요. 그리고 "평소와 다르다"는 엄마의 느낌은 무시하지 마세요. 걱정되면 진료받는 게 정답이에요.</p>
+  </div>
+  <h4>이 책 사용법</h4>
+  <ol class="use">
+    <li>목차 아래 <b>빨간 상자</b>와 부록의 🔴 <b>밤 체크리스트</b>부터 읽고 사진으로 저장해 두세요.</li>
+    <li>3장은 체온 재기와 병원 갈지 판단하기, 4장은 해열제·밤에 돌보기·경련·탈수·등원이에요. ✕는 흔한 방식, ✓는 이렇게 해 보기, 🔴는 바로 병원이에요.</li>
+    <li>해열제는 <b>먹인 시각과 양</b>을 꼭 적어 두세요. 부록 기록표를 냉장고에 붙여 두면 밤에 헷갈리지 않아요.</li>
+  </ol>
+</section>
+
+<section class="pb">
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_fever_shelf" data-hit="shop-fever" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 61권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="ch-head">
+    <div class="lab">제1장 · 열은 왜 날까</div>
+    <div class="big">열 = 몸의 싸움 신호</div>
+    <div class="sub">열이 나는 이유 · 부위별 열 기준 · 우리 아이 열 신호등</div>
+    <div class="desc">열은 병 자체가 아니라, 몸이 감염과 싸울 때 나타나는 자연스러운 반응이에요. 문제는 숫자보다 그 원인과 아이의 상태예요.</div>
+  </div>
+  <h3>몇 도부터 열일까 · 재는 곳마다 기준이 달라요</h3>
+  <table class="t">
+    <tr><th style="width:28%">재는 곳</th><th style="width:24%">열로 보는 기준</th><th>알아 둘 점</th></tr>
+    <tr><td>항문(직장)</td><td><b>38.0℃ 이상</b></td><td>가장 정확하지만 영아에게 집에서 일상적으로 권하지는 않아요</td></tr>
+    <tr><td>귀(고막)</td><td><b>37.8℃ 이상</b></td><td>생후 4주 이후 사용 가능 · 생후 6개월 미만은 오차가 커서 겨드랑이가 더 적절</td></tr>
+    <tr><td>입(구강)</td><td><b>37.8℃ 이상</b></td><td>어린아이는 입에 물고 있기 어려워요</td></tr>
+    <tr><td>겨드랑이(액와)</td><td><b>37.2℃ 이상</b></td><td>모든 연령 가능, 특히 생후 4주 미만 신생아에게 권장 · 정확도는 상대적으로 낮아요</td></tr>
+    <tr><td>이마(측두동맥)</td><td>—</td><td>보조용 · 열을 놓칠 수 있어 이것만으로 판단하지 않아요</td></tr>
+  </table>
+  <p class="small">※ 질병관리청 국가건강정보포털 「소아 발열 대처법」 기준. 일반적으로 38.0℃ 이상을 발열, 39.0℃ 이상을 고열이라고 해요. 37.5~38.0℃를 흔히 '미열'이라 하지만 재는 곳과 시간대에 따라 정상 범위일 수도 있어요.</p>
+  <h3>우리 아이 열 신호등</h3>
+  <table class="t">
+    <tr><th style="width:16%">신호</th><th style="width:50%">이런 모습이 보여요</th><th>이때 할 일</th></tr>
+    <tr><td>🔴 빨강</td><td>3개월 미만 38℃ 이상 · 잘 안 깨고 반응이 약함·늘어짐 · 끙끙거리는 숨, 매우 빠른 숨(영아 분당 60회 이상) · 입술·손톱 푸르스름, 창백·얼룩덜룩 · 눌러도 안 사라지는 점 발진 · 5분 이상 경련</td><td><b>바로 응급실</b> 또는 <b>119</b></td></tr>
+    <tr><td>🟡 노랑</td><td>평소보다 처지고 잘 안 놂 · 잘 안 마시고 소변이 평소 절반 이하(기저귀가 6시간 이상 안 젖음) · 열이 5일 이상 · 3~6개월 아기 39℃ 이상 · 손발이 차고 피부를 눌렀다 뗄 때 핏기 돌아오는 데 3초 이상 · 숨이 평소보다 약간 가쁨</td><td>가까운 <b>소아청소년과</b> 진료 (밤·휴일엔 <b>달빛어린이병원</b>)</td></tr>
+    <tr><td>🟢 초록</td><td>평소처럼 잘 놀고 웃고 반응함 · 잘 마시고 소변도 평소처럼 · 피부색 정상, 숨이 편함 · 잘 자고 깨서도 괜찮음</td><td>집에서 지켜보기 · 밤에 한 번씩 숨과 피부색 확인 · 기록</td></tr>
+  </table>
+  <p class="small">※ 국가건강정보포털의 보호자용 신호등 정리를 옮겼어요. 진단 기준이 아닌 참고이며, 애매하면 진료가 먼저예요.</p>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>열은 <b>숫자보다 컨디션</b>. 오늘 아이가 건강할 때 같은 체온계로 <b>평소 체온</b>을 한 번 재서 적어 두세요. 평소를 알아야 달라진 걸 알 수 있어요.</p>
+  </div>
+</section>
+
+<section id="ch2" class="pb">
+  <div class="ch-head">
+    <div class="lab">제2장 · 원칙</div>
+    <div class="big">숫자 → 컨디션</div>
+    <div class="sub">열 3대 착각 vs "제대로 재기 · 컨디션 보기 · 약은 체중대로 · 기록" 4원칙</div>
+    <div class="desc">열을 0으로 만드는 것보다, 위험 신호를 놓치지 않는 게 먼저예요.</div>
+  </div>
+  <h3>열 3대 착각</h3>
+  <table class="t">
+    <tr><th style="width:31%">✕ 흔한 오해</th><th style="width:37%">실제로는</th><th>✓ 이렇게 바꿔요</th></tr>
+    <tr><td>"39℃ 넘으면 뇌가 상한다"</td><td>일반 감염으로 인한 열 자체가 뇌 손상을 일으키지는 않아요. 다만 41℃ 이상이 이어지거나 의식이 달라지면 바로 진료예요</td><td>"숫자보다 의식·숨·피부색"</td></tr>
+    <tr><td>"해열제로 36.5℃까지 내려야지"</td><td>해열제는 아이를 편하게 해 주는 약이에요. 1~1.5℃쯤 내려가고 아이가 편해지면 충분해요</td><td>"목표는 정상 체온이 아니라 편안함"</td></tr>
+    <tr><td>"열은 미지근한 물로 닦고 땀 빼야"</td><td>미온수 마사지는 일상적으로 권하지 않고, <b>알코올 마사지는 절대 금지</b>예요. 두꺼운 이불은 열이 빠지는 걸 막아요</td><td>"얇은 옷 한 겹 · 22~24℃ 방"</td></tr>
+  </table>
+  <h3>4원칙: 제대로 재기 · 컨디션 보기 · 약은 체중대로 · 기록</h3>
+  <div class="step"><span class="n">1</span><span class="h">제대로 재기 — 나이에 맞는 체온계, 안정된 뒤에</span>
+    <p>생후 6개월 미만은 <b>겨드랑이</b>, 귀 체온계는 같은 귀에서 바른 방법으로. 목욕·뛰고 난 직후는 피하고 잠시 쉰 뒤 재요.</p></div>
+  <div class="step"><span class="n">2</span><span class="h">컨디션 보기 — 놀기 · 마시기 · 소변 · 숨 · 피부색</span>
+    <p>39℃라도 잘 놀면 지켜볼 수 있고, 38℃라도 처지면 진료예요. 단, <b>3개월 미만 38℃ 이상은 예외 없이 바로 진료</b>.</p></div>
+  <div class="step"><span class="n">3</span><span class="h">약은 체중대로 — 나이표보다 몸무게</span>
+    <p>해열제 용량은 <b>체중 기준</b>이 더 정확해요. 제품마다 1mL에 든 약의 양이 달라서, 꼭 <b>그 제품 설명서의 체중별 용량</b>을 보고 함께 든 계량 도구로 재요.</p></div>
+  <div class="step"><span class="n">4</span><span class="h">기록 — 몇 시, 어디로, 몇 도, 어떤 약</span>
+    <p>처음 열난 시각, 최고 체온과 잰 곳(예: "귀 39.2℃, 오후 8시"), 먹인 약 이름·양·시각을 적어요. 과량을 막고 진료의 질도 달라져요.</p>
+    <p class="say">"제대로 재고 → 아이를 보고 → 약은 체중대로 → 적어서 진료실로"</p></div>
+  <h3>어디로 갈까 · 시간과 신호에 따라</h3>
+  <table class="t">
+    <tr><th style="width:30%">상황</th><th style="width:34%">갈 곳</th><th>알아 둘 점</th></tr>
+    <tr><td>🔴 신호가 하나라도 있을 때</td><td><b>응급실</b> · 이송이 필요하면 <b>119</b></td><td>직접 운전해 가면 다른 어른 한 명이 함께 타 아이를 살펴요</td></tr>
+    <tr><td>🟡 신호 · 평일 낮</td><td>가까운 <b>소아청소년과</b></td><td>가능한 빨리 외래 진료</td></tr>
+    <tr><td>🟡 신호 · 밤·주말·공휴일</td><td><b>달빛어린이병원</b></td><td>병원마다 진료 시간이 달라요. <b>응급의료포털 E-Gen</b>(www.e-gen.or.kr)이나 '응급의료정보제공' 앱에서 확인</td></tr>
+    <tr><td>🟢 초록이지만 열이 며칠째</td><td>평일 낮 다니던 소아청소년과</td><td>밤엔 지켜보며 다음 날 진료 고려</td></tr>
+    <tr><td>판단이 안 설 때</td><td><b>119 응급의료상담</b>(24시간) · <b>질병관리청 1339 콜센터</b>(국번 없이, 365일 24시간 · 감염병 등 질병 상담)</td><td>전화로 먼저 물어봐도 돼요. 응급인지 판단은 <b>119</b>가 먼저예요</td></tr>
+  </table>
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>오늘 휴대폰에 <b>E-Gen 앱(응급의료정보제공)</b>을 깔고, 집에서 가까운 <b>달빛어린이병원</b>과 응급실을 미리 찾아 저장해 두세요. 새벽에 검색하면 늦어요.</p>
+  </div>
+</section>
+
+<section id="ch3" class="pb tight">
+  <div class="ch-head compact">
+    <div class="lab">제3장 · 실전 1</div>
+    <div class="big">상황 01 → 15</div>
+    <div class="sub">체온 재기와 병원 갈지 판단하기</div>
+    <div class="desc">재는 건 정확하게, 판단은 숫자보다 아이를 보고.</div>
+  </div>
+
+  <p class="hint">✕ 흔한 모습을 누르면 ✓ 바꾸는 방법이 펼쳐져요</p><div class="grp">[체온 재기] 상황 1~7</div>
+  <details class="item"><summary><span class="no">01</span><span class="st"><b class="h">이마를 짚어 보니 뜨거울 때</b><div class="x">손 느낌만으로 "열 있네/없네" 정하기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">평소와 다르게 뜨겁다는 느낌은 중요한 신호예요. 무시하지 말고 <b>체온계로 확인</b>하고, 아이 상태를 함께 봐요.</div></div></details>
+  <details class="item"><summary><span class="no">02</span><span class="st"><b class="h">어떤 체온계를 써야 할지 모를 때</b><div class="x">신생아에게도 귀 체온계 쓰기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o"><b>생후 4주 미만은 겨드랑이 전자체온계</b>가 권장돼요. 귀 체온계는 생후 4주 이후 쓸 수 있지만, <b>6개월 미만</b>은 귓구멍이 좁아 오차가 클 수 있어 겨드랑이가 더 적절해요.</div></div></details>
+  <details class="item"><summary><span class="no">03</span><span class="st"><b class="h">양쪽 귀 숫자가 다를 때</b><div class="x">높은 쪽 숫자만 믿기 · 이마 체온계 하나로 끝내기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">귀 체온계는 귓구멍을 바르게 펴고 끝을 정확한 방향으로 넣어 <b>같은 귀에서 다시</b> 재요. 이마 체온계는 열을 놓칠 수 있어 <b>보조용</b>으로만 써요.</div></div></details>
+  <details class="item"><summary><span class="no">04</span><span class="st"><b class="h">목욕하고 나와서 재 봤을 때</b><div class="x">목욕·뛰고 난 직후 숫자로 판단</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">목욕이나 뛰어논 직후는 피하고, 아이가 <b>안정된 뒤 잠시 기다렸다</b> 재요. 한 번보다 <b>흐름</b>(시간별 숫자)을 보는 게 도움이 돼요.</div></div></details>
+  <details class="item"><summary><span class="no">05</span><span class="st"><b class="h">몇 도부터 열인지 헷갈릴 때</b><div class="x">어디서 쟀든 "37.5℃면 열"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">재는 곳마다 기준이 달라요. <b>항문 38.0℃ · 귀 37.8℃ · 입 37.8℃ · 겨드랑이 37.2℃</b> 이상을 열로 봐요(1장 표).</div></div></details>
+  <details class="item"><summary><span class="no">06</span><span class="st"><b class="h">37.5℃ 언저리 '미열'일 때</b><div class="x">바로 해열제부터 먹이기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">37.5~38.0℃는 재는 곳·시간대에 따라 정상 범위일 수도 있어요(단, <b>겨드랑이는 37.2℃ 이상이면 열</b>로 봐요). 아이가 괜찮으면 <b>시각과 숫자를 적으며</b> 지켜봐요. (3개월 미만은 상황 08을 먼저 봐요.)</div></div></details>
+  <details class="item"><summary><span class="no">07</span><span class="st"><b class="h">숫자를 어떻게 적을지 모를 때</b><div class="x">"어젯밤에 열이 많이 났어요"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">"<b>귀 39.2℃, 오후 8시</b>"처럼 <b>잰 곳 · 숫자 · 시각</b>을 함께 적어요. 처음 열난 시각과 최고 체온은 진료 때 꼭 물어봐요.</div></div></details>
+
+  <div class="grp">[병원 갈지 판단하기] 상황 8~15</div>
+  <details class="item"><summary><span class="no">08</span><span class="st"><b class="h">생후 3개월 미만 아기가 38℃ 이상일 때</b><div class="x">"잘 먹으니까 해열제 먹이고 아침에 가자"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">어린 아기는 증상이 뚜렷하지 않아도 심한 감염일 수 있어요. <b>컨디션이 좋아 보여도</b> 집에서 해열제만 먹이며 지켜보지 말고 <b>바로 응급실</b>로 가요.</div><div class="sos">3개월 미만 + 38℃ 이상 = 한 번이라도 바로 응급실</div></div></details>
+  <details class="item"><summary><span class="no">09</span><span class="st"><b class="h">생후 3~6개월 아기가 39℃ 이상일 때</b><div class="x">"좀 크니까 괜찮겠지"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">빨강 신호가 없어도 <b>가까운 소아청소년과 진료</b>를 받아요. 밤·휴일이면 달빛어린이병원을 찾아요.</div></div></details>
+  <details class="item"><summary><span class="no">10</span><span class="st"><b class="h">39℃인데 잘 놀 때</b><div class="x">숫자만 보고 한밤중 응급실로 뛰기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">잘 놀고, 마시고, 소변도 평소처럼 보면 <b>집에서 지켜볼 수 있어요</b>. 다만 밤에 한 번씩 숨과 피부색을 확인하고, 신호가 바뀌면 진료예요.</div></div></details>
+  <details class="item"><summary><span class="no">11</span><span class="st"><b class="h">38℃인데 축 처질 때</b><div class="x">"열이 별로 안 높으니까"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">평소보다 처지고 잘 안 놀면 숫자가 낮아도 <b>진료</b>가 필요해요. 깨워도 잘 안 깨거나 반응이 약하면 <b>바로 응급실</b>이에요.</div></div></details>
+  <details class="item"><summary><span class="no">12</span><span class="st"><b class="h">열이 며칠째 이어질 때</b><div class="x">"감기니까 일주일은 가겠지"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">아이 열은 대부분 2~3일 안에 좋아져요. <b>5일 이상</b> 이어지면 컨디션이 괜찮아 보여도 진료를 받아요(가와사키병 등 확인이 필요할 수 있어요).</div></div></details>
+  <details class="item"><summary><span class="no">13</span><span class="st"><b class="h">예방접종 뒤 열이 날 때</b><div class="x">"접종 열이니 무조건 괜찮아"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">접종 뒤 열은 대개 <b>1~2일 안에</b> 나고, MMR·수두 같은 생백신은 <b>약 5~12일 뒤</b> 열·발진이 생길 수 있어요. 대부분 좋아지지만, 🔴·🟡 신호가 보이면 접종과 상관없이 진료예요.</div></div></details>
+  <details class="item"><summary><span class="no">14</span><span class="st"><b class="h">해열제 먹고 열이 내려 안심했을 때</b><div class="x">"내렸으니 병원 안 가도 되겠다"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">약 효과는 잠깐이고 원인이 나은 건 아니에요. <b>약 효과가 빠진 뒤의 컨디션</b>이 더 중요해요. 열이 잘 안 떨어지거나 자주 다시 오르면 진료를 받아요.</div></div></details>
+  <details class="item"><summary><span class="no">15</span><span class="st"><b class="h">"뭔가 평소와 다르다"는 느낌이 들 때</b><div class="x">"내가 예민한 거겠지" 하고 넘기기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">보호자의 "평소와 다르다"는 느낌은 <b>의학적으로도 의미 있는 신호</b>예요. 확신이 안 서면 119나 야간·휴일 진료기관에 문의해요. 심장·콩팥 질환, 면역 문제가 있는 아이는 더 일찍 진료해요.</div></div></details>
+
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>6개월 미만은 <b>겨드랑이</b>, 3개월 미만 <b>38℃는 바로 응급실</b>, 그 밖엔 <b>숫자보다 컨디션</b>, 5일 넘으면 <b>진료</b>. 오늘 우리 집 체온계가 어떤 종류인지, 설명서를 한 번 펼쳐 보세요.</p>
+  </div>
+</section>
+
+<section id="ch4" class="pb tight">
+  <div class="ch-head compact">
+    <div class="lab">제4장 · 실전 2</div>
+    <div class="big">상황 16 → 30</div>
+    <div class="sub">해열제 · 밤에 돌보기 · 경련·탈수 · 🔴 바로 병원 · 등원</div>
+    <div class="desc">약은 체중대로 간격 지켜, 방은 시원하게, 신호는 놓치지 않게.</div>
+  </div>
+
+  <div class="grp">[해열제 쓰기] 상황 16~23</div>
+  <details class="item"><summary><span class="no">16</span><span class="st"><b class="h">열만 나면 해열제부터 먹일 때</b><div class="x">자는 아이 깨워서까지 먹이기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">해열제는 열을 정상으로 되돌리는 약이 아니라 <b>아이가 힘들 때 편하게 해 주는 약</b>이에요. 열이 있어도 잘 놀고 먹고 자면 꼭 쓰지 않아도 돼요.</div></div></details>
+  <details class="item"><summary><span class="no">17</span><span class="st"><b class="h">해열제 종류가 헷갈릴 때</b><div class="x">"다 같은 해열제겠지"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">어린이 해열제는 크게 <b>아세트아미노펜</b>과 <b>이부프로펜·덱시부프로펜</b>(같은 계열의 소염진통제) 두 갈래예요. 제품마다 쓸 수 있는 나이가 달라서, 허가 용량표가 <b>4개월부터</b> 있는 아세트아미노펜 제품, <b>생후 6개월 이상</b>으로 정해진 덱시부프로펜 제품, <b>만 1~2세부터</b> 표가 시작되는 이부프로펜 제품이 있어요.</div><div class="sos">만 2세 미만은 먹이기 전 의사·약사와 상의하라고 적힌 제품이 많아요 · 설명서 표에 없는 나이(예: 4개월 미만)는 임의로 먹이지 말고 의사·약사 확인</div></div></details>
+  <details class="item"><summary><span class="no">18</span><span class="st"><b class="h">용량을 나이로 정할 때</b><div class="x">"우리 애 세 살이니까 세 살 칸"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">포장의 나이별 용량은 평균 체중 기준이라 체구가 작거나 큰 아이에겐 안 맞을 수 있어요. <b>체중 기준</b>이 더 정확해요. 1회 기준은 아세트아미노펜 <b>체중 1kg당 10~15mg</b>, 이부프로펜 <b>5~10mg</b>, 덱시부프로펜 <b>5~7mg</b>(허가 기준)이에요.</div><div class="tip">💡 실제 먹일 양(mL)은 반드시 <b>그 제품 설명서의 체중별 용량</b>으로 확인해요.</div></div></details>
+  <details class="item"><summary><span class="no">19</span><span class="st"><b class="h">약병의 mL이 헷갈릴 때</b><div class="x">다른 약 먹일 때 쓰던 숫자 그대로 · 밥숟가락으로 대충</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">같은 성분이라도 <b>1mL에 든 약의 양이 제품마다 달라요</b>. 그래서 "몇 mL"를 외우지 말고 <b>먹일 제품 설명서</b>로 매번 확인하고, 함께 든 <b>계량컵·주사기</b>로 재요. 헷갈리면 약사에게 물어요.</div></div></details>
+  <details class="item"><summary><span class="no">20</span><span class="st"><b class="h">열이 금방 다시 올라 또 먹이고 싶을 때</b><div class="x">"아직 3시간인데 열이 나니까 한 번 더"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">간격보다 자주 먹이면 과량 위험이 있어요. 국가건강정보포털 기준 <b>아세트아미노펜은 4~6시간마다·하루 5회 이내</b>, <b>이부프로펜은 6~8시간마다·하루 4회 이내</b>예요. 덱시부프로펜은 허가 기준 <b>4~6시간 간격·하루 최대 4회</b>예요.</div><div class="sos">최소 간격: 아세트아미노펜 4시간 · 이부프로펜 6시간 · 제품 설명서 함께 확인</div></div></details>
+  <details class="item"><summary><span class="no">21</span><span class="st"><b class="h">두 가지 해열제를 번갈아 먹이고 싶을 때</b><div class="x">"열 안 떨어지면 다른 약 바로 먹여요"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">교차복용은 <b>일상적으로 권장되지 않아요</b>. 체온이 조금 빨리 떨어질 뿐 회복이 빨라지진 않고, 시각·양이 헷갈리기 쉬워요. 한 가지를 충분히 썼는데도 매우 힘들어할 때는 혼자 정하지 말고 <b>의사·약사와 상의한 뒤에만</b>, 각 약의 간격을 지키며 써요.</div><div class="sos">이부프로펜과 덱시부프로펜은 같은 계열이라 함께·번갈아 먹이지 않아요</div></div></details>
+  <details class="item"><summary><span class="no">22</span><span class="st"><b class="h">집에 어른 약·감기약만 있을 때</b><div class="x">어른 알약 반 잘라 먹이기 · 종합감기약과 해열제 같이</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">어른 정제·캡슐을 임의로 자르거나 나누지 않아요. 감기약에도 <b>아세트아미노펜이 들어 있을 수 있어</b> 겹치면 과량이 돼요. <b>아스피린</b>은 바이러스 감염 아이에게 해열 목적으로 쓰지 않아요(라이증후군 위험).</div></div></details>
+  <details class="item"><summary><span class="no">23</span><span class="st"><b class="h">해열제를 며칠째 먹이고 있을 때</b><div class="x">"열 날 때마다 일주일이고 먹이면 되지"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">어린이 해열제 설명서에는 의사·약사 지시 없이 <b>발열에 3일 이상 복용하지 않도록</b> 적혀 있어요. 사흘째 해열제가 필요하면 <b>진료</b>를 받아요.</div></div></details>
+
+  <div class="grp">[밤에 돌보기 · 경련·탈수] 상황 24~28</div>
+  <details class="item"><summary><span class="no">24</span><span class="st"><b class="h">열나는데 이불을 꽁꽁 덮어 줄 때</b><div class="x">두꺼운 옷·이불로 땀 빼기 · 난방 올리기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o"><b>얇은 면 옷 한 겹</b>이면 충분하고, 방은 <b>22~24℃</b> 정도로 두고 자주 환기해요. 손발이 차고 덜덜 떨면(오한) 잠깐 얇은 이불을 덮고, 떨림이 멈추면 걷어 줘요.</div></div></details>
+  <details class="item"><summary><span class="no">25</span><span class="st"><b class="h">미지근한 물로 닦아 줄까 할 때</b><div class="x">미온수 마사지 · 알코올로 닦기 · 찬물 목욕·얼음찜질</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">미온수 마사지는 피부만 잠깐 식히고 오한을 부를 수 있어 <b>일상적으로 권하지 않아요</b>. <b>알코올 마사지는 절대 금지</b>(피부로 흡수돼 중독 위험), 찬물·얼음도 피해요.</div><div class="sos">알코올 X · 얼음 X · 찬물 목욕 X</div></div></details>
+  <details class="item"><summary><span class="no">26</span><span class="st"><b class="h">물을 얼마나 먹여야 할지 모를 때</b><div class="x">6개월 전 아기에게 보리차·물 따로 먹이기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">모유는 <b>자주</b>, 분유는 평소대로 또는 <b>조금씩 자주</b>. <b>생후 6개월 미만</b>은 의료진 지시 없이 물을 따로 먹이지 않아요. 큰 아이는 조금씩 자주, 카페인·단 음료는 피해요. 토하거나 설사하면 연령에 맞는 경구수분보충액을 약사·의사와 상의해요.</div></div></details>
+  <details class="item"><summary><span class="no">27</span><span class="st"><b class="h">기저귀가 오래 안 젖을 때</b><div class="x">"열 때문에 땀으로 나갔나 보다"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o"><b>6시간 이상</b> 소변을 안 보거나 기저귀가 안 젖을 때, 소변이 <b>평소 절반 이하</b>거나 색이 진할 때, 입안이 마르고 <b>눈물 없이 울거나</b> 처질 때는 탈수일 수 있어요. <b>진료</b>를 받아요.</div></div></details>
+  <details class="item"><summary><span class="no">28</span><span class="st"><b class="h">열나다 갑자기 몸이 굳고 떨 때 (열성경련)</b><div class="x">아이를 흔들기 · 입에 손가락·수건 넣기</div></span><span class="ar">›</span></summary><div class="bd"><div class="o"><b>평평한 바닥에 옆으로 눕혀</b> 침·토사물이 기도로 넘어가지 않게 하고, 입에는 <b>아무것도 넣지 않아요</b>. 조이는 단추를 풀고, <b>시작 시각</b>을 확인하고, 가능하면 <b>동영상</b>을 찍어요. 대부분 5분 안에 멈춰요. 처음 경련이면 멈췄어도 진료를 받아요.</div><div class="sos">5분 이상 · 멈춘 뒤 의식이 안 돌아옴 · 숨 멈춤·입술 푸르스름 · 다시 시작 = 즉시 119</div></div></details>
+
+  <div class="grp">[🔴 바로 병원 · 등원] 상황 29~30</div>
+  <details class="item"><summary><span class="no">29</span><span class="st"><b class="h">밤에 이런 모습이 보일 때</b><div class="x">"아침까지만 기다려 보자"</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">잘 안 깨거나 반응이 약하고 늘어짐 · 끙끙거리는 숨, 매우 빠른 숨 · 입술·손톱 푸르스름, 창백·얼룩덜룩 · <b>눌러도(컵으로 눌러도) 안 사라지는 점 발진</b> · 3개월 미만 38℃ 이상 중 <b>하나라도</b> 있으면 <b>바로 응급실</b>로 가요.</div><div class="sos">바로 응급실 · 숨 멈춤·반응 없음은 즉시 119</div></div></details>
+  <details class="item"><summary><span class="no">30</span><span class="st"><b class="h">열이 내린 다음 날 등원시킬 때</b><div class="x">아침 해열제 먹이고 바로 등원</div></span><span class="ar">›</span></summary><div class="bd"><div class="o">열이 있을 땐 쉬면서 다른 아이에게 옮기지 않게 해요. 국가건강정보포털은 <b>열이 떨어진 뒤 24시간 이상 정상 컨디션</b>을 유지하면 등원할 수 있다고 안내해요. 해열제를 먹여 서둘러 보내기보다, 어린이집 규정과 의사 의견을 함께 따라요.</div></div></details>
+
+  <div class="sum">
+    <div class="lb">요약 & 오늘 바로 해 볼 Action Step</div>
+    <p>약은 <b>체중대로 · 간격 지켜 · 기록</b>, 몸은 <b>얇게 · 방은 22~24℃</b>, 경련은 <b>옆으로 눕히고 시간 재기</b>. 오늘 집에 있는 해열제의 <b>성분명과 유효기간</b>을 확인하고, 부록 기록표를 출력해 두세요.</p>
+  </div>
+</section>
+
+<section id="appx" class="pb">
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_fever_shelf" data-hit="shop-fever" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 61권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="chk nobreak">
+    <div class="ct">우리 아이 체온·해열제 기록표</div>
+    <div class="cs">잰 곳과 숫자, 약 이름과 양을 시각과 함께 · 다음에 먹여도 되는 시각까지 적어 두면 밤에 안 헷갈려요</div>
+    <table class="log">
+      <tr><th style="width:14%">날짜·시각</th><th style="width:13%">체온 · 잰 곳</th><th style="width:16%">먹인 약 (성분명)</th><th style="width:10%">양 (mL)</th><th style="width:13%">다음 가능 시각</th><th style="width:14%">마신 양·소변</th><th>컨디션·숨·피부색</th></tr>
+      <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    </table>
+    <p class="small">※ 아이 체중: <span class="blank"></span> kg (<span class="blank"></span>월 <span class="blank"></span>일 기준) · 먹이는 약의 체중별 용량은 제품 설명서에서 확인해 여기에 적어 두세요: <span class="blank"></span> mL</p>
+  </div>
+  <div class="chk nobreak" style="margin-top:6mm">
+    <div class="ct">병원 갈 때 말할 것</div>
+    <div class="cs">진료 전에 채우고, 의사 설명은 그 자리에서 적어요</div>
+    <table class="memo">
+      <tr><td class="lbl">처음 열난 때</td><td><span class="blank"></span> 월 <span class="blank"></span> 일 <span class="blank"></span> 시 (<span class="blank"></span> 일째)</td><td class="lbl">최고 체온</td><td><span class="blank"></span> ℃ · 잰 곳 <label class="ck"><input type="checkbox">귀 </label><label class="ck"><input type="checkbox">겨드랑이 </label><label class="ck"><input type="checkbox">기타</label></td></tr>
+      <tr><td class="lbl">먹인 해열제</td><td colspan="3">성분 <label class="ck"><input type="checkbox">아세트아미노펜 </label><label class="ck"><input type="checkbox">이부프로펜 </label><label class="ck"><input type="checkbox">덱시부프로펜 </label>· 1회 <span class="blank"></span> mL · 마지막 <span class="blank"></span> 시 · 먹인 뒤 체온·컨디션 변화 <span class="blank"></span></td></tr>
+      <tr><td class="lbl">함께 있는 증상</td><td colspan="3"><label class="ck"><input type="checkbox">기침 </label><label class="ck"><input type="checkbox">콧물 </label><label class="ck"><input type="checkbox">목 아픔 </label><label class="ck"><input type="checkbox">귀 아파함 </label><label class="ck"><input type="checkbox">구토 </label><label class="ck"><input type="checkbox">설사 </label><label class="ck"><input type="checkbox">배 아픔 </label><label class="ck"><input type="checkbox">발진(언제</label>·어디·모양) <label class="ck"><input type="checkbox">경련 </label><label class="ck"><input type="checkbox">늘어짐</label></td></tr>
+      <tr><td class="lbl">먹고 싸기</td><td colspan="3">마신 양 <label class="ck"><input type="checkbox">평소대로 </label><label class="ck"><input type="checkbox">줄었음 </label>· 마지막 소변 <span class="blank"></span> 시 · 소변 색 <label class="ck"><input type="checkbox">보통 </label><label class="ck"><input type="checkbox">진함</label></td></tr>
+      <tr><td class="lbl">주변·기타</td><td colspan="3"><label class="ck"><input type="checkbox">어린이집에 비슷한 아이 </label><label class="ck"><input type="checkbox">가족 중 비슷한 증상 </label><label class="ck"><input type="checkbox">최근 접종(</label><span class="blank"></span> 일) <label class="ck"><input type="checkbox">최근 여행 </label>· 평소 먹는 약·지병: <span class="blank"></span></td></tr>
+      <tr><td class="lbl">의사 설명</td><td colspan="3"><div class="lines"></div></td></tr>
+      <tr><td class="lbl">약·재진</td><td colspan="3">약 <span class="blank"></span> 일분 · 재진 <span class="blank"></span> 월 <span class="blank"></span> 일 · 바로 다시 와야 할 모습: <span class="blank"></span></td></tr>
+    </table>
+    <p class="small">※ 챙겨 갈 것: 건강보험증 또는 신분증 · 이 기록표 · 먹인 약 병 · 갈아입을 옷·기저귀·수유 도구(대기가 길 수 있어요)</p>
+  </div>
+</section>
+
+<section class="pb">
+  <div class="chk nobreak">
+    <div class="ct">🌙 밤에 지켜볼 신호 체크리스트</div>
+    <div class="cs">자다 깨어 한 번씩 · 하나라도 🔴이면 기다리지 않기</div>
+    <table class="memo">
+      <tr><td class="lbl">🔴 지금 바로<br>응급실·119</td><td colspan="3"><label class="ck"><input type="checkbox">3개월 미만인데 38℃ 이상 </label><label class="ck"><input type="checkbox">깨워도 잘 안 깸</label>·반응 약함·늘어짐 <label class="ck"><input type="checkbox">끙끙거리는 숨</label>·매우 빠른 숨 <label class="ck"><input type="checkbox">입술</label>·손톱 푸르스름, 창백·얼룩덜룩 <label class="ck"><input type="checkbox">눌러도 안 사라지는 점 발진 </label><label class="ck"><input type="checkbox">경련 5분 이상, 또는 멈춘 뒤 의식이 안 돌아옴</label></td></tr>
+      <tr><td class="lbl">🟡 진료 받기<br>(밤·휴일 달빛)</td><td colspan="3"><label class="ck"><input type="checkbox">평소보다 처지고 잘 안 놂 </label><label class="ck"><input type="checkbox">6시간 이상 소변 없음</label>·기저귀 안 젖음 <label class="ck"><input type="checkbox">3~6개월인데 39℃ 이상 </label><label class="ck"><input type="checkbox">열 5일 이상 </label><label class="ck"><input type="checkbox">손발 차고 핏기 돌아오는 데 3초 이상 </label><label class="ck"><input type="checkbox">숨이 평소보다 약간 가쁨 </label><label class="ck"><input type="checkbox">해열제가 사흘째 필요 </label><label class="ck"><input type="checkbox">"평소와 분명히 다르다"</label></td></tr>
+      <tr><td class="lbl">🟢 지켜보기</td><td colspan="3"><label class="ck"><input type="checkbox">깨면 반응이 괜찮음 </label><label class="ck"><input type="checkbox">잘 마시고 소변 봄 </label><label class="ck"><input type="checkbox">숨이 편하고 피부색 정상 → 기록하며 다음 날 진료 고려</label></td></tr>
+      <tr><td class="lbl">해열제 전 확인</td><td colspan="3"><label class="ck"><input type="checkbox">아이가 힘들어하나 </label><label class="ck"><input type="checkbox">마지막 약 시각</label>·성분 <label class="ck"><input type="checkbox">간격 지났나(아세트아미노펜 4시간 </label>· 이부프로펜 6시간 이상 · 덱시부프로펜은 설명서) <label class="ck"><input type="checkbox">오늘 횟수 </label><label class="ck"><input type="checkbox">설명서 체중별 용량 </label><label class="ck"><input type="checkbox">감기약과 성분 겹침 없나</label></td></tr>
+      <tr><td class="lbl">방·옷</td><td colspan="3"><label class="ck"><input type="checkbox">얇은 면 옷 한 겹 </label><label class="ck"><input type="checkbox">방 22~24℃ </label><label class="ck"><input type="checkbox">두꺼운 이불 X </label><label class="ck"><input type="checkbox">알코올</label>·얼음·찬물 X</td></tr>
+    </table>
+  </div>
+  <div class="card" style="margin-top:6mm">
+    <div class="ct">아이 열 핵심 20</div>
+    <div class="cs">맘들의 정보터 · 사진으로 저장해 두세요</div>
+    <div class="cols">
+      <div>
+        <div class="cg"><span class="gh">재기</span><ol>
+          <li><span class="i">1</span>손 느낌은 체온계로 확인.</li>
+          <li><span class="i">2</span>6개월 미만은 겨드랑이.</li>
+          <li><span class="i">3</span>귀 체온계는 같은 귀에서 다시.</li>
+          <li><span class="i">4</span>목욕·운동 직후는 피하기.</li>
+          <li><span class="i">5</span>잰 곳·숫자·시각 같이 적기.</li></ol></div>
+        <div class="cg"><span class="gh">판단</span><ol>
+          <li><span class="i">6</span>숫자보다 컨디션.</li>
+          <li><span class="i">7</span>3~6개월 39℃ 이상은 진료.</li>
+          <li><span class="i">8</span>열 5일 이상이면 진료.</li>
+          <li><span class="i">9</span>약 효과 빠진 뒤 모습 보기.</li>
+          <li><span class="i">10</span>"평소와 다르다"는 느낌 믿기.</li></ol></div>
+      </div>
+      <div>
+        <div class="cg"><span class="gh">해열제와 돌봄</span><ol>
+          <li><span class="i">11</span>힘들 때 쓰는 약, 목표는 편안함.</li>
+          <li><span class="i">12</span>용량은 체중 기준, 설명서로.</li>
+          <li><span class="i">13</span>간격 지키기 · 시각 기록.</li>
+          <li><span class="i">14</span>교차복용은 기본 X · 하려면 의사·약사 상의.</li>
+          <li><span class="i">15</span>얇은 옷 · 방 22~24℃ · 알코올 X.</li></ol></div>
+        <div class="cg"><span class="gh">🔴 바로 병원</span><ol>
+          <li><span class="i">16</span>3개월 미만 38℃ 이상.</li>
+          <li><span class="i">17</span>잘 안 깸·늘어짐.</li>
+          <li><span class="i">18</span>끙끙·빠른 숨, 입술 푸르스름.</li>
+          <li><span class="i">19</span>눌러도 안 사라지는 발진.</li>
+          <li><span class="i">20</span>경련 5분 이상 · 의식 안 돌아옴.</li></ol></div>
+        <div class="call">
+          <b>🚑 응급 119 · 판단 어려우면 119 상담 · 질병 상담 1339</b><br>
+          밤·휴일 진료는 E-Gen에서 달빛어린이병원 찾기
+        </div>
+      </div>
+    </div>
+  </div>
+  <p class="small" style="margin-top:3mm">※ 이 카드와 체크리스트는 일반 정보를 요약한 것으로 의료진의 진료를 대신하지 않습니다.</p>
+</section>
+
+<section id="end" class="pb">
+  <h2 class="pt">에필로그 · 체온계보다 아이를 먼저 보는 엄마</h2>
+  <p>다음 감기 철, 새벽에 다시 아이 몸이 뜨끈해요. 이번엔 엄마가 겨드랑이에 체온계를 끼우고 기다리는 동안 아이 얼굴을 봐요. 입술 색은 괜찮고, 숨은 고르고, 부르니 눈을 떠 "엄마" 해요. 기록표에 "2시, 겨드랑이 38.4℃, 숨 편함, 4시간 전 해열제"라고 적고, 물 한 모금을 먹여요.</p>
+  <p>아침에 소아청소년과에서 기록표를 내밀자 의사 선생님이 차례로 읽어 내려가요. 엄마는 이제 알아요. 어떤 열은 지켜봐도 되고, 어떤 열은 숫자와 상관없이 기다리면 안 되는지. 그 차이를 아는 것만으로 밤이 훨씬 덜 무서워져요.</p>
+  <div class="mentor">
+    <div class="lb">멘토의 마지막 한마디</div>
+    <p>열을 당장 내리지 못해도 괜찮아요. <b>제대로 재고, 아이를 보고, 적고, 제때 데려가는 것</b>. 그게 엄마가 할 수 있는 가장 큰 일이에요. 걱정되면 진료, 그거면 돼요.</p>
+  </div>
+</section>
+
+<section class="pb">
+  <h2 class="pt">자주 묻는 질문</h2>
+  <div class="faq">
+    <div class="q">Q. 열이 몇 도면 병원에 가야 하나요?</div>
+    <p class="a">A. <b>생후 3개월 미만은 38℃ 이상이면 바로 응급실</b>이에요. 3~6개월 아기는 39℃ 이상이면 진료를 받아요. 그 밖에는 숫자보다 컨디션이 더 중요해서, 처지거나 잘 안 마시거나 열이 5일 넘게 가면 진료, 🔴 신호가 하나라도 있으면 바로 응급실이에요. 걱정되면 숫자와 상관없이 진료받으세요.</p>
+    <div class="q">Q. 해열제를 먹였는데 1시간이 지나도 열이 그대로예요.</div>
+    <p class="a">A. 정해진 간격보다 일찍 또 먹이지 않아요. 옷을 너무 두껍게 입혔는지 확인하고, 얇게 입혀 시원한 방에서 지켜봐요. 해열제를 먹였는데도 열이 잘 안 떨어지거나 계속 힘들어하면 진료를 받아요.</p>
+    <div class="q">Q. 아세트아미노펜과 이부프로펜을 번갈아 먹여도 되나요?</div>
+    <p class="a">A. 일상적으로는 권장되지 않아요. 한 가지를 충분히 썼는데도 아이가 매우 힘들어할 때만 <b>의사·약사와 먼저 상의한 뒤</b> 고려하고, 이때도 각 약의 간격(아세트아미노펜 4~6시간, 이부프로펜 6~8시간)을 지키며 기록해요. 이부프로펜과 덱시부프로펜은 같은 계열이라 함께 쓰지 않아요.</p>
+    <div class="q">Q. 열성경련을 한 번 했는데 또 할까 봐 무서워요.</div>
+    <p class="a">A. 열성경련은 생후 6개월~만 5세에 흔하고 대부분 5분 안에 멈추며 후유증을 남기지 않아요. 처음 경련이었다면 멈췄어도 진료를 받고, 다음에 대비해 대처법(옆으로 눕히기·입에 아무것도 넣지 않기·시간 재기·동영상)과 119 기준을 의사와 확인해 두세요.</p>
+    <div class="q">Q. 열 내리면 바로 어린이집에 보내도 되나요?</div>
+    <p class="a">A. 국가건강정보포털은 열이 떨어진 뒤 <b>24시간 이상 정상 컨디션</b>을 유지하면 등원할 수 있다고 안내해요. 어린이집 규정과 의사 의견을 함께 따라 주세요.</p>
+  </div>
+
+  <h2 class="pt" style="margin-top:8mm">이용 안내</h2>
+  <ol class="guide">
+    <li>이 책은 2026년 12월 기준으로 질병관리청 국가건강정보포털 「소아 발열 대처법」, 식품의약품안전처 의약품안전나라의 어린이 해열제 허가 정보(용법·용량, 사용상의 주의사항), 응급의료포털 E-Gen 등의 안내를 바탕으로 부모가 집에서 참고할 수 있게 정리한 <b>생활 참고 자료</b>입니다.</li>
+    <li>이 책은 특정 약이나 제품을 추천하지 않습니다. 해열제의 1회 양(mL)은 제품마다 다르므로 반드시 <b>해당 제품 설명서의 체중별 용량</b>과 의사·약사의 안내를 따르십시오. 이 책은 나이별 mL 용량표를 제공하지 않습니다.</li>
+    <li>"열 신호등", "밤 체크리스트" 등은 이해를 돕기 위한 정리이며 진단 기준이 아닙니다. 애매할 때는 진료를 먼저 받으십시오.</li>
+    <li>🔴 신호는 대표적인 예이며, 이 밖에도 평소와 다른 모습이 보이면 의료기관에 문의하십시오. 응급 상황에는 119에 연락하십시오. 달빛어린이병원 등 진료 시간은 기관마다 다르니 방문 전 E-Gen에서 확인하십시오.</li>
+  </ol>
+  <div class="disc">
+    <div class="dh">[면책조항 및 안내 고지]</div>
+    <p>본 전자책은 2026년 12월 기준 공개된 보건 당국의 정보와 의약품 허가 정보를 참고하여 부모의 이해를 돕기 위해 작성된 <b>일반 교육용 참고 자료</b>이며, 의학적 진단·치료를 대신하지 않습니다.</p>
+    <p>아이의 증상과 경과는 저마다 다릅니다. 생후 3개월 미만의 발열, 처짐·의식 저하, 호흡 곤란, 피부색 변화, 사라지지 않는 발진, 경련, 탈수 신호 등이 있으면 <b>본서를 참고하기에 앞서 의료기관</b>에서 진료를 받으십시오. 약은 반드시 제품 설명서와 의사·약사의 안내에 따라 사용하십시오.</p>
+    <p>관련 안내와 의약품 허가 사항은 이후 바뀔 수 있습니다. 이 책은 질병관리청·식품의약품안전처·중앙응급의료센터와 관련이 없습니다.</p>
+  </div>
+</section>
+
+<section class="pb">
+  <h2 class="pt">책임 및 저작권 안내</h2>
+  <ol class="guide">
+    <li>저자와 펴낸곳은 정보의 정확성을 위해 노력하였으나, 이 책의 내용을 근거로 한 개인의 판단과 그로 인해 발생한 결과에 대해 법적 책임을 지지 않습니다.</li>
+    <li>전자책 안에 닥터코어런 제품 안내가 들어 있어요. 책 속의 🎁 배너는 닥터코어런 스토어로 연결되며, 링크 이동 후의 상품 정보·가격·구매 조건은 각 판매 페이지의 안내가 우선합니다. 이 책의 본문은 특정 상품의 효능이나 효과를 보증하지 않습니다.</li>
+    <li>이 책의 저작권은 건강마컨에게 있으며, 개인적 이용(가정 내 인쇄 및 기록표·체크리스트 인쇄 포함)을 제외한 무단 복제·배포·재판매·공중송신·2차 가공을 금합니다.</li>
+    <li>내용 오류나 개선 의견이 있으시면 맘들의 정보터 채널로 알려 주십시오. 확인 후 개정판에 반영하겠습니다.</li>
+  </ol>
+  <div class="cta"><div class="ch">✨ 다음 한 걸음 👇</div><a href="#" data-save><span class="ic">📌</span><span><b>홈 화면에 책장 저장하기</b><small>앱처럼 꺼내 보기 · 새 책 저절로 추가</small></span><span class="ar">›</span></a><a href="https://smartstore.naver.com/oxygeninteractive?nt_source=jungbo&amp;nt_medium=shelf&amp;nt_detail=eb_fever_shelf" data-hit="shop-fever" target="_blank" rel="noopener"><span class="ic">🎁</span><span><b>엄마·아빠를 위한 닥터코어런</b><small>육아템 · 대한민국 제조</small></span><span class="ar">›</span></a><a href="./#books"><span class="ic">📚</span><span><b>책장의 다른 책 보기</b><small>정보터 책장 무료 전자책 61권</small></span><span class="ar">›</span></a></div><div class="more"><a href="https://www.instagram.com/dr_corerun/" target="_blank" rel="noopener">인스타 @dr_corerun</a> · <a href="https://link.inpock.co.kr/mdcr7" target="_blank" rel="noopener">링크 모음</a></div>
+  <div class="colophon">
+    <div class="bt">《아이 열날 때 30》</div>
+    몇 도면 병원, 해열제 간격, 밤에 지켜볼 신호<br>
+    지은이 건강마컨 · 펴낸곳 맘들의 정보터<br>
+    2026년 12월 기준 초판<br>
+    ⓒ 건강마컨. All rights reserved.
+  </div>
+</section>
+
+<div id="guide"><div class="gbox"></div></div><script>window.SHELF={"ch": "jungbo", "short": "정보터 책장"};</script><script>
+(function(){
+  var C = window.SHELF, NS = /localhost|127\.0\.0\.1|^$/.test(location.hostname) ? 'oxy-books-test' : 'oxy-books';
+  function hit(k){ try { fetch('https://abacus.jasoncameron.dev/hit/' + NS + '/' + C.ch + '-' + k, {mode:'cors', keepalive:true}).catch(function(){}); } catch(e){} }
+  window.shelfHit = hit;
+  var ua = navigator.userAgent;
+  var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  var android = /Android/i.test(ua), ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var kakao = /KAKAOTALK/i.test(ua);
+  var inapp = kakao || /Instagram|FBAN|FBAV|FB_IAB|NAVER\(|NAVER|Line\/|DaumApps|Threads|BAND\//i.test(ua);
+  var samsung = /SamsungBrowser/i.test(ua);
+  if (standalone) document.documentElement.classList.add('standalone');
+  var page = document.body.dataset.page;
+  var first = !sessionStorage.getItem('sh_seen'); sessionStorage.setItem('sh_seen', '1');
+  if (page === 'shelf') { hit('open'); if (first && (standalone || /from=home/.test(location.search))) hit('home'); }
+  else { hit('book-' + document.body.dataset.key); if (first && standalone) hit('home'); }
+  var src = (location.search.match(/[?&]from=([a-z0-9_]{2,30})/) || [])[1];
+  if (first && src && src !== 'home') hit('from-' + src);
+  var cleanSearch = location.search.replace(/([?&])from=[^&]*&?/, '$1').replace(/[?&]$/, '');
+
+  var deferred = null;
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred = e; });
+  window.addEventListener('appinstalled', function(){ hit('installed'); });
+
+  var here = location.origin + location.pathname + cleanSearch;
+  function chromeIntent(){ return 'intent://' + location.host + location.pathname + cleanSearch + '#Intent;scheme=https;package=com.android.chrome;end'; }
+  function guideHTML(){
+    var s = '<b class="gt">📌 홈 화면에 책장 저장하기</b>';
+    if (inapp) {
+      s += '<p class="gw">지금은 인스타·카톡·네이버 같은 <b>앱 안 화면</b>이라 바로 저장이 안 돼요. 먼저 Chrome이나 Safari로 열어 주세요.</p>';
+      if (kakao) s += '<a class="gbtn" href="kakaotalk://web/openExternal?url=' + encodeURIComponent(here) + '">기본 브라우저로 열기</a>';
+      else if (android) s += '<a class="gbtn" href="' + chromeIntent() + '">Chrome으로 열기</a><p class="gs">안 열리면: 오른쪽 위 <b>⋮</b> → <b>다른 브라우저로 열기</b>(또는 Chrome에서 열기)</p>';
+      else s += '<ol class="gl"><li>오른쪽 위(또는 아래) <b>···</b> 누르기</li><li><b>Safari로 열기</b>(외부 브라우저로 열기) 누르기</li><li>Safari에서 이 버튼을 한 번 더 누르면 저장 방법이 나와요</li></ol>';
+      s += '<button class="gcopy" type="button">주소 복사하기</button><p class="gs">주소를 복사해 Chrome·Safari 주소창에 붙여 넣어도 돼요.</p>';
+    } else if (ios) {
+      s += '<ol class="gl"><li>화면 아래 가운데 <b>공유 버튼(□↑)</b> 누르기<br><span class="gs">버튼이 안 보이면 화면을 살짝 위로 올려 보세요</span></li><li>목록을 올려서 <b>「홈 화면에 추가」</b> 누르기</li><li>오른쪽 위 <b>「추가」</b> 누르면 끝!</li></ol>';
+    } else if (samsung) {
+      s += '<ol class="gl"><li>화면 아래 <b>≡ (메뉴)</b> 누르기</li><li><b>「현재 페이지 추가」</b> → <b>「홈 화면」</b></li><li><b>「추가」</b> 누르면 끝!</li></ol>';
+    } else {
+      s += '<ol class="gl"><li>오른쪽 위 <b>⋮</b> 누르기</li><li><b>「홈 화면에 추가」</b> 또는 <b>「앱 설치」</b> 누르기</li><li><b>「추가」</b>(설치) 누르면 끝!</li></ol>';
+    }
+    s += '<p class="gn">저장하면 홈 화면에 <b>' + C.short + '</b> 아이콘이 생겨요. 새 책이 나오면 책장에 저절로 늘어나요.</p><button class="gclose" type="button">닫기</button>';
+    return s;
+  }
+  function openGuide(){
+    hit('savebtn');
+    if (deferred && !inapp) { var d = deferred; deferred = null; d.prompt(); d.userChoice.then(function(r){ if (r.outcome === 'accepted') hit('installed'); }); return; }
+    var m = document.getElementById('guide');
+    m.querySelector('.gbox').innerHTML = guideHTML(); m.classList.add('on');
+    var cp = m.querySelector('.gcopy');
+    if (cp) cp.onclick = function(){ (navigator.clipboard ? navigator.clipboard.writeText(here) : Promise.reject()).then(function(){ cp.textContent = '복사됐어요 ✓'; }, function(){ prompt('이 주소를 복사하세요', here); }); };
+    m.querySelector('.gclose').onclick = function(){ m.classList.remove('on'); };
+  }
+  document.getElementById('guide').addEventListener('click', function(e){ if (e.target.id === 'guide') this.classList.remove('on'); });
+  document.querySelectorAll('[data-save]').forEach(function(b){ b.addEventListener('click', function(e){ e.preventDefault(); openGuide(); }); });
+  document.querySelectorAll('a[data-hit]').forEach(function(a){ a.addEventListener('click', function(){ hit(a.dataset.hit); }); });
+  if (inapp && !standalone) {
+    var b = document.createElement('div'); b.className = 'inapp';
+    b.innerHTML = '📌 홈 화면에 저장하려면 <b>' + (ios ? 'Safari로' : 'Chrome으로') + ' 열기</b>가 필요해요 <a href="#" data-save>방법</a>';
+    document.body.insertBefore(b, document.body.firstChild);
+    b.querySelector('a').addEventListener('click', function(e){ e.preventDefault(); openGuide(); });
+  }
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function(){});
+
+  // 체크 칸 저장 · 모두 펼치기 (책 쪽)
+  var key = 'ebook_' + (document.body.dataset.key || 'shelf'), saved = {};
+  try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch(e) {}
+  document.querySelectorAll('label.ck input').forEach(function(box, i){
+    box.checked = !!saved[i];
+    box.addEventListener('change', function(){ saved[i] = box.checked; localStorage.setItem(key, JSON.stringify(saved)); });
+  });
+  var all = document.getElementById('openall');
+  if (all) all.addEventListener('click', function(e){ e.preventDefault();
+    var items = document.querySelectorAll('details.item'); var open = !items[0].open;
+    items.forEach(function(d){ d.open = open; }); all.textContent = open ? '모두 접기' : '모두 펼치기'; });
+  // 마지막으로 본 책 기억
+  if (page === 'book') localStorage.setItem('sh_last', JSON.stringify({k: document.body.dataset.key, t: document.title}));
+  var last = document.getElementById('last');
+  if (last) { try { var l = JSON.parse(localStorage.getItem('sh_last')); var a = document.querySelector('.book[data-k="' + l.k + '"]');
+    if (a) { last.innerHTML = '📖 이어 읽기 · <a href="' + a.getAttribute('href') + '">' + a.querySelector('.bt').textContent + '</a>'; last.hidden = false; } } catch(e) {} }
+})();
+</script></body></html>
